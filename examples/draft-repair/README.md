@@ -5,6 +5,21 @@ developer can collect evidence and another developer or a coding agent can
 read the same evidence and check a declared release rule without recapturing
 anything. It is not a real-product benchmark or proof of garbage collection.
 
+## One-command acceptance check
+
+After installing dependencies as below, run this from the repository root
+with Python 3.11+ and a local Chromium binary:
+
+```sh
+python3 examples/draft-repair/verify-handoff.py
+```
+
+The check uses temporary directories and its own loopback servers. It stops
+the servers, makes the original capture paths unavailable, and checks the
+copied evidence with the real CLI. It exits nonzero if either handoff view,
+any selected input digest, or either repair verdict disagrees. It prints
+one JSON summary and does not leave raw snapshots behind.
+
 ## 1. Producer: capture three runs
 
 Use a clean checkout with Node.js 22.18 or later, pnpm, Python 3 and Chromium.
