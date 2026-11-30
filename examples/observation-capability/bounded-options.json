@@ -1,0 +1,117 @@
+{
+  "product": "158.0.8127.37",
+  "rows": [
+    {
+      "mode": "capture-accessor",
+      "on": false,
+      "reads": 1,
+      "responses": 2,
+      "dom0": 0,
+      "census": []
+    },
+    {
+      "mode": "capture-accessor",
+      "on": true,
+      "reads": 1,
+      "responses": 2,
+      "dom0": 0,
+      "census": [
+        {
+          "ok": false,
+          "reason": "unsupported-registration-options",
+          "writerWork": {
+            "writes": 1,
+            "owners": 1
+          }
+        },
+        {
+          "ok": false,
+          "reason": "unsupported-registration-options",
+          "writerWork": {
+            "writes": 1,
+            "owners": 1
+          }
+        }
+      ]
+    },
+    {
+      "mode": "inherited-once",
+      "on": false,
+      "reads": 0,
+      "responses": 1,
+      "dom0": 0,
+      "census": []
+    },
+    {
+      "mode": "inherited-once",
+      "on": true,
+      "reads": 0,
+      "responses": 1,
+      "dom0": 0,
+      "census": [
+        {
+          "ok": false,
+          "reason": "unsupported-registration-options",
+          "writerWork": {
+            "writes": 1,
+            "owners": 1
+          }
+        },
+        {
+          "ok": false,
+          "reason": "unsupported-registration-options",
+          "writerWork": {
+            "writes": 1,
+            "owners": 1
+          }
+        }
+      ]
+    },
+    {
+      "mode": "duplicate-remove-dom0",
+      "on": false,
+      "reads": 0,
+      "responses": 1,
+      "dom0": 2,
+      "census": []
+    },
+    {
+      "mode": "duplicate-remove-dom0",
+      "on": true,
+      "reads": 0,
+      "responses": 1,
+      "dom0": 2,
+      "census": [
+        {
+          "ok": true,
+          "keys": [
+            "[\"click\",false]",
+            "[\"click\",false]"
+          ],
+          "writerWork": {
+            "writes": 3,
+            "owners": 1
+          }
+        },
+        {
+          "ok": true,
+          "keys": [
+            "[\"click\",false]"
+          ],
+          "writerWork": {
+            "writes": 4,
+            "owners": 1
+          }
+        },
+        {
+          "ok": true,
+          "keys": [],
+          "writerWork": {
+            "writes": 5,
+            "owners": 1
+          }
+        }
+      ]
+    }
+  ]
+}

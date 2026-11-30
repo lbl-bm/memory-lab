@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+import {mkdir,writeFile} from 'node:fs/promises';
+import {join,resolve} from 'node:path';
+import {sha,save} from '../paired-lifecycle/collect.mjs';
+const [where='runs/final-tests',receipt='runs/focused.json']=process.argv.slice(2),dir=resolve(where);await mkdir(dir,{recursive:true});
+const argv=['--test','--test-concurrency=1','--test-reporter=tap','test/terminal-receipts.test.mjs','test/retention-ranking.test.mjs'];
+const p=spawnSync(process.execPath,argv,{encoding:'utf8',windowsHide:true});const text=p.stdout+'\n'+p.stderr;
+const n=k=>Number(text.match(new RegExp('^# '+k+' (\\d+)','m'))?.[1]??-1);
+await writeFile(join(dir,'receipt-focused.tap'),text,{flag:'wx'});await save(receipt,{argv,exit:p.status,tests:n('tests'),pass:n('pass'),fail:n('fail'),sha256:sha(Buffer.from(text))});
+assert.equal(p.status,0);const all=spawnSync(process.execPath,['examples/aba-ownership/suite.mjs',dir],{stdio:'inherit',windowsHide:true});
+process.exitCode=all.status??1;

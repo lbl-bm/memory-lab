@@ -1,0 +1,59 @@
+{
+  "schema": "memory-lab-r20-verification/1",
+  "counters": {
+    "inputFiles": 918,
+    "pairedRuns": 54,
+    "primaryCli": 216,
+    "historyWindows": 560,
+    "historyHeapOccurrences": 3562,
+    "distinctHistoryHeapPaths": 2808,
+    "changedCases": 16,
+    "checkedSeatChanges": 128,
+    "rankedTrueVictims": [
+      {
+        "rep": "a",
+        "id": 143629,
+        "tie": [
+          15,
+          15
+        ]
+      },
+      {
+        "rep": "b",
+        "id": 143929,
+        "tie": [
+          15,
+          15
+        ]
+      }
+    ],
+    "regradedNewPairs": 18
+  },
+  "sourceBlobs": {
+    "bf4010cbd2e2352be84d0b52c4109aa41fa093e5": 85,
+    "2c1f593189c4e0cc60a0e9b7bf7427d65ff83d81": 98,
+    "b60e4d3fa9ab29b4c1e0f53efa539eb34e5d6a04": 99
+  },
+  "correctnessOnly": "54903ea306b22281ab324df7e30cf64b08c56142",
+  "focusTests": 12,
+  "fullTests": {
+    "tests": 291,
+    "pass": 289,
+    "fail": 2,
+    "failures": [
+      "bounded edge slices give a direct-root target a turn behind a high-degree target",
+      "WeakRef lineage does not retain released Subjects; a deliberately pinned Subject remains resolvable"
+    ],
+    "sha256": "ca534529d69cf2702c04be94b7ed042125604b8df91e94c39cae462ebede47c3",
+    "ms": 32235.1384
+  },
+  "invalid": 10,
+  "defaultByteComparisons": 2,
+  "withoutOracle": 2,
+  "serialColdWorkers": 24,
+  "artifacts": {
+    "results.json": "d75835313530097fa15e7d6d810e826a5b9b461d6b460a4dbab351a3a4fa0752",
+    "case-results.md": "6104f6352b0af00600746d66ab20427f1c62f6db3d12464b4822d07df49d23f3",
+    "seats.md": "663d50c9a49460e77f95716ceb8c5f1a1cfbc235e869900ff6bb415d177f7ee3"
+  }
+}

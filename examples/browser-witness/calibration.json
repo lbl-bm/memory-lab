@@ -1,0 +1,40 @@
+{
+  "product": "Chrome/158.0.8127.37",
+  "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4",
+  "jsVersion": "15.8.62.31",
+  "controls": [
+    {
+      "type": "probe-bound",
+      "originalMatchesRegistered": true,
+      "handlerEqualsOriginal": false,
+      "internalProperties": [
+        "[[Prototype]]",
+        "[[TargetFunction]]",
+        "[[BoundThis]]",
+        "[[BoundArgs]]"
+      ]
+    },
+    {
+      "type": "probe-lexical",
+      "originalMatchesRegistered": true,
+      "handlerEqualsOriginal": true,
+      "internalProperties": [
+        "[[FunctionLocation]]",
+        "[[Prototype]]",
+        "[[Scopes]]"
+      ]
+    }
+  ],
+  "dispatchCounts": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "documentInventoryAfterRemoval": 0,
+  "descendantExcluded": true
+}

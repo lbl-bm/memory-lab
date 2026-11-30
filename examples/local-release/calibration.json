@@ -1,0 +1,838 @@
+{
+  "cases": [
+    {
+      "expected": 0,
+      "responded": 0,
+      "complete": true,
+      "reason": null,
+      "emitted": 0,
+      "probeMs": 3.291900000000169,
+      "costs": {
+        "kind": "reference",
+        "calls": 9,
+        "responses": 9,
+        "requestBytes": 1032,
+        "responseBytes": 941,
+        "responseRows": 8,
+        "listenerRows": 0,
+        "enumerationRows": 0,
+        "eventBytes": 13082,
+        "events": 25,
+        "byMethod": {
+          "Debugger.enable": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 40,
+            "responseBytes": 56,
+            "responseRows": 1,
+            "ms": 2.041899999999714
+          },
+          "Runtime.getIsolateId": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 25,
+            "responseRows": 1,
+            "ms": 0.6928000000002612
+          },
+          "Target.getTargetInfo": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 212,
+            "responseRows": 1,
+            "ms": 0.6474000000002889
+          },
+          "Browser.getVersion": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 43,
+            "responseBytes": 272,
+            "responseRows": 1,
+            "ms": 0.6925000000001091
+          },
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 542,
+            "responseBytes": 201,
+            "responseRows": 2,
+            "ms": 1.6511999999997897
+          },
+          "DOM.describeNode": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 87,
+            "responseBytes": 157,
+            "responseRows": 1,
+            "ms": 0.6149000000000342
+          },
+          "DOMDebugger.getEventListeners": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 115,
+            "responseBytes": 16,
+            "responseRows": 0,
+            "ms": 0.4005000000001928
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 115,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.31850000000031287
+          }
+        },
+        "elapsedMs": 179,
+        "nodePeakKiB": 115936
+      },
+      "browser": {
+        "status": "measured",
+        "rows": [
+          {
+            "id": 10828,
+            "type": "storage.mojom.StorageService",
+            "workingKiB": 17148,
+            "peakKiB": 17152
+          },
+          {
+            "id": 15268,
+            "type": "renderer",
+            "workingKiB": 65736,
+            "peakKiB": 65736
+          },
+          {
+            "id": 28740,
+            "type": "renderer",
+            "workingKiB": 28776,
+            "peakKiB": 28776
+          },
+          {
+            "id": 31836,
+            "type": "network.mojom.NetworkService",
+            "workingKiB": 34628,
+            "peakKiB": 34628
+          },
+          {
+            "id": 41164,
+            "type": "browser",
+            "workingKiB": 119176,
+            "peakKiB": 119176
+          },
+          {
+            "id": 41344,
+            "type": "renderer",
+            "workingKiB": 56440,
+            "peakKiB": 56440
+          },
+          {
+            "id": 44140,
+            "type": "GPU",
+            "workingKiB": 77780,
+            "peakKiB": 84244
+          }
+        ],
+        "sampledTotalKiB": 399684,
+        "maxIndividualPeakKiB": 119176,
+        "source": "SystemInfo.getProcessInfo + Windows Get-Process. Summed live RSS is a point sample. Peak is an OS per-process high-water mark, not a simultaneous tree maximum.",
+        "monitoringCDP": {
+          "calls": 1,
+          "responseRows": 7,
+          "responseBytes": 400
+        }
+      }
+    },
+    {
+      "expected": 8,
+      "responded": 8,
+      "complete": true,
+      "reason": null,
+      "emitted": 8,
+      "probeMs": 10.596300000000156,
+      "costs": {
+        "kind": "reference",
+        "calls": 9,
+        "responses": 9,
+        "requestBytes": 1034,
+        "responseBytes": 4189,
+        "responseRows": 16,
+        "listenerRows": 8,
+        "enumerationRows": 8,
+        "eventBytes": 13082,
+        "events": 25,
+        "byMethod": {
+          "Debugger.enable": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 40,
+            "responseBytes": 56,
+            "responseRows": 1,
+            "ms": 1.5817000000001826
+          },
+          "Runtime.getIsolateId": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 25,
+            "responseRows": 1,
+            "ms": 0.3322000000002845
+          },
+          "Target.getTargetInfo": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 212,
+            "responseRows": 1,
+            "ms": 0.2893999999996595
+          },
+          "Browser.getVersion": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 43,
+            "responseBytes": 272,
+            "responseRows": 1,
+            "ms": 0.2567999999996573
+          },
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 542,
+            "responseBytes": 202,
+            "responseRows": 2,
+            "ms": 1.7620999999999185
+          },
+          "DOM.describeNode": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 88,
+            "responseBytes": 157,
+            "responseRows": 1,
+            "ms": 0.666700000000219
+          },
+          "DOMDebugger.getEventListeners": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 116,
+            "responseBytes": 3263,
+            "responseRows": 8,
+            "ms": 0.6089000000001761
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 115,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.855199999999968
+          }
+        },
+        "elapsedMs": 140,
+        "nodePeakKiB": 126756
+      },
+      "browser": {
+        "status": "measured",
+        "rows": [
+          {
+            "id": 27492,
+            "type": "GPU",
+            "workingKiB": 77948,
+            "peakKiB": 83292
+          },
+          {
+            "id": 27572,
+            "type": "renderer",
+            "workingKiB": 59348,
+            "peakKiB": 59348
+          },
+          {
+            "id": 32780,
+            "type": "browser",
+            "workingKiB": 119736,
+            "peakKiB": 119736
+          },
+          {
+            "id": 44504,
+            "type": "storage.mojom.StorageService",
+            "workingKiB": 17160,
+            "peakKiB": 17160
+          },
+          {
+            "id": 45848,
+            "type": "renderer",
+            "workingKiB": 31524,
+            "peakKiB": 31524
+          },
+          {
+            "id": 46228,
+            "type": "renderer",
+            "workingKiB": 65624,
+            "peakKiB": 65624
+          },
+          {
+            "id": 46324,
+            "type": "network.mojom.NetworkService",
+            "workingKiB": 34468,
+            "peakKiB": 34468
+          }
+        ],
+        "sampledTotalKiB": 405808,
+        "maxIndividualPeakKiB": 119736,
+        "source": "SystemInfo.getProcessInfo + Windows Get-Process. Summed live RSS is a point sample. Peak is an OS per-process high-water mark, not a simultaneous tree maximum.",
+        "monitoringCDP": {
+          "calls": 1,
+          "responseRows": 7,
+          "responseBytes": 400
+        }
+      }
+    },
+    {
+      "expected": 32,
+      "responded": 32,
+      "complete": true,
+      "reason": null,
+      "emitted": 32,
+      "probeMs": 4.376400000000103,
+      "costs": {
+        "kind": "reference",
+        "calls": 9,
+        "responses": 9,
+        "requestBytes": 1034,
+        "responseBytes": 13958,
+        "responseRows": 40,
+        "listenerRows": 32,
+        "enumerationRows": 32,
+        "eventBytes": 13082,
+        "events": 25,
+        "byMethod": {
+          "Debugger.enable": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 40,
+            "responseBytes": 55,
+            "responseRows": 1,
+            "ms": 2.1437000000005355
+          },
+          "Runtime.getIsolateId": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 25,
+            "responseRows": 1,
+            "ms": 0.6154999999998836
+          },
+          "Target.getTargetInfo": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 212,
+            "responseRows": 1,
+            "ms": 0.3061999999999898
+          },
+          "Browser.getVersion": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 43,
+            "responseBytes": 272,
+            "responseRows": 1,
+            "ms": 0.273099999999431
+          },
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 542,
+            "responseBytes": 204,
+            "responseRows": 2,
+            "ms": 1.4760999999989508
+          },
+          "DOM.describeNode": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 88,
+            "responseBytes": 157,
+            "responseRows": 1,
+            "ms": 0.38249999999970896
+          },
+          "DOMDebugger.getEventListeners": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 116,
+            "responseBytes": 13031,
+            "responseRows": 32,
+            "ms": 1.5144000000000233
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 115,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.7259000000003653
+          }
+        },
+        "elapsedMs": 108,
+        "nodePeakKiB": 127744
+      },
+      "browser": {
+        "status": "measured",
+        "rows": [
+          {
+            "id": 30012,
+            "type": "network.mojom.NetworkService",
+            "workingKiB": 33684,
+            "peakKiB": 34012
+          },
+          {
+            "id": 40388,
+            "type": "renderer",
+            "workingKiB": 56496,
+            "peakKiB": 56496
+          },
+          {
+            "id": 44012,
+            "type": "GPU",
+            "workingKiB": 78208,
+            "peakKiB": 84528
+          },
+          {
+            "id": 44404,
+            "type": "renderer",
+            "workingKiB": 68528,
+            "peakKiB": 68528
+          },
+          {
+            "id": 45276,
+            "type": "renderer",
+            "workingKiB": 28768,
+            "peakKiB": 28768
+          },
+          {
+            "id": 45816,
+            "type": "storage.mojom.StorageService",
+            "workingKiB": 17160,
+            "peakKiB": 17160
+          },
+          {
+            "id": 46020,
+            "type": "browser",
+            "workingKiB": 120864,
+            "peakKiB": 120864
+          }
+        ],
+        "sampledTotalKiB": 403708,
+        "maxIndividualPeakKiB": 120864,
+        "source": "SystemInfo.getProcessInfo + Windows Get-Process. Summed live RSS is a point sample. Peak is an OS per-process high-water mark, not a simultaneous tree maximum.",
+        "monitoringCDP": {
+          "calls": 1,
+          "responseRows": 7,
+          "responseBytes": 401
+        }
+      }
+    },
+    {
+      "expected": 33,
+      "responded": 33,
+      "complete": false,
+      "reason": "owner-listener-cap",
+      "emitted": 0,
+      "probeMs": 2.746200000000499,
+      "costs": {
+        "kind": "reference",
+        "calls": 8,
+        "responses": 8,
+        "requestBytes": 917,
+        "responseBytes": 929,
+        "responseRows": 8,
+        "listenerRows": 0,
+        "enumerationRows": 33,
+        "eventBytes": 13082,
+        "events": 25,
+        "byMethod": {
+          "Debugger.enable": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 40,
+            "responseBytes": 58,
+            "responseRows": 1,
+            "ms": 1.7582000000002154
+          },
+          "Runtime.getIsolateId": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 25,
+            "responseRows": 1,
+            "ms": 0.38950000000022555
+          },
+          "Target.getTargetInfo": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 212,
+            "responseRows": 1,
+            "ms": 0.265400000000227
+          },
+          "Browser.getVersion": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 43,
+            "responseBytes": 272,
+            "responseRows": 1,
+            "ms": 0.2807999999995445
+          },
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 542,
+            "responseBytes": 203,
+            "responseRows": 2,
+            "ms": 1.4765000000006694
+          },
+          "DOM.describeNode": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 87,
+            "responseBytes": 157,
+            "responseRows": 1,
+            "ms": 0.5264999999999418
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 115,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.650300000000243
+          }
+        },
+        "elapsedMs": 148,
+        "nodePeakKiB": 127744
+      },
+      "browser": {
+        "status": "measured",
+        "rows": [
+          {
+            "id": 26472,
+            "type": "renderer",
+            "workingKiB": 68188,
+            "peakKiB": 68188
+          },
+          {
+            "id": 36028,
+            "type": "storage.mojom.StorageService",
+            "workingKiB": 17160,
+            "peakKiB": 17160
+          },
+          {
+            "id": 40420,
+            "type": "GPU",
+            "workingKiB": 77988,
+            "peakKiB": 82644
+          },
+          {
+            "id": 42640,
+            "type": "renderer",
+            "workingKiB": 56596,
+            "peakKiB": 56596
+          },
+          {
+            "id": 43692,
+            "type": "renderer",
+            "workingKiB": 28768,
+            "peakKiB": 28768
+          },
+          {
+            "id": 43932,
+            "type": "network.mojom.NetworkService",
+            "workingKiB": 34196,
+            "peakKiB": 34196
+          },
+          {
+            "id": 46516,
+            "type": "browser",
+            "workingKiB": 119692,
+            "peakKiB": 119692
+          }
+        ],
+        "sampledTotalKiB": 402588,
+        "maxIndividualPeakKiB": 119692,
+        "source": "SystemInfo.getProcessInfo + Windows Get-Process. Summed live RSS is a point sample. Peak is an OS per-process high-water mark, not a simultaneous tree maximum.",
+        "monitoringCDP": {
+          "calls": 1,
+          "responseRows": 7,
+          "responseBytes": 400
+        }
+      }
+    },
+    {
+      "expected": 256,
+      "responded": 256,
+      "complete": false,
+      "reason": "owner-listener-cap",
+      "emitted": 0,
+      "probeMs": 3.71310000000085,
+      "costs": {
+        "kind": "reference",
+        "calls": 8,
+        "responses": 8,
+        "requestBytes": 917,
+        "responseBytes": 930,
+        "responseRows": 8,
+        "listenerRows": 0,
+        "enumerationRows": 256,
+        "eventBytes": 13082,
+        "events": 25,
+        "byMethod": {
+          "Debugger.enable": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 40,
+            "responseBytes": 57,
+            "responseRows": 1,
+            "ms": 2.547999999998865
+          },
+          "Runtime.getIsolateId": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 25,
+            "responseRows": 1,
+            "ms": 0.5766999999996187
+          },
+          "Target.getTargetInfo": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 212,
+            "responseRows": 1,
+            "ms": 0.3524999999990541
+          },
+          "Browser.getVersion": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 43,
+            "responseBytes": 272,
+            "responseRows": 1,
+            "ms": 0.32699999999931606
+          },
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 542,
+            "responseBytes": 205,
+            "responseRows": 2,
+            "ms": 2.3401000000012573
+          },
+          "DOM.describeNode": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 87,
+            "responseBytes": 157,
+            "responseRows": 1,
+            "ms": 0.5010999999994965
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 115,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.7885000000005675
+          }
+        },
+        "elapsedMs": 173,
+        "nodePeakKiB": 128548
+      },
+      "browser": {
+        "status": "measured",
+        "rows": [
+          {
+            "id": 11924,
+            "type": "browser",
+            "workingKiB": 119492,
+            "peakKiB": 119492
+          },
+          {
+            "id": 13900,
+            "type": "renderer",
+            "workingKiB": 69212,
+            "peakKiB": 69212
+          },
+          {
+            "id": 27888,
+            "type": "renderer",
+            "workingKiB": 59892,
+            "peakKiB": 59892
+          },
+          {
+            "id": 35092,
+            "type": "storage.mojom.StorageService",
+            "workingKiB": 17300,
+            "peakKiB": 17300
+          },
+          {
+            "id": 40856,
+            "type": "renderer",
+            "workingKiB": 28944,
+            "peakKiB": 28944
+          },
+          {
+            "id": 41748,
+            "type": "network.mojom.NetworkService",
+            "workingKiB": 34568,
+            "peakKiB": 34568
+          },
+          {
+            "id": 45660,
+            "type": "GPU",
+            "workingKiB": 78264,
+            "peakKiB": 83164
+          }
+        ],
+        "sampledTotalKiB": 407672,
+        "maxIndividualPeakKiB": 119492,
+        "source": "SystemInfo.getProcessInfo + Windows Get-Process. Summed live RSS is a point sample. Peak is an OS per-process high-water mark, not a simultaneous tree maximum.",
+        "monitoringCDP": {
+          "calls": 1,
+          "responseRows": 7,
+          "responseBytes": 401
+        }
+      }
+    },
+    {
+      "expected": 2048,
+      "responded": 2048,
+      "complete": false,
+      "reason": "owner-listener-cap",
+      "emitted": 0,
+      "probeMs": 3.6523999999990338,
+      "costs": {
+        "kind": "reference",
+        "calls": 8,
+        "responses": 8,
+        "requestBytes": 917,
+        "responseBytes": 932,
+        "responseRows": 8,
+        "listenerRows": 0,
+        "enumerationRows": 2048,
+        "eventBytes": 13082,
+        "events": 25,
+        "byMethod": {
+          "Debugger.enable": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 40,
+            "responseBytes": 57,
+            "responseRows": 1,
+            "ms": 2.1783000000014
+          },
+          "Runtime.getIsolateId": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 25,
+            "responseRows": 1,
+            "ms": 0.4003000000011525
+          },
+          "Target.getTargetInfo": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 45,
+            "responseBytes": 212,
+            "responseRows": 1,
+            "ms": 0.290500000000975
+          },
+          "Browser.getVersion": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 43,
+            "responseBytes": 272,
+            "responseRows": 1,
+            "ms": 0.2934000000004744
+          },
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 542,
+            "responseBytes": 207,
+            "responseRows": 2,
+            "ms": 2.6634000000012747
+          },
+          "DOM.describeNode": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 87,
+            "responseBytes": 157,
+            "responseRows": 1,
+            "ms": 0.4341999999996915
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 115,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.5060000000012224
+          }
+        },
+        "elapsedMs": 159,
+        "nodePeakKiB": 129244
+      },
+      "browser": {
+        "status": "measured",
+        "rows": [
+          {
+            "id": 11776,
+            "type": "renderer",
+            "workingKiB": 65544,
+            "peakKiB": 65544
+          },
+          {
+            "id": 30884,
+            "type": "network.mojom.NetworkService",
+            "workingKiB": 34024,
+            "peakKiB": 34024
+          },
+          {
+            "id": 39972,
+            "type": "renderer",
+            "workingKiB": 28736,
+            "peakKiB": 28736
+          },
+          {
+            "id": 40272,
+            "type": "browser",
+            "workingKiB": 119164,
+            "peakKiB": 119164
+          },
+          {
+            "id": 42228,
+            "type": "renderer",
+            "workingKiB": 62080,
+            "peakKiB": 62080
+          },
+          {
+            "id": 42572,
+            "type": "storage.mojom.StorageService",
+            "workingKiB": 17176,
+            "peakKiB": 17176
+          },
+          {
+            "id": 43644,
+            "type": "GPU",
+            "workingKiB": 77644,
+            "peakKiB": 83004
+          }
+        ],
+        "sampledTotalKiB": 404368,
+        "maxIndividualPeakKiB": 119164,
+        "source": "SystemInfo.getProcessInfo + Windows Get-Process. Summed live RSS is a point sample. Peak is an OS per-process high-water mark, not a simultaneous tree maximum.",
+        "monitoringCDP": {
+          "calls": 1,
+          "responseRows": 7,
+          "responseBytes": 400
+        }
+      }
+    }
+  ]
+}

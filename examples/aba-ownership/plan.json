@@ -1,0 +1,68 @@
+{
+  "round": 16,
+  "base": "31b576e69cd5c4680b25a0fd4f9b21cadce0fe34",
+  "default": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "r14": "4f66f2854d773695c628ec3578ca80e76fb4b5b0",
+  "hypothesis": "A declared ordinary application root owns two distinct, baseline-existing collection objects via stable direct data slots. In active B, two same-snapshot-family receivers occupy separate temporary slots and separate entries of a second collection. In every post A and followup both temporary slots explicitly restore the exact object identities observed in A. One receiver remains at its original second-collection slot while its matched peer is absent from the heap. This allows a bounded, explainable preference for reviewing the surviving receiver. A registry alone, loss of an edge, weak/internal/shortcut edges, missing or debugger-only roots, and a live same-family sibling alone are insufficient. No claim about abnormal lifetime.",
+  "scope": "Two-hop literal property/element paths on application object nodes only. A root supplied for the whole ordinary workflow, never a target from the scorer. Property names and element indices only match exact slots within one epoch. Data slot spelling, constructor names, target IDs, library IDs, allocation order and labels never determine priority. Object-level candidates are exactly R4 single-arm candidates; no new admissions. Rank authorized leads after existing R4 leads. Unknown including equal-graph intentional retention remains in denominator.",
+  "phases": "Ordinary same-isolate A, active B after common actions, back1, back2, back3 and followup. Regular R4 CLI reads same manifest and post bytes. Active B is an additional ordinary snapshot, charged in full for the new index. No paired reference, listener inventory, evaluating page getters or source-map input. Recheck exact slot and owner across all six stages.",
+  "budget": {
+    "groups": 16,
+    "instances": 64,
+    "perGroup": 8,
+    "totalGraphUnits": 200000,
+    "ownershipHardLimit": 60000,
+    "perOwnerOutgoing": 256,
+    "depth": 2,
+    "workerKiB": 786432,
+    "workerMs": 60000
+  },
+  "development": "Existing Chart.js 4.5.1 C1 plus historical development controls C2 actual destroy, C3 reversible redraw, C4 simultaneously working sibling, C5 alternate action. Compare both R12 old frozen confirmations. Use ready from ordinary arm only. R13/R14 C1 and R15 representative function and mixed controls separately. Do not add registry roots post hoc. Label-guided path diagnosis is separately identified and excluded from scoring.",
+  "newFamilies": [
+    "SVG preview with an indexed reusable component slot array and an indexed service collection. Real SVG DOM rendering and replacement.",
+    "MessageChannel port workbench with keyed public collections and asynchronous request/reply. Genuine delivery and optional resumed standby."
+  ],
+  "cases": [
+    "terminal-selective",
+    "released",
+    "active-sibling",
+    "only-weak",
+    "inspector-only",
+    "parked-twin",
+    "no-return"
+  ],
+  "labels": {
+    "terminal-selective": [
+      true,
+      false
+    ],
+    "released": [
+      false,
+      false
+    ],
+    "active-sibling": [
+      true,
+      false,
+      false
+    ],
+    "only-weak": [
+      false,
+      false
+    ],
+    "inspector-only": [
+      false,
+      false
+    ],
+    "parked-twin": [
+      false,
+      false
+    ],
+    "no-return": [
+      true,
+      false
+    ]
+  },
+  "counterexample": "Parked-twin uses the same pre-capture application operations and retention structure as terminal-selective. After the final snapshot it successfully reuses the surviving receiver, a legitimate standby. Also score exactly the terminal bytes with this alternate lifetime contract. A same-evidence collision blocks adoption for that pattern. If proposed order incurs extra normal review, publish it only as a measured challenger and keep the conservative result unknown, with the full evidence exposed.",
+  "gates": "Two independent acquisitions of all cases in both mechanisms after implementation/fixture freeze. No threshold tuning after scoring. Per-case Hit@1/3/10 use worst tie; MRR includes misses. Report normal/mixed nontarget queue at 1/3/10, every expanded path requiring review, omitted collateral leads/targets, candidate recall, evidence completeness, budget, cold CLI elapsed and peak RSS. Quality promotion requires a new non-development hit in both repetitions, no lost comparable hit, no added normal/mixed or expanded nontarget review and no indistinguishable lifetime collision. R4 default remains regardless.",
+  "historicalModes": "Score ordinary-only R4/R14/R15/R16 on identical projected ordinary manifests. Archive separate historical paired R14/R15 only when compatible, and old ranking-quality known positive/negatives without active B. Preserve unavailable and absent targets. Historical lab acquisition may itself have performed enumeration; only fresh R16 collection warrants a zero-query collection claim."
+}

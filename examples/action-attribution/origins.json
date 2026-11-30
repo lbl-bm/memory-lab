@@ -1,0 +1,1008 @@
+[
+  {
+    "rep": "a",
+    "id": "F2",
+    "manifestSha256": "932dc48ebfb9cab3e9ac3ebecb036b4fdb7c797b2bd7ef022f20ad46c71c3376",
+    "pairSha256": "753717c20ffbab9dfbb5f4030a8a58788d0ac7a463406de8750ad22b462507e1",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "9c1cd5d7f65edcb964ef6ba17b151d2d9ee433bf1f0a0577ad7919bce2c74dbf"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "38b8eb30891342dad7c1a2ae3ba6881935b355a04e630e545df6427ae3343b07"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "d52878d134c5d8fc07a3fdf5fee4eded5e87213ca71655402c63040cea0288c9"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "b4119b88ae8660802f68b2363cf3f39435085787c513155ab195831928bd0f45"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "c3ee32d260d65f28fb943857f00254f2785cd6999f8c15c12ec52cda926e9e2e"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "22800680c292e80f01631b1a7fd938dc746207eab68ee51aa41492dce95b2718"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "#entry-form",
+        "actionScope": "#entry-form",
+        "event": "submit",
+        "usual": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      }
+    ]
+  },
+  {
+    "rep": "a",
+    "id": "M2",
+    "manifestSha256": "932dc48ebfb9cab3e9ac3ebecb036b4fdb7c797b2bd7ef022f20ad46c71c3376",
+    "pairSha256": "e819d5fae0a166eb2a882734a3a5d10da93c86219772552cbfb4ac2cde931d18",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "38a3705304c4b408a809f470ede38c77a432e402bde6041db4047762e681251b"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "87f76d1056e83dbd099c3f78b330bea7902496dae80af60edda0a7e0365bb3f0"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "75cc7c7906337e160da1e54ddb202cba00e2020acad33a84414c66678395033a"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "3815b6f04f3946e00690abb966abba17a392fdc6c31f73923b53f870fccf3837"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "ee29af453e998b689ffba6c3f175b21e29aa4ed30e8be6576cf000b83f5eaea8"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "3c0796eb84dffa90c4bf84c2314f53e25b30adeee4577a68bd58f9fe22aff347"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "#player",
+        "actionScope": "#player",
+        "event": "volumechange",
+        "usual": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      }
+    ]
+  },
+  {
+    "rep": "a",
+    "id": "F3",
+    "manifestSha256": "932dc48ebfb9cab3e9ac3ebecb036b4fdb7c797b2bd7ef022f20ad46c71c3376",
+    "pairSha256": "43e0b78051700ea72458582a3d428d67f3485ca9a16b1ef35a98d9302d1577c3",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "cae1d65aa884301db899b6f166f3553c7f7eab5a9b6af3600e0f691eaab89b4e"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "ca1b05a73aaf572da5ff00b387cf1aa9b346b1d948c10a2694dfe63bcc44e500"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "a3b9eb5bad530e7459e49e1b3e6458acea7dbf78bc977c474fa70d683623be23"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "2b29848aead8e441b05e76d95ec12d36335c63add2e0065bbb647abcb1cc5548"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "96f9956afbd805de24474ddd73df638a6e0b86aaf3481721a435cd28928eb771"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "c04a41d4144da2c067e426a476afd341a71d85a21086dbbf0461857505537aff"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "#entry-form",
+        "actionScope": "#entry-form",
+        "event": "submit",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": 100283,
+        "oldReason": "another-scoped-consumer-persists"
+      },
+      {
+        "scope": "#entry-form",
+        "actionScope": "#entry-form",
+        "event": "submit",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "receiver": 100291,
+        "oldReason": "reference-membership-remains-or-rebound"
+      }
+    ]
+  },
+  {
+    "rep": "a",
+    "id": "M3",
+    "manifestSha256": "932dc48ebfb9cab3e9ac3ebecb036b4fdb7c797b2bd7ef022f20ad46c71c3376",
+    "pairSha256": "cdb672d415004181adb4a590818b54cd872ef608859bb15e150f09b5452a443d",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "59b9bd4f46a04fb4a5e3f59b3fe9d35416bf84269a8bdefd74249295bf58e359"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "8c48ef21926c340a1c45907f6a3660cad015ca285f01d8e548909e29b454e2e3"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "21c00929308c286f92a9222bf084ff8a5ad688b2e912e7b268785a497e7d19f0"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "651ca9402ab456c8437890870f31663e45c755219291a91ddcdcd301a336cbee"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "480764f786e6870882f868d4b461404265e9b863efe019e8dec234aafd73ba7b"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "463aeb32d043ab15384298b984b58134120fc0b02f166e149f289df5012bba25"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "#player",
+        "actionScope": "#player",
+        "event": "volumechange",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": 100549,
+        "oldReason": "another-scoped-consumer-persists"
+      },
+      {
+        "scope": "#player",
+        "actionScope": "#player",
+        "event": "volumechange",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "receiver": 100557,
+        "oldReason": "reference-membership-remains-or-rebound"
+      }
+    ]
+  },
+  {
+    "rep": "a",
+    "id": "S3",
+    "manifestSha256": "932dc48ebfb9cab3e9ac3ebecb036b4fdb7c797b2bd7ef022f20ad46c71c3376",
+    "pairSha256": "8ff6965d6ed408a1b40d040a0a639f66750200bd8f906cffc01c4ec6033d666c",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "79bcff7e05c6a79ac8ab0f6e10c69e8d4b112e393edebc207126c9dee1e487a5"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "ecd0fd033ca63036e2712c2689870b1f5246972a742278d41a4dd1bde0d6edba"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "f2d0da799c387d10f2a688e3308a560ca0f6ccd171828b1f35a94673507345c5"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "83ff02006219b02814f7eaf2563bcce01a71baeae2d213fc7fa6c5407b6ea624"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "23123518a41472362facbd82f7b61bc17b93bcde47c93733047ac376adb6dea9"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "238a5f2dfdc76eee43b7914c345a70d3307fb3fc30c42f880188d04cb7b0e142"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "document",
+        "actionScope": "document",
+        "event": "input",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": 99875,
+        "oldReason": null
+      },
+      {
+        "scope": "#side-events",
+        "actionScope": "document",
+        "event": "change",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "receiver": 99895,
+        "oldReason": "reference-membership-remains-or-rebound"
+      }
+    ]
+  },
+  {
+    "rep": "a",
+    "id": "C1",
+    "manifestSha256": "932dc48ebfb9cab3e9ac3ebecb036b4fdb7c797b2bd7ef022f20ad46c71c3376",
+    "pairSha256": "e3c2a6de61efa3e316e007244c8441b62fd526ed68f54bc41e7ffcb3c19adb55",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "4385fd6336a0da3b8adf5b3c0b820a8d74c0b21a3a9225e98ab78c975884d232"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "28ab7d636167f0b25811afd34d30f52a2d593b7455a4e65bd59535921de20d6a"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "3263ae80ef391fe6e99f03bad9350c526b525d13dcc1d9b0670976aad22e70cb"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "04f423a20338c0faad3d3d6fdcd1a54e4edbbdf5f4437c5fe207c3361f5f0867"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "865d4838bb876a74ad2724b3da1e6ae5570dd9b118a74a0bffdf696acd098246"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "cf17e7e9d5e84fa62ed92dda6f2f2d85930e62b52308c3879a2f7aca2187e07d"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "#primary-canvas",
+        "actionScope": "#primary-canvas",
+        "event": "click",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      },
+      {
+        "scope": "#primary-canvas",
+        "actionScope": "#primary-canvas",
+        "event": "mousemove",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      },
+      {
+        "scope": "#primary-canvas",
+        "actionScope": "#primary-canvas",
+        "event": "mouseout",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      },
+      {
+        "scope": "#primary-canvas",
+        "actionScope": "#primary-canvas",
+        "event": "touchmove",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      },
+      {
+        "scope": "#primary-canvas",
+        "actionScope": "#primary-canvas",
+        "event": "touchstart",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      }
+    ]
+  },
+  {
+    "rep": "b",
+    "id": "F2",
+    "manifestSha256": "4cfbe6275693833dc356485ade1bcf595639996a413901942db375731d3150b9",
+    "pairSha256": "032125b5ba2d4080a6e4c2686a8cb469106a1c18d3b28b2ee099479a41efde9f",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "3fe3e661b6efda531442b4b35036add28b55a4293d6986cc995b863bb2a384cb"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "7e58e2bae0e8e4c822ed953d951a4b38db04866c19c1c37081a4556ecbfba22d"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "d23ab2983091639900d1e66a8478e285304bcce5f436b7748af01f31c02b12a8"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "3cf8a0cf3b2d36259ffef58679bcd77fa77a75e5767be61dee6489a768790561"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "4472a2d0fd10f27741276b3a85ba565090ac8d661369f36e8182d0cb1b92f06c"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "678c463a7b6675fc33596cb7c156f42886e160afd4121a88fb6f2bfcb13474f5"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "#entry-form",
+        "actionScope": "#entry-form",
+        "event": "submit",
+        "usual": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      }
+    ]
+  },
+  {
+    "rep": "b",
+    "id": "M2",
+    "manifestSha256": "4cfbe6275693833dc356485ade1bcf595639996a413901942db375731d3150b9",
+    "pairSha256": "ac7ae40fa9ea012a360657c7a388a23ccfdb15eb80cbb465556a7f8985438860",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "4b529f5401cbcd0a91121f1f1d720f1b2cc667229107c6fc853762e474756427"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "1b27acc9aca877fddf4a7e20b0d8db61aa0c37fe31adb1de6b6aac1ff895482d"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "5a97aef355b4793198752ad641cd3ede3fdd09c14b185b3cd94d457e8701c362"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "49ce49d95baf4905fb698a1249c23659cdd580cec69f21629dfba79baea522cd"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "573a9ed88f5d6a96c03e93a6ce20e3eada02a53a121a72d307e34ac248225388"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "de333eeb7f2d0807263642e308321964abc93c1af15ae6bbea5909716d882a5e"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "#player",
+        "actionScope": "#player",
+        "event": "volumechange",
+        "usual": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      }
+    ]
+  },
+  {
+    "rep": "b",
+    "id": "F3",
+    "manifestSha256": "4cfbe6275693833dc356485ade1bcf595639996a413901942db375731d3150b9",
+    "pairSha256": "5d6e6a830d349d9836402463c25f2a8d5dd0d6ae3bfce24090a827fea9a446ae",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "59f6a660a7a52c03ac6c98254708237d7f4155a81d614091b278487829cc7fd4"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "3b499ee30eed5a99d3f6fa5618ce7cc5e60d3dfcb786117075929968e0f961b2"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "55029130d3aad32b41dfb73be47c150f37e702cd3ac1d153681cfea3344049a6"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "97d8771fa229a73e59de2a24c8a3cb74c82b39d4b234cfcf9b064dded880bd90"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "ea31ecf6a9ae365528bcdcbefcb87981b3fa21e46ac66b67d59c8e152e4c7b1a"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "dfcb21d565e8a1e6a08ff9b91c5e88e4a8bd05e673f84a78206e4c843f85fff0"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "#entry-form",
+        "actionScope": "#entry-form",
+        "event": "submit",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": 100291,
+        "oldReason": "another-scoped-consumer-persists"
+      },
+      {
+        "scope": "#entry-form",
+        "actionScope": "#entry-form",
+        "event": "submit",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "receiver": 100299,
+        "oldReason": "reference-membership-remains-or-rebound"
+      }
+    ]
+  },
+  {
+    "rep": "b",
+    "id": "M3",
+    "manifestSha256": "4cfbe6275693833dc356485ade1bcf595639996a413901942db375731d3150b9",
+    "pairSha256": "159ef7a059a9726f9a3409c7d6e3e1bff893c2c499cc91555e7c040253a44daf",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "5d3ecc52dd125460a50d9fe3dd5b5ad63dcddbca4fb37663b01d7db76b54f5da"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "f21d27e1968e9e2cf889d7e81cd1128df5567bee54da0f965c83254b5a936435"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "7943571ff5067f71847d5ffab0461108b5abee697d8db4c58ad4f15e8c7fdb5d"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "a80e22de28b927e21d23d6380305b491ea54ee39f96a556b2eadc5dcd7e9e22d"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "5aaa55e27466e4e1944cc7bd45f956d0bb56b7091d4f88b5bc079ee26338e869"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "72c802953a22e6f7130a0c1d0336804fc1de8b26dbf79cb2215f87fd1a7e1848"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "#player",
+        "actionScope": "#player",
+        "event": "volumechange",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": 100501,
+        "oldReason": "another-scoped-consumer-persists"
+      },
+      {
+        "scope": "#player",
+        "actionScope": "#player",
+        "event": "volumechange",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "receiver": 100555,
+        "oldReason": "reference-membership-remains-or-rebound"
+      }
+    ]
+  },
+  {
+    "rep": "b",
+    "id": "S3",
+    "manifestSha256": "4cfbe6275693833dc356485ade1bcf595639996a413901942db375731d3150b9",
+    "pairSha256": "8659e6f43c1a2fa56e5e1d5801e6aa848428f57a15670e11d48aaadfb04a5fe5",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "96232c43c2b8f76f4362d162f776b5dc8b4c4943d23e02e35bd9d4791b676366"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "13a46fb3b18f5f2eb9c4818e69ac65e7579defb597941754849faf4a2329eabe"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "ff9b4d2b54a39f3c2149d9e41d5b9e9cf595bbca271059420d950b8b3376a796"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "fae3ef740804571215ce54cf7ce57b2b63afeeda0edf527ca5432e9a23ff4b54"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "ad45fcb0861b36b72f1933582f8b2cb7d0341b1fe9e7048e679872706625493d"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "f108d213bacb7ece7999648c8bd21cbb9e71247c4b86b303690a301b95d5651d"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "document",
+        "actionScope": "document",
+        "event": "input",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": 99883,
+        "oldReason": null
+      },
+      {
+        "scope": "#side-events",
+        "actionScope": "document",
+        "event": "change",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "receiver": 99903,
+        "oldReason": "reference-membership-remains-or-rebound"
+      }
+    ]
+  },
+  {
+    "rep": "b",
+    "id": "C1",
+    "manifestSha256": "4cfbe6275693833dc356485ade1bcf595639996a413901942db375731d3150b9",
+    "pairSha256": "473b3b1b9306eb38d1e9be8e5bc59a0dc65a90fdfa1ed7d78643a2c403029bee",
+    "usualHeapHashes": [
+      [
+        "baseline-0.heapsnapshot",
+        "67efbaa753e86e558c4875c29713ee89e6e915471d6f02e4a5617ce8d6596509"
+      ],
+      [
+        "ready-0.heapsnapshot",
+        "e5e4e0d28113f12268bccac06d610ff3017a2d2036a27df86043a78ade20da15"
+      ],
+      [
+        "back-1.heapsnapshot",
+        "2c4a61900d76eff63b67cec135e6aa7dcd820f5c2c5ab734ee45959f716c4a3d"
+      ],
+      [
+        "back-2.heapsnapshot",
+        "d93ac79d03e81202959ffdcbc93512cf0b930c9fad3a7b779f6077525850daed"
+      ],
+      [
+        "back-3.heapsnapshot",
+        "4a0534838296e44a5d1df81de18728728bce486629a66b097072bd3cba348a18"
+      ],
+      [
+        "followup-3.heapsnapshot",
+        "fec7ad137948add3e1650bdd404bbe2035ad59063a67d42696259c1626084b18"
+      ]
+    ],
+    "rows": [
+      {
+        "scope": "#primary-canvas",
+        "actionScope": "#primary-canvas",
+        "event": "click",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      },
+      {
+        "scope": "#primary-canvas",
+        "actionScope": "#primary-canvas",
+        "event": "mousemove",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      },
+      {
+        "scope": "#primary-canvas",
+        "actionScope": "#primary-canvas",
+        "event": "mouseout",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      },
+      {
+        "scope": "#primary-canvas",
+        "actionScope": "#primary-canvas",
+        "event": "touchmove",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      },
+      {
+        "scope": "#primary-canvas",
+        "actionScope": "#primary-canvas",
+        "event": "touchstart",
+        "usual": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "ref": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "receiver": null,
+        "oldReason": "usual-strong-receiver-path-unverified"
+      }
+    ]
+  }
+]

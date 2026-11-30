@@ -1,0 +1,174 @@
+{
+  "product": "158.0.8127.37",
+  "rows": [
+    {
+      "removed": false,
+      "inspect": false,
+      "scalar": null,
+      "detail": null,
+      "responses": 1,
+      "errorsBeforeDispatch": 0,
+      "dispatchErrors": [],
+      "cost": {
+        "kind": "fixed-invalid-control",
+        "calls": 0,
+        "responses": 0,
+        "requestBytes": 0,
+        "responseBytes": 0,
+        "responseRows": 0,
+        "listenerRows": 0,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {},
+        "elapsedMs": 2,
+        "nodePeakKiB": 112980
+      }
+    },
+    {
+      "removed": false,
+      "inspect": true,
+      "scalar": [
+        {
+          "type": "input",
+          "capture": false
+        }
+      ],
+      "detail": [
+        {
+          "type": "input",
+          "capture": false,
+          "originalType": "function"
+        }
+      ],
+      "responses": 1,
+      "errorsBeforeDispatch": 0,
+      "dispatchErrors": [],
+      "cost": {
+        "kind": "fixed-invalid-control",
+        "calls": 4,
+        "responses": 4,
+        "requestBytes": 617,
+        "responseBytes": 638,
+        "responseRows": 4,
+        "listenerRows": 1,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 412,
+            "responseBytes": 215,
+            "responseRows": 2,
+            "ms": 1.4793999999999414
+          },
+          "DOMDebugger.getEventListeners": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 116,
+            "responseBytes": 421,
+            "responseRows": 1,
+            "ms": 0.4861000000000786
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 89,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.41830000000004475
+          }
+        },
+        "elapsedMs": 5,
+        "nodePeakKiB": 114792
+      }
+    },
+    {
+      "removed": true,
+      "inspect": false,
+      "scalar": null,
+      "detail": null,
+      "responses": 1,
+      "errorsBeforeDispatch": 0,
+      "dispatchErrors": [],
+      "cost": {
+        "kind": "fixed-invalid-control",
+        "calls": 0,
+        "responses": 0,
+        "requestBytes": 0,
+        "responseBytes": 0,
+        "responseRows": 0,
+        "listenerRows": 0,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {},
+        "elapsedMs": 4,
+        "nodePeakKiB": 116076
+      }
+    },
+    {
+      "removed": true,
+      "inspect": true,
+      "scalar": [
+        {
+          "type": "input",
+          "capture": false
+        }
+      ],
+      "detail": [
+        {
+          "type": "input",
+          "capture": false,
+          "originalType": "function"
+        }
+      ],
+      "responses": 1,
+      "errorsBeforeDispatch": 0,
+      "dispatchErrors": [],
+      "cost": {
+        "kind": "fixed-invalid-control",
+        "calls": 4,
+        "responses": 4,
+        "requestBytes": 617,
+        "responseBytes": 638,
+        "responseRows": 4,
+        "listenerRows": 1,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 412,
+            "responseBytes": 215,
+            "responseRows": 2,
+            "ms": 2.29099999999994
+          },
+          "DOMDebugger.getEventListeners": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 116,
+            "responseBytes": 421,
+            "responseRows": 1,
+            "ms": 0.7434000000000651
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 89,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.8206000000000131
+          }
+        },
+        "elapsedMs": 11,
+        "nodePeakKiB": 124952
+      }
+    }
+  ],
+  "meaning": "The permanently invalid object cannot become callable. Actual dispatch and a real removal provide independent controls for the two observer inventories. This measures a diagnostic limitation on a local page."
+}

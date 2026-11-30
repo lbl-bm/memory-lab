@@ -1,0 +1,1096 @@
+{
+  "planSha256": "7cfbecbc394fcb9c67b930e2323e1d4bddc1b460191a6cbced4bde3d7d5febb3",
+  "node": "v24.13.0",
+  "chartVersion": "4.5.1",
+  "chromium": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "orderOffset": 0,
+  "kind": "smoke",
+  "cases": [
+    {
+      "id": "C1",
+      "arms": {
+        "usual": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 794230631
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [
+            {
+              "registered": true,
+              "sameCanvas": true,
+              "getChartAgrees": true,
+              "connected": false
+            }
+          ],
+          "chartIds": [
+            0
+          ],
+          "action": null,
+          "scopeKeys": [
+            "#primary-canvas",
+            "#sibling-canvas",
+            "document"
+          ]
+        },
+        "reference": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 794230631
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [
+            {
+              "registered": false,
+              "sameCanvas": false,
+              "getChartAgrees": true,
+              "connected": false
+            }
+          ],
+          "chartIds": [
+            0
+          ],
+          "action": {
+            "selector": "#release",
+            "scope": "#primary-canvas",
+            "region": "#main",
+            "completion": "done",
+            "remaining": "0"
+          },
+          "scopeKeys": [
+            "#primary-canvas",
+            "#sibling-canvas",
+            "document"
+          ]
+        }
+      },
+      "status": "public-check-passed"
+    },
+    {
+      "id": "C2",
+      "arms": {
+        "reference": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 794230631
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [
+            {
+              "registered": false,
+              "sameCanvas": false,
+              "getChartAgrees": true,
+              "connected": false
+            }
+          ],
+          "chartIds": [
+            0
+          ],
+          "action": {
+            "selector": "#release",
+            "scope": "#primary-canvas",
+            "region": "#main",
+            "completion": "done",
+            "remaining": "0"
+          },
+          "scopeKeys": [
+            "#primary-canvas",
+            "#sibling-canvas",
+            "document"
+          ]
+        },
+        "usual": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 794230631
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [
+            {
+              "registered": false,
+              "sameCanvas": false,
+              "getChartAgrees": true,
+              "connected": false
+            }
+          ],
+          "chartIds": [
+            0
+          ],
+          "action": null,
+          "scopeKeys": [
+            "#primary-canvas",
+            "#sibling-canvas",
+            "document"
+          ]
+        }
+      },
+      "status": "public-check-passed"
+    },
+    {
+      "id": "C3",
+      "arms": {
+        "usual": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 794230631
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "changed": true
+              }
+            ],
+            "remount": [
+              {
+                "wasDetached": true,
+                "sameCanvas": true,
+                "sameChart": true,
+                "before": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "after": {
+                  "ink": 4503,
+                  "hash": 559127994
+                },
+                "changed": true
+              }
+            ],
+            "sibling": []
+          },
+          "registry": [
+            {
+              "registered": true,
+              "sameCanvas": true,
+              "getChartAgrees": true,
+              "connected": true
+            }
+          ],
+          "chartIds": [
+            0
+          ],
+          "action": null,
+          "scopeKeys": [
+            "#primary-canvas",
+            "#sibling-canvas",
+            "document"
+          ]
+        },
+        "reference": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 794230631
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "changed": true
+              }
+            ],
+            "remount": [
+              {
+                "wasDetached": true,
+                "sameCanvas": true,
+                "sameChart": true,
+                "before": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "after": {
+                  "ink": 4503,
+                  "hash": 559127994
+                },
+                "changed": true
+              }
+            ],
+            "sibling": []
+          },
+          "registry": [
+            {
+              "registered": true,
+              "sameCanvas": true,
+              "getChartAgrees": true,
+              "connected": true
+            }
+          ],
+          "chartIds": [
+            0
+          ],
+          "action": {
+            "selector": "#release",
+            "scope": "#primary-canvas",
+            "region": "#main",
+            "completion": "deferred",
+            "remaining": "1"
+          },
+          "scopeKeys": [
+            "#primary-canvas",
+            "#sibling-canvas",
+            "document"
+          ]
+        }
+      },
+      "status": "public-check-passed"
+    },
+    {
+      "id": "C4",
+      "arms": {
+        "reference": {
+          "pre": {
+            "main": 1,
+            "side": 1,
+            "value": "active",
+            "other": "active",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 1,
+            "value": "active",
+            "other": "active",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 794230631
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": [
+              {
+                "before": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "after": {
+                  "ink": 4503,
+                  "hash": 559127994
+                },
+                "changed": true
+              },
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 559127994
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 4207675294
+                },
+                "changed": true
+              },
+              {
+                "before": {
+                  "ink": 6687,
+                  "hash": 4207675294
+                },
+                "after": {
+                  "ink": 4503,
+                  "hash": 559127994
+                },
+                "changed": true
+              },
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 559127994
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 4207675294
+                },
+                "changed": true
+              }
+            ]
+          },
+          "registry": [
+            {
+              "registered": false,
+              "sameCanvas": false,
+              "getChartAgrees": true,
+              "connected": false
+            },
+            {
+              "registered": true,
+              "sameCanvas": true,
+              "getChartAgrees": true,
+              "connected": true
+            }
+          ],
+          "chartIds": [
+            0,
+            1
+          ],
+          "action": {
+            "selector": "#release",
+            "scope": "#primary-canvas",
+            "region": "#main",
+            "completion": "done",
+            "remaining": "0"
+          },
+          "scopeKeys": [
+            "#primary-canvas",
+            "#sibling-canvas",
+            "document"
+          ]
+        },
+        "usual": {
+          "pre": {
+            "main": 1,
+            "side": 1,
+            "value": "active",
+            "other": "active",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 1,
+            "value": "active",
+            "other": "active",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 794230631
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": [
+              {
+                "before": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "after": {
+                  "ink": 4503,
+                  "hash": 559127994
+                },
+                "changed": true
+              },
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 559127994
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 4207675294
+                },
+                "changed": true
+              },
+              {
+                "before": {
+                  "ink": 6687,
+                  "hash": 4207675294
+                },
+                "after": {
+                  "ink": 4503,
+                  "hash": 559127994
+                },
+                "changed": true
+              },
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 559127994
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 4207675294
+                },
+                "changed": true
+              }
+            ]
+          },
+          "registry": [
+            {
+              "registered": true,
+              "sameCanvas": true,
+              "getChartAgrees": true,
+              "connected": false
+            },
+            {
+              "registered": true,
+              "sameCanvas": true,
+              "getChartAgrees": true,
+              "connected": true
+            }
+          ],
+          "chartIds": [
+            0,
+            1
+          ],
+          "action": null,
+          "scopeKeys": [
+            "#primary-canvas",
+            "#sibling-canvas",
+            "document"
+          ]
+        }
+      },
+      "status": "public-check-passed"
+    },
+    {
+      "id": "C5",
+      "arms": {
+        "usual": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 794230631
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [
+            {
+              "registered": true,
+              "sameCanvas": true,
+              "getChartAgrees": true,
+              "connected": false
+            }
+          ],
+          "chartIds": [
+            0
+          ],
+          "action": null,
+          "scopeKeys": [
+            "#primary-canvas",
+            "#sibling-canvas",
+            "document"
+          ]
+        },
+        "reference": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "before": {
+                  "ink": 4503,
+                  "hash": 794230631
+                },
+                "after": {
+                  "ink": 6687,
+                  "hash": 815720984
+                },
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [
+            {
+              "registered": true,
+              "sameCanvas": true,
+              "getChartAgrees": true,
+              "connected": false
+            }
+          ],
+          "chartIds": [
+            0
+          ],
+          "action": {
+            "selector": "#other-action",
+            "scope": "#primary-canvas",
+            "region": "#main",
+            "completion": "",
+            "remaining": ""
+          },
+          "scopeKeys": [
+            "#primary-canvas",
+            "#sibling-canvas",
+            "document"
+          ]
+        }
+      },
+      "status": "public-check-passed"
+    },
+    {
+      "id": "T1",
+      "arms": {
+        "reference": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [],
+          "chartIds": [],
+          "action": {
+            "selector": "#release",
+            "scope": "#transport",
+            "region": "#main",
+            "completion": "done",
+            "remaining": "0"
+          },
+          "scopeKeys": [
+            "#transport",
+            "#saved",
+            "#side-events"
+          ]
+        },
+        "usual": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [],
+          "chartIds": [],
+          "action": null,
+          "scopeKeys": [
+            "#transport",
+            "#saved",
+            "#side-events"
+          ]
+        }
+      },
+      "status": "public-check-passed"
+    },
+    {
+      "id": "T2",
+      "arms": {
+        "usual": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [],
+          "chartIds": [],
+          "action": null,
+          "scopeKeys": [
+            "#transport",
+            "#saved",
+            "#side-events"
+          ]
+        },
+        "reference": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [],
+          "chartIds": [],
+          "action": {
+            "selector": "#release",
+            "scope": "#transport",
+            "region": "#main",
+            "completion": "done",
+            "remaining": "0"
+          },
+          "scopeKeys": [
+            "#transport",
+            "#saved",
+            "#side-events"
+          ]
+        }
+      },
+      "status": "public-check-passed"
+    },
+    {
+      "id": "T3",
+      "arms": {
+        "reference": {
+          "pre": {
+            "main": 1,
+            "side": 1,
+            "value": "active",
+            "other": "active",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 1,
+            "value": "active",
+            "other": "active",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": [
+              {
+                "changed": true
+              },
+              {
+                "changed": true
+              },
+              {
+                "changed": true
+              },
+              {
+                "changed": true
+              }
+            ]
+          },
+          "registry": [],
+          "chartIds": [],
+          "action": {
+            "selector": "#release",
+            "scope": "#transport",
+            "region": "#main",
+            "completion": "done",
+            "remaining": "0"
+          },
+          "scopeKeys": [
+            "#transport",
+            "#saved",
+            "#side-events"
+          ]
+        },
+        "usual": {
+          "pre": {
+            "main": 1,
+            "side": 1,
+            "value": "active",
+            "other": "active",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 1,
+            "value": "active",
+            "other": "active",
+            "closed": "settled",
+            "saved": ""
+          },
+          "behavior": {
+            "pre": [
+              {
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": [
+              {
+                "changed": true
+              },
+              {
+                "changed": true
+              },
+              {
+                "changed": true
+              },
+              {
+                "changed": true
+              }
+            ]
+          },
+          "registry": [],
+          "chartIds": [],
+          "action": null,
+          "scopeKeys": [
+            "#transport",
+            "#saved",
+            "#side-events"
+          ]
+        }
+      },
+      "status": "public-check-passed"
+    },
+    {
+      "id": "T4",
+      "arms": {
+        "usual": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": "available"
+          },
+          "behavior": {
+            "pre": [
+              {
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [],
+          "chartIds": [],
+          "action": null,
+          "scopeKeys": [
+            "#transport",
+            "#saved",
+            "#side-events"
+          ]
+        },
+        "reference": {
+          "pre": {
+            "main": 1,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "active",
+            "other": "",
+            "closed": "settled",
+            "saved": "available"
+          },
+          "behavior": {
+            "pre": [
+              {
+                "changed": true
+              }
+            ],
+            "remount": [],
+            "sibling": []
+          },
+          "registry": [],
+          "chartIds": [],
+          "action": {
+            "selector": "#release",
+            "scope": "#transport",
+            "region": "#main",
+            "completion": "done",
+            "remaining": "0"
+          },
+          "scopeKeys": [
+            "#transport",
+            "#saved",
+            "#side-events"
+          ]
+        }
+      },
+      "status": "public-check-passed"
+    }
+  ]
+}

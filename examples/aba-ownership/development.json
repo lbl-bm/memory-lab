@@ -1,0 +1,3309 @@
+{
+  "role": "Scorer-only, unrestricted label-guided offline development investigation on historical ordinary heaps. Never a production search or budget claim.",
+  "rows": [
+    {
+      "rep": "a",
+      "id": "C1",
+      "labels": [
+        142169
+      ],
+      "presence": [
+        true
+      ],
+      "business": [
+        {
+          "registered": true,
+          "sameCanvas": true,
+          "getChartAgrees": true,
+          "connected": false
+        }
+      ],
+      "redraw": {
+        "pre": [
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 794230631
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "changed": true
+          }
+        ],
+        "remount": [],
+        "sibling": []
+      },
+      "stages": [
+        {
+          "file": "ready-0.heapsnapshot",
+          "sha256": "2b38ef98b81051f3bd418bb4ad3f8d54e2ff930b2491ad335b22b61b7ebc2daf",
+          "targets": [
+            {
+              "target": 142169,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    54319
+                  ],
+                  [
+                    54319,
+                    "element",
+                    0,
+                    142169
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92845,
+                    "element",
+                    0,
+                    129583
+                  ],
+                  [
+                    129583,
+                    "property",
+                    "widget",
+                    142169
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 94715,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 94717,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 63345,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-1.heapsnapshot",
+          "sha256": "8467d229c4a8fb238e1d0ef2586d85ec7efeb7191bcd155381f85d22799e8aea",
+          "targets": [
+            {
+              "target": 142169,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    54319
+                  ],
+                  [
+                    54319,
+                    "element",
+                    0,
+                    142169
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 94715,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 94717,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 63345,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-2.heapsnapshot",
+          "sha256": "118a66cffd4c69cd77a78964f4c8b055415c858d4337deb28c2ac42249e54af2",
+          "targets": [
+            {
+              "target": 142169,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    54319
+                  ],
+                  [
+                    54319,
+                    "element",
+                    0,
+                    142169
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 94715,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 94717,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 63345,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-3.heapsnapshot",
+          "sha256": "e3f0814128cdd180909071019c4daeb55581e4c133736bbcb280e425939c0b80",
+          "targets": [
+            {
+              "target": 142169,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    54319
+                  ],
+                  [
+                    54319,
+                    "element",
+                    0,
+                    142169
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 94715,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 94717,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 63345,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "followup-3.heapsnapshot",
+          "sha256": "0786c089979162cfa9acefd27d76fccb833807436c6d7def028da775cc72bb67",
+          "targets": [
+            {
+              "target": 142169,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    54319
+                  ],
+                  [
+                    54319,
+                    "element",
+                    0,
+                    142169
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 94715,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 94717,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 63345,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rep": "a",
+      "id": "C2",
+      "labels": [
+        129823
+      ],
+      "presence": [
+        false
+      ],
+      "business": [
+        {
+          "registered": false,
+          "sameCanvas": false,
+          "getChartAgrees": true,
+          "connected": false
+        }
+      ],
+      "redraw": {
+        "pre": [
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 794230631
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "changed": true
+          }
+        ],
+        "remount": [],
+        "sibling": []
+      },
+      "stages": [
+        {
+          "file": "ready-0.heapsnapshot",
+          "sha256": "c2e356e533b8b8657debbcc2c497e74424e3167f14b71ea3a70ef8a8328cdef6",
+          "targets": [
+            {
+              "target": 129823,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    38127,
+                    "property",
+                    "instances",
+                    81337
+                  ],
+                  [
+                    81337,
+                    "element",
+                    0,
+                    129823
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    89715,
+                    "element",
+                    0,
+                    136661
+                  ],
+                  [
+                    136661,
+                    "property",
+                    "widget",
+                    129823
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 91449,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 91451,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 38369,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-1.heapsnapshot",
+          "sha256": "b74361a855294142a76faca1e5a77041e2ef13c53774980de4e73bedfece0d92",
+          "targets": [
+            {
+              "target": 129823,
+              "present": false
+            }
+          ],
+          "roots": [
+            {
+              "id": 91449,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 91451,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 38369,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-2.heapsnapshot",
+          "sha256": "7ad52ed7cfbf0ddbd0a72c122c274aae8884f33a73c31cfa5243d1f9194a19aa",
+          "targets": [
+            {
+              "target": 129823,
+              "present": false
+            }
+          ],
+          "roots": [
+            {
+              "id": 91449,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 91451,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 38369,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-3.heapsnapshot",
+          "sha256": "74e5d755dea806243f7e398f7838bc494ad1891075b515dc85818a7ce30bd849",
+          "targets": [
+            {
+              "target": 129823,
+              "present": false
+            }
+          ],
+          "roots": [
+            {
+              "id": 91449,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 91451,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 38369,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "followup-3.heapsnapshot",
+          "sha256": "21bddc36b5fb22989bad8f2bc0b1787cfa937e22d0e44f650998669afff55768",
+          "targets": [
+            {
+              "target": 129823,
+              "present": false
+            }
+          ],
+          "roots": [
+            {
+              "id": 91449,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 91451,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 38369,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rep": "a",
+      "id": "C3",
+      "labels": [
+        131049
+      ],
+      "presence": [
+        true
+      ],
+      "business": [
+        {
+          "registered": true,
+          "sameCanvas": true,
+          "getChartAgrees": true,
+          "connected": true
+        }
+      ],
+      "redraw": {
+        "pre": [
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 794230631
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "changed": true
+          }
+        ],
+        "remount": [
+          {
+            "wasDetached": true,
+            "sameCanvas": true,
+            "sameChart": true,
+            "before": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "after": {
+              "ink": 4503,
+              "hash": 559127994
+            },
+            "changed": true
+          }
+        ],
+        "sibling": []
+      },
+      "stages": [
+        {
+          "file": "ready-0.heapsnapshot",
+          "sha256": "e367ee66c0053af3b6a807bfa9c5c96ff6d624b16e444efa20a8d107a86bef61",
+          "targets": [
+            {
+              "target": 131049,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    73013
+                  ],
+                  [
+                    73013,
+                    "element",
+                    0,
+                    131049
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79523,
+                    "element",
+                    0,
+                    127999
+                  ],
+                  [
+                    127999,
+                    "property",
+                    "widget",
+                    131049
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80297,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80299,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90047,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-1.heapsnapshot",
+          "sha256": "6257fba2dd938a2badafff54415fafe817c1ef536082360f3e607c4ff6a1d9f9",
+          "targets": [
+            {
+              "target": 131049,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    73013
+                  ],
+                  [
+                    73013,
+                    "element",
+                    0,
+                    131049
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79523,
+                    "element",
+                    0,
+                    127999
+                  ],
+                  [
+                    127999,
+                    "property",
+                    "widget",
+                    131049
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80297,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80299,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90047,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-2.heapsnapshot",
+          "sha256": "c1c7af384e290af2c92a431b8124181033188c59b549dc56b39bd9e1e969fe4d",
+          "targets": [
+            {
+              "target": 131049,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    73013
+                  ],
+                  [
+                    73013,
+                    "element",
+                    0,
+                    131049
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79523,
+                    "element",
+                    0,
+                    127999
+                  ],
+                  [
+                    127999,
+                    "property",
+                    "widget",
+                    131049
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80297,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80299,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90047,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-3.heapsnapshot",
+          "sha256": "7f9aca04c70f7d9a5cddda0b7d1d1f45cef3080945d328307bd02714d56d9cf8",
+          "targets": [
+            {
+              "target": 131049,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    73013
+                  ],
+                  [
+                    73013,
+                    "element",
+                    0,
+                    131049
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79523,
+                    "element",
+                    0,
+                    127999
+                  ],
+                  [
+                    127999,
+                    "property",
+                    "widget",
+                    131049
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80297,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80299,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90047,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "followup-3.heapsnapshot",
+          "sha256": "54c0ef0f29244ddd5a10ca3b81e77e7a0da95837ac7866b63974a029f6733849",
+          "targets": [
+            {
+              "target": 131049,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    73013
+                  ],
+                  [
+                    73013,
+                    "element",
+                    0,
+                    131049
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79523,
+                    "element",
+                    0,
+                    127999
+                  ],
+                  [
+                    127999,
+                    "property",
+                    "widget",
+                    131049
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80297,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80299,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90047,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rep": "a",
+      "id": "C4",
+      "labels": [
+        149957,
+        153821
+      ],
+      "presence": [
+        true,
+        true
+      ],
+      "business": [
+        {
+          "registered": true,
+          "sameCanvas": true,
+          "getChartAgrees": true,
+          "connected": false
+        },
+        {
+          "registered": true,
+          "sameCanvas": true,
+          "getChartAgrees": true,
+          "connected": true
+        }
+      ],
+      "redraw": {
+        "pre": [
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 794230631
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "changed": true
+          }
+        ],
+        "remount": [],
+        "sibling": [
+          {
+            "before": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "after": {
+              "ink": 4503,
+              "hash": 559127994
+            },
+            "changed": true
+          },
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 559127994
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 4207675294
+            },
+            "changed": true
+          },
+          {
+            "before": {
+              "ink": 6687,
+              "hash": 4207675294
+            },
+            "after": {
+              "ink": 4503,
+              "hash": 559127994
+            },
+            "changed": true
+          },
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 559127994
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 4207675294
+            },
+            "changed": true
+          }
+        ]
+      },
+      "stages": [
+        {
+          "file": "ready-0.heapsnapshot",
+          "sha256": "51d121abe085f8d5cf9480d01a3f506050ad6d30efa302693b3accb65b558f44",
+          "targets": [
+            {
+              "target": 149957,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49137,
+                    "property",
+                    "instances",
+                    73023
+                  ],
+                  [
+                    73023,
+                    "element",
+                    0,
+                    149957
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92355,
+                    "element",
+                    0,
+                    154169
+                  ],
+                  [
+                    154169,
+                    "property",
+                    "widget",
+                    149957
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            },
+            {
+              "target": 153821,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49137,
+                    "property",
+                    "instances",
+                    73023
+                  ],
+                  [
+                    73023,
+                    "element",
+                    1,
+                    153821
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92355,
+                    "element",
+                    1,
+                    154171
+                  ],
+                  [
+                    154171,
+                    "property",
+                    "widget",
+                    153821
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93029,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93031,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 82741,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-1.heapsnapshot",
+          "sha256": "f1595edb811aeedd71ad3d3ed24af6fe563ac01ebd78a31ab67947cdaf79fca0",
+          "targets": [
+            {
+              "target": 149957,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49137,
+                    "property",
+                    "instances",
+                    73023
+                  ],
+                  [
+                    73023,
+                    "element",
+                    0,
+                    149957
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            },
+            {
+              "target": 153821,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49137,
+                    "property",
+                    "instances",
+                    73023
+                  ],
+                  [
+                    73023,
+                    "element",
+                    1,
+                    153821
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92355,
+                    "element",
+                    1,
+                    154171
+                  ],
+                  [
+                    154171,
+                    "property",
+                    "widget",
+                    153821
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93029,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93031,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 82741,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-2.heapsnapshot",
+          "sha256": "1eeb5a7e3518596d7bfa30e8b594c75cd20263b99fd2023de04e2bed3c14f056",
+          "targets": [
+            {
+              "target": 149957,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49137,
+                    "property",
+                    "instances",
+                    73023
+                  ],
+                  [
+                    73023,
+                    "element",
+                    0,
+                    149957
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            },
+            {
+              "target": 153821,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49137,
+                    "property",
+                    "instances",
+                    73023
+                  ],
+                  [
+                    73023,
+                    "element",
+                    1,
+                    153821
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92355,
+                    "element",
+                    1,
+                    154171
+                  ],
+                  [
+                    154171,
+                    "property",
+                    "widget",
+                    153821
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93029,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93031,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 82741,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-3.heapsnapshot",
+          "sha256": "021918b5c2ac2c7c67994d91513f6a4660046bb834d6cf165599b6216f769f7e",
+          "targets": [
+            {
+              "target": 149957,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49137,
+                    "property",
+                    "instances",
+                    73023
+                  ],
+                  [
+                    73023,
+                    "element",
+                    0,
+                    149957
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            },
+            {
+              "target": 153821,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49137,
+                    "property",
+                    "instances",
+                    73023
+                  ],
+                  [
+                    73023,
+                    "element",
+                    1,
+                    153821
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92355,
+                    "element",
+                    1,
+                    154171
+                  ],
+                  [
+                    154171,
+                    "property",
+                    "widget",
+                    153821
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93029,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93031,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 82741,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "followup-3.heapsnapshot",
+          "sha256": "a0aba33723b22754323e65a8409ca829e827e072362bd1953851ca65a6bc9683",
+          "targets": [
+            {
+              "target": 149957,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49137,
+                    "property",
+                    "instances",
+                    73023
+                  ],
+                  [
+                    73023,
+                    "element",
+                    0,
+                    149957
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            },
+            {
+              "target": 153821,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49137,
+                    "property",
+                    "instances",
+                    73023
+                  ],
+                  [
+                    73023,
+                    "element",
+                    1,
+                    153821
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92355,
+                    "element",
+                    1,
+                    154171
+                  ],
+                  [
+                    154171,
+                    "property",
+                    "widget",
+                    153821
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93029,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93031,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 82741,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rep": "a",
+      "id": "C5",
+      "labels": [
+        130733
+      ],
+      "presence": [
+        true
+      ],
+      "business": [
+        {
+          "registered": true,
+          "sameCanvas": true,
+          "getChartAgrees": true,
+          "connected": false
+        }
+      ],
+      "redraw": {
+        "pre": [
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 794230631
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "changed": true
+          }
+        ],
+        "remount": [],
+        "sibling": []
+      },
+      "stages": [
+        {
+          "file": "ready-0.heapsnapshot",
+          "sha256": "677948df809c458f4ee8395eedeb91f1bcc5be396888ef4e69a55e94c07d3971",
+          "targets": [
+            {
+              "target": 130733,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49145,
+                    "property",
+                    "instances",
+                    72987
+                  ],
+                  [
+                    72987,
+                    "element",
+                    0,
+                    130733
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79483,
+                    "element",
+                    0,
+                    135315
+                  ],
+                  [
+                    135315,
+                    "property",
+                    "widget",
+                    130733
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80263,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80265,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90035,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-1.heapsnapshot",
+          "sha256": "fc5306fb58714098ce4ec75f5b2919a2eb5abfbbb422d6fe2c24053a3e20732d",
+          "targets": [
+            {
+              "target": 130733,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49145,
+                    "property",
+                    "instances",
+                    72987
+                  ],
+                  [
+                    72987,
+                    "element",
+                    0,
+                    130733
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80263,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80265,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90035,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-2.heapsnapshot",
+          "sha256": "cc5a8f8b6fb380176b16ab6d5556e8a06fb59156d1cee00ec10c01f260ec7853",
+          "targets": [
+            {
+              "target": 130733,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49145,
+                    "property",
+                    "instances",
+                    72987
+                  ],
+                  [
+                    72987,
+                    "element",
+                    0,
+                    130733
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80263,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80265,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90035,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-3.heapsnapshot",
+          "sha256": "a6aba495182ccc7b109dfa88cd417ff2497c55b66accdff3c2599f31933a4dd2",
+          "targets": [
+            {
+              "target": 130733,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49145,
+                    "property",
+                    "instances",
+                    72987
+                  ],
+                  [
+                    72987,
+                    "element",
+                    0,
+                    130733
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80263,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80265,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90035,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "followup-3.heapsnapshot",
+          "sha256": "4aafa90d6f14cdc0ba4514b32c69648806053f7423571c941390c7607dbf11cd",
+          "targets": [
+            {
+              "target": 130733,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49145,
+                    "property",
+                    "instances",
+                    72987
+                  ],
+                  [
+                    72987,
+                    "element",
+                    0,
+                    130733
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80263,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80265,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90035,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rep": "b",
+      "id": "C1",
+      "labels": [
+        129717
+      ],
+      "presence": [
+        true
+      ],
+      "business": [
+        {
+          "registered": true,
+          "sameCanvas": true,
+          "getChartAgrees": true,
+          "connected": false
+        }
+      ],
+      "redraw": {
+        "pre": [
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 794230631
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "changed": true
+          }
+        ],
+        "remount": [],
+        "sibling": []
+      },
+      "stages": [
+        {
+          "file": "ready-0.heapsnapshot",
+          "sha256": "7d17908eccd5853f20e9ade4247accdb7006f34fd6c85224f9fa09fd2ded0d12",
+          "targets": [
+            {
+              "target": 129717,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49143,
+                    "property",
+                    "instances",
+                    51987
+                  ],
+                  [
+                    51987,
+                    "element",
+                    0,
+                    129717
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92325,
+                    "element",
+                    0,
+                    137245
+                  ],
+                  [
+                    137245,
+                    "property",
+                    "widget",
+                    129717
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93001,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93003,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 65819,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-1.heapsnapshot",
+          "sha256": "64b4c849ece500a16cf2dc7512e263c4b4480c040c97628fb31c8a2985f09f28",
+          "targets": [
+            {
+              "target": 129717,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49143,
+                    "property",
+                    "instances",
+                    51987
+                  ],
+                  [
+                    51987,
+                    "element",
+                    0,
+                    129717
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93001,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93003,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 65819,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-2.heapsnapshot",
+          "sha256": "34d3562d1fc3eb47d0ce277a5f3f2ef0c4dbdce17d3b0ab8fdadb340a047a7ef",
+          "targets": [
+            {
+              "target": 129717,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49143,
+                    "property",
+                    "instances",
+                    51987
+                  ],
+                  [
+                    51987,
+                    "element",
+                    0,
+                    129717
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93001,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93003,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 65819,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-3.heapsnapshot",
+          "sha256": "b79212f9cfa57b6c0aecd0b517a2e13d46fb0431b9c23cbc44080ad34ab9208b",
+          "targets": [
+            {
+              "target": 129717,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49143,
+                    "property",
+                    "instances",
+                    51987
+                  ],
+                  [
+                    51987,
+                    "element",
+                    0,
+                    129717
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93001,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93003,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 65819,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "followup-3.heapsnapshot",
+          "sha256": "f4d22478d7a6690c837bd276ffc91a03c787f4ede3cad0540ef420078224afd4",
+          "targets": [
+            {
+              "target": 129717,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49143,
+                    "property",
+                    "instances",
+                    51987
+                  ],
+                  [
+                    51987,
+                    "element",
+                    0,
+                    129717
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93001,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93003,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 65819,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rep": "b",
+      "id": "C2",
+      "labels": [
+        130555
+      ],
+      "presence": [
+        false
+      ],
+      "business": [
+        {
+          "registered": false,
+          "sameCanvas": false,
+          "getChartAgrees": true,
+          "connected": false
+        }
+      ],
+      "redraw": {
+        "pre": [
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 794230631
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "changed": true
+          }
+        ],
+        "remount": [],
+        "sibling": []
+      },
+      "stages": [
+        {
+          "file": "ready-0.heapsnapshot",
+          "sha256": "b4d5ee17238a9b948d9d46ab99eff744d12ba8c753ec9874d980450f6ecfb249",
+          "targets": [
+            {
+              "target": 130555,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49145,
+                    "property",
+                    "instances",
+                    51967
+                  ],
+                  [
+                    51967,
+                    "element",
+                    0,
+                    130555
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92317,
+                    "element",
+                    0,
+                    129851
+                  ],
+                  [
+                    129851,
+                    "property",
+                    "widget",
+                    130555
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 92993,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 92995,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 65801,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-1.heapsnapshot",
+          "sha256": "6262512639e5ff75323dbb57b9968fb14cc7f1d89264564cf5df1f4c916069b4",
+          "targets": [
+            {
+              "target": 130555,
+              "present": false
+            }
+          ],
+          "roots": [
+            {
+              "id": 92993,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 92995,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 65801,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-2.heapsnapshot",
+          "sha256": "832bf6f7854df334a6aa6a2e94478fead036a2ba01865e2b60fe67027deab186",
+          "targets": [
+            {
+              "target": 130555,
+              "present": false
+            }
+          ],
+          "roots": [
+            {
+              "id": 92993,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 92995,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 65801,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-3.heapsnapshot",
+          "sha256": "8b0360a21533c9f787c7d56edc109a9b35c719bdf2f5cfcbf709e9054f3fd13e",
+          "targets": [
+            {
+              "target": 130555,
+              "present": false
+            }
+          ],
+          "roots": [
+            {
+              "id": 92993,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 92995,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 65801,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "followup-3.heapsnapshot",
+          "sha256": "eba151b0b2d26ee6958e44d6eb9daca3fe60eb4c27d69c297fc16f3178f35995",
+          "targets": [
+            {
+              "target": 130555,
+              "present": false
+            }
+          ],
+          "roots": [
+            {
+              "id": 92993,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 92995,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 65801,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rep": "b",
+      "id": "C3",
+      "labels": [
+        130847
+      ],
+      "presence": [
+        true
+      ],
+      "business": [
+        {
+          "registered": true,
+          "sameCanvas": true,
+          "getChartAgrees": true,
+          "connected": true
+        }
+      ],
+      "redraw": {
+        "pre": [
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 794230631
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "changed": true
+          }
+        ],
+        "remount": [
+          {
+            "wasDetached": true,
+            "sameCanvas": true,
+            "sameChart": true,
+            "before": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "after": {
+              "ink": 4503,
+              "hash": 559127994
+            },
+            "changed": true
+          }
+        ],
+        "sibling": []
+      },
+      "stages": [
+        {
+          "file": "ready-0.heapsnapshot",
+          "sha256": "da6f6c3a094dbb2169e478df409a5f0bb287333326f94ca567ae53701f7dd08f",
+          "targets": [
+            {
+              "target": 130847,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49149,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    0,
+                    130847
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79491,
+                    "element",
+                    0,
+                    140407
+                  ],
+                  [
+                    140407,
+                    "property",
+                    "widget",
+                    130847
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80271,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80273,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90035,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-1.heapsnapshot",
+          "sha256": "f7a1674f8223126ce66e07ef84b052ce4252c01c321fd96090b4f5fb43ae7aad",
+          "targets": [
+            {
+              "target": 130847,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49149,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    0,
+                    130847
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79491,
+                    "element",
+                    0,
+                    140407
+                  ],
+                  [
+                    140407,
+                    "property",
+                    "widget",
+                    130847
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80271,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80273,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90035,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-2.heapsnapshot",
+          "sha256": "4468ce739bc601592ba6586677e52b210fc1c7764753dfc4b6de7cd3874b0bb5",
+          "targets": [
+            {
+              "target": 130847,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49149,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    0,
+                    130847
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79491,
+                    "element",
+                    0,
+                    140407
+                  ],
+                  [
+                    140407,
+                    "property",
+                    "widget",
+                    130847
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80271,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80273,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90035,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-3.heapsnapshot",
+          "sha256": "4009a69966e622a807fec7e16c2eac773e2eabe4af588788d985b7e6a735335d",
+          "targets": [
+            {
+              "target": 130847,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49149,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    0,
+                    130847
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79491,
+                    "element",
+                    0,
+                    140407
+                  ],
+                  [
+                    140407,
+                    "property",
+                    "widget",
+                    130847
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80271,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80273,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90035,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "followup-3.heapsnapshot",
+          "sha256": "bbade014db108e71113093d9b18908d9bf06219fa6da7b20e4bd86e937ced795",
+          "targets": [
+            {
+              "target": 130847,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49149,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    0,
+                    130847
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79491,
+                    "element",
+                    0,
+                    140407
+                  ],
+                  [
+                    140407,
+                    "property",
+                    "widget",
+                    130847
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80271,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80273,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90035,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rep": "b",
+      "id": "C4",
+      "labels": [
+        138729,
+        139159
+      ],
+      "presence": [
+        true,
+        true
+      ],
+      "business": [
+        {
+          "registered": true,
+          "sameCanvas": true,
+          "getChartAgrees": true,
+          "connected": false
+        },
+        {
+          "registered": true,
+          "sameCanvas": true,
+          "getChartAgrees": true,
+          "connected": true
+        }
+      ],
+      "redraw": {
+        "pre": [
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 794230631
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "changed": true
+          }
+        ],
+        "remount": [],
+        "sibling": [
+          {
+            "before": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "after": {
+              "ink": 4503,
+              "hash": 559127994
+            },
+            "changed": true
+          },
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 559127994
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 4207675294
+            },
+            "changed": true
+          },
+          {
+            "before": {
+              "ink": 6687,
+              "hash": 4207675294
+            },
+            "after": {
+              "ink": 4503,
+              "hash": 559127994
+            },
+            "changed": true
+          },
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 559127994
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 4207675294
+            },
+            "changed": true
+          }
+        ]
+      },
+      "stages": [
+        {
+          "file": "ready-0.heapsnapshot",
+          "sha256": "7937e09baabc9b75f9c64dec01704e0da2a8e1533cd247c2fa5deb35c737cdfc",
+          "targets": [
+            {
+              "target": 138729,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49147,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    0,
+                    138729
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92325,
+                    "element",
+                    0,
+                    139551
+                  ],
+                  [
+                    139551,
+                    "property",
+                    "widget",
+                    138729
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            },
+            {
+              "target": 139159,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49147,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    1,
+                    139159
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92325,
+                    "element",
+                    1,
+                    139553
+                  ],
+                  [
+                    139553,
+                    "property",
+                    "widget",
+                    139159
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93001,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93003,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 82713,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-1.heapsnapshot",
+          "sha256": "8ebc3ae7b9c378d62c77844ee1d8a5ef89c03296949c203a8ed8287e63dd617d",
+          "targets": [
+            {
+              "target": 138729,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49147,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    0,
+                    138729
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            },
+            {
+              "target": 139159,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49147,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    1,
+                    139159
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92325,
+                    "element",
+                    1,
+                    139553
+                  ],
+                  [
+                    139553,
+                    "property",
+                    "widget",
+                    139159
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93001,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93003,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 82713,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-2.heapsnapshot",
+          "sha256": "2a53dc22db11ac7a64c270de7ce6da9fe395b97132c151a7d8ae479f86b407ee",
+          "targets": [
+            {
+              "target": 138729,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49147,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    0,
+                    138729
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            },
+            {
+              "target": 139159,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49147,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    1,
+                    139159
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92325,
+                    "element",
+                    1,
+                    139553
+                  ],
+                  [
+                    139553,
+                    "property",
+                    "widget",
+                    139159
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93001,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93003,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 82713,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-3.heapsnapshot",
+          "sha256": "a8a843f3b8add7c7f17c0a7af9662eb9946ff3f6604a7974f0bead33f1f52743",
+          "targets": [
+            {
+              "target": 138729,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49147,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    0,
+                    138729
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            },
+            {
+              "target": 139159,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49147,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    1,
+                    139159
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92325,
+                    "element",
+                    1,
+                    139553
+                  ],
+                  [
+                    139553,
+                    "property",
+                    "widget",
+                    139159
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93001,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93003,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 82713,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "followup-3.heapsnapshot",
+          "sha256": "05a9679aa2bc417cd1372c1c9c2903c7159fbfb4ef7e09b2ef07eea1ab5a9026",
+          "targets": [
+            {
+              "target": 138729,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49147,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    0,
+                    138729
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            },
+            {
+              "target": 139159,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49147,
+                    "property",
+                    "instances",
+                    72989
+                  ],
+                  [
+                    72989,
+                    "element",
+                    1,
+                    139159
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    92325,
+                    "element",
+                    1,
+                    139553
+                  ],
+                  [
+                    139553,
+                    "property",
+                    "widget",
+                    139159
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 93001,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 93003,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 82713,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rep": "b",
+      "id": "C5",
+      "labels": [
+        130815
+      ],
+      "presence": [
+        true
+      ],
+      "business": [
+        {
+          "registered": true,
+          "sameCanvas": true,
+          "getChartAgrees": true,
+          "connected": false
+        }
+      ],
+      "redraw": {
+        "pre": [
+          {
+            "before": {
+              "ink": 4503,
+              "hash": 794230631
+            },
+            "after": {
+              "ink": 6687,
+              "hash": 815720984
+            },
+            "changed": true
+          }
+        ],
+        "remount": [],
+        "sibling": []
+      },
+      "stages": [
+        {
+          "file": "ready-0.heapsnapshot",
+          "sha256": "19c84a67aa7760530757dcfd84a8d76ab1740a35a70fc3e95070150014513d35",
+          "targets": [
+            {
+              "target": 130815,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    73025
+                  ],
+                  [
+                    73025,
+                    "element",
+                    0,
+                    130815
+                  ]
+                ]
+              ],
+              "live": [
+                [
+                  [
+                    79535,
+                    "element",
+                    0,
+                    127999
+                  ],
+                  [
+                    127999,
+                    "property",
+                    "widget",
+                    130815
+                  ]
+                ]
+              ],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80309,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80311,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90047,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-1.heapsnapshot",
+          "sha256": "c7d4ad610f2f698141c581b889a5d213c207e07da2b5cf649c2b8e803cffd2c6",
+          "targets": [
+            {
+              "target": 130815,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    73025
+                  ],
+                  [
+                    73025,
+                    "element",
+                    0,
+                    130815
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80309,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80311,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90047,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-2.heapsnapshot",
+          "sha256": "e74266f099d612c97a9d6073dcc688cddf601830b5dfc4cd64b7cacc8d0bb095",
+          "targets": [
+            {
+              "target": 130815,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    73025
+                  ],
+                  [
+                    73025,
+                    "element",
+                    0,
+                    130815
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80309,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80311,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90047,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "back-3.heapsnapshot",
+          "sha256": "b0e14e75604f9826f6aed647fe0d09c3f8cb21e047dc7ab3f1be523e65433146",
+          "targets": [
+            {
+              "target": 130815,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    73025
+                  ],
+                  [
+                    73025,
+                    "element",
+                    0,
+                    130815
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80309,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80311,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90047,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        },
+        {
+          "file": "followup-3.heapsnapshot",
+          "sha256": "49270690b4d1143a3c93cbb0c61254359ebd4859bd6bbbad88e69eca54e3bdbe",
+          "targets": [
+            {
+              "target": 130815,
+              "present": true,
+              "registries": [
+                [
+                  [
+                    49139,
+                    "property",
+                    "instances",
+                    73025
+                  ],
+                  [
+                    73025,
+                    "element",
+                    0,
+                    130815
+                  ]
+                ]
+              ],
+              "live": [],
+              "weakIncoming": 0,
+              "opaqueOrTraversalOnly": 15
+            }
+          ],
+          "roots": [
+            {
+              "id": 80309,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 80311,
+              "type": "native",
+              "detachedness": 1
+            },
+            {
+              "id": 90047,
+              "type": "native",
+              "detachedness": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

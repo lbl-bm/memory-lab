@@ -1,0 +1,289 @@
+{
+  "r4": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "r10": "c955e9cff9eaa871bbf46b834672b49cdbd0e084",
+  "selection": {
+    "maxGroups": 16,
+    "maxInstancesPerGroup": 8,
+    "maxInstances": 64
+  },
+  "hypothesis": "A structural registered receiver path that remains after ordinary removal and disappears after one completed public release action in a matched independent run can prioritize an already-selected object. No growth, residence-time or capacity weights. Correlated path contrast only.",
+  "comparison": "Use original R4 candidates on the usual arm. Cross-isolate matching uses public owner selector, event type/capture, digest and location of callback source in the common build, and verified receiver slot shape. Require unique signatures, a bijection of receiver motifs at pre-action, and new registrations versus baseline. Cross-arm IDs, app labels, names, private fields, patch contents and scorer oracles never participate. Same local registration and receiver must persist through all four usual rechecks. All peer routes must disappear from the reference scope across all four. Unmapped edges, replacement, extra consumers in the same scope and other witnessed living owners of the same receiver withhold object promotion. Keep every old ranked and unranked row. Matched objects share an evidence tier.",
+  "protocol": "Independent browser process per arm; one stock workflow build and route per valid pair. Mount and perform the same visible ordinary interaction. Only the reference invokes the registered release control before the common close. Observe its returned public API state, the exposed UI state/count before and after the click, settled closure, three ordinary observations and followup; no heap observation holds a remote handle across collection. Browser/driver observations are caller-supplied, not cryptographic authentication. Wrong control, pending action, open primary UI, different build/route/ordinary traces or differing pre-action scope stay unknown. A scoped release can leave another legal holder alive.",
+  "actions": {
+    "map": "OpenLayers Map.removeInteraction before common Map.setTarget(undefined); fixed 10.11.0 used only as a separate same-build negative pair.",
+    "select": "Choices.destroy before the same Vue v-if removal and nextTick (use the public API on the same 3.0.3 build).",
+    "signal": "AbortController.abort before ordinary panel close versus leaving the signal registration active. Controlled application use of a public API."
+  },
+  "publicSources": [
+    "https://github.com/openlayers/openlayers/pull/17640",
+    "https://openlayers.org/en/latest/apidoc/module-ol_Map-Map.html",
+    "https://v2.vuejs.org/v2/cookbook/avoiding-memory-leaks.html"
+  ],
+  "freeze": "Freeze source before scoring the select and signal families. Label first fixture receiver(s) using CDP only while normally mounted. Score post-final actual presence and independent public behavior per arm. Keep all expected targets and failures even if absent or unselected. Separate same-build contrasts from cross-version evaluation. No app blind test.",
+  "budgets": {
+    "maxPointsPerArm": 6,
+    "maxOwners": 4,
+    "maxRegistrationsPerOwner": 256,
+    "maxHeapMiB": 64,
+    "totalPairInputMiB": 512,
+    "pairedTimeoutMs": 90000,
+    "workerOldSpaceMiB": 512,
+    "peakRssMiB": 768
+  },
+  "history": "Replay all available R3–R10 original manifests (232 case/horizon captures) as single-arm R4 fallback with unchanged labels; R9 overlapping prefix and full stay separately disclosed.",
+  "gate": "Per independent acquisition require a new predesignated held-out target at top 3 or top 10, no lost historical hits, no increase at either cutoff in any pure normal or mixed case, unchanged candidate membership, no hidden old rankings, and unknown anomaly everywhere. Report nominal and conservative Hit@3/10, worst-tie MRR with misses zero, selections and omissions, all rows to review, per-case cost of extra arm, classifier guard and witness transitions. No benefit claimed from invalid controls or merely reordering ties.",
+  "cases": [
+    {
+      "id": "D1",
+      "split": "development",
+      "family": "map",
+      "mode": "standard",
+      "positive": [
+        true
+      ],
+      "expectedUsual": [
+        true
+      ],
+      "expectedReference": [
+        false
+      ]
+    },
+    {
+      "id": "D2",
+      "split": "development",
+      "family": "map-fixed",
+      "mode": "standard",
+      "positive": [
+        false
+      ],
+      "expectedUsual": [
+        false
+      ],
+      "expectedReference": [
+        false
+      ]
+    },
+    {
+      "id": "D3",
+      "split": "development",
+      "family": "map",
+      "mode": "second",
+      "positive": [
+        true,
+        false
+      ],
+      "expectedUsual": [
+        true,
+        true
+      ],
+      "expectedReference": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "D4",
+      "split": "development",
+      "family": "map",
+      "mode": "saved",
+      "positive": [
+        false
+      ],
+      "expectedUsual": [
+        true
+      ],
+      "expectedReference": [
+        true
+      ]
+    },
+    {
+      "id": "D5",
+      "split": "development",
+      "family": "map",
+      "mode": "wrong",
+      "positive": [
+        true
+      ],
+      "expectedUsual": [
+        true
+      ],
+      "expectedReference": [
+        true
+      ]
+    },
+    {
+      "id": "D6",
+      "split": "development",
+      "family": "map",
+      "mode": "pending",
+      "positive": [
+        true
+      ],
+      "expectedUsual": [
+        true
+      ],
+      "expectedReference": [
+        true
+      ]
+    },
+    {
+      "id": "D7",
+      "split": "development",
+      "family": "map",
+      "mode": "build-mismatch",
+      "positive": [
+        true
+      ],
+      "expectedUsual": [
+        true
+      ],
+      "expectedReference": [
+        false
+      ]
+    },
+    {
+      "id": "D8",
+      "split": "development",
+      "family": "map",
+      "mode": "route-mismatch",
+      "positive": [
+        true
+      ],
+      "expectedUsual": [
+        true
+      ],
+      "expectedReference": [
+        false
+      ]
+    },
+    {
+      "id": "H1",
+      "split": "held-out",
+      "family": "select",
+      "mode": "standard",
+      "positive": [
+        true
+      ],
+      "expectedUsual": [
+        true
+      ],
+      "expectedReference": [
+        false
+      ]
+    },
+    {
+      "id": "H2",
+      "split": "held-out",
+      "family": "select",
+      "mode": "clean",
+      "positive": [
+        false
+      ],
+      "expectedUsual": [
+        false
+      ],
+      "expectedReference": [
+        false
+      ]
+    },
+    {
+      "id": "H3",
+      "split": "held-out",
+      "family": "select",
+      "mode": "second",
+      "positive": [
+        true,
+        false
+      ],
+      "expectedUsual": [
+        true,
+        true
+      ],
+      "expectedReference": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "H4",
+      "split": "held-out",
+      "family": "select",
+      "mode": "saved",
+      "positive": [
+        false
+      ],
+      "expectedUsual": [
+        true
+      ],
+      "expectedReference": [
+        true
+      ]
+    },
+    {
+      "id": "H5",
+      "split": "held-out",
+      "family": "select",
+      "mode": "mounted",
+      "positive": [
+        false
+      ],
+      "expectedUsual": [
+        true
+      ],
+      "expectedReference": [
+        true
+      ]
+    },
+    {
+      "id": "H6",
+      "split": "held-out",
+      "family": "signal",
+      "mode": "standard",
+      "positive": [
+        true
+      ],
+      "expectedUsual": [
+        true
+      ],
+      "expectedReference": [
+        false
+      ]
+    },
+    {
+      "id": "H7",
+      "split": "held-out",
+      "family": "signal",
+      "mode": "side",
+      "positive": [
+        true,
+        false
+      ],
+      "expectedUsual": [
+        true,
+        true
+      ],
+      "expectedReference": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "H8",
+      "split": "held-out",
+      "family": "signal",
+      "mode": "ambiguous",
+      "positive": [
+        true,
+        false
+      ],
+      "expectedUsual": [
+        true,
+        true
+      ],
+      "expectedReference": [
+        false,
+        true
+      ]
+    }
+  ]
+}

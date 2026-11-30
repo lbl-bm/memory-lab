@@ -1,0 +1,68 @@
+{
+  "checkedReportSha256": "f63d00453e6c110a796a268178b6252e913913e2f58e9fb36875b2b215cec6cd",
+  "caseTableSha256": "03124dd065ccf363281cdd75bb149bde45517b207d0f0b054d5ab901befbf10b",
+  "counts": {
+    "newInputFiles": 228,
+    "historicalInputFiles": 550,
+    "newHeapFiles": 172,
+    "checkedFreshReceipts": 28,
+    "checkedSourceReports": 6,
+    "methodRuns": 456,
+    "rankedNewDiagnostic": 12,
+    "identicalByteTwins": 4
+  },
+  "engines": {
+    "r4": {
+      "files": 86,
+      "normalized": 83,
+      "actualBytesSha256": "c8a83c8a13280ab2a95ad0a12683a17b3193f014a3be0628fdbd56ceb62157b0",
+      "commit": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5"
+    },
+    "r14": {
+      "files": 93,
+      "normalized": 90,
+      "actualBytesSha256": "f019c921feea68ad2487e73eb48966cde5f3a0533cc6fd5297b595adc48baae2",
+      "commit": "3a6990cc61742f7e4538e1286660b02b4cd1f4a4"
+    },
+    "r15": {
+      "files": 94,
+      "normalized": 86,
+      "actualBytesSha256": "82e1ea813c4a163a9766f7c403d6054d8a053de48182173acfeea7afcebdc054",
+      "commit": "31b576e69cd5c4680b25a0fd4f9b21cadce0fe34"
+    },
+    "r16": {
+      "files": 95,
+      "normalized": 87,
+      "actualBytesSha256": "73c5234e2010deb33d84ca8c012c105e0446cf24fb3f7ad98af69415491ec3d0",
+      "commit": "8030908df4b8adfb6f812f64d655538697686dfc"
+    }
+  },
+  "frozenManifests": {
+    "a": {
+      "sha256": "6b8a90c631f61e0ece97d32686425109af25846b63047e6afb11555c0a98a1ce",
+      "planSha256": "278c29a4740e9854135eccfe7c970817a7df58a58ccd3781cdecc9a47685e26e",
+      "cases": 14
+    },
+    "b": {
+      "sha256": "c42ccdef6f723595cd5c8b3204035ed1dd4e14b0d3b43f1f0649ceb4a68aa13f",
+      "planSha256": "278c29a4740e9854135eccfe7c970817a7df58a58ccd3781cdecc9a47685e26e",
+      "cases": 14
+    }
+  },
+  "adopted": false,
+  "suite": [
+    279,
+    277,
+    2
+  ],
+  "sourceReports": {
+    "new-a": "a997af72e6e856c932faa94f5eb9d1921984adfb7c4103bf7de9fee0b3f9f433",
+    "old-a": "fb0cbdbff7800778fc67f83c34896a6aaf04f803d76d6bd31107ee5ef6d378e8",
+    "new-b": "d10d28f9da085ca30f24abb64e31da104dfcd151cce522eb62716b5547055a68",
+    "old-b": "7d59376da0b45490e024572126be289ac2714c733036cadc921b953e902c0683",
+    "r3-fill-a": "7f613d22b54ee18649c4203b0303934774987d3a0b2df78d2d0f188fe1c20982",
+    "r3-fill-b": "e37adfcad8d573e1d9f7505ab065a2f02e5a5162205df914fb7d4bd2c41f6cb7",
+    "priorR15Report": "70d24e91aadf8b680720b94d3a578c2efad61a3f7673fdd367bcfe7f3f9b9582",
+    "dedicatedCost": "ca6b21ec6158b5c769496b6d359effe6e8d6850b02493b6bea9125ea867db9bc"
+  }
+}

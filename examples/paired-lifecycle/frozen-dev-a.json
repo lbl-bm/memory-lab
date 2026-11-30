@@ -1,0 +1,706 @@
+{
+  "planSha256": "18c6d80fa96b0b70c43e4b332398e53c43871e26156a32026f428cff6844ccc5",
+  "node": "v24.13.0",
+  "part": "development",
+  "orderOffset": 0,
+  "cases": [
+    {
+      "id": "D1",
+      "arms": {
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "0ca16247b157bd1420e89eb833c946cad25c9ee4c85c9db01ce2389f89465781",
+            "ready-0.heapsnapshot": "eb210358788e179ab23b9383612ade5f5f4206edb71d7b617beb36b8d8bd918b",
+            "back-1.heapsnapshot": "e0d596bb7cd51d0b6234d50b890b37f9de3ddca4bc84f67c883c4b738a80f86c",
+            "back-2.heapsnapshot": "25d8ecb951fbe68c8dbb91c7ca384ff7a0352d20064541e9745dbf02295eefaf",
+            "back-3.heapsnapshot": "0645542ce1554af84431ec64362cd9fa4ba5d3ae0cd23dbf7f3f50c89e280b20",
+            "followup-3.heapsnapshot": "3242bd77733b568dae5203ab671110bec4e28ae97a1b49732cfdf636d7635ef6",
+            "series.json": "1d937c1c298a916cbe6efee1601db65ff881d247573ecffd6c4b38c263f85946",
+            "protocol.json": "ae51d68493a4abbcd88f9300a46946b461c57e8c3a2e5dbbb0ed6035ae41a039",
+            "oracle.json": "812a24955802016c49ee841f7311ade03ec4dcd23c5a5d40ec66276e31bf284e"
+          },
+          "ms": 5969,
+          "bytes": 59166199,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            true
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        },
+        "reference": {
+          "files": {
+            "baseline-0.heapsnapshot": "940be8b669738cc5fb24fe736ecf2bf86c32be4a02fc30e723fc34f1d4f8c21e",
+            "ready-0.heapsnapshot": "ca36b1e2cbe2b677f324dac58f518ee65e1e382fce4df3e3c2a82ce8b7c014f2",
+            "back-1.heapsnapshot": "ed3fa5e113c92e4acad30d24c146ebbdf0fe5f246641e9d7688bafd8da8aedf5",
+            "back-2.heapsnapshot": "94e7fa41fe1f4ff6c3a45eb2ff181622bbec76a57653de8974eec6e0c811cd1e",
+            "back-3.heapsnapshot": "636dacc8c5cf42ed243fba0cecafa67e2dab3cb80936f003c41fecbd8a5dedf7",
+            "followup-3.heapsnapshot": "3518e2c5f97e2899fea6c615f71f7a67ca164cf9ac69576e02a1acfbaa6debd3",
+            "series.json": "66fa5c751c9e042b60c8013fcb87881f9c42855b580300cdb44b4c95ede9d676",
+            "protocol.json": "a06e710b68c4b67bbb17908bb957c280a69c51d9758d8d0cb64ed33a2b0ebbca",
+            "oracle.json": "5cf532a8aef8bd9502b5298b6de51bd7e2371b6de69ff208319f220129a22b72"
+          },
+          "ms": 5904,
+          "bytes": 58885586,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            false
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        }
+      },
+      "pairSha256": "5157c05c78f539dd6f69dae5f1cd48cd7a45fc1a3ced91f56129b66cd2e16f23",
+      "status": "frozen"
+    },
+    {
+      "id": "D2",
+      "arms": {
+        "reference": {
+          "files": {
+            "baseline-0.heapsnapshot": "2d14f6ffd499635244d40c7ee1f950b29708967293f0d6b8db724878083ea9c3",
+            "ready-0.heapsnapshot": "b86a7d49814a8a953269049b8930e46a7e708f8ad3226b3378de5de3cf39f805",
+            "back-1.heapsnapshot": "c369139b2d1a2aa60cb3264bca75b0af5cd637d3fb81c924625e5a7b4b14a63a",
+            "back-2.heapsnapshot": "15b946d03a2cc8a280b13af429a1abe1fc5b261172d47c966cae760b0d7826a9",
+            "back-3.heapsnapshot": "112a34e1f40707b5d094d0f92fc6f3e7d410d1048284752ee04877c310ecaefd",
+            "followup-3.heapsnapshot": "d1b3c83a1590dead8da0b884060aa92fc5c85ec786719810cd88e984c23eaf90",
+            "series.json": "e9e76cbf92c0d2e6a8d94ecc1c760b527dc8f4883c18960091b79ad9eec515dc",
+            "protocol.json": "e01087029eadf64f77a80bc1dde019228688ff08f4b2fe61d3135a2ddd366c82",
+            "oracle.json": "d5b56d454926d96cf1b2f6ff26fc3272a3dcf48493a9fcc4077aa24b1afbe71e"
+          },
+          "ms": 5927,
+          "bytes": 59249752,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            false
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        },
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "410dd31cb5b7f4e34dd7a601d7d230517293e1e3c031e0b713b24276531e9351",
+            "ready-0.heapsnapshot": "8b92cf9db82bf95df0e57340de98bf31a8fc3ea437df950311ddafd89eddd4c0",
+            "back-1.heapsnapshot": "c15042417a870de3d1a3afa0f0f6fc305dffe4132fc4eef3ff97fbc3117c4a50",
+            "back-2.heapsnapshot": "1c708ebb6529c6892d84aaf1cf56c9b9d159d80b3dc32162690427e4362e77eb",
+            "back-3.heapsnapshot": "989470e0df4ded52bd626a6e2e5c3d94d64f2b269462b78a34a172bfc19e6704",
+            "followup-3.heapsnapshot": "7664b301c3b952347e799e6d7118cb3d6418feab7af11f29cd60eadb424c2479",
+            "series.json": "89467805239f387719f6420530486d8f0e0577da6e1cef12272709b11129aa06",
+            "protocol.json": "0296f4a27568fdaacf4757d11df7bdcf5d96ea483092beed733568a606d8df39",
+            "oracle.json": "4019d71cc294c6878c265b7f4d806c451089f60d5016724eaca9dd3421fb1cd1"
+          },
+          "ms": 6208,
+          "bytes": 59204308,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            false
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        }
+      },
+      "pairSha256": "ab40af54da4256a206d750b8f095ab2a7839e6726beba108678ff12b5dccccee",
+      "status": "frozen"
+    },
+    {
+      "id": "D3",
+      "arms": {
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "5965dca807c9a031dfc92eaef00006d472a8747d94ca90dcf2240b9ffa6fc314",
+            "ready-0.heapsnapshot": "5d338c286694c4a492609dbcb04a5b16c523055c6774b7e223577ba10839b9b4",
+            "back-1.heapsnapshot": "61571900eac1eede48b7411f9544216c701edc1c2b8bd84ffa2001f4234f3c35",
+            "back-2.heapsnapshot": "7fed7a3cca2f912eccbdff0a33db1c63265b50c1acff8955a7927a45d3dbd5a9",
+            "back-3.heapsnapshot": "ee421b24746f0a778ee11e2dd8ea0766539be7c6774ca7afdc8129f3ac6e81f1",
+            "followup-3.heapsnapshot": "600ec4a08dd5552cc15fc87417bfeeeb105d67300340353d9d31380611225011",
+            "series.json": "cc5baa56f633c8f5a7027df96e1baa18bb9965b677d661a94ee0289565cfd245",
+            "protocol.json": "87fad41f6a3948dd0947686c3c9eb2e59fcf324ebef0e818324afb024e502a6c",
+            "oracle.json": "1a7d444e356f27bd4449f237c62065dbaa547af8f00b1c23c809ad0528aba64d"
+          },
+          "ms": 6015,
+          "bytes": 59394448,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            true,
+            true
+          ],
+          "shape": {
+            "main": 2,
+            "side": 0,
+            "value": "3",
+            "other": "3",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "3",
+            "closed": "settled",
+            "saved": ""
+          }
+        },
+        "reference": {
+          "files": {
+            "baseline-0.heapsnapshot": "ba755748793b6eff81a9fec64391c78b38d38dd865cd3cbf15761800c992f36d",
+            "ready-0.heapsnapshot": "0fc4c05da7a3cc3c1bc16fc733bf7a35de2976bdd868a9f0ee5d8e8099f2775a",
+            "back-1.heapsnapshot": "cf07fedb43b0e4fe3c9af3febc344ba1e6329815039463ce38c4e52720e192c7",
+            "back-2.heapsnapshot": "16e89762c925cc4ef315585324bea193e847bf4e24414e123633f738a37f768b",
+            "back-3.heapsnapshot": "73f0191e9c663a6bb5a7a927762d951df3879a52ede21d8979dffba877447767",
+            "followup-3.heapsnapshot": "294f1abd6635ba960dd2d9c018650ed8d2fab59759c7a08692148ade4d824145",
+            "series.json": "e278089901a88cc32bc8a45112afd7534c8a05b0d69abfb0b579f45bf903280b",
+            "protocol.json": "435f0c28bf4f7c6d334f00dbecb2be6e4d1b27a40eda86c8bb661bc0182b5ad1",
+            "oracle.json": "85a5269e920ee8be27591e95d5f9d717174d237da19bad85a0831f35c41d5986"
+          },
+          "ms": 5900,
+          "bytes": 59364236,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            false,
+            true
+          ],
+          "shape": {
+            "main": 2,
+            "side": 0,
+            "value": "3",
+            "other": "3",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "3",
+            "closed": "settled",
+            "saved": ""
+          }
+        }
+      },
+      "pairSha256": "3499d9fc0bcefb1af9b429f64a6e0db97a11ea79c4b1b5b0f46b3b8d836e1c96",
+      "status": "frozen"
+    },
+    {
+      "id": "D4",
+      "arms": {
+        "reference": {
+          "files": {
+            "baseline-0.heapsnapshot": "225844afe5018ec403eb7085b2858df0042cc7e9fd68e224fd02ba08ce9141d4",
+            "ready-0.heapsnapshot": "adde921a69abaa49df96d45854476317961479770024b063ed4f760e4008b2e8",
+            "back-1.heapsnapshot": "dcd54da6424aae875d7096520537ffce9b15bd614a7f5ff7f418bc15c2d27b0a",
+            "back-2.heapsnapshot": "cca9960af8f96751c33aebd35d0fba01148475693cc1c996596b964e10fc6ed7",
+            "back-3.heapsnapshot": "5e9f3cfa7a82641aa8447ba6cb5b3a8b9924c339367bafecf645d2f55488f9b2",
+            "followup-3.heapsnapshot": "4442cae1d3075223947d5d730674197d1241a1013432b494341fc68227315fba",
+            "series.json": "7889ef63d01912f2522da022c9612b3b058e88601071ff63224afe717893192b",
+            "protocol.json": "9e6c2ada0724e4e5396b3871ea8085750e0347ea02a82f37d5d0904cfbb0aee6",
+            "oracle.json": "c926feea623b0bd5d28cb6f2741e913dd5ec9c03d02688b4362f89896bbc966d"
+          },
+          "ms": 5778,
+          "bytes": 58919075,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            true
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": "available"
+          }
+        },
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "864e2233069f197ac7dddc7cdc0f7b93237c956fc113bc57fd14d2710953bac6",
+            "ready-0.heapsnapshot": "0363dd917f4c0a52d29921c6e8d6fe936ccd7fa515406c7d3d893ec42d8268af",
+            "back-1.heapsnapshot": "af59ec25a9d5774dea57fb65b8377f80ebfcf239b881f3f3cfec4767a7ff4ea8",
+            "back-2.heapsnapshot": "f0b42f064d1a7e1c0a8c83c79e6157ba9eb17e6a372bfd752f508db800b83489",
+            "back-3.heapsnapshot": "6b3502cc63017d0d4200cd19501c59335c4df8b6243e494d2ad4a3e43e12ebe3",
+            "followup-3.heapsnapshot": "331f8d3dcf51a8c47778d84157e281dac44f1b15c213264500810cc5f6c801a8",
+            "series.json": "65f3fa16ce73ea4025d186b6b6a651cfa76edf51db3bcac823c2b5887b8ff619",
+            "protocol.json": "f38d8f00774b69628f5b9219b57a3af2c7c5072ce6b864df57cc5e7f02b37e03",
+            "oracle.json": "aec9ce49f9e0cb9ec741137c1f1ef757dccde4fffc42c17761650cf00fe48ff3"
+          },
+          "ms": 5880,
+          "bytes": 59176297,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            true
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": "available"
+          }
+        }
+      },
+      "pairSha256": "5067c1339344d18e1f4418edd5361e3753ef97b68ca9680ed85b5da894f95d2b",
+      "status": "frozen"
+    },
+    {
+      "id": "D5",
+      "arms": {
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "9c26bf0ad506591f75173c795779b4f427e4a66bc5cd7b7b7a9a71961dab257b",
+            "ready-0.heapsnapshot": "d0ec6f1539666065b43a6160c87b2b32c4a9ec554b280d8b3fec32f2ed2f7699",
+            "back-1.heapsnapshot": "f5909ef3766f04a719224ea4bd6ac1693bc3875f37de64cbb4dcf989459fbcf2",
+            "back-2.heapsnapshot": "f5fd9bf64de8e5f3324c6863a46ca4a757383aeb77f9fbcce7f7fc5e4aed367c",
+            "back-3.heapsnapshot": "437b0fb1ed0223e4b9fb94ccb51a7662d94ee5fd7f66e9d774815baf8c8e5f49",
+            "followup-3.heapsnapshot": "bb1fcb31985c5926d800f52d6705cbc253146a7b1d6e9b4e19d844f57bf60156",
+            "series.json": "07a90e3f57b8087fc2a3af9ba05049b7ef792e04773cb72844e1f020f955acd4",
+            "protocol.json": "5328e10b47528bd0e542e3df7c78358b6f7a2ebf83b49d6532e5a7d47968972a",
+            "oracle.json": "a9742056ddde904602c4902577dfb0f77f28cb889416e813b84999a713272cc0"
+          },
+          "ms": 5855,
+          "bytes": 59166310,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            true
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        },
+        "reference": {
+          "files": {
+            "baseline-0.heapsnapshot": "d6f31ac7ba6c58ac4ee5acbe2429e71637f232a4ff5d0e001ca7ba28d146d278",
+            "ready-0.heapsnapshot": "9d0ec4187e55be0be0f4871b7d4ae40d84f87cfe3240a8a3a0951354fac3ea99",
+            "back-1.heapsnapshot": "672b4c8e1c93ec1ccb9af8d2f5612c25ec28a97230ff0622ed92bbfc3c17c130",
+            "back-2.heapsnapshot": "c67dbd8f9776867327fe1cf0aab9736e472a7088887d553bd66009bd5efa1211",
+            "back-3.heapsnapshot": "75fe61ffdb99b35df7bb8dcc9cce9f2ecc57b7ab07dcd9e434771601e8fd9be7",
+            "followup-3.heapsnapshot": "16a3eb0148b7bec0e8356f32f1039e443e093f1ca03f5616856ed331fcfd7d18",
+            "series.json": "87263140fb95ba3338eece1d7aceeb148dc7d73840a0fdc637e25c5a48ec6423",
+            "protocol.json": "ff596bc92be52f282e76546263274e034e30437a5c9bbcec4bc049b701ce9f6c",
+            "oracle.json": "5a08a69ad265089818af8f7ce1db3e9b01839b63184458fbc202903b500a297c"
+          },
+          "ms": 5953,
+          "bytes": 59161919,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            true
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        }
+      },
+      "pairSha256": "9cc5e1567e3f619519516ff781f4c8bcb838b2e28fc6aaa092d377302886b6ad",
+      "status": "frozen"
+    },
+    {
+      "id": "D6",
+      "arms": {
+        "reference": {
+          "files": {
+            "baseline-0.heapsnapshot": "08389448a01a0b96060a2db02ebf523bfd1d795d8e20411fea1e0f5eebca6b58",
+            "ready-0.heapsnapshot": "f9d2cb1241719d3d7dc916cf139a7d6e14a1ea313bab9551621c17cd77d061d3",
+            "back-1.heapsnapshot": "274cb037c97a6eab0fa1625107413c13827db794508bc578f02568b2f2fc9a69",
+            "back-2.heapsnapshot": "2524e0c5175e3761949c7cf2e559ab88dc1edde169ebe74ed44d5b0d6792f87d",
+            "back-3.heapsnapshot": "1d743d3d93a898a3fe490d5184519623e276b680606714d728e4949d961fdbc1",
+            "followup-3.heapsnapshot": "baa8aa0691af6c33bb547f50afb8da7ed48e6df4384dc2b7e742d8b5e3177d04",
+            "series.json": "14482f4e914149fee4d80755b23124550e70e747f564bfcac887b33d5d9648a8",
+            "protocol.json": "050035a1fc9bb2221d71841c5ef27832131caa2fab0d87861e8e156dffcdf623",
+            "oracle.json": "191e6563914a4709b90bdfc799a90d6ed08a63833fe4515129d57cf2860a6feb"
+          },
+          "ms": 5911,
+          "bytes": 59186542,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            true
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        },
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "307499c2cd3eef8dec13b134b2f412efd0838d88dcba1a5aa97f536050d575e2",
+            "ready-0.heapsnapshot": "c734762ec44c02a354f693884178eba1aa30e46d72c2a8aa3f31e018876bbf14",
+            "back-1.heapsnapshot": "8fa557fc6c3909e6b8007fda97312622c68b27484aba419724a8ba7ab9a68fe4",
+            "back-2.heapsnapshot": "23e02a6367c71cfa3f7f62421a052fd95a78f6003bec7918875d54fdc4a91ec1",
+            "back-3.heapsnapshot": "c692c0418eb01debd4436d2e32543720385ccc3a24080a4bcb91fd1fa36fe30b",
+            "followup-3.heapsnapshot": "621056b06c0508b58021fafc25bd294da769f033ad83d1f3715c6f0a6f4e09fd",
+            "series.json": "439ba38af1ca053afe1dd26d92098f619968a717d1cdf224947aa9608d1b0fb5",
+            "protocol.json": "32ea26bc51105e2ac4d7966f948bc5ef8f0fd54e98c2d8b9a74440d9844c4a27",
+            "oracle.json": "78e87711845ce5ccdb817884fc996c861591dc42013a19cb754294e54ecb2225"
+          },
+          "ms": 5933,
+          "bytes": 59166594,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            true
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        }
+      },
+      "pairSha256": "7acd26c388a2dec6aca094476c72ff6cd943d6248da6f028ef09a81b48ddd376",
+      "status": "frozen"
+    },
+    {
+      "id": "D7",
+      "arms": {
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "adb6b31b7ac1f8d99ddf7a0bb5b0a1c27f2e730852c8d875edca247a8a5b688d",
+            "ready-0.heapsnapshot": "04f6b66b0dd7529c61c74a69b5d5eb3805f742e20635fe2954b529bd3865e374",
+            "back-1.heapsnapshot": "d89e44859e61dc54b39753dea965886dc95e012bb3ad576f53c71fc994146d33",
+            "back-2.heapsnapshot": "e39aba6177dbc1b0d85e412fc293123a7caf0bf7a3d1bb47360a62262233b382",
+            "back-3.heapsnapshot": "e4d4cf25762e01d1fc1d5c40370bb91b9957f19dbfd054ba12ad053bfbf593ff",
+            "followup-3.heapsnapshot": "d9c342f3c9be4c6e6ba7cd827c88211fa6e1befe296e5296aff039454dd25b4f",
+            "series.json": "c0cd161238f8c11d7d64b3bf5df2381eefaeaa8e0e7d20dfdb66b141a8631fc1",
+            "protocol.json": "7a4ac29a2c6a285fecd04fde1f2e8754e443e8be0fff027e59faab88cae8a80a",
+            "oracle.json": "962d9c68599b61741d405b604f50506621129993b1208ece813ddb1bbf16a2fd"
+          },
+          "ms": 5937,
+          "bytes": 59153997,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            true
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        },
+        "reference": {
+          "files": {
+            "baseline-0.heapsnapshot": "aaa1288d268ca78525978ace5b5db29e3b5f945231909e63c4d46eb27cb4f0fa",
+            "ready-0.heapsnapshot": "eb29aba3fcb6af1e5cfd894e387f0922a95f4678dc6e3d5523445f8ee919e448",
+            "back-1.heapsnapshot": "25aff72c43198ec5cd3902a9f24ab18faa717e8d6d8133c92d18437cdf72b488",
+            "back-2.heapsnapshot": "105947be4a3b3cf6a080f3012fee60f6b0adb09d8601318c05f1988a14c588ee",
+            "back-3.heapsnapshot": "bd827a58425c35f1e81d81fc700b0c70b1c1492710be35c4f37ca9b1a3102a04",
+            "followup-3.heapsnapshot": "d2fc0ef0704eb2268f713259fa118876fda4df042d83949b490704f4bf15c0b1",
+            "series.json": "1b778b64b0ada26082d19b03c73f9a244aa7d287e8dc61dd333aac89bb104444",
+            "protocol.json": "ed2459327ee3129a3dc2c397f4866963ba6fa281b5db28fe98aeae7cdede4a75",
+            "oracle.json": "8dad400970c497d00ee81ced5226050a754db3b47f08149054bcd26a1ff75c71"
+          },
+          "ms": 6047,
+          "bytes": 58876004,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            false
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        }
+      },
+      "pairSha256": "6f7195432f0188e8316a4115665a9f1bda1f5c5d673bc6ce90a49805dc6b13db",
+      "status": "frozen"
+    },
+    {
+      "id": "D8",
+      "arms": {
+        "reference": {
+          "files": {
+            "baseline-0.heapsnapshot": "d87de281256ac7252a990251d31924b1adedb3a80b662171b147ed94a6cc74dc",
+            "ready-0.heapsnapshot": "62d3eac8e822b68cd7b696eabc31f14fc6114396964cff572e232cfb5abee1ce",
+            "back-1.heapsnapshot": "965516dd2c4acb765d1ea5ba5456783223ac630d2c782b10eda1e9b7c29bfe4e",
+            "back-2.heapsnapshot": "72ea7187fbae96f756b8a12e1aa6040c2e0a60ea909c026f92d2f512c25da304",
+            "back-3.heapsnapshot": "225527bc15b503abdc266e19ebfc2ad3fb6c0b9b4a4366a2438a7db922355676",
+            "followup-3.heapsnapshot": "30d146c69d9179dae04592f41a0fe4d431941cad97b3bbc745e0df7d6e5edfc8",
+            "series.json": "a61916a51b4383f79d0f053f7406e6eef8417c5aff0f23b3acf4ee54e097e963",
+            "protocol.json": "3560d8bf9270a2503f4540821b9ca01d915cc097756555a778445a572015ef44",
+            "oracle.json": "2077c243a23cb8be48d5baf16fd9aaff71418b1f53d6c2721a1984bb5130c793"
+          },
+          "ms": 6050,
+          "bytes": 58890885,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            false
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        },
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "386ce86d60cc2a1beff95e8c9d0835f276490df9f3a8e63b89cdea22a0b3a3d9",
+            "ready-0.heapsnapshot": "96b94c7831667d5615f5d246ffb50d26ff7305265b7e1fe682192262af94f398",
+            "back-1.heapsnapshot": "2ebab63dfac624251b439391f8e3ee60b9c12e18a8bbbf474415bf660b144a45",
+            "back-2.heapsnapshot": "9ec9755121741971608729e92ea2e911a6391b8e4e829a1b32034c11c291221f",
+            "back-3.heapsnapshot": "2131590e762cd5bd41a17d625330d0ed7ed59ed06ef0df98f494b4ecd2ba3ff7",
+            "followup-3.heapsnapshot": "b5c2a6baf00ed9cebf64a8a4d19c5eb21dcec1fd9c703877db562fb62830ad80",
+            "series.json": "24a5cd3ca50a9b3f931123f380305bf528a96fe2a1d8e9a3eff00ed3d6b19add",
+            "protocol.json": "650248de9d55fd977dd1b0e2fe58fe7b11103fac955d1cb23bb32dcbb21dba2c",
+            "oracle.json": "0a37c3777b147de73ab32cb915f85226bae5b9bd470ce4291ac7aad19ca2adfb"
+          },
+          "ms": 5629,
+          "bytes": 59153102,
+          "profile": {
+            "product": "Chrome/158.0.8127.37",
+            "jsVersion": "15.8.62.31",
+            "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+          },
+          "presence": [
+            true
+          ],
+          "shape": {
+            "main": 1,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "",
+            "saved": "",
+            "attachment": "1"
+          },
+          "post": {
+            "main": 0,
+            "side": 0,
+            "value": "3",
+            "other": "",
+            "closed": "settled",
+            "saved": ""
+          }
+        }
+      },
+      "pairSha256": "d44c4c76c0e7df77a85668c44932e7c95cb8613590e67ea5651cf8b4d5685773",
+      "status": "frozen"
+    }
+  ]
+}

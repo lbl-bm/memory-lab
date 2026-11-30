@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "base": "05fe2f11682359d2afabfc0d26bbc7ff68ae03a2",
+  "default": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "hypothesis": "Exact baseline-absent arrival cohorts still bound to the same supported owner route after equal, quiescent rounds may rank repeated omissions even at constant holder occupancy. This experiment measures only finite observed storage, including legitimate histories. An open store admitting an identical deferred consumer has unknown lifetime. Conservative policy keeps the R4 order when the inputs cannot resolve future use. Exercise the structural ranking proposal separately on every window, without suppressing R4 rows.",
+  "mechanisms": [
+    "MessageChannel delivery of two messages per operation",
+    "MutationObserver delivery of two child-list additions per operation; held out until code freeze"
+  ],
+  "timeline": "One baseline, four equal rounds and four back snapshots, then one passive followup. After the scoring horizon an ordinary export/read and a maintenance/clear opportunity run. Take one additional predeclared followup in every case for separate workflow ablation, replacing only passive followup in the extended descriptor. Late-queue twins drain at first export or later still; record actual reads and clearing. Shared histories and mixed siblings are exercised by real consumers. GC precedes every snapshot. Count per-round work and verify idle before/after independent task fence, two animation frames and snapshot; zero pending and unchanged completed before/after. Bound only to the declared workflow.",
+  "cases": {
+    "accumulate": "4 primary targets; no cleanup, retained outputs after all rounds. No further authorized reader in grading contract.",
+    "replace": "4 primary targets; same-sized store replaces four baseline members while accumulating new cohorts; missed removal after processing.",
+    "mixed": "4 primary targets; accumulating primary and a genuinely used, rotating secondary under same root.",
+    "released": "0; processed members removed in each operation",
+    "rotate": "0; keep last two members, actual older ones evicted",
+    "delayed": "0; backlog drained at the passive followup",
+    "shared": "0; public history consumed during and after rounds, including by a second legitimate consumer",
+    "late": "0; same ordinary prefix as accumulate, actual export and clear after passive followup",
+    "lateReplace": "0; same ordinary prefix as replace; actual export beyond extended followup, then clear"
+  },
+  "labels": "Every one of the four created primary objects in every positive stays in the denominator. Grade actual individual heap IDs externally obtained from temporary handles after collection, independently verify stage IDs using raw heap in the scorer. Other objects including legitimate mixed siblings count toward review. Do not give IDs, next actions, names, modes, oracle or post-window results to the algorithm. Also report one-best-per-window separately if desired.",
+  "rule": "R4 candidates and strong edge policy unchanged. For each selected candidate's literal object-data path of length 1 or 2, match stable root-to-holder prefix and exact (edge kind,slot,target ID) across backs and followup. Exclude any ID present in the baseline heap. Require at least two distinct first-observed batches with continuous membership and a later completed batch before final-back plus followup. Candidate must itself meet that rule. Diagnostic priority by number of qualified batches at the holder then candidate's observed back count, equal values tie, keep other R4 rows. Distinct surviving IDs and replacements are audited even when holder size is constant. Omission and deferred consumption same input must have identical uncertainties; report the unrestricted structural ordering with all false positives.",
+  "gates": "Freeze before any scores. Both repeats must increase at least one conservative Hit@3 or Hit@10, preserve other cutoffs/MRR, no additional normal top1/3/10 or expanded non-target review, same 16 families/64 objects/8 per family; at most 200000 total extra graph work per series and report combined path work, all checkpoints, all windows. No new ranking default. Two fresh acquisitions in opposite order, matched input hashes across actual R4, R17 compatible/no terminal source, R18 guard and proposal, cold new processes alternating order. Disclose history fallback and default output. Grade missing/unselected as zero, not ranked ties at worst position. No case-driven tuning. Report candidate selection misses, unmapped literal path, missing evidence, retained but ambiguous. Audit uncertainty per candidate and unchanged R4 base review with new visible distinct evidence. Same byte counterfactuals are sensitivity, not extra cases.",
+  "cost": "Measure individual heap snapshot volume/wall, protocol traffic, quiet-check overhead, browser process RSS and collector peak, separate scorer-only reads and CLI cold RSS/time, actual full graph reads and indexes, direct lookup/edge/ID comparison work per phase. Ordinary six snapshots for all engines; extra post-consumer seventh file for the separate ablation only. Counterfactual and history remain separate. Real CLI and controls for missing/unequal/tampered/unfinished work receipt.",
+  "correctness": "Independently extract and verify R10's existing edge-budget cursor fix as a source-only isolated change if it ports cleanly. Use targeted deterministic pathology/oracle checks, not R10's browser experiment. No default deployment or claiming ranking gain."
+}

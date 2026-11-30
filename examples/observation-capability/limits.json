@@ -1,0 +1,367 @@
+{
+  "product": "158.0.8127.37",
+  "rows": [
+    {
+      "shape": "one-owner",
+      "n": 0,
+      "verified": {
+        "ok": true,
+        "keys": [],
+        "writerWork": {
+          "writes": 0,
+          "owners": 0
+        }
+      },
+      "count": 0,
+      "ms": 9,
+      "cdp": {
+        "kind": "capacity-control",
+        "calls": 4,
+        "responses": 4,
+        "requestBytes": 561,
+        "responseBytes": 258,
+        "responseRows": 3,
+        "listenerRows": 0,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 361,
+            "responseBytes": 240,
+            "responseRows": 2,
+            "ms": 1.3287000000000262
+          },
+          "DOMDebugger.getEventListeners": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 116,
+            "responseBytes": 16,
+            "responseRows": 0,
+            "ms": 0.6435999999999922
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 84,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.4393000000000029
+          }
+        },
+        "elapsedMs": 3,
+        "nodePeakKiB": 114196
+      }
+    },
+    {
+      "shape": "one-owner",
+      "n": 32,
+      "verified": {
+        "ok": true,
+        "keys": [
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]",
+          "[\"x\",false]"
+        ],
+        "writerWork": {
+          "writes": 32,
+          "owners": 1
+        }
+      },
+      "count": 32,
+      "ms": 10,
+      "cdp": {
+        "kind": "capacity-control",
+        "calls": 4,
+        "responses": 4,
+        "requestBytes": 561,
+        "responseBytes": 12857,
+        "responseRows": 35,
+        "listenerRows": 32,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 361,
+            "responseBytes": 752,
+            "responseRows": 2,
+            "ms": 2.639599999999973
+          },
+          "DOMDebugger.getEventListeners": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 116,
+            "responseBytes": 12103,
+            "responseRows": 32,
+            "ms": 1.0775000000001
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 84,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.4979000000000724
+          }
+        },
+        "elapsedMs": 4,
+        "nodePeakKiB": 115632
+      }
+    },
+    {
+      "shape": "one-owner",
+      "n": 33,
+      "verified": {
+        "ok": false,
+        "reason": "independent-census-cap",
+        "writerWork": {
+          "writes": 33,
+          "owners": 1
+        }
+      },
+      "count": null,
+      "ms": 9,
+      "cdp": {
+        "kind": "capacity-control",
+        "calls": 3,
+        "responses": 3,
+        "requestBytes": 445,
+        "responseBytes": 267,
+        "responseRows": 3,
+        "listenerRows": 0,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 361,
+            "responseBytes": 265,
+            "responseRows": 2,
+            "ms": 1.394399999999905
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 84,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 1.79300000000012
+          }
+        },
+        "elapsedMs": 3,
+        "nodePeakKiB": 117008
+      }
+    },
+    {
+      "shape": "one-owner",
+      "n": 256,
+      "verified": {
+        "ok": false,
+        "reason": "independent-census-cap",
+        "writerWork": {
+          "writes": 256,
+          "owners": 1
+        }
+      },
+      "count": null,
+      "ms": 13,
+      "cdp": {
+        "kind": "capacity-control",
+        "calls": 3,
+        "responses": 3,
+        "requestBytes": 445,
+        "responseBytes": 269,
+        "responseRows": 3,
+        "listenerRows": 0,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 361,
+            "responseBytes": 267,
+            "responseRows": 2,
+            "ms": 3.3634000000001834
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 84,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 3.064200000000028
+          }
+        },
+        "elapsedMs": 7,
+        "nodePeakKiB": 124332
+      }
+    },
+    {
+      "shape": "distinct-owners",
+      "n": 257,
+      "verified": {
+        "ok": false,
+        "reason": "writer-owner-cap",
+        "writerWork": {
+          "writes": 257,
+          "owners": 257
+        }
+      },
+      "count": null,
+      "ms": 21,
+      "cdp": {
+        "kind": "capacity-control",
+        "calls": 3,
+        "responses": 3,
+        "requestBytes": 445,
+        "responseBytes": 265,
+        "responseRows": 3,
+        "listenerRows": 0,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 361,
+            "responseBytes": 263,
+            "responseRows": 2,
+            "ms": 2.2441999999998643
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 84,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.5173999999999523
+          }
+        },
+        "elapsedMs": 3,
+        "nodePeakKiB": 124420
+      }
+    },
+    {
+      "shape": "churn",
+      "n": 2050,
+      "verified": {
+        "ok": false,
+        "reason": "writer-operation-cap",
+        "writerWork": {
+          "writes": 2049,
+          "owners": 1
+        }
+      },
+      "count": null,
+      "ms": 14,
+      "cdp": {
+        "kind": "capacity-control",
+        "calls": 3,
+        "responses": 3,
+        "requestBytes": 445,
+        "responseBytes": 267,
+        "responseRows": 3,
+        "listenerRows": 0,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 361,
+            "responseBytes": 265,
+            "responseRows": 2,
+            "ms": 1.2617000000002463
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 84,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 1.3456999999998516
+          }
+        },
+        "elapsedMs": 3,
+        "nodePeakKiB": 124420
+      }
+    }
+  ],
+  "browserMemory": {
+    "status": "measured",
+    "rows": [
+      {
+        "id": 23736,
+        "type": "GPU",
+        "workingKiB": 80220,
+        "peakKiB": 87172
+      },
+      {
+        "id": 34820,
+        "type": "storage.mojom.StorageService",
+        "workingKiB": 17684,
+        "peakKiB": 17708
+      },
+      {
+        "id": 37208,
+        "type": "network.mojom.NetworkService",
+        "workingKiB": 35500,
+        "peakKiB": 35500
+      },
+      {
+        "id": 45424,
+        "type": "browser",
+        "workingKiB": 123112,
+        "peakKiB": 124964
+      }
+    ],
+    "sampledTotalKiB": 256516,
+    "maxIndividualPeakKiB": 124964,
+    "source": "SystemInfo.getProcessInfo + Windows Get-Process. Summed live RSS is a point sample. Peak is an OS per-process high-water mark, not a simultaneous tree maximum.",
+    "monitoringCDP": {
+      "calls": 1,
+      "responseRows": 4,
+      "responseBytes": 251
+    }
+  }
+}

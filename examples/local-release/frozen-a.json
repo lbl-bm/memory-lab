@@ -1,0 +1,491 @@
+{
+  "rep": "a",
+  "mode": "capture",
+  "planSha256": "c4523897ba1e207333a0b99568d25653e98b4d5c2d23f24c5c70cc576b07cccc",
+  "node": "v24.13.0",
+  "cases": [
+    {
+      "id": "S3",
+      "run": "d007f69a-759c-4a3f-b4d8-6a52054dd963",
+      "arms": {
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "79bcff7e05c6a79ac8ab0f6e10c69e8d4b112e393edebc207126c9dee1e487a5",
+            "ready-0.heapsnapshot": "ecd0fd033ca63036e2712c2689870b1f5246972a742278d41a4dd1bde0d6edba",
+            "back-1.heapsnapshot": "f2d0da799c387d10f2a688e3308a560ca0f6ccd171828b1f35a94673507345c5",
+            "back-2.heapsnapshot": "83ff02006219b02814f7eaf2563bcce01a71baeae2d213fc7fa6c5407b6ea624",
+            "back-3.heapsnapshot": "23123518a41472362facbd82f7b61bc17b93bcde47c93733047ac376adb6dea9",
+            "followup-3.heapsnapshot": "238a5f2dfdc76eee43b7914c345a70d3307fb3fc30c42f880188d04cb7b0e142",
+            "protocol.json": "12522d20782fd90f6d5ef3164cf03e34359be4a5d5c407acf27d41556172d32e",
+            "series.json": "8bf3d15b7d668358afbdf2e4b88ae29b79e385416bfc1b177e69857a17856a50",
+            "local.json": "6b7e8177273abd52b845533ae0614b53bb5078e1733e267f3fb70dd6592dffba",
+            "oracle.json": "f3a736b26bf6d0c19599071582e0e2136a222bdd9b62c4da805c2641d2e95c55"
+          },
+          "receiptSha256": "820d592ed34bccc671e693bc000e526c8eeac1072f63a3d96f408f1ed0158196",
+          "ms": 3239,
+          "heapBytes": 25561209,
+          "heapCount": 6
+        },
+        "reference": {
+          "files": {
+            "protocol.json": "4293ef21eba7b7dd90b7aa69844a45b2caad34392b642cb1cefa03d51236888e",
+            "local.json": "f1b698239d23ecdefc6f4ac9a1ef84575a439ab173c5e2d24098331e70ed16af",
+            "oracle.json": "b9bbb9ba6f8de587d87fe352e13cdba63835bb364a96d4ead4350e9ea8f80f14"
+          },
+          "receiptSha256": "4a22a70d89e09be2771b1a6e62d07cb542147815c5f732606dd28e8cc9dd947c",
+          "ms": 1600,
+          "heapBytes": 0,
+          "heapCount": 0
+        }
+      },
+      "positive": [
+        true,
+        false
+      ],
+      "pairSha256": "8ff6965d6ed408a1b40d040a0a639f66750200bd8f906cffc01c4ec6033d666c",
+      "status": "frozen"
+    },
+    {
+      "id": "T1",
+      "run": "e8c1a8d4-5cb7-4aa3-b4d1-e0c311dd46c9",
+      "arms": {
+        "reference": {
+          "files": {
+            "protocol.json": "ad1a17241367c56672832cba88c15ae0811d58eea160a08cbbe80d800cf1ff71",
+            "local.json": "90d3b22b0ef0c4292d5d79bb65fa4f60ef76109fffc594050c2ac5027be09a48",
+            "oracle.json": "24f3638f58329e142faaa56fb104be1233fd2a7293881efa810f21a21405cfb1"
+          },
+          "receiptSha256": "5994b88b4849782aa269a7ea3ef6573b91bb8857b5b1c17947c600246555643e",
+          "ms": 1524,
+          "heapBytes": 0,
+          "heapCount": 0
+        },
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "2a508635faefe7bdc4ab5746826a9fa3dce2ac87463b7c7daea0fe8563f5d2dd",
+            "ready-0.heapsnapshot": "963222e14a50ce23cc79d31ddb1e61acf4fdfee012f68e952a34d770fbb5fb40",
+            "back-1.heapsnapshot": "576c339af988534464b20be08a8aadc336325d4ad614177d3d3060fc57a840ea",
+            "back-2.heapsnapshot": "912893f76d8ee03abd8f72ee86ce907f91eca5645f42fb8d58a533c5bf4ebc4b",
+            "back-3.heapsnapshot": "3b1f3b829b346974bf561a953ca9c136cbd29bc0d2ecd166832f4ceab773b828",
+            "followup-3.heapsnapshot": "56c797a311716dc65130a38db98b652cf493bf7e43a1550608cd28d8479f10cd",
+            "protocol.json": "1f385458bee1bc54b0a7d453bdcc0ad23f6250701aee162d23aa2651d5b7a572",
+            "series.json": "1fa5f4c8087bf87830bbc85552542346dd1749fae16f4d4f0d9673bfbc439393",
+            "local.json": "bf081de1123082d1eaf310beec2ae3e0d8bf7baf9495d8ec324221a5f3483052",
+            "oracle.json": "bdc9663a9a698693339edff404f8cb0954e1be91e7ce4d88e29bfaac542070f0"
+          },
+          "receiptSha256": "c3253f2cea7ca934ca57810ab9efe950421b78f0127d9eb7b9770b8395941336",
+          "ms": 3267,
+          "heapBytes": 25795297,
+          "heapCount": 6
+        }
+      },
+      "positive": [
+        true
+      ],
+      "pairSha256": "9a5c74a0769622005b3a7b71d0fe3553d36969c6fdc6081ec10f48c7b51015ad",
+      "status": "frozen"
+    },
+    {
+      "id": "C1",
+      "run": "319ea938-c57e-4311-a645-a7706a62e9d2",
+      "arms": {
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "4385fd6336a0da3b8adf5b3c0b820a8d74c0b21a3a9225e98ab78c975884d232",
+            "ready-0.heapsnapshot": "28ab7d636167f0b25811afd34d30f52a2d593b7455a4e65bd59535921de20d6a",
+            "back-1.heapsnapshot": "3263ae80ef391fe6e99f03bad9350c526b525d13dcc1d9b0670976aad22e70cb",
+            "back-2.heapsnapshot": "04f423a20338c0faad3d3d6fdcd1a54e4edbbdf5f4437c5fe207c3361f5f0867",
+            "back-3.heapsnapshot": "865d4838bb876a74ad2724b3da1e6ae5570dd9b118a74a0bffdf696acd098246",
+            "followup-3.heapsnapshot": "cf17e7e9d5e84fa62ed92dda6f2f2d85930e62b52308c3879a2f7aca2187e07d",
+            "protocol.json": "4b494d7c7e9607aa7d229ebb69d71f597c761fe893d69a926dc3f6c6d894f4c2",
+            "series.json": "4922eccd8f1384550f556094b89901c3c17a5eb23b607d2246d223d6da0c7ff4",
+            "local.json": "2b42151dbce656ae24dd96b4a79aca202cd00550f8d72b7244c234d8c8f770e2",
+            "oracle.json": "2cb28b56e29fb6251744d3f2767a21a6b25dc52d0868d1ce58680bf06d3c40bd"
+          },
+          "receiptSha256": "bfbe8bcb8a184c3c80c535838d8db089c8ab38b9f89fbcb6a4cb5b7020f75e70",
+          "ms": 4536,
+          "heapBytes": 38999675,
+          "heapCount": 6
+        },
+        "reference": {
+          "files": {
+            "protocol.json": "8004e629fb427ee1152d77e0eb0cac31efc32a0f9005948058b33bf514d32108",
+            "local.json": "9e5fa1a202796c11fa1bb7814b4789f72e8c6d41dbf073cf4870fe181df21ece",
+            "oracle.json": "8454447989f5cf49400093f521dfd748ddab7c13b280c43f90fa67c29d6ba90a"
+          },
+          "receiptSha256": "9221342f28de7978a64caf38dcfd7a92dafff71b1e17614793ef25c25fa8f8f4",
+          "ms": 1914,
+          "heapBytes": 0,
+          "heapCount": 0
+        }
+      },
+      "positive": [
+        true
+      ],
+      "pairSha256": "e3c2a6de61efa3e316e007244c8441b62fd526ed68f54bc41e7ffcb3c19adb55",
+      "status": "frozen"
+    },
+    {
+      "id": "F1",
+      "run": "95972d1e-ee5d-4dea-9292-94b967f91e25",
+      "arms": {
+        "reference": {
+          "files": {
+            "protocol.json": "bd6e09bb58771e035edd219ce529d478329d60c01f4f68e03bdcf456e5c95c48",
+            "local.json": "37579a5120b064adc7596511edec6ef17e3d34ab659fcc2e500c47b7c42eaa0e",
+            "oracle.json": "c6236aac2a7596de8a3ab40a0f024f3aa1e0f9457557d16fb07a400c849d8ad4"
+          },
+          "receiptSha256": "91285db6ab2d9aa70d77038a80e898f86232362f4a31216745700afe55ed4825",
+          "ms": 1663,
+          "heapBytes": 0,
+          "heapCount": 0
+        },
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "d1c8c837bb14722be2f77eeb3773e5ae2c9f791dcfc099712d39530ab8cfe801",
+            "ready-0.heapsnapshot": "d947bef8d340f83812595e1fe3a2fad56317b4914971d040556cfd905ba78f1d",
+            "back-1.heapsnapshot": "fa7537e79f0d251bf4622a8d0ee2eae0526c74a0ec0938705cd965781c95cec7",
+            "back-2.heapsnapshot": "2b7e47fec26ba6f49fb5561f10f9f49eb6f0316b478b57345254fece2c730f76",
+            "back-3.heapsnapshot": "21b8a0df662931df39ee8028fa640f593db91ffcc1fe6441a0112ea37a4c6da0",
+            "followup-3.heapsnapshot": "d2ef298fac8cd215b14035a377dbc137fe41d22c9f48d814f704976d67b0ef83",
+            "protocol.json": "d6c6e752b3fdce786d5ad8ae6deb604407bdea3c1d653e34529e579cbd16b22d",
+            "series.json": "7dd42293f1c6a1185981cb4cc41c99171b545dc4041fba94583221bdabedac54",
+            "local.json": "c6f04e8d45efa684b60a5baa26d4744277e210e91a095731c12f24f91e837e79",
+            "oracle.json": "d80bbe6b85cc5173510dd46313c6077b280a910d4e3da62d95238bbaabc82fce"
+          },
+          "receiptSha256": "6e28fe2405ab7cbaa74e77a91c8bb784abce60a48dab374c724c2c973c35d222",
+          "ms": 3327,
+          "heapBytes": 27428067,
+          "heapCount": 6
+        }
+      },
+      "positive": [
+        true
+      ],
+      "pairSha256": "26583c11bfd520d6dd23c73b5b192b6c7369268c8bd0d9aff47dc9aa0a1d2d42",
+      "status": "frozen"
+    },
+    {
+      "id": "F2",
+      "run": "3cafa6df-3da1-47a3-bce3-3e594f793b15",
+      "arms": {
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "9c1cd5d7f65edcb964ef6ba17b151d2d9ee433bf1f0a0577ad7919bce2c74dbf",
+            "ready-0.heapsnapshot": "38b8eb30891342dad7c1a2ae3ba6881935b355a04e630e545df6427ae3343b07",
+            "back-1.heapsnapshot": "d52878d134c5d8fc07a3fdf5fee4eded5e87213ca71655402c63040cea0288c9",
+            "back-2.heapsnapshot": "b4119b88ae8660802f68b2363cf3f39435085787c513155ab195831928bd0f45",
+            "back-3.heapsnapshot": "c3ee32d260d65f28fb943857f00254f2785cd6999f8c15c12ec52cda926e9e2e",
+            "followup-3.heapsnapshot": "22800680c292e80f01631b1a7fd938dc746207eab68ee51aa41492dce95b2718",
+            "protocol.json": "6e6ac249cf8d8faf8f1d4c17b113b7cf62a2ccae075eb6adb00fc50b861bf86d",
+            "series.json": "7513a717194eddc6a6baf8ea02d3300a39c27db9459afb9c6289bf3083ef899c",
+            "local.json": "fbc52d9106536ba7d6e9175dcf48fa9f958bcf9e3bef1b8dae33511cd15b60af",
+            "oracle.json": "2203d4f297cfdda0974a17aff0a002fbb78522257c09b8ce69530ce9f00926b6"
+          },
+          "receiptSha256": "32232e66c64ced08b264fd92a2e616467f18c0ba922dd1fd1ca637b6b6e3426e",
+          "ms": 3420,
+          "heapBytes": 27424701,
+          "heapCount": 6
+        },
+        "reference": {
+          "files": {
+            "protocol.json": "f7274606ad708fdf927e2d2b3eaa9dedc6a60864109696cfa2f2ec3fff8f695f",
+            "local.json": "8920d2f4cbb38515a9a711c173e0e6d16fb1304845df70a4e866059359cdeeaf",
+            "oracle.json": "c6236aac2a7596de8a3ab40a0f024f3aa1e0f9457557d16fb07a400c849d8ad4"
+          },
+          "receiptSha256": "54045fecc462dd7c147d0d22d72b9fe1c723031db559741a5def5ef8c9681253",
+          "ms": 1682,
+          "heapBytes": 0,
+          "heapCount": 0
+        }
+      },
+      "positive": [
+        false
+      ],
+      "pairSha256": "753717c20ffbab9dfbb5f4030a8a58788d0ac7a463406de8750ad22b462507e1",
+      "status": "frozen"
+    },
+    {
+      "id": "F3",
+      "run": "9b8a8fa3-270c-4b96-be1a-99686cbfc77f",
+      "arms": {
+        "reference": {
+          "files": {
+            "protocol.json": "68d830aff4ffa8ec2b286af206543a9a6c950f40061e9dc68f14e3023d0f78be",
+            "local.json": "5d8d4ae317e77f8498b26a56b2c7d0093b6f35840d8806ad2b511707e37d61e2",
+            "oracle.json": "50d45d0f167a5fc0f8240e91e658616a5a8d621d2bf98586fb80820c277c84b2"
+          },
+          "receiptSha256": "21a20342d78b346df636ff4e9a76a72de5f4401f5ebdfa9da3c3ce7e35f5e093",
+          "ms": 1732,
+          "heapBytes": 0,
+          "heapCount": 0
+        },
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "cae1d65aa884301db899b6f166f3553c7f7eab5a9b6af3600e0f691eaab89b4e",
+            "ready-0.heapsnapshot": "ca1b05a73aaf572da5ff00b387cf1aa9b346b1d948c10a2694dfe63bcc44e500",
+            "back-1.heapsnapshot": "a3b9eb5bad530e7459e49e1b3e6458acea7dbf78bc977c474fa70d683623be23",
+            "back-2.heapsnapshot": "2b29848aead8e441b05e76d95ec12d36335c63add2e0065bbb647abcb1cc5548",
+            "back-3.heapsnapshot": "96f9956afbd805de24474ddd73df638a6e0b86aaf3481721a435cd28928eb771",
+            "followup-3.heapsnapshot": "c04a41d4144da2c067e426a476afd341a71d85a21086dbbf0461857505537aff",
+            "protocol.json": "e210b366e5f77b01ec9dc4049bdd65a2b7d53f9f1e08d7e144f71a4805b32aee",
+            "series.json": "a9fda0d60cd83509bf9cfba62ef6c6810d075d8700192791c4c758f522895ee0",
+            "local.json": "7b8019c763d05cec635acd61f86e01c5c7eb40373528ae4031eef4a8b698b0e7",
+            "oracle.json": "53adbcfb7d4ff6d5f2d8cdf5b41f6679623861f5e817e0a9a0a67a902e5f2f18"
+          },
+          "receiptSha256": "8027cb605bb00229d39edec60f7044043b57e973d01186b28a12a07b35f87b7a",
+          "ms": 3421,
+          "heapBytes": 27447022,
+          "heapCount": 6
+        }
+      },
+      "positive": [
+        true,
+        false
+      ],
+      "pairSha256": "43e0b78051700ea72458582a3d428d67f3485ca9a16b1ef35a98d9302d1577c3",
+      "status": "frozen"
+    },
+    {
+      "id": "F4",
+      "run": "181c919f-74d7-4998-b9a3-48b434933c41",
+      "arms": {
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "2bc544c33ae07c81456d7afdd8ab91f64a79e3e01605c781d43323d8413b399e",
+            "ready-0.heapsnapshot": "9c33a78bee683b669013990b9c038b2f35901c7103443ddf1e01b97b64433257",
+            "back-1.heapsnapshot": "decc686445df46161b4c3db4da31263debac7d95508de9561d827a9751075b7c",
+            "back-2.heapsnapshot": "2450fe7511640cd3a8e2ce584aa490649699c082190e5d6df22f57389b81a4ee",
+            "back-3.heapsnapshot": "9ed0f4732a428b367e952be8afe84f8f2f64d3891a041a90bd78977a63417b63",
+            "followup-3.heapsnapshot": "27f9ae1cc8f4926c6833b0baba565b34e5ea69d6083db6eb3887bdd025b839c1",
+            "protocol.json": "e564a57d716d8dd0a4e51f16b9d16dccc4bd877fb13de76a7bb6267de09d0697",
+            "series.json": "a5b5cc2f8b10d29e5a2550785183d514ec15a8faf7f648ffeba9432463d9b287",
+            "local.json": "da91be1ee1fc028bea01ea9a3ce8a930c48c5f786a94f6880e5a333dfc55acf1",
+            "oracle.json": "644957af401012d69fae3bd6312ff74143b00b3806a476e781914f4b9f2ec848"
+          },
+          "receiptSha256": "5d8fbde4fced1aaada9dd9f8e220e46c11a5211298387f038a24b19bae52b565",
+          "ms": 3518,
+          "heapBytes": 27430116,
+          "heapCount": 6
+        },
+        "reference": {
+          "files": {
+            "protocol.json": "4870be4058f65fdd21c9968c0af7a0b477eb9a0672a56c182ee274fbf19d815e",
+            "local.json": "afb6c0a79c46ec42589e21fe0b4a8f974161e14ce6ee1a512d01814c73051b12",
+            "oracle.json": "e5ab3b59bca3b2945cd6ba4c5db673e8c635dc85a54a52722c1706dc7524bc67"
+          },
+          "receiptSha256": "e2f1c9103a683fc87f80c09fda5d02385eeca9cb5d07fd7312da912308bb1d8c",
+          "ms": 1645,
+          "heapBytes": 0,
+          "heapCount": 0
+        }
+      },
+      "positive": [
+        true
+      ],
+      "pairSha256": "32e14ec7a79583ae9e48001a7564f51b98d376fc9ebe1f243cd800108df00ace",
+      "status": "frozen"
+    },
+    {
+      "id": "F5",
+      "run": "ce3c1871-df49-4fd4-a75a-6f77b218a887",
+      "arms": {
+        "reference": {
+          "files": {
+            "protocol.json": "33b8400f9fdb6a42cd74e8ec2898cf4decae5e87a4db4cfd16d0b1560cdc3d68",
+            "local.json": "a6b3da37f0c2e14ef779757086a71f247af7169881b86da4099dfe4ef62ae9f8",
+            "oracle.json": "c6236aac2a7596de8a3ab40a0f024f3aa1e0f9457557d16fb07a400c849d8ad4"
+          },
+          "receiptSha256": "d815bdc151ec98d077baf1eb2c640896775868f824da3c20e04fae6b813a3021",
+          "ms": 1699,
+          "heapBytes": 0,
+          "heapCount": 0
+        },
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "44c1f3874d95f7c1a5bc55227c7c3a64deedcb71b1cdc07133bd762ce6c6488b",
+            "ready-0.heapsnapshot": "84380eca43cb0d2007fb11c59e2638f8b31f5785cd77b2d5a14a2c720fbc6c9c",
+            "back-1.heapsnapshot": "b21a478bdb2fc2c78f00a89def2af4b40b58474bd22c5ac11f5d50fb83c787f0",
+            "back-2.heapsnapshot": "0dd790edd240ec247171e6e239a3b3a83b39ea333eec1121dca3282ce8b747cc",
+            "back-3.heapsnapshot": "3badcd38c5bfa84b96d047c86f027ae3903e95ba7ea792768907067e122791a5",
+            "followup-3.heapsnapshot": "62cac7fadebde04fa82b998393b64958af7700988c0397ed5ef446336fc9b78d",
+            "protocol.json": "0bf514e12621da4ae8a6e5e513f099f9606ff1a0bb268f0331b7c8bc00be8bc3",
+            "series.json": "3a20a7611c087650cae850968b3632eff68cc398bd9c9dea5290b9ac6867684b",
+            "local.json": "ccbb2aa50fc62634c0796a0554d6e5ba0a8e327c846d6d2116c7575cb5d9ca31",
+            "oracle.json": "bf8191746bdde99cf602430155d493ef5363e223db19ba3dbfead6607ea53e3f"
+          },
+          "receiptSha256": "6f98819ea80a16199b558658ae646659ddf87fc79673aaaa628dcb7a534a42ae",
+          "ms": 3718,
+          "heapBytes": 27427720,
+          "heapCount": 6
+        }
+      },
+      "positive": [
+        true
+      ],
+      "pairSha256": "9f8f417957ed2d05dc073c252dc24b1fc1c6abd38083c48761ac5763f39505d1",
+      "status": "frozen"
+    },
+    {
+      "id": "F6",
+      "run": "dd5ac7ce-d0a1-47e8-875f-d789750dd72b",
+      "arms": {
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "5dd8fe7054e636b5f0e38b2ede72d82939012635b2f0c053fd191e8f5b9a8782",
+            "ready-0.heapsnapshot": "6cbf6ba1cfbe1a9596c08786063b41aab8b26d90bb455d5945d175a51629846d",
+            "back-1.heapsnapshot": "ae74e0bfc6b27457ba8d8285821d98e68c111ed5a5f2b1699041916c3fa77aeb",
+            "back-2.heapsnapshot": "442c1b305967d032de7978d93eda2184762b35f372c5ecb2b4e6636a58a773fd",
+            "back-3.heapsnapshot": "d20dbe7002da6ac34920cf59a7651d1b8313645760cc1fffe2e2141c6f287618",
+            "followup-3.heapsnapshot": "7b83be90452ca5c18b6d679cc97cf6d3da191a178aeb4baab7d130304b4c50c4",
+            "protocol.json": "11776e92630f2a3d755489891ff27312a25bd520eb6fc77004832479c26638b9",
+            "series.json": "efa33f2317a9a36e3bc63c500cb16beeaec972688c4b87fa3fb3ec9f33f292f9",
+            "local.json": "cdbd7f3520230845df7e3c922144b87d28e1a1a88c979a47689e3ba91dcbd67d",
+            "oracle.json": "57cc10370503544e6e462aa1bdca04e6a686ddfbaef4ee181551423db2151495"
+          },
+          "receiptSha256": "cd9a476e64404c2ce8aaddeb02f13d6502855abd7532109568deebde84d9bb34",
+          "ms": 3726,
+          "heapBytes": 27441800,
+          "heapCount": 6
+        },
+        "reference": {
+          "files": {
+            "protocol.json": "561e474e0301c246e79b2d17b2562197ba25da2cf82725b6da111050f9108095",
+            "local.json": "877106dd7601ae54d0d9d4e21ff3806a92d54680f06bacdbef9df1cae462fd96",
+            "oracle.json": "154001b76e9462d8fd29c6a4f9b748a339b80ca295a23c6339ada222cf3163dc"
+          },
+          "receiptSha256": "75f7f9b48e19c40a896af5deb28add134e5b2d079f16ee550977a839dd46314d",
+          "ms": 1916,
+          "heapBytes": 0,
+          "heapCount": 0
+        }
+      },
+      "positive": [
+        true
+      ],
+      "pairSha256": "78d2af42113b9103b2bf59c4f8a7d8a9da4d0f0be14be7360b0cd994d4dfe374",
+      "status": "frozen"
+    },
+    {
+      "id": "M1",
+      "run": "a2b78da6-a889-4424-823b-1b716058698e",
+      "arms": {
+        "reference": {
+          "files": {
+            "protocol.json": "6f3e7c2fa62397cd84751a7bb55a40fe086013a76423cc2d374827bef2be05ae",
+            "local.json": "060c4ed4e5bdb299f53fd6dddf65a0d0a97dd810ba6731fefe0f97f91db81fc8",
+            "oracle.json": "361f976d423327b28a44b331eef2f4e1d69055f581e80f0e3a6096fc5c741766"
+          },
+          "receiptSha256": "0b993830743de0e933d6a003ff614e130c732457593da7b9b5d61fbbec26acba",
+          "ms": 1898,
+          "heapBytes": 0,
+          "heapCount": 0
+        },
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "7d39381c4f70634d2d99c8791a916aea6eae3280768dfd0b7e8aab20b4d8a2c4",
+            "ready-0.heapsnapshot": "d17498e0d912059821efd3dec2e94c5bd01128f39681d41f12493dfbb23bc52e",
+            "back-1.heapsnapshot": "c23badaff647c73d62275b471bcfe03ee63a1cf18986cec492f514a26fb54f3e",
+            "back-2.heapsnapshot": "ecc86770c99e926c71178eb2d9bca12d7853c4c02b4a73cda243c2a71aa22e74",
+            "back-3.heapsnapshot": "78e0052c4195e9e384814d9ff309acaa517ff8f86fbfa1ed85a418e45e109ce1",
+            "followup-3.heapsnapshot": "4f53dcdbedc7064f9e1353e6f19d595a1bbce6f361b756b43c0cf3596694363e",
+            "protocol.json": "6d319d694a02538f05e0db79e88611910a60c09312265440bd3b4e6f060dff55",
+            "series.json": "1f5c701aef9dd03ceb708b9d449bde362739ef0fde70b6280b69f6347950538f",
+            "local.json": "310e890e5a81ed4af3f3f6934ac11dc95da45b5b4af6f7fe8983cb4a86ea8bde",
+            "oracle.json": "422e468e8074632e789a5b82ca6d6d2db7ba54980334367f74f6261bee663883"
+          },
+          "receiptSha256": "0973952f420f384f6e45f93282c6004ab7b045dd18868cfa02dbaea680eeece2",
+          "ms": 3573,
+          "heapBytes": 27499085,
+          "heapCount": 6
+        }
+      },
+      "positive": [
+        true
+      ],
+      "pairSha256": "4004cccd7b209045dd3e6fb148d86e3b7be1e23b508b57a20c64e1dfb800cfa9",
+      "status": "frozen"
+    },
+    {
+      "id": "M2",
+      "run": "657c2fcf-3591-4404-a2b2-bd4e5a7f8bd1",
+      "arms": {
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "38a3705304c4b408a809f470ede38c77a432e402bde6041db4047762e681251b",
+            "ready-0.heapsnapshot": "87f76d1056e83dbd099c3f78b330bea7902496dae80af60edda0a7e0365bb3f0",
+            "back-1.heapsnapshot": "75cc7c7906337e160da1e54ddb202cba00e2020acad33a84414c66678395033a",
+            "back-2.heapsnapshot": "3815b6f04f3946e00690abb966abba17a392fdc6c31f73923b53f870fccf3837",
+            "back-3.heapsnapshot": "ee29af453e998b689ffba6c3f175b21e29aa4ed30e8be6576cf000b83f5eaea8",
+            "followup-3.heapsnapshot": "3c0796eb84dffa90c4bf84c2314f53e25b30adeee4577a68bd58f9fe22aff347",
+            "protocol.json": "0a8644d18d84d60f00b50c7c365e5f258458ee93d1a34c7e466a51243f6a6341",
+            "series.json": "be303005a418382f5c60d1cd59b0187375d10de93c572ac96bbe442661bf61e3",
+            "local.json": "150ebeff3c2b4d1e3ff91a4a05a05e9abcbee533b2c01750b9737b445704243d",
+            "oracle.json": "3e1aec2e7c65999c5212ee27e305c9a7c4729e3151ea0c4d9e9fc82eda73307e"
+          },
+          "receiptSha256": "e9602b5f9f42a28ebf39066c6d43482526fc501b257417aa6f62d6da6e2d9c99",
+          "ms": 3982,
+          "heapBytes": 27510730,
+          "heapCount": 6
+        },
+        "reference": {
+          "files": {
+            "protocol.json": "f550d0b6230dd1a9f73710a394d198f6fdd37919f28aaef10020156447929f16",
+            "local.json": "6931171fbc266745139171162eab3bdf5905432c75f96db9b541e9e110c2888f",
+            "oracle.json": "361f976d423327b28a44b331eef2f4e1d69055f581e80f0e3a6096fc5c741766"
+          },
+          "receiptSha256": "33890774ebf0d42be2cd0bb15129bedc3c0a56cf6895d1bd21b5ac3c6d8b7ce7",
+          "ms": 1708,
+          "heapBytes": 0,
+          "heapCount": 0
+        }
+      },
+      "positive": [
+        false
+      ],
+      "pairSha256": "e819d5fae0a166eb2a882734a3a5d10da93c86219772552cbfb4ac2cde931d18",
+      "status": "frozen"
+    },
+    {
+      "id": "M3",
+      "run": "20e95c6a-a0b5-4673-ab07-f33ba284f115",
+      "arms": {
+        "reference": {
+          "files": {
+            "protocol.json": "10b9d6292670360d4cabf6742bb4a63a38d252927ad27288c1f4d9f14357f99e",
+            "local.json": "732b3d8a6d472848fe4a39252f874fb693e00b36d3dbd0935895d6a0916e140f",
+            "oracle.json": "a61832b3821e3cca779b71aefaccb365fdea090b2822006215bbc8682b5af7ed"
+          },
+          "receiptSha256": "f45609794051e3d2e2d81e06a4d070ec1e3444d7c258472c8912e9a28e6f5597",
+          "ms": 1867,
+          "heapBytes": 0,
+          "heapCount": 0
+        },
+        "usual": {
+          "files": {
+            "baseline-0.heapsnapshot": "59b9bd4f46a04fb4a5e3f59b3fe9d35416bf84269a8bdefd74249295bf58e359",
+            "ready-0.heapsnapshot": "8c48ef21926c340a1c45907f6a3660cad015ca285f01d8e548909e29b454e2e3",
+            "back-1.heapsnapshot": "21c00929308c286f92a9222bf084ff8a5ad688b2e912e7b268785a497e7d19f0",
+            "back-2.heapsnapshot": "651ca9402ab456c8437890870f31663e45c755219291a91ddcdcd301a336cbee",
+            "back-3.heapsnapshot": "480764f786e6870882f868d4b461404265e9b863efe019e8dec234aafd73ba7b",
+            "followup-3.heapsnapshot": "463aeb32d043ab15384298b984b58134120fc0b02f166e149f289df5012bba25",
+            "protocol.json": "e10f2bdf421ad782c256b24fb8f6f07cba0f1c6895a72c2f11c80fb04cd1d5bd",
+            "series.json": "f8c56b25c94c44ba4fdf40c7545842eb66b070d328b1e3f3d41ba56642eb6c95",
+            "local.json": "91368034a190e3e82fdfa9ea46a8bec4fb42fd87e4c22d0fea89a00506a0cd73",
+            "oracle.json": "9e48788f23471d44f3332e07d0720635b816ed877a5a46697416d020fed7fcbe"
+          },
+          "receiptSha256": "71009e649735e3e836422ca2ee6f55df6981b257ba99787f1ec3a7d014305021",
+          "ms": 4159,
+          "heapBytes": 27525811,
+          "heapCount": 6
+        }
+      },
+      "positive": [
+        true,
+        false
+      ],
+      "pairSha256": "cdb672d415004181adb4a590818b54cd872ef608859bb15e150f09b5452a443d",
+      "status": "frozen"
+    }
+  ]
+}

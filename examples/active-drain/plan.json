@@ -1,0 +1,81 @@
+{
+  "round": 19,
+  "base": "d90e77fb9d478bf9828e84093e44b99804ee378f",
+  "baseline": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "r14": "3a6990cc61742f7e4538e1286660b02b4cd1f4a4",
+  "hypothesis": "A completed public single-scope drain, a separately observed payload in the real destination, unchanged challenged sibling behavior, and a unique R14 ordinary strong receiver path can attribute the sampled path change to that operation. A successful normal export has identical evidence. Never promote an anomaly or infer whole-heap release.",
+  "mechanisms": [
+    "Download a pending panel payload through an actual browser download; read the delivered file outside the page.",
+    "Archive a pending panel payload via IndexedDB readwrite commit; read bytes back in a separate transaction and browsing page. Both mechanisms and all controls are frozen before any scoring."
+  ],
+  "comparison": "Matched fresh processes, same build, route, input, primary scope and same-class sibling. Same commands except a single additional existing public scoped delivery action in the reference arm. Baseline, ready, three backs, final settle. Primary and sibling are independently issued distinct input content. Both arms run identical sibling challenge schedules and actual responses are verified against each challenge. No object/target IDs, constructor filters, labels, oracle, case name or scope-to-object mapping in receipt. A caller identifies a public action and business scope, never candidate identities. Strong receiver ID comes only from original R14 typed graph verifier. Keep old R4 list and its original selection. No secondary full heap or reference object tracking. Count every physical cold parse and acquisition separately.",
+  "cases": {
+    "omission": {
+      "intent": "public action omitted on terminal close",
+      "qualified": 1,
+      "physical": 1,
+      "anomaly": 1
+    },
+    "normal": {
+      "intent": "legitimate pending export; independently consume after final checkpoint",
+      "qualified": 1,
+      "physical": 1,
+      "anomaly": 0
+    },
+    "automatic": {
+      "intent": "ordinary close also releases the membership",
+      "qualified": 0,
+      "physical": 0,
+      "anomaly": 0
+    },
+    "wrongBytes": {
+      "intent": "completed delivery writes wrong primary bytes",
+      "qualified": 0,
+      "physical": 1,
+      "anomaly": 0
+    },
+    "siblingDrift": {
+      "intent": "secondary still responds, content changed only after intervention",
+      "qualified": 0,
+      "physical": 1,
+      "anomaly": 0
+    },
+    "delayed": {
+      "intent": "consumption completes only after final recheck",
+      "qualified": 0,
+      "physical": 1,
+      "anomaly": 0
+    },
+    "aa": {
+      "intent": "both runs omit the extra action",
+      "qualified": 0,
+      "physical": 0,
+      "anomaly": 0
+    },
+    "collision": {
+      "intent": "same-site primary and other live receiver; grading identity available externally",
+      "qualified": 1,
+      "physical": 1,
+      "anomaly": 1
+    },
+    "otherOwner": {
+      "intent": "another legitimate path to the same receiver remains active",
+      "qualified": 1,
+      "physical": 1,
+      "anomaly": 0
+    }
+  },
+  "rules": "Qualifying targets include active secondary owners and source collisions when the original path changes and valid consumption/sibling observations hold. Retain them even if algorithm abstains. Record physical changed path, qualified action leads and independent abnormal-lifetime objects separately. R4 has no attribution list; also score its exploratory object queue for target coverage. R14 paired list and explicit attributed transition/receiver list reported separately. R19 attribution list and R4 exploratory list separate, anomaly unknown everywhere. Ties worst position, misses zero. Count both normal legitimate attributed paths and false/unresolved items; show full expanded paths, receiver decisions and human review data.",
+  "gates": "Both independent repeats must recover at least one intended effect through a real delivery in each mechanism, keep genuinely completed normal exports as valid attribution, reject bad payload, damaged sibling, absent action, late completion and ambiguous source. A diagnostic may ship locally with known coverage limits. Ranking gain requires independent improving anomaly hits with no greater normal review; no integration by default. Use at most 16 families / 64 objects / 8 each and 200000 combined new work plus path traversal per input. Reference has zero full heaps, heap tracking or full re-parses on capture side; no candidate-only release receipt. Reject unknown without consuming untrusted listener inventories. Configured collectors use R15 closed writer safety in both arms. Report clock time and operator actions separately; do not invent human minutes.",
+  "history": "Replay 36 frozen R18 primary windows plus representative R14 old paired cases on their actual archived inputs. Preserve existing conditional behavior and original fallback. Frozen R10 correctness-only commit 54903ea is reported separately, no R10 rerun.",
+  "ablations": [
+    "remove delivered evidence",
+    "wrong binding/input or byte digest",
+    "wrong scope/destination",
+    "duplicate/missing post observation",
+    "wrong timing/session",
+    "unchanged sibling boolean but changed response bytes",
+    "no effect after both clean",
+    "same bytes different normal/omission contract"
+  ]
+}

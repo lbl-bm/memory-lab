@@ -1,0 +1,55 @@
+{
+  "reportSha256": "94c9d8ed609b9400d4a48dd7aa345808dd9c68a1df02692cb89935a4103208f7",
+  "tableSha256": "2d04f8f438df37b07c8019b9db69359e995aef889a07803a61391334c8b813aa",
+  "frozenInputSha256": "4cccb4c017b5494a6df31e8ecb41d0487bded956cc5d4e8508ad3eaf06a6330b",
+  "planPhysicalSha256": "733b7a4051f75dd0db7337116242da1fc602761dc048dedd075870ae1ba0a732",
+  "checkedFiles": 396,
+  "physicalPrimaryAndExtraHeaps": 252,
+  "checkedCliRuns": 496,
+  "cliDigests": "2dca75718bd464449634be629109a564085ed4973fc994c451623e53dfe53b6e",
+  "archives": [
+    {
+      "rev": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+      "files": 85,
+      "digest": "0521179169d04e1741818150b0c88978e3760f237ab8aca3be08905dee475d32"
+    },
+    {
+      "rev": "05fe2f11682359d2afabfc0d26bbc7ff68ae03a2",
+      "files": 96,
+      "digest": "380420a6e82b0156af7d1994592ce9204b09d6ad308a932b782cd45befaa2e65"
+    },
+    {
+      "rev": "01a5538346f0cc3844360cd892168fa75502c4d9",
+      "files": 97,
+      "digest": "7f39f30b79f6ee72546bdde2316ee96986de67fe751b3696401a00cf2bc5340c"
+    }
+  ],
+  "adopted": false,
+  "tests": [
+    [
+      "bounded",
+      8,
+      8,
+      0
+    ],
+    [
+      "original-bounded",
+      1,
+      0,
+      1
+    ],
+    [
+      "focused",
+      14,
+      14,
+      0
+    ],
+    [
+      "full",
+      286,
+      284,
+      2
+    ]
+  ],
+  "heldout": "MutationObserver plus both future-consumption twins frozen before acquisition"
+}
