@@ -1,0 +1,227 @@
+{
+  "baseline": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "browser": "158.0.8127.37",
+  "node": "v24.13.0",
+  "planSha256": "f41b1fd9fc7917ceec60681175c31714b0e1845416be88a1760a427421c4c2a2",
+  "assets": {
+    "jquery": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a"
+  },
+  "cases": [
+    {
+      "id": "F01",
+      "status": "frozen",
+      "files": {
+        "baseline-0.heapsnapshot": "02bb94ce731771a81ac2a6ac234f7f1d6ba9ab92fe0d95d2bd474a7511c66885",
+        "target-1.heapsnapshot": "e8842e94f84f0980dbc2e2136eb77d8df6bcd3a5d57e9fe06cc85c57391435c2",
+        "back-1.heapsnapshot": "c7e173c6545524c4f425a538328917e89f3bb2eb602852ae270f6c7f892d2986",
+        "back-2.heapsnapshot": "19cc2d92d625fbc786a58f987c2f303156f8741c6a62b7734dbd46cfc9b3940b",
+        "back-3.heapsnapshot": "4748b970dc16bf1f659f22f4eadeeca0a9ce86ff002b2244f1027a5cf1b553b6",
+        "back-4.heapsnapshot": "0903689f49aeed624ae326a391de1076a71f46664c58438c219150d40843001a",
+        "back-5.heapsnapshot": "09d6672f1b47d5d0d786265f0fea568b91d3bef301cc3098f3dc41b374964e83",
+        "followup-5.heapsnapshot": "2686bd90c958434141ea99b6e8e6156ee9d65811da366eff5be110760abf3237",
+        "series.json": "2c2900fd637fa9bebf1540d4164d3fa23213a0a009de1529a383fe8735937442",
+        "heap-only.json": "e6fe54dba1c28e85264942a2a9a08734747d0113ba2d983c9cfe8fc0d4f7588f",
+        "oracle.json": "fca55e42fa5b04d70b9bf19433807dab574db6548a346e14b09d839e3d268f4f",
+        "release.json": "cfcaf7c115f4210083b3be3908c3bb38f5fb5e7f218a59dfdd35efb24b6a4fe2",
+        "diagnostics.json": "15a219cb41ed55249b85d173e5a1d151af1c471ee59465b3988ed0feef1c0e7f"
+      },
+      "triple": [
+        "baseline-0.heapsnapshot",
+        "target-1.heapsnapshot",
+        "followup-5.heapsnapshot"
+      ]
+    },
+    {
+      "id": "F02",
+      "status": "frozen",
+      "files": {
+        "baseline-0.heapsnapshot": "4fed3fc43e7f8c89d41cf3400426a3da40d1a2e379f041b8f7c4a99c3ab5f43c",
+        "target-1.heapsnapshot": "7ed2a5a4fdb9886de6ee1212700ec052ab8cf2a376b8300d4534c1f762182850",
+        "back-1.heapsnapshot": "6c3bb003882404da7839a18076e3d5fcebad7a2acd3a9bb816182f5365b6706d",
+        "back-2.heapsnapshot": "745d899c2c1add062bf0821b677ff7932994ccbbaf14fdbdd0ae495269289d9e",
+        "back-3.heapsnapshot": "f153eafcbf2471dd349ee6d5df60630e05770af6272bb402b108bc4117b331e0",
+        "back-4.heapsnapshot": "1dfabf89eab1b2335b047b4a74039fd67f253483ecb708985455fd49fcc7b1b2",
+        "back-5.heapsnapshot": "35d5b06c01f1218724d1c388fc0bf77672616885fb3f7521b1c4205062298fba",
+        "followup-5.heapsnapshot": "584e93ac1bedea6d3e186aecbffad3760871f696d69c24ef869f537452481ecb",
+        "series.json": "ae3b8dc33c7158830a07bfc853b61a0c191e293ba820b4c053533aac3d3939f7",
+        "heap-only.json": "5ab6d8f1b2a28b96e8135fc144d5a55b62e5dc857be9c4e3227663094cb38cd8",
+        "oracle.json": "88928ad908cb8c9e83c8a3e18b508ffb9d0504e4da4ed1a6c3ed419f1773edf5",
+        "release.json": "da9f12b43f048f3200b9a6de49dc41f7edddd843da5f662773fdf3313a250854",
+        "diagnostics.json": "b68f01148530a1cee35ae5940caf0286f3d300303ffccbfec77f319e01339fec"
+      },
+      "triple": [
+        "baseline-0.heapsnapshot",
+        "target-1.heapsnapshot",
+        "followup-5.heapsnapshot"
+      ]
+    },
+    {
+      "id": "P01",
+      "status": "frozen",
+      "files": {
+        "baseline-0.heapsnapshot": "123ca4d6e8a3eda51ef8376d7cb714ddaa38b4f2a4bf72b6add5204281f6bb12",
+        "target-1.heapsnapshot": "2a4992a6bc9499fd3d97904304cc8c1fca79aa230e4b4465dd1848cf2a21269f",
+        "back-1.heapsnapshot": "04c4e16319a9268dc53a7dd8594f9ae27c8bbb4a53b894c48680c9fc6ffdd28a",
+        "back-2.heapsnapshot": "705b3726d6c4faf45fe0280c5656cf69ca53be26a14eda5b6b191bec188c3591",
+        "back-3.heapsnapshot": "e45308fccde75209a6add4ecff8a765d9852f42217d71b6a37c49613e23a2439",
+        "back-4.heapsnapshot": "0c1353c62dfacb5faa437725ef06f3c2f09c96072c9186424281830bdf31ab09",
+        "back-5.heapsnapshot": "b97a29486b10d22bc4f1cd31d06b074dbf3a56753748e314abf948b5ac1d31bb",
+        "followup-5.heapsnapshot": "1b05bb19d094f86c96f564b94c8e3cc54d8a8f08fbc3ec027278e46671566ca6",
+        "series.json": "6a54ab3a3aeb5d129c725a435fe30cdc29d06d6b6b899d634f7b9686bc108005",
+        "heap-only.json": "f3a5ce36fbc25ef8726c703c2b6a49b05e3dc935e6d6e81c8440467c3d3a0ff2",
+        "oracle.json": "8f1bfa34bf241d5fa15fd9cd59698cf2fbafa109b3918b5d19d0da1e40c5e224",
+        "release.json": "f83e898c5c027e97bc56bdb2e3a272565e645b61ccd12a64420ee72c8aa8ec36",
+        "diagnostics.json": "e5e7442514a7301b23e048a724988d51af2d75db88cfd4bb0c16dfff528700fa"
+      },
+      "triple": [
+        "baseline-0.heapsnapshot",
+        "target-1.heapsnapshot",
+        "followup-5.heapsnapshot"
+      ]
+    },
+    {
+      "id": "P02",
+      "status": "frozen",
+      "files": {
+        "baseline-0.heapsnapshot": "80c3047daf7581ced0b069c3eee1595c12e8a477e11eb17920c7cf1ab3d8c30d",
+        "target-1.heapsnapshot": "11122052a5acc08d3257bda8cc751a4fb8ba1b3af6e033f5eef661becadb07cb",
+        "back-1.heapsnapshot": "50947aed555ac75482ce9604ddea139ba9a56f7e7d7be982f65d66cb496b6b34",
+        "back-2.heapsnapshot": "c94a75377ff7653513f9d0ee269c97feb62ea87ecd7e77c0a9ba5eaee09eda2f",
+        "back-3.heapsnapshot": "09a9f37e5b423da4033f6940d72a401763dd51836e813a6695b0a6f6ce01b363",
+        "back-4.heapsnapshot": "7b4799c0f8db9dbeb6e60e9e09f641ee655937793160b6a92f56cc661f2876a6",
+        "back-5.heapsnapshot": "a1ba1267d47ac65a5297b25f4b43306adc3e95ded2551b5c931242d7b6138d69",
+        "followup-5.heapsnapshot": "e13c060d3ac8150c4536620349540c6f0f6fd0b19fccf7a0fde6e5bab3beaade",
+        "series.json": "6982d287f4f30b894003c6b32fb5c2b1d00ae056089a07bdf0bbb61b785715a0",
+        "heap-only.json": "e5b294cdf495d0a64b9b9fed37b3511dec21c757b84cc1da159a90c697acd7d4",
+        "oracle.json": "f2aca75e0443726ed258ad8d557fa410b2b06f62b02f849f5d93a3b178bfc49f",
+        "release.json": "75c76e127451f0e08b513a2abb2ff8a7fb9ee30672d73a8456921794e55bb334",
+        "diagnostics.json": "5d852633269aef88e85ee58cb0530d749ba59198a1bca18cf973ffa36c41edf7"
+      },
+      "triple": [
+        "baseline-0.heapsnapshot",
+        "target-1.heapsnapshot",
+        "followup-5.heapsnapshot"
+      ]
+    },
+    {
+      "id": "N01",
+      "status": "frozen",
+      "files": {
+        "baseline-0.heapsnapshot": "3876d5e98b878c64dc80e64f34cc0a1a9200f7c1121999d2e2f69c936771ba9b",
+        "target-1.heapsnapshot": "1f2ae0a91eb200673f476eec6e820a84c64ba6f0da2bbe4454c3fb3be863c0e3",
+        "back-1.heapsnapshot": "82420346c8bfcf64e6f1ec4f042f76dc5b777e5b83300207f224c64dbcd90701",
+        "back-2.heapsnapshot": "5875666d586a5c96d44079073ff23b19b060d32eef260dd66f7f6ed14963d6be",
+        "back-3.heapsnapshot": "7e1e3d2bf6940713c99d6327d5509b0d49716c09b7b675aa7b103fa7400582d5",
+        "back-4.heapsnapshot": "a36cdd6bc08dae5a671cd9f4de335f6e139d15eb6c8b2965ca914b03e709a8d5",
+        "back-5.heapsnapshot": "b59ef8b08943e3dcf6a5b700f2d53d020807a8c1e27459698e74c63c30d918ed",
+        "followup-5.heapsnapshot": "444152c1686fe0cbd5d64f7e10a4ed4754e8223abc20dda25e5e9104b70073c0",
+        "series.json": "138d8d2e9568e0879484599f129f8003b832356b23239c7941501efc6fc7845f",
+        "heap-only.json": "a225ff1830703da1e70020e7ca43ac9bf2bb41116355c639040163ce39480ccf",
+        "oracle.json": "68301eb0badd9251c40a9b05c3f149fd78453b7cbfec522626dfe435304b62e1",
+        "release.json": "f65dcd413c7d1aa621e01be0700bf9b00db404869c5f6562ef8f6201e46c8183",
+        "diagnostics.json": "7e019025c0f56c55a24f1359bdb6c09a09fe073f898b7729fe2688844c889c53"
+      },
+      "triple": [
+        "baseline-0.heapsnapshot",
+        "target-1.heapsnapshot",
+        "followup-5.heapsnapshot"
+      ]
+    },
+    {
+      "id": "N02",
+      "status": "frozen",
+      "files": {
+        "baseline-0.heapsnapshot": "5d0bdce742ad32c29c98478e32c4340841e25970a475bcae148c0068d3c44e70",
+        "target-1.heapsnapshot": "846bf5e070ff35eb3bfa103b417a39f8dec77c0aea9f5ee0d968b0532ab9f5a1",
+        "back-1.heapsnapshot": "7fe6bb51c82eda419ff65d514e2ff72561523807ec3649c2390037d90f2cd971",
+        "back-2.heapsnapshot": "ead00a72f1f5ef018d1c00ee26d2f1c2be6ba3eadd70da8fb65379bd2b7f1e8c",
+        "back-3.heapsnapshot": "f6bdfcda2bffd3e2cdc8128a55e98adc265f18bf0e290b52685698ed26d11c70",
+        "back-4.heapsnapshot": "84489073d2e3f5bb12bd17abda914f51815d34b2af1d0c2eed580cf5d53b850b",
+        "back-5.heapsnapshot": "662debaf27c1f05f84ea765151db6c986331a36a264a59eddf0ea3a5528f73e0",
+        "followup-5.heapsnapshot": "6c6b32ae777f2766947a270af9eea435b482bae4a2ad7fcc9bcce7db31ff4f5d",
+        "series.json": "46f545f524b5dfb9f97844f3e5f79afe8853d5abe174c022a5d85313a82e295b",
+        "heap-only.json": "45064d5f8b511c556d2a82a6fe63634cd9ce5528cf14ae56ea824627f58c6886",
+        "oracle.json": "406f42c53fc9abe15bd659f08a1ac85eb45fe94c995d5b976b512c90654bb446",
+        "release.json": "f55fe5988fa6817645f4dca7b7137d15bef69e3fba73ac9e039f78b2edb9fc7e",
+        "diagnostics.json": "1614391980b86aafee752c94d19cf6d0b922b3113eb4f6c2251502d97fa112f1"
+      },
+      "triple": [
+        "baseline-0.heapsnapshot",
+        "target-1.heapsnapshot",
+        "followup-5.heapsnapshot"
+      ]
+    },
+    {
+      "id": "N03",
+      "status": "frozen",
+      "files": {
+        "baseline-0.heapsnapshot": "0354d148d0d8b1b0747ecc14dc9b9034363c343d35dc224728800685260f9a58",
+        "target-1.heapsnapshot": "fcf336d06b5cd5f8c79bcdce0cbaf5a7de675282ce75ded8adf7df3f0f5834a6",
+        "back-1.heapsnapshot": "9b6ff8a12c3b1f4f48c187d4c88e50988bce839a4ae2ce9e241166095a9be85d",
+        "back-2.heapsnapshot": "7d203520dde6d8e599e8195b9f2012135108fe4f72731a15bec2099d5c8b63b4",
+        "back-3.heapsnapshot": "7324285b06754e4477df58cb282037360b44359fd22cda7c089b828f963708c4",
+        "back-4.heapsnapshot": "19e90937e11692eb837e70b1103126655d97b18d0aa3cbaf6a201037e958b285",
+        "back-5.heapsnapshot": "61f45a9dc23624be852bbc2896eb663d506ee17e090a92eb7220ff1edc86339b",
+        "followup-5.heapsnapshot": "d63690211fd78e1930456431beafad6195908fcf18f82ba4007dcdf3f399423c",
+        "series.json": "83d7a17a52fbc6b10ce7708b0516e296162d91af2218ef9ef20a609320ae6fd6",
+        "heap-only.json": "54f874d0cb483a3d387477ef9c503b06b33d729ef0b8f4de0a4aa18116057081",
+        "oracle.json": "88928ad908cb8c9e83c8a3e18b508ffb9d0504e4da4ed1a6c3ed419f1773edf5",
+        "release.json": "52cc305b3331e9ab6792dbf7f1fdbbd79bc971daf52972b6fb7258f4ae0c9d27",
+        "diagnostics.json": "b68f01148530a1cee35ae5940caf0286f3d300303ffccbfec77f319e01339fec"
+      },
+      "triple": [
+        "baseline-0.heapsnapshot",
+        "target-1.heapsnapshot",
+        "followup-5.heapsnapshot"
+      ]
+    },
+    {
+      "id": "J01",
+      "status": "frozen",
+      "files": {
+        "baseline-0.heapsnapshot": "5b437ddc94905be3ad8e04a3a5c3cd99da0782dafd2837a87de7b72a6b9296ac",
+        "target-1.heapsnapshot": "6194cd473536cb50974247a9915d4e9b7db55e79f6f101bcb6a6176f84148776",
+        "back-1.heapsnapshot": "0cab69a3e1fc9d04ef64e4e8b91d8fca5bde675a764e7d44fffe3696504c7de6",
+        "back-2.heapsnapshot": "b8d9e77f05430b1d02863ee83d5cad6c0bf18d53fc1b45a84c1c01755813ba16",
+        "back-3.heapsnapshot": "7ddf6b7ad9599d8be792cfe850a0e916b1334d2acf1061c78cb5dc0d0808364d",
+        "back-4.heapsnapshot": "3b47531333d2116db0cefbaebebcc5aebca4cf15bfd72f022353c341d48c0793",
+        "back-5.heapsnapshot": "adb724014e6445d7d3f6fe8db7d8ec2bac7dabfeedcd85b357e1d906f62001e0",
+        "followup-5.heapsnapshot": "ae3ef3f2bf8f653df0f2f23f999566d3668597a5d0020282611e28a550a02be5",
+        "series.json": "3e62a6ad46f19b2fdb1053f87fe5012c56433f66c1192ac2741b3d886e50d1db",
+        "heap-only.json": "d88839b08d30fc994cca23639e0aa84bd3ede3b9e9d7a58e4c6112d7926a97c4",
+        "oracle.json": "8162321e354fd0fc6dac4f30977a2ead49d7a7b3b470f15ef62c9cb4b287087c",
+        "release.json": "4324bf47fb4d2db81b92afeb2898890c9cee568ecce043566ca341772a521b57",
+        "diagnostics.json": "1e57ba9187ce029fdfab2e42f8804842076d4ca30ec6be3cb83fb3f0cb2fb38a"
+      },
+      "triple": [
+        "baseline-0.heapsnapshot",
+        "target-1.heapsnapshot",
+        "followup-5.heapsnapshot"
+      ]
+    },
+    {
+      "id": "J02",
+      "status": "frozen",
+      "files": {
+        "baseline-0.heapsnapshot": "7a7f017f8343a22be96b6a3ce660483e08aa1fb01ff85d9bee9b3ce3cdbc596f",
+        "target-1.heapsnapshot": "aa067c34cf1d6c1d6b949d9300802b6d1dd108a6b04ae019fd65e4b78396e027",
+        "back-1.heapsnapshot": "d7e093e13dffcc64d8c54ad0b19eacc845e027a5983d1686df8c11108598ed72",
+        "back-2.heapsnapshot": "a410ef039a974656737357bbe188574495ead42c49885abb11ee182c77c54fdc",
+        "back-3.heapsnapshot": "a6070d722bab142f23692aae945627bab4216609f6a8e5d9c423123804738ada",
+        "back-4.heapsnapshot": "ba4ad3fc4be039dad4c34b348bc610539cee721f86b3a73a74d1d351f03fff6c",
+        "back-5.heapsnapshot": "2369241ea30220cd8e02816b3784f71d299eb98b8ca11b0caf8ecb1ae8fb4a62",
+        "followup-5.heapsnapshot": "6b6d1d80b1b1bdc61636163532d94b1e16e65700a1f8d03e317622cff6a1e551",
+        "series.json": "c994fb364d2d294294023f2eb2933f509ee0c0ffd927629cc3732c479dba1d07",
+        "heap-only.json": "781e0814ee89b1ea61069e0f01c55b6bf76d6805e943ed570c29b15be44eec38",
+        "oracle.json": "8f1f70950b81f9588fcbdeac43373757377a1ff7205d2738b42d962f1678ea13",
+        "release.json": "0c1e8a365500bfddfb9309646d23e8737c96ddb8d591f44017c3ae978835fa46",
+        "diagnostics.json": "7e019025c0f56c55a24f1359bdb6c09a09fe073f898b7729fe2688844c889c53"
+      },
+      "triple": [
+        "baseline-0.heapsnapshot",
+        "target-1.heapsnapshot",
+        "followup-5.heapsnapshot"
+      ]
+    }
+  ]
+}
