@@ -1,0 +1,147 @@
+{
+  "baseline": "fd21543ea200a1e276ad5d05e4151a9c2dc6bef2",
+  "protocol": "v1",
+  "cycles": 5,
+  "selection": {
+    "maxGroups": 16,
+    "maxInstancesPerGroup": 8,
+    "maxInstances": 64
+  },
+  "objectMetric": "One independently observed mounted object per positive. Its exact heap ID must occur in a ranked row. Unranked and unselected evaluable targets score zero. Capture/analysis failures are separate.",
+  "negativeMetric": "All ranked suggestions on negative cases are irrelevant to a defect, including normal retention. Anomaly false positives count only explicit abnormal decisions.",
+  "memlab": "Default findLeaksBySnapshotFilePaths on baseline, designated mounted target, followup. Compare representative endpoint or reported member identity only; trace intermediates are reported separately. No ordinal metric.",
+  "stages": "Eight distinct snapshots: baseline, a mounted target in the declared cycle, five closes, followup. Ranking consumes the seven post-close series checkpoints; MemLab consumes its three designated checkpoints from the same capture.",
+  "sources": {
+    "ol-before": "https://github.com/openlayers/openlayers/pull/17640",
+    "ol-after": "https://github.com/openlayers/openlayers/releases/tag/v10.11.0",
+    "choices": "https://v2.vuejs.org/v2/cookbook/avoiding-memory-leaks.html"
+  },
+  "cases": [
+    {
+      "id": "A01",
+      "split": "dev",
+      "kind": "synthetic",
+      "workload": "direct",
+      "positive": true,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "A02",
+      "split": "dev",
+      "kind": "synthetic",
+      "workload": "box",
+      "positive": true,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "A03",
+      "split": "dev",
+      "kind": "synthetic",
+      "workload": "bounded",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": false
+    },
+    {
+      "id": "A04",
+      "split": "dev",
+      "kind": "synthetic",
+      "workload": "filling",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "B01",
+      "split": "holdout",
+      "kind": "synthetic",
+      "workload": "dictionary",
+      "positive": true,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "B02",
+      "split": "holdout",
+      "kind": "synthetic",
+      "workload": "tuple",
+      "positive": true,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "B03",
+      "split": "holdout",
+      "kind": "synthetic",
+      "workload": "later",
+      "positive": true,
+      "labelCycle": 3,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "B04",
+      "split": "holdout",
+      "kind": "synthetic",
+      "workload": "deferred",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": false
+    },
+    {
+      "id": "B05",
+      "split": "holdout",
+      "kind": "synthetic",
+      "workload": "box-filling",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "B06",
+      "split": "holdout",
+      "kind": "synthetic",
+      "workload": "box-bounded",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": false
+    },
+    {
+      "id": "C01",
+      "split": "holdout",
+      "kind": "real-library",
+      "workload": "ol-before",
+      "positive": true,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "C02",
+      "split": "holdout",
+      "kind": "real-library",
+      "workload": "ol-after",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": false
+    },
+    {
+      "id": "C03",
+      "split": "holdout",
+      "kind": "real-library",
+      "workload": "choices-open",
+      "positive": true,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "C04",
+      "split": "holdout",
+      "kind": "real-library",
+      "workload": "choices-destroy",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": false
+    }
+  ]
+}

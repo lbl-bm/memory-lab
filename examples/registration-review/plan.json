@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "baseline": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "r4Engine": "903b30831a0f96fafb5bab66742ad44aa5fb762b",
+  "frozen": {
+    "quality-v1": "0af4b180d5c88ee467c62933fae06fbcaf1b28c38ef6c0cafc9681efbd1e098b",
+    "quality-repeat": "6f54257bdd16460748cfdf1b8e337d8429cb6821242e9ac9137172204b58b0a5",
+    "browser-witness": "80a757461b623fb520b4118728cf1a8ccdcc2712e53ae36f743283d0102d528d",
+    "browser-repeat": "9e0f53a784d10f9446424728d695a5c244eea7d67e6d3f9dccb4522e0889fb4a"
+  },
+  "selection": {
+    "maxGroups": 16,
+    "maxInstancesPerGroup": 8,
+    "maxInstances": 64
+  },
+  "cycles": 5,
+  "rule": "Keep all R4 object rows and ranks. Collapse a review group only when the same single non-global AbortController.abort operation was observed to remove its registrations from the exact owner and event, with a stable pre/post CDP inventory, a no-op control, immutable final heap and continuous epoch. Distinct original handlers are required. Neither shared owner, bound target, registration stack nor matching growth is a shared release action. Keep ambiguous rows singleton. No new candidates.",
+  "gate": "Require fewer negative top-3 AND top-10 first inspections in BOTH frozen R4 browser captures, no lower object hit or independent-cause coverage on previous or new controls. Report fully expanded objects, collisions, child-only targets, per-cause distinct-group assignment. Secondary gains on new controls cannot substitute for the original gate. No product promotion on failure.",
+  "identity": "Caller declared. Labels are object IDs of mounted receivers in cycle one. In multi-cause cases one labelled receiver per independently switchable subscription lane. Oracle opened only after CLI and review output. Separate omitted, selected-unranked, absent, and no output.",
+  "library": {
+    "name": "jquery",
+    "version": "3.7.1",
+    "url": "https://code.jquery.com/jquery-3.7.1.min.js",
+    "integrity": "sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=",
+    "on": "https://api.jquery.com/on/",
+    "off": "https://api.jquery.com/off/"
+  },
+  "cases": [
+    {
+      "id": "F01",
+      "split": "development",
+      "kind": "browser-control",
+      "workload": "transfer",
+      "positive": false,
+      "labels": 1,
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "F02",
+      "split": "development",
+      "kind": "browser-control",
+      "workload": "shared",
+      "positive": false,
+      "labels": 1,
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "P01",
+      "split": "holdout",
+      "kind": "browser-control",
+      "workload": "independent",
+      "positive": true,
+      "labels": 2,
+      "presence": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "P02",
+      "split": "holdout",
+      "kind": "browser-control",
+      "workload": "manual-independent",
+      "positive": true,
+      "labels": 2,
+      "presence": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "N01",
+      "split": "holdout",
+      "kind": "browser-control",
+      "workload": "move-all",
+      "positive": false,
+      "labels": 1,
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "N02",
+      "split": "holdout",
+      "kind": "browser-control",
+      "workload": "singleton",
+      "positive": false,
+      "labels": 1,
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "N03",
+      "split": "holdout",
+      "kind": "browser-control",
+      "workload": "bounded-panel",
+      "positive": false,
+      "labels": 1,
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "J01",
+      "split": "holdout",
+      "kind": "real-library",
+      "workload": "jquery-open",
+      "positive": true,
+      "labels": 1,
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "J02",
+      "split": "holdout",
+      "kind": "real-library",
+      "workload": "jquery-off",
+      "positive": false,
+      "labels": 1,
+      "presence": [
+        false
+      ]
+    }
+  ],
+  "sourceDiagnostic": "Audit exact receiver prototype and bound implementation in frozen D05. In an independent offline repeat of its unchanged workload record the actual registration stack. Compare a same-site, same-owner, same-event, same-bound-method counterexample with independently switchable lanes, including a one-registration contraction before followup. A source-only collapse is a counterfactual, not an accepted cause merge.",
+  "metrics": "Objects keep their ranks. For each K report label hits and first-hit/MRR, number of distinct causes assignable one-to-one to top groups, representative-only vs child hits, exact negative top-K cards, child expansion and full inspected objects. Failed captures/CLI separated; missed evaluable targets count zero."
+}
