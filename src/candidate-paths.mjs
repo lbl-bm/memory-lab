@@ -94,39 +94,52 @@ export function searchCandidatePathsWithFallback(heap, index, targetIds, rootIds
   // A meeting without a shortest proof stays incomplete; its literal witness
   // is retained separately so consumers cannot mistake it for a shortest path.
   const prove = state => state.best && state.best.distance <= front.completeRadius + state.completeRadius;
-  let active = states.length;
-  while (active && result.stats.examinedEdges < maxEdges) {
-    for (const state of states) {
-      if (state.done || result.stats.examinedEdges === maxEdges) continue;
-      if (!state.started) { state.started = true; fallback.searches++; }
+  // Keep a cursor on each active BFS. Advancing an adjacency iterator decodes
+  // a heap edge, so request its next item only while a global slot remains.
+  function takeTurn(state) {
+    if (!state.started) { state.started = true; fallback.searches++; }
+    while (true) {
       const current = state.queue[state.head], record = state.records.get(current);
-      for (const edge of index.incomingEdges(describe(current).id)) {
-        if (result.stats.examinedEdges === maxEdges) break;
-        result.stats.examinedEdges++; fallback.examinedEdges++;
-        if (edge.type === 'weak' || state.records.has(edge.source.nodeIndex)) continue;
-        if (record.depth === result.limits.maxDepth) { state.depthPruned = true; continue; }
-        if (state.records.size === result.limits.maxNodes) { finish(state, 'incomplete', 'node-limit'); break; }
-        const source = edge.source.nodeIndex, depth = record.depth + 1;
-        state.records.set(source, { depth, next: current, edge: edge.edgeIndex }); state.queue.push(source);
-        if (front.parent[source] !== -1) {
-          const distance = front.depths[source] + depth;
-          if (distance <= result.limits.maxDepth && (!state.best || distance < state.best.distance)) state.best = { node: source, distance };
+      state.incoming ??= index.incomingEdges(describe(current).id)[Symbol.iterator]();
+      const item = state.incoming.next();
+      if (item.done) {
+        state.incoming = null;
+        state.head++;
+        if (state.head === state.layerEnd) {
+          state.completeRadius = Math.min(record.depth + 1, result.limits.maxDepth);
+          if (prove(state)) return finish(state, 'path-found', 'bidirectional-distance-bound');
+          state.layerEnd = state.queue.length;
         }
-        // A root encountered by reverse BFS independently proves a shortest path.
-        if (roots.has(source)) { finish(state, 'path-found', 'reverse-root-shortest'); break; }
+        if (state.head === state.queue.length) {
+          return finish(state, state.depthPruned ? 'incomplete' : 'no-path-under-policy', state.depthPruned ? 'depth-limit' : 'frontier-exhausted');
+        }
+        continue;
       }
-      if (state.done) { active--; continue; }
-      // An edge-budget stop may occur in the middle of a node. Do not declare
-      // the layer complete in that case, even if its last examined edge met.
-      if (result.stats.examinedEdges === maxEdges) continue;
-      state.head++;
-      if (state.head === state.layerEnd) {
-        state.completeRadius = Math.min(record.depth + 1, result.limits.maxDepth);
-        if (prove(state)) { finish(state, 'path-found', 'bidirectional-distance-bound'); active--; continue; }
-        state.layerEnd = state.queue.length;
+      const edge = item.value;
+      result.stats.examinedEdges++; fallback.examinedEdges++;
+      if (edge.type === 'weak' || state.records.has(edge.source.nodeIndex)) return;
+      if (record.depth === result.limits.maxDepth) { state.depthPruned = true; return; }
+      if (state.records.size === result.limits.maxNodes) return finish(state, 'incomplete', 'node-limit');
+      const source = edge.source.nodeIndex, depth = record.depth + 1;
+      state.records.set(source, { depth, next: current, edge: edge.edgeIndex }); state.queue.push(source);
+      if (front.parent[source] !== -1) {
+        const distance = front.depths[source] + depth;
+        if (distance <= result.limits.maxDepth && (!state.best || distance < state.best.distance)) state.best = { node: source, distance };
       }
-      if (state.head === state.queue.length) { finish(state, state.depthPruned ? 'incomplete' : 'no-path-under-policy', state.depthPruned ? 'depth-limit' : 'frontier-exhausted'); active--; }
+      if (roots.has(source)) finish(state, 'path-found', 'reverse-root-shortest');
+      return;
     }
+  }
+  // Use snapshot IDs only to break ties for the last partial round. Keep the
+  // caller's result order and each target's own adjacency and BFS order.
+  const active = states.slice().sort((a, b) => a.target.id - b.target.id);
+  let turn = 0;
+  while (active.length && result.stats.examinedEdges < maxEdges) {
+    const state = active[turn];
+    takeTurn(state);
+    if (state.done) active.splice(turn, 1);
+    else turn++;
+    if (turn === active.length) turn = 0;
   }
   for (const state of states) if (!state.done) finish(state, 'incomplete', 'edge-limit');
   return { ...result, traversal: 'shared-prefix-with-certified-bidirectional-search', forward, fallback };

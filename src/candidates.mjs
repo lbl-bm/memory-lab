@@ -1,4 +1,5 @@
 import { readFile, stat } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { censusObjects, compareCensuses, validatePoints } from './snapshot-growth.mjs';
@@ -10,6 +11,7 @@ import { loadProbeAccounting, subtractProbeOwned } from './candidate-accounting.
 import { compareSurvivorFamilies } from './survivor-candidates.mjs';
 import { SortedSnapshotIds } from './snapshot-id-set.mjs';
 import { collectCandidateSourceHints, candidateSourceLimits } from './candidate-source-hints.mjs';
+import { missingRetentionEvidence, rankRetentionLeads, unknownRetentionRanking } from './retention-ranking.mjs';
 
 export const candidateLimits = Object.freeze({ maxPoints: 12, maxInputBytes: 256 * 1024 ** 2, maxGroups: 16, maxInstancesPerGroup: 8, maxInstances: 64, maxTotalPathEdges: 200000, maxOldSpaceMiB: 512, timeoutMs: 60000 });
 const keyOf = group => group.familyKey ?? JSON.stringify([group.type, group.name]);
@@ -81,10 +83,17 @@ export function selectCandidateInstances(points, comparison, indexes, options) {
     omittedInstanceCount: groups.reduce((sum, group) => sum + group.omittedInstanceCount, 0), unselectedGroupInstanceCounts: 'not-enumerated' };
 }
 
-export async function analyzeCandidateSeries(seriesPath) {
+export async function analyzeCandidateSeries(seriesPath, { rankRetention = false } = {}) {
   const started = performance.now(), absolute = resolve(seriesPath);
   if ((await stat(absolute)).size > 1024 ** 2) throw Error('Candidate series exceeds 1 MiB');
-  const series = JSON.parse(await readFile(absolute, 'utf8')), options = validateCandidateSeries(series);
+  const series = JSON.parse(await readFile(absolute, 'utf8'));
+  if (rankRetention && series?.schemaVersion === '0.1.0') {
+    const reason = await missingRetentionEvidence(series, absolute);
+    if (reason) return { schemaVersion: '0.1.0', capability: 'multiple-growth-candidates', status: 'incomplete',
+      input: { seriesPath: absolute }, retentionRanking: unknownRetentionRanking(reason, { inspectedInstanceCount: 0 }),
+      resources: { elapsedMs: performance.now() - started, maxRssKiB: process.resourceUsage().maxRSS } };
+  }
+  const options = validateCandidateSeries(series);
   const points = series.points.map(point => ({ phase: point.phase, cycle: point.cycle, path: resolve(dirname(absolute), point.path), ...(point.probeAccountingPath ? { probeAccountingPath: resolve(dirname(absolute), point.probeAccountingPath) } : {}) }));
   const accounting = new Map(), accountingSummaries = [], rawCensuses = [], nameCensuses = [], familyMetadata = [];
   const readHeap = async (point, bindAccounting = false) => {
@@ -124,7 +133,11 @@ export async function analyzeCandidateSeries(seriesPath) {
   let index = buildIncomingIndex(heap);
   const validatedGraphSize = { nodeCount: index.stats.nodeCount, edgeCount: index.stats.edgeCount };
   const paths = searchCandidatePathsWithFallback(heap, index, selection.groups.flatMap(group => group.instances.map(instance => instance.nodeId)), series.rootIds, { maxEdges: candidateLimits.maxTotalPathEdges });
-  for (const group of selection.groups) for (const instance of group.instances) instance.path = paths.results.get(instance.nodeId);
+  const pathCheckpoint = rankRetention ? { phase: points[last].phase, cycle: points[last].cycle } : null;
+  for (const group of selection.groups) for (const instance of group.instances) {
+    instance.path = paths.results.get(instance.nodeId);
+    if (pathCheckpoint) instance.path.checkpoint = pathCheckpoint;
+  }
   const sourceHints = collectCandidateSourceHints(heap, selection.groups.flatMap(group => group.instances), { scripts: series.scripts ?? [] }, index);
   const hintsById = new Map(sourceHints.records.map(record => [record.nodeId, record]));
   for (const group of selection.groups) for (const instance of group.instances) instance.sourceHints = hintsById.get(instance.nodeId);
@@ -141,11 +154,20 @@ export async function analyzeCandidateSeries(seriesPath) {
     for (const group of selection.groups) for (const instance of group.instances) instance.declaredGraph = { status: 'unavailable', reason: error.code };
   }
   heap = null; global.gc?.();
+  const readBoundHeap = async (point, expectedDigest) => {
+    if ((await stat(point.path)).size > candidateLimits.maxInputBytes) throw Error('Candidate snapshot exceeds 256 MiB');
+    const bytes = await readFile(point.path);
+    if (bytes.length > candidateLimits.maxInputBytes) throw Error('Candidate snapshot exceeds 256 MiB');
+    if (createHash('sha256').update(bytes).digest('hex') !== expectedDigest) return null;
+    return JSON.parse(bytes.toString('utf8'));
+  };
+  const retentionRanking = rankRetention ? await rankRetentionLeads(points, selection, readHeap, series, readBoundHeap) : null;
   const pathIncompleteCount = selection.groups.flatMap(group => group.instances).filter(instance => instance.path.outcome === 'incomplete').length;
   const witnessPathCount = selection.groups.flatMap(group => group.instances).filter(instance => instance.path.witnessPath).length;
   const provenShortestPathCount = selection.groups.flatMap(group => group.instances).filter(instance => instance.path.outcome === 'path-found').length;
   const truncated = selection.omittedGroupCount > 0 || selection.omittedInstanceCount > 0 || pathIncompleteCount > 0 || sourceHints.status === 'incomplete' || graphSummary.status === 'incomplete' || accountingSummaries.some(row => !row.complete);
   return { schemaVersion: '0.1.0', status: truncated ? 'incomplete' : 'completed', capability: 'multiple-growth-candidates',
+    ...(rankRetention ? { retentionRanking } : {}),
     input: { seriesPath: absolute, identity: { ...series.identity, authority: 'caller-declared; not authenticated' }, points, rootIds: series.rootIds, scriptLabelCount: series.scripts?.length ?? 0 },
     candidateGroupCount: comparison.candidateCount, noncandidateGroupCount: comparison.groups.length - comparison.candidateCount,
     screening: { method: 'continuous-growth-or-repeated-new-identity', unresolvedCandidateCount: comparison.unresolvedCandidateCount, unresolvedDefinition: comparison.unresolvedDefinition, rule: comparison.rule, interpretation: 'Strict growth is retained. Additionally, baseline-absent final-back objects observed in at least two back snapshots form survivor candidates. Stable caches can qualify; none of these classes certifies a defect. Followup count changes and object identity survival are separate facts.' },

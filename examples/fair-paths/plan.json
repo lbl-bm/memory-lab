@@ -1,0 +1,248 @@
+{
+  "r4": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "history": "R9 results.json locks all historical reference outputs and raw manifests. Include 134 R3-R8 case captures and 68 R9 case horizons. Report separate horizons and repeat; never double the number of independent business cases.",
+  "hypothesis": "At identical selected objects, declared roots, evidence rules and global edge cap, one reverse incoming edge per active target per turn prevents an unbounded adjacency list from starving short verifiable paths. Deterministic numeric target identity order breaks only the final partial round; preserve per-target BFS and report order.",
+  "selection": {
+    "maxGroups": 16,
+    "maxInstancesPerGroup": 8,
+    "maxInstances": 64
+  },
+  "cycles": 5,
+  "labelCycle": 1,
+  "limits": {
+    "maxEdges": 200000,
+    "forwardFraction": 0.25,
+    "maxDepth": 64,
+    "maxNodes": 50000,
+    "workerOldSpaceMiB": 512,
+    "maxPeakRssMiB": 768,
+    "maxWorkerMs": 60000,
+    "maxSeries": 12
+  },
+  "plan": "All case labels are first mount CDP identities. Score all objects, including unrelated first and later cohorts. Independent raw followup presence and functional probes are evaluation only. Normal warm rows and mixed bystanders count in review costs. Nested named holder family scored only after engine freeze. Synthetic checked no strong edge/weak-only, budget boundary, ties and invalid evidence.",
+  "orders": [
+    "natural",
+    "reverse",
+    "rotate-left-1"
+  ],
+  "budgetAudit": "The untouched stock CLI is primary. A diagnostic copy of its import wraps the same solver and snapshot index to reorder the complete input set and count actual yielded edges without changing classification, selection or the graph. Check natural diagnostic against stock. Forward loop reads one edge only after checking cap.",
+  "metrics": "Per target inclusive Hit@3/10, worst rank of equal-evidence block for conservative Hit@3/10 and MRR, miss reciprocal zero. Count all ranked non-target objects at K, negative-only and mixed separately. Record selection and actual path outcome/reason, unknown, actual edge work, runtime and process peak RSS.",
+  "correctnessGate": "Both original regression input orders work, never charge more than global cap, including observed reverse yields. Reordering the same selected set preserves candidate-indexed path results, ties and ranks. Weak/unproved evidence stays unknown. Equal shortest-path distances remain exact under the independent oracle. Unrelated defaults are unchanged.",
+  "qualityGate": "On EACH independent acquisition retain every historical R4 hit, improve held-out conservative Hit or MRR, keep every pure normal and mixed case non-target Top3 and Top10 review count no higher, preserve family/instance selection, caps and unknown anomaly. No clinical or unknown leak claims. Report correctness separately even if this gate fails.",
+  "cases": [
+    {
+      "id": "D0",
+      "split": "development",
+      "form": "indexed-owner",
+      "mode": "evict",
+      "pad": 16,
+      "fan": 16,
+      "positive": [
+        false
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "id": "D1",
+      "split": "development",
+      "form": "indexed-owner",
+      "mode": "keep",
+      "pad": 16,
+      "fan": 16,
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "D2",
+      "split": "development",
+      "form": "indexed-owner",
+      "mode": "keep",
+      "pad": 52128,
+      "fan": 16,
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "D3",
+      "split": "development",
+      "form": "indexed-owner",
+      "mode": "keep",
+      "pad": 52128,
+      "fan": 160128,
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "D4",
+      "split": "development",
+      "form": "indexed-owner",
+      "mode": "warm",
+      "pad": 52128,
+      "fan": 160128,
+      "positive": [
+        false
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "D5",
+      "split": "development",
+      "form": "indexed-owner",
+      "mode": "release",
+      "pad": 52128,
+      "fan": 160128,
+      "positive": [
+        false
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "id": "D6",
+      "split": "development",
+      "form": "indexed-owner",
+      "mode": "weak",
+      "pad": 52128,
+      "fan": 160128,
+      "positive": [
+        false
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "D7",
+      "split": "development",
+      "form": "indexed-owner",
+      "mode": "twins",
+      "pad": 52128,
+      "fan": 160128,
+      "positive": [
+        true,
+        true
+      ],
+      "presence": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "H0",
+      "split": "held-out",
+      "form": "nested-named-owner",
+      "mode": "evict",
+      "pad": 16,
+      "fan": 16,
+      "positive": [
+        false
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "id": "H1",
+      "split": "held-out",
+      "form": "nested-named-owner",
+      "mode": "keep",
+      "pad": 52128,
+      "fan": 16,
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "H2",
+      "split": "held-out",
+      "form": "nested-named-owner",
+      "mode": "keep",
+      "pad": 52128,
+      "fan": 160128,
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "H3",
+      "split": "held-out",
+      "form": "nested-named-owner",
+      "mode": "mixed",
+      "pad": 52128,
+      "fan": 160128,
+      "positive": [
+        true,
+        false
+      ],
+      "presence": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "H4",
+      "split": "held-out",
+      "form": "nested-named-owner",
+      "mode": "outside",
+      "pad": 52128,
+      "fan": 160128,
+      "positive": [
+        false
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "H5",
+      "split": "held-out",
+      "form": "nested-named-owner",
+      "mode": "evict",
+      "pad": 52128,
+      "fan": 160128,
+      "positive": [
+        false
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "id": "H6",
+      "split": "held-out",
+      "form": "nested-named-owner",
+      "mode": "warm",
+      "pad": 52128,
+      "fan": 160128,
+      "positive": [
+        false
+      ],
+      "presence": [
+        true
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "order": [
+      2,
+      3
+    ],
+    "degree": [
+      130,
+      1
+    ],
+    "outcomes": [
+      [
+        2,
+        "incomplete",
+        "edge-limit"
+      ],
+      [
+        3,
+        "incomplete",
+        "edge-limit"
+      ]
+    ],
+    "charged": 128,
+    "forward": 32,
+    "reverse": 96,
+    "yielded": {
+      "2": 97
+    },
+    "searches": 1
+  },
+  {
+    "order": [
+      3,
+      2
+    ],
+    "degree": [
+      130,
+      1
+    ],
+    "outcomes": [
+      [
+        3,
+        "path-found",
+        "reverse-root-shortest"
+      ],
+      [
+        2,
+        "incomplete",
+        "edge-limit"
+      ]
+    ],
+    "charged": 128,
+    "forward": 32,
+    "reverse": 96,
+    "yielded": {
+      "2": 96,
+      "3": 1
+    },
+    "searches": 2
+  }
+]
