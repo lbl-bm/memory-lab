@@ -1,0 +1,413 @@
+{
+  "baseline": "fd21543ea200a1e276ad5d05e4151a9c2dc6bef2",
+  "newAlgorithm": "de06472259120fd44b73b69381b3ba1cda24bb2e",
+  "initialManifest": "0af4b180d5c88ee467c62933fae06fbcaf1b28c38ef6c0cafc9681efbd1e098b",
+  "independentManifest": "6f54257bdd16460748cfdf1b8e337d8429cb6821242e9ac9137172204b58b0a5",
+  "independentSnapshots": 112,
+  "differentSnapshotDigests": 112,
+  "matchingCaseOutcomes": 14,
+  "comparedRankerFields": [
+    "run",
+    "rank",
+    "targetStage",
+    "irrelevantAt3",
+    "irrelevantAt10",
+    "anomaly",
+    "inspected",
+    "unknownRows"
+  ],
+  "browser": "158.0.8127.37",
+  "node": "v24.13.0",
+  "memlab": "2.0.6",
+  "repeatTotals": {
+    "all": {
+      "old": {
+        "planned": 14,
+        "paired": 14,
+        "positives": 7,
+        "negatives": 7,
+        "hit3": 1,
+        "hit10": 2,
+        "mrr": 0.17142857142857143,
+        "selectedTargets": 7,
+        "irrelevantTop3": 6,
+        "irrelevantTop10": 8,
+        "negativeAbnormalVerdicts": 0,
+        "unknownAnomaly": 14,
+        "unknownRanking": 6,
+        "unknownRows": 208,
+        "inspectedRows": 245,
+        "totalMs": 15326
+      },
+      "next": {
+        "planned": 14,
+        "paired": 14,
+        "positives": 7,
+        "negatives": 7,
+        "hit3": 4,
+        "hit10": 5,
+        "mrr": 0.38571428571428573,
+        "selectedTargets": 7,
+        "irrelevantTop3": 6,
+        "irrelevantTop10": 9,
+        "negativeAbnormalVerdicts": 0,
+        "unknownAnomaly": 14,
+        "unknownRanking": 6,
+        "unknownRows": 204,
+        "inspectedRows": 245,
+        "totalMs": 14559
+      }
+    },
+    "dev": {
+      "old": {
+        "planned": 4,
+        "paired": 4,
+        "positives": 2,
+        "negatives": 2,
+        "hit3": 1,
+        "hit10": 1,
+        "mrr": 0.5,
+        "selectedTargets": 2,
+        "irrelevantTop3": 3,
+        "irrelevantTop10": 4,
+        "negativeAbnormalVerdicts": 0,
+        "unknownAnomaly": 4,
+        "unknownRanking": 1,
+        "unknownRows": 9,
+        "inspectedRows": 21,
+        "totalMs": 4099
+      },
+      "next": {
+        "planned": 4,
+        "paired": 4,
+        "positives": 2,
+        "negatives": 2,
+        "hit3": 2,
+        "hit10": 2,
+        "mrr": 0.75,
+        "selectedTargets": 2,
+        "irrelevantTop3": 3,
+        "irrelevantTop10": 4,
+        "negativeAbnormalVerdicts": 0,
+        "unknownAnomaly": 4,
+        "unknownRanking": 1,
+        "unknownRows": 8,
+        "inspectedRows": 21,
+        "totalMs": 4202
+      }
+    },
+    "holdout": {
+      "old": {
+        "planned": 10,
+        "paired": 10,
+        "positives": 5,
+        "negatives": 5,
+        "hit3": 0,
+        "hit10": 1,
+        "mrr": 0.04,
+        "selectedTargets": 5,
+        "irrelevantTop3": 3,
+        "irrelevantTop10": 4,
+        "negativeAbnormalVerdicts": 0,
+        "unknownAnomaly": 10,
+        "unknownRanking": 5,
+        "unknownRows": 199,
+        "inspectedRows": 224,
+        "totalMs": 11227
+      },
+      "next": {
+        "planned": 10,
+        "paired": 10,
+        "positives": 5,
+        "negatives": 5,
+        "hit3": 2,
+        "hit10": 3,
+        "mrr": 0.24,
+        "selectedTargets": 5,
+        "irrelevantTop3": 3,
+        "irrelevantTop10": 5,
+        "negativeAbnormalVerdicts": 0,
+        "unknownAnomaly": 10,
+        "unknownRanking": 5,
+        "unknownRows": 196,
+        "inspectedRows": 224,
+        "totalMs": 10357
+      }
+    },
+    "synthetic": {
+      "old": {
+        "planned": 10,
+        "paired": 10,
+        "positives": 5,
+        "negatives": 5,
+        "hit3": 1,
+        "hit10": 2,
+        "mrr": 0.24,
+        "selectedTargets": 5,
+        "irrelevantTop3": 6,
+        "irrelevantTop10": 8,
+        "negativeAbnormalVerdicts": 0,
+        "unknownAnomaly": 10,
+        "unknownRanking": 2,
+        "unknownRows": 31,
+        "inspectedRows": 68,
+        "totalMs": 10417
+      },
+      "next": {
+        "planned": 10,
+        "paired": 10,
+        "positives": 5,
+        "negatives": 5,
+        "hit3": 4,
+        "hit10": 5,
+        "mrr": 0.54,
+        "selectedTargets": 5,
+        "irrelevantTop3": 6,
+        "irrelevantTop10": 9,
+        "negativeAbnormalVerdicts": 0,
+        "unknownAnomaly": 10,
+        "unknownRanking": 2,
+        "unknownRows": 27,
+        "inspectedRows": 68,
+        "totalMs": 10048
+      }
+    },
+    "publicLibraries": {
+      "old": {
+        "planned": 4,
+        "paired": 4,
+        "positives": 2,
+        "negatives": 2,
+        "hit3": 0,
+        "hit10": 0,
+        "mrr": 0,
+        "selectedTargets": 2,
+        "irrelevantTop3": 0,
+        "irrelevantTop10": 0,
+        "negativeAbnormalVerdicts": 0,
+        "unknownAnomaly": 4,
+        "unknownRanking": 4,
+        "unknownRows": 177,
+        "inspectedRows": 177,
+        "totalMs": 4909
+      },
+      "next": {
+        "planned": 4,
+        "paired": 4,
+        "positives": 2,
+        "negatives": 2,
+        "hit3": 0,
+        "hit10": 0,
+        "mrr": 0,
+        "selectedTargets": 2,
+        "irrelevantTop3": 0,
+        "irrelevantTop10": 0,
+        "negativeAbnormalVerdicts": 0,
+        "unknownAnomaly": 4,
+        "unknownRanking": 4,
+        "unknownRows": 177,
+        "inspectedRows": 177,
+        "totalMs": 4511
+      }
+    }
+  },
+  "repeatMemlabMs": 19088,
+  "rows": [
+    {
+      "id": "A01",
+      "oldRank": 1,
+      "newRank": 1,
+      "oldNormalTop10": null,
+      "newNormalTop10": null,
+      "memlabClusters": 0,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        1178,
+        1192,
+        1337
+      ]
+    },
+    {
+      "id": "A02",
+      "oldRank": null,
+      "newRank": 2,
+      "oldNormalTop10": null,
+      "newNormalTop10": null,
+      "memlabClusters": 0,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        982,
+        1019,
+        1309
+      ]
+    },
+    {
+      "id": "A03",
+      "oldRank": null,
+      "newRank": null,
+      "oldNormalTop10": 0,
+      "newNormalTop10": 0,
+      "memlabClusters": 0,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        965,
+        1019,
+        1291
+      ]
+    },
+    {
+      "id": "A04",
+      "oldRank": null,
+      "newRank": null,
+      "oldNormalTop10": 4,
+      "newNormalTop10": 4,
+      "memlabClusters": 0,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        974,
+        972,
+        1311
+      ]
+    },
+    {
+      "id": "B01",
+      "oldRank": null,
+      "newRank": 2,
+      "oldNormalTop10": null,
+      "newNormalTop10": null,
+      "memlabClusters": 0,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        987,
+        959,
+        1317
+      ]
+    },
+    {
+      "id": "B02",
+      "oldRank": null,
+      "newRank": 2,
+      "oldNormalTop10": null,
+      "newNormalTop10": null,
+      "memlabClusters": 0,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        962,
+        967,
+        1331
+      ]
+    },
+    {
+      "id": "B03",
+      "oldRank": 5,
+      "newRank": 5,
+      "oldNormalTop10": null,
+      "newNormalTop10": null,
+      "memlabClusters": 0,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        995,
+        976,
+        1336
+      ]
+    },
+    {
+      "id": "B04",
+      "oldRank": null,
+      "newRank": null,
+      "oldNormalTop10": 0,
+      "newNormalTop10": 0,
+      "memlabClusters": 0,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        901,
+        841,
+        1367
+      ]
+    },
+    {
+      "id": "B05",
+      "oldRank": null,
+      "newRank": null,
+      "oldNormalTop10": 4,
+      "newNormalTop10": 5,
+      "memlabClusters": 0,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        1216,
+        1019,
+        1311
+      ]
+    },
+    {
+      "id": "B06",
+      "oldRank": null,
+      "newRank": null,
+      "oldNormalTop10": 0,
+      "newNormalTop10": 0,
+      "memlabClusters": 0,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        1257,
+        1084,
+        1331
+      ]
+    },
+    {
+      "id": "C01",
+      "oldRank": null,
+      "newRank": null,
+      "oldNormalTop10": null,
+      "newNormalTop10": null,
+      "memlabClusters": 1,
+      "targetOnRepresentativePath": true,
+      "ms": [
+        1462,
+        1219,
+        1507
+      ]
+    },
+    {
+      "id": "C02",
+      "oldRank": null,
+      "newRank": null,
+      "oldNormalTop10": 0,
+      "newNormalTop10": 0,
+      "memlabClusters": 0,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        1299,
+        1230,
+        1493
+      ]
+    },
+    {
+      "id": "C03",
+      "oldRank": null,
+      "newRank": null,
+      "oldNormalTop10": null,
+      "newNormalTop10": null,
+      "memlabClusters": 2,
+      "targetOnRepresentativePath": true,
+      "ms": [
+        1084,
+        1040,
+        1445
+      ]
+    },
+    {
+      "id": "C04",
+      "oldRank": null,
+      "newRank": null,
+      "oldNormalTop10": 0,
+      "newNormalTop10": 0,
+      "memlabClusters": 1,
+      "targetOnRepresentativePath": false,
+      "ms": [
+        1064,
+        1022,
+        1402
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "set": "r7-primary",
+      "cases": 14,
+      "manifest": "f180729421275f9f0b7cc210ab590e01fe553e3aa5e9000c52cbe4f384bdba24",
+      "rankingAndRegistrationSha256": "56e87cb47647078df073b5227ded2c7399101ec6259becbc628184a8076086d4"
+    },
+    {
+      "set": "r7-repeat",
+      "cases": 14,
+      "manifest": "d224514dcea5e980dc493965b70a3af789db178116def1a886c14511aafbc0c1",
+      "rankingAndRegistrationSha256": "8ec43ceb7230c3d85847d92d84bc91945e26703b73571819cb466225c2fec7c3"
+    }
+  ],
+  "independentCasePairs": 14,
+  "allInputCaseCaptures": 116,
+  "newCaseCapturesReplayed": 28,
+  "historicalR4OrderPreserved": true,
+  "scoredR6Losses": 10,
+  "conditionalGate": true,
+  "unrestrictedGate": false,
+  "decision": "retain-R4"
+}

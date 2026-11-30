@@ -1,0 +1,231 @@
+{
+  "unit": "initial review of a verified release action or one object",
+  "status": "observed",
+  "reason": null,
+  "objectCount": 4,
+  "groupCount": 1,
+  "folded": 3,
+  "authority": "Caller-collected post-followup intervention. A group describes one observed removal operation. Other retaining paths, release obligations and anomaly remain unresolved.",
+  "anomaly": "unknown",
+  "groups": [
+    {
+      "rank": 1,
+      "representativeId": 99119,
+      "firstObjectRank": 1,
+      "releaseHandleId": 70621,
+      "unit": "observed-registration-release",
+      "reason": "one-native-abort-removed-these-registrations",
+      "folded": 3,
+      "children": [
+        {
+          "nodeId": 99119,
+          "name": "Subscription",
+          "familyKey": "[\"object\",\"direct-prototype-edge\",70607]",
+          "status": "persistent-retention-lead",
+          "rootId": 37237,
+          "holderId": 99177,
+          "consecutiveCloses": 5,
+          "observations": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "growthBasis": "registered-listener-cohort",
+          "growthHolderId": 37237,
+          "growthOccupancy": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5
+          ],
+          "observedPath": {
+            "checkpoint": {
+              "phase": "back",
+              "cycle": 5
+            },
+            "registration": {
+              "rootId": 37237,
+              "backendNodeId": 1,
+              "eventType": "review-cycle",
+              "capture": false,
+              "originalHandlerId": 99177
+            },
+            "edges": [
+              {
+                "sourceId": 99177,
+                "targetId": 99119,
+                "type": "internal",
+                "nameOrIndex": "bound_this"
+              }
+            ]
+          },
+          "recentGrowth": 2,
+          "rank": 1
+        },
+        {
+          "nodeId": 151859,
+          "name": "Subscription",
+          "familyKey": "[\"object\",\"direct-prototype-edge\",70607]",
+          "status": "persistent-retention-lead",
+          "rootId": 37237,
+          "holderId": 152101,
+          "consecutiveCloses": 4,
+          "observations": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "growthBasis": "registered-listener-cohort",
+          "growthHolderId": 37237,
+          "growthOccupancy": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5
+          ],
+          "observedPath": {
+            "checkpoint": {
+              "phase": "back",
+              "cycle": 5
+            },
+            "registration": {
+              "rootId": 37237,
+              "backendNodeId": 1,
+              "eventType": "review-cycle",
+              "capture": false,
+              "originalHandlerId": 152101
+            },
+            "edges": [
+              {
+                "sourceId": 152101,
+                "targetId": 151859,
+                "type": "internal",
+                "nameOrIndex": "bound_this"
+              }
+            ]
+          },
+          "recentGrowth": 2,
+          "rank": 2
+        },
+        {
+          "nodeId": 178301,
+          "name": "Subscription",
+          "familyKey": "[\"object\",\"direct-prototype-edge\",70607]",
+          "status": "persistent-retention-lead",
+          "rootId": 37237,
+          "holderId": 178303,
+          "consecutiveCloses": 3,
+          "observations": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "growthBasis": "registered-listener-cohort",
+          "growthHolderId": 37237,
+          "growthOccupancy": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5
+          ],
+          "observedPath": {
+            "checkpoint": {
+              "phase": "back",
+              "cycle": 5
+            },
+            "registration": {
+              "rootId": 37237,
+              "backendNodeId": 1,
+              "eventType": "review-cycle",
+              "capture": false,
+              "originalHandlerId": 178303
+            },
+            "edges": [
+              {
+                "sourceId": 178303,
+                "targetId": 178301,
+                "type": "internal",
+                "nameOrIndex": "bound_this"
+              }
+            ]
+          },
+          "recentGrowth": 2,
+          "rank": 3
+        },
+        {
+          "nodeId": 204967,
+          "name": "Subscription",
+          "familyKey": "[\"object\",\"direct-prototype-edge\",70607]",
+          "status": "persistent-retention-lead",
+          "rootId": 37237,
+          "holderId": 204965,
+          "consecutiveCloses": 2,
+          "observations": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "growthBasis": "registered-listener-cohort",
+          "growthHolderId": 37237,
+          "growthOccupancy": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5
+          ],
+          "observedPath": {
+            "checkpoint": {
+              "phase": "back",
+              "cycle": 5
+            },
+            "registration": {
+              "rootId": 37237,
+              "backendNodeId": 1,
+              "eventType": "review-cycle",
+              "capture": false,
+              "originalHandlerId": 204965
+            },
+            "edges": [
+              {
+                "sourceId": 204965,
+                "targetId": 204967,
+                "type": "internal",
+                "nameOrIndex": "bound_this"
+              }
+            ]
+          },
+          "recentGrowth": 2,
+          "rank": 4
+        }
+      ]
+    }
+  ]
+}

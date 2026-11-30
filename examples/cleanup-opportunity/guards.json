@@ -1,0 +1,719 @@
+{
+  "defaults": [
+    {
+      "case": "historical-J01",
+      "mode": "default",
+      "mdSha256": "ce68b51d947fbea1f566760a1ebed14c3e8e05ace23ba752a444614cf4d9b6b0",
+      "jsonWithoutResourcesSha256": "d2ed8e872f16558f45e69a13962746b7a363bcf46fcf09569687f188fe692cc9"
+    },
+    {
+      "case": "historical-J01",
+      "mode": "R4 ranking",
+      "mdSha256": "cd6f311553bfcacc04d85ae93a9fa853d325ca298bb2721ce445d405f2997bc4",
+      "jsonWithoutResourcesSha256": "54a358cff1ce101f265352e527efcb979e1b4fd8dfc6b5634fec00162a55795e"
+    },
+    {
+      "case": "historical-J01",
+      "mode": "R6 experiment",
+      "mdSha256": "9c0c3689d0d0374bef9386ce4aefb53f26f550a00eded1b9527f1bbaab9086cb",
+      "jsonWithoutResourcesSha256": "4a8d3b85026d39be00fcd73ed2f6e8b69ff63a07352331e72697921cf955006b"
+    },
+    {
+      "case": "historical-D01",
+      "mode": "default",
+      "mdSha256": "252405bb52edb13958a32a15a3d58bfb303cdd58c28bd7593b2d3d286e228426",
+      "jsonWithoutResourcesSha256": "05a428ebb3b2ae38ce703d6e39a2c9fe8b0642aa499d91e88d27287eecd178e2"
+    },
+    {
+      "case": "historical-D01",
+      "mode": "R4 ranking",
+      "mdSha256": "efaf7ba5498f5d2f6be6c7d9079b70850a5093ed38785548ee2972c2b9fa9ac4",
+      "jsonWithoutResourcesSha256": "856d4686827562ee59fc43183d52d3e3bafc7143b588f4bc31da685911058606"
+    },
+    {
+      "case": "historical-D01",
+      "mode": "R6 experiment",
+      "mdSha256": "2ec04e56a1eb2fed24ff19e9c042f4e38007ed0ce237a4c1e8b40846282974fc",
+      "jsonWithoutResourcesSha256": "ae41a6ad84152b29dc08163b9d9a3c77c9e5f93bf72c2992f9217e6a5f4f8f02"
+    },
+    {
+      "case": "new-D01",
+      "mode": "default",
+      "mdSha256": "2560d8a47f7a5605772bf7a729fbc21c5947a2c5d7d5ea6b570c503892165c43",
+      "jsonWithoutResourcesSha256": "2457f12b64f6ec8909c2448461f1dbd69128d95f1fb13baf017b1ff821e4d117"
+    },
+    {
+      "case": "new-D01",
+      "mode": "R4 ranking",
+      "mdSha256": "6389ddce151ad613799cff6be563d563fbaaba741b67bb161be3ac8344c96774",
+      "jsonWithoutResourcesSha256": "95a20f380f9b2686106217da4e1c6a5b8da770a868754750581e3af950ca61fd"
+    },
+    {
+      "case": "new-D01",
+      "mode": "R6 experiment",
+      "mdSha256": "db1389015b13e40989abe6fba712aeba231ab4cf0b98c1cfbbab7b2e809a6607",
+      "jsonWithoutResourcesSha256": "38c17a0dd1f51496430ce4eaa61422b5164a8932916bc558b7302ccacf9f98e4"
+    },
+    {
+      "case": "new-D03",
+      "mode": "default",
+      "mdSha256": "18ec30f99f2e006d0e6aa885e13a5f8458d1271397da47359cfa7b66eeef4837",
+      "jsonWithoutResourcesSha256": "51bc136ec1289b0fc183a8d1688cc1db72957f2de37d03bb14350866a3b63b5a"
+    },
+    {
+      "case": "new-D03",
+      "mode": "R4 ranking",
+      "mdSha256": "e9072c2de653af4edcdcdae1de9a6471009a8ffa8cf746ac3aa640a04d862c4c",
+      "jsonWithoutResourcesSha256": "f96e96189030a03a2895b926fb9c4879d480550b96e43def98c11b53c484526f"
+    },
+    {
+      "case": "new-D03",
+      "mode": "R6 experiment",
+      "mdSha256": "3632cf6d22db5b00988b7a1bce6b7ade93c8d1fc4ecca0c48b8107f800e95cf7",
+      "jsonWithoutResourcesSha256": "9fb76b4bda38a0a6019d785435fb184eb168588e2bda1f740104885c0cccf9c8"
+    },
+    {
+      "case": "new-L05",
+      "mode": "default",
+      "mdSha256": "b12f83c56ff5c01b00a0b0924b233bb07335dd4efc1cf2f2c15fdb7ec79b1693",
+      "jsonWithoutResourcesSha256": "af4b63ff621bfeffb327a7336c098f9f6abd8cfb1b5862d08a98dbca8aadd2d0"
+    },
+    {
+      "case": "new-L05",
+      "mode": "R4 ranking",
+      "mdSha256": "3b8c8f36b8382a5980963305d3b49d2884eae61cd70fe545bb52cb2b0da824e4",
+      "jsonWithoutResourcesSha256": "e5f2b84e8ef1f266b20852a2acdc84d49fc6becf468afddc2a100c6bd60a6f8e"
+    },
+    {
+      "case": "new-L05",
+      "mode": "R6 experiment",
+      "mdSha256": "b502daaf9fb5182c6628b1a6746942500331d2c9ec43c6936d97de2cbca203b6",
+      "jsonWithoutResourcesSha256": "df5b09dd2c1b03c408b561619b19d033f07fda7b2330fe903e6f4c8b5dd4bf71"
+    },
+    {
+      "case": "new-L06",
+      "mode": "default",
+      "mdSha256": "c64430476eff3b6b7d3e41712b02d2cea886a5b589fe4a84791bab7127ab2c08",
+      "jsonWithoutResourcesSha256": "d04203160d3628999f16580b202301a32fbad57fbdf6c8d5f3a030ab921aeff8"
+    },
+    {
+      "case": "new-L06",
+      "mode": "R4 ranking",
+      "mdSha256": "3a1b000dd00a39c841b0eca01f26030b645192b279ee61aa3ed981d7e323b13e",
+      "jsonWithoutResourcesSha256": "712b7b5f3ffab442255fb9e6bae923a3bd841a45876abbfd46794a59cbeb31f6"
+    },
+    {
+      "case": "new-L06",
+      "mode": "R6 experiment",
+      "mdSha256": "4ca41dd9e9c5a38b6b267e9466d86d9c9ce519dd19de3ff4ce8a813003b338c4",
+      "jsonWithoutResourcesSha256": "850f9de7b46dfb86947931bc421418b4dd90bb1031d33735acfa5d214ca9f14f"
+    }
+  ],
+  "invalid": [
+    {
+      "name": "missing",
+      "reason": "missing-cleanup-evidence",
+      "matched": 0
+    },
+    {
+      "name": "other capture",
+      "reason": "cleanup-session-mismatch",
+      "matched": 0
+    },
+    {
+      "name": "other process",
+      "reason": "cleanup-session-mismatch",
+      "matched": 0
+    },
+    {
+      "name": "old epoch",
+      "reason": "cleanup-session-mismatch",
+      "matched": 0
+    },
+    {
+      "name": "wrong bytes",
+      "reason": "cleanup-checkpoint-mismatch",
+      "matched": 0
+    },
+    {
+      "name": "changed bracket",
+      "reason": "changing-cleanup-bracket",
+      "matched": 0
+    },
+    {
+      "name": "late call",
+      "reason": "cleanup-call-outside-window",
+      "matched": 0
+    },
+    {
+      "name": "different returned promise",
+      "reason": "unbound-disposal-return",
+      "matched": 0
+    },
+    {
+      "name": "method source changed",
+      "reason": "no-source-bound-enrollment",
+      "matched": 0
+    },
+    {
+      "name": "pending until followup",
+      "reason": "completion-not-observed-at-required-stage",
+      "matched": 0
+    },
+    {
+      "name": "wrong scope with matching capture",
+      "reason": "no-source-bound-enrollment",
+      "matched": 0
+    },
+    {
+      "name": "active sibling with copied completion and its actual identities",
+      "reason": "no-confirmed-co-owned-removal",
+      "matched": 0
+    }
+  ],
+  "registrationControls": [
+    {
+      "set": "r7-primary",
+      "id": "L04",
+      "mode": "same callback across namespaces after selective removal",
+      "before": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 122885,
+          "handlerId": 122905,
+          "scopeId": 122933,
+          "promiseId": 122953
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 122889,
+          "handlerId": 122905,
+          "scopeId": 122899,
+          "promiseId": 122913
+        }
+      ],
+      "after": [
+        null,
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 122889,
+          "handlerId": 122905,
+          "scopeId": 122899,
+          "promiseId": 122913
+        }
+      ],
+      "credited": [],
+      "expected": [],
+      "exact": true
+    },
+    {
+      "set": "r7-primary",
+      "id": "L05",
+      "mode": "release and same-identity rebind",
+      "before": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 122657,
+          "handlerId": 122661,
+          "scopeId": 122659,
+          "promiseId": 122883
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 189785,
+          "handlerId": 189803,
+          "scopeId": 189777,
+          "promiseId": 189797
+        }
+      ],
+      "after": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 257717,
+          "handlerId": 122661,
+          "scopeId": 122659,
+          "promiseId": 122883
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 189785,
+          "handlerId": 189803,
+          "scopeId": 189777,
+          "promiseId": 189797
+        }
+      ],
+      "credited": [],
+      "expected": [],
+      "exact": true
+    },
+    {
+      "set": "r7-primary",
+      "id": "L06",
+      "mode": "two live registrations only one completed scope",
+      "before": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 122885,
+          "handlerId": 122905,
+          "scopeId": 122933,
+          "promiseId": 122953
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 122889,
+          "handlerId": 122905,
+          "scopeId": 122899,
+          "promiseId": 122913
+        }
+      ],
+      "after": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 122885,
+          "handlerId": 122905,
+          "scopeId": 122933,
+          "promiseId": 122953
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 122889,
+          "handlerId": 122905,
+          "scopeId": 122899,
+          "promiseId": 122913
+        }
+      ],
+      "credited": [
+        122885
+      ],
+      "expected": [
+        122885
+      ],
+      "exact": true
+    },
+    {
+      "set": "r7-primary",
+      "id": "L09",
+      "mode": "same record in a renewed generation",
+      "before": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 123145,
+          "handlerId": 122727,
+          "scopeId": 117077,
+          "promiseId": 123121
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 190215,
+          "handlerId": 189843,
+          "scopeId": 184189,
+          "promiseId": 189837
+        }
+      ],
+      "after": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 123145,
+          "handlerId": 122727,
+          "scopeId": 117077,
+          "promiseId": 257841
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 190215,
+          "handlerId": 189843,
+          "scopeId": 184189,
+          "promiseId": 189837
+        }
+      ],
+      "credited": [],
+      "expected": [],
+      "exact": true
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L04",
+      "mode": "same callback across namespaces after selective removal",
+      "before": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 122885,
+          "handlerId": 122905,
+          "scopeId": 122933,
+          "promiseId": 122953
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 122889,
+          "handlerId": 122905,
+          "scopeId": 122899,
+          "promiseId": 122913
+        }
+      ],
+      "after": [
+        null,
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 122889,
+          "handlerId": 122905,
+          "scopeId": 122899,
+          "promiseId": 122913
+        }
+      ],
+      "credited": [],
+      "expected": [],
+      "exact": true
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L05",
+      "mode": "release and same-identity rebind",
+      "before": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 122657,
+          "handlerId": 122661,
+          "scopeId": 122659,
+          "promiseId": 122883
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 189785,
+          "handlerId": 189803,
+          "scopeId": 189777,
+          "promiseId": 189797
+        }
+      ],
+      "after": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 257717,
+          "handlerId": 122661,
+          "scopeId": 122659,
+          "promiseId": 122883
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 189785,
+          "handlerId": 189803,
+          "scopeId": 189777,
+          "promiseId": 189797
+        }
+      ],
+      "credited": [],
+      "expected": [],
+      "exact": true
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L06",
+      "mode": "two live registrations only one completed scope",
+      "before": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 122885,
+          "handlerId": 122905,
+          "scopeId": 122933,
+          "promiseId": 122953
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 122889,
+          "handlerId": 122905,
+          "scopeId": 122899,
+          "promiseId": 122913
+        }
+      ],
+      "after": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 122885,
+          "handlerId": 122905,
+          "scopeId": 122933,
+          "promiseId": 122953
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 122889,
+          "handlerId": 122905,
+          "scopeId": 122899,
+          "promiseId": 122913
+        }
+      ],
+      "credited": [
+        122885
+      ],
+      "expected": [
+        122885
+      ],
+      "exact": true
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L09",
+      "mode": "same record in a renewed generation",
+      "before": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 122657,
+          "handlerId": 122661,
+          "scopeId": 122659,
+          "promiseId": 122883
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 189785,
+          "handlerId": 189803,
+          "scopeId": 189777,
+          "promiseId": 189797
+        }
+      ],
+      "after": [
+        {
+          "key": 1,
+          "namespace": "lane1",
+          "recordId": 122657,
+          "handlerId": 122661,
+          "scopeId": 122659,
+          "promiseId": 257717
+        },
+        {
+          "key": 2,
+          "namespace": "lane2",
+          "recordId": 189785,
+          "handlerId": 189803,
+          "scopeId": 189777,
+          "promiseId": 189797
+        }
+      ],
+      "credited": [],
+      "expected": [],
+      "exact": true
+    }
+  ],
+  "controls": [
+    {
+      "set": "r7-primary",
+      "id": "D02",
+      "response": [
+        0
+      ],
+      "afterDrain": [
+        0
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "set": "r7-primary",
+      "id": "D03",
+      "response": [
+        1
+      ],
+      "afterDrain": [
+        1
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "set": "r7-primary",
+      "id": "D04",
+      "response": [
+        1
+      ],
+      "afterDrain": [
+        0
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "set": "r7-primary",
+      "id": "L02",
+      "response": [
+        0
+      ],
+      "afterDrain": [
+        0
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "set": "r7-primary",
+      "id": "L03",
+      "response": [
+        1,
+        1
+      ],
+      "afterDrain": [
+        1,
+        1
+      ],
+      "presence": [
+        true,
+        true
+      ]
+    },
+    {
+      "set": "r7-primary",
+      "id": "L07",
+      "response": [
+        1,
+        0
+      ],
+      "afterDrain": [
+        1,
+        0
+      ],
+      "presence": [
+        true,
+        false
+      ]
+    },
+    {
+      "set": "r7-primary",
+      "id": "L10",
+      "response": [
+        0
+      ],
+      "afterDrain": [
+        0
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "set": "r7-repeat",
+      "id": "D02",
+      "response": [
+        0
+      ],
+      "afterDrain": [
+        0
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "set": "r7-repeat",
+      "id": "D03",
+      "response": [
+        1
+      ],
+      "afterDrain": [
+        1
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "set": "r7-repeat",
+      "id": "D04",
+      "response": [
+        1
+      ],
+      "afterDrain": [
+        0
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L02",
+      "response": [
+        0
+      ],
+      "afterDrain": [
+        0
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L03",
+      "response": [
+        1,
+        1
+      ],
+      "afterDrain": [
+        1,
+        1
+      ],
+      "presence": [
+        true,
+        true
+      ]
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L07",
+      "response": [
+        1,
+        0
+      ],
+      "afterDrain": [
+        1,
+        0
+      ],
+      "presence": [
+        true,
+        false
+      ]
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L10",
+      "response": [
+        0
+      ],
+      "afterDrain": [
+        0
+      ],
+      "presence": [
+        false
+      ]
+    }
+  ],
+  "invalidFlagCombinations": 2
+}
