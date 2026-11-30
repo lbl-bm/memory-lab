@@ -1,0 +1,81 @@
+{
+  "round": 17,
+  "base": "78446732a76842e2000c7d08de96906ba43ecaed",
+  "default": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "counterexample": {
+    "reportSha256": "f63d00453e6c110a796a268178b6252e913913e2f58e9fb36875b2b215cec6cd",
+    "instances": [
+      "fff9ab502f1676ce6def59df8bbe15c341d26de66c3cb80df76ae8d4912a4e96",
+      "9bdfc4e22aefd873c4f633470da8b79c7300a1ec37d1fac531b0a27a19f8bd96",
+      "428269161c73323593d972dafa2ceb04ae551fb455bd3e1f3571a29ae8ba97b4",
+      "e69c6d5e4cdcd1aed2fea3a5521e8630102e76ebb70d463d68518d47618399ff"
+    ],
+    "ablation": "Both business contracts on each identical R16 window must get the exact same R4 fallback without new evidence. Never backfill receipts. Fresh terminal and standby inputs score with and without receipts. Keep unmatched open scopes unknown."
+  },
+  "hypothesis": "On an isolated, explicitly governed Web Locks workspace, a genuine public terminal operation and its native completion on a specific receiver, followed by an exclusive retirement lock with no queued demand over three post-action checkpoints, can prioritize an independently heap-discovered surviving wrapper at its original ordinary owner slot. Check all incoming references to the wrapper. Scope and native receiver are capability identities, never the wrapper ID. Root table and slot must match on every checkpoint. One-shot receipt cannot establish whole-app lifetime or exclude future external uses.",
+  "mechanisms": [
+    "A local event subscription using AbortController.abort(), native signal state transition, real event delivery/removal",
+    "A local writable output session using WritableStreamDefaultWriter.close(), its returned and closed promises, real writes/sink close. This second native mechanism is held out until scorer freeze."
+  ],
+  "cases": {
+    "omission": [
+      true
+    ],
+    "released": [
+      false
+    ],
+    "standby": [
+      false
+    ],
+    "sibling": [
+      true,
+      false
+    ],
+    "second-lease": [
+      false
+    ],
+    "second-owner": [
+      false
+    ],
+    "queued": [
+      false
+    ],
+    "rebound": [
+      false,
+      false
+    ],
+    "unfinished": [
+      false
+    ],
+    "unattested": [
+      true
+    ]
+  },
+  "resources": {
+    "groups": 16,
+    "objects": 64,
+    "perGroup": 8,
+    "total": 200000,
+    "incrementalCap": 12000,
+    "incomingSlice": 128,
+    "outgoingSlice": 128,
+    "receiptBytes": 65536,
+    "lockRows": 32,
+    "workerMs": 60000,
+    "workerKiB": 786432
+  },
+  "bindings": "No extra active heap or tracking. Five ordinary snapshots A, back1 (the overview return while still armed), back2/back3 and followup. Reuse the ordinary validated index while it exists in the census. Charge every new local lookup, outgoing boundary comparison, edge and result comparison before shared path search. Hash bytes on existing reads; report bytes, extra reads/parses, CDP heap/receipt/resource/oracle costs separately. Bound scalar journal from caller, native lock snapshots include every raw held/pending row within the bounded origin. Release temporary handles before the next snapshot.",
+  "negativeControls": [
+    "full release and verified GC",
+    "legitimate standby with actual later reuse",
+    "a truly active sibling in same table",
+    "native termination with second legitimate same-scope lease",
+    "another legal direct owner even if native exclusive was granted",
+    "later request queued behind actual exclusive lock",
+    "same scope and slot reused for a new receiver",
+    "termination requested, completion unobserved",
+    "existing positive ordinary bytes with no accepted source",
+    "wrong scope, wrong snapshot, reordered, duplicate or missing completion, changed content or mismatched session, removed receipt, wrong receiver and foreign lock key"
+  ],
+  "measure": "Fixed equal denominators across four plain baselines (R4/R14/R15/R16), compatible R16 strict, and R17 conditional/no evidence. Both acquisitions use fresh processes. Report individual target worst-tie rank, Hit@1/3/10, MRR including misses, normal and mixed top reviews, raw baseline paths and candidates, all incremental diagnostic paths/unknowns, activity/cost including fresh-process wall and RSS. Use actual CLI. An object-level conditional ranking gain requires improved hits in both batches with no lost historical ranks, no extra non-target top entries and no additional non-target suspected paths; count unresolved manual review separately and disallow claims of unchanged total effort if it grows. Default remains R4. No post-hoc changes to ranking thresholds or verdict manufacture. No evidence on legacy assets reproduces the exact R4 ranking. R14/15 paired historical source results remain separate."
+}

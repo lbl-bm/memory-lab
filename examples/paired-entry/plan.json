@@ -1,0 +1,151 @@
+{
+  "round": 12,
+  "base": "1a819e9fd152c6f7bb0a62748b73bde90e746312",
+  "default": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "hypothesis": "Use a verified public-scope registration contrast to admit one baseline-absent, R4-eligible survivor before object scoring. Reuse the frozen R11 decision and ranking functions. The normal CLI and the original paired flag remain controls.",
+  "casePolicy": "All 232 historical single-arm windows and 38 previous R11 paired windows are regression/development, including former holdouts. Freeze new work before seeing their scores. Repeat two independent Chromium process pairs per new case, reverse arm order on repeat. Keep misses, invalid arms and failures in their planned denominators.",
+  "neutralEntry": "At most one previously unsampled R11-qualified receiver from one family. Prefer existing family screening order; equal structurally supported objects are ordered by their original within-isolate sampling order (display no causal preference). Keep every already pair-qualified selected receiver. If necessary replace the lowest existing family with at most two sampled members; retain cardinality by filling any spare slot from normally eligible existing cohorts. Record every displaced and added ID. Never rank an ambiguous admission. No app, constructor, case, oracle, label or user-provided target arguments.",
+  "budgets": {
+    "groups": 16,
+    "perGroup": 8,
+    "objects": 64,
+    "pathWork": 200000,
+    "pairHeaps": 12,
+    "pairBytes": 536870912,
+    "perHeapBytes": 67108864,
+    "peakWorkerKiB": 786432,
+    "workerOldMiB": 512,
+    "pairWallMs": 90000,
+    "groupSwaps": 1,
+    "maxDisplacedObjects": 2
+  },
+  "resourcePolicy": "Account cold input verification, index construction, node rows, edge rows, installed-listener probes, candidate census and ordinary literal traversal. Use a strict 200000-unit cold admission gate including extra paired graph indexing and scans plus literal path work. No second unlimited path search. Retain R4 selection/ranks for an unaffordable or invalid cold pair. Additionally measure the isolated selection effect using the already-required R11 verifier in a shared, in-process ablation: no external receipt, no new holder search, no externally supplied receiver IDs. Charge the full common verifier cost and never credit a warm or shared-index result toward the cold gate. Pure format decoding/hashing bytes and unchanged mandatory R4 preprocessing have separate measured ledgers.",
+  "frozenNew": [
+    {
+      "id": "C1",
+      "mode": "terminal",
+      "positive": [
+        true
+      ],
+      "ordinary": [
+        true
+      ],
+      "reference": [
+        false
+      ]
+    },
+    {
+      "id": "C2",
+      "mode": "clean",
+      "positive": [
+        false
+      ],
+      "ordinary": [
+        false
+      ],
+      "reference": [
+        false
+      ]
+    },
+    {
+      "id": "C3",
+      "mode": "reversible",
+      "positive": [
+        false
+      ],
+      "ordinary": [
+        true
+      ],
+      "reference": [
+        true
+      ]
+    },
+    {
+      "id": "C4",
+      "mode": "sibling",
+      "positive": [
+        true,
+        false
+      ],
+      "ordinary": [
+        true,
+        true
+      ],
+      "reference": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "C5",
+      "mode": "wrong",
+      "positive": [
+        true
+      ],
+      "ordinary": [
+        true
+      ],
+      "reference": [
+        true
+      ]
+    },
+    {
+      "id": "T1",
+      "mode": "terminal",
+      "positive": [
+        true
+      ],
+      "ordinary": [
+        true
+      ],
+      "reference": [
+        false
+      ]
+    },
+    {
+      "id": "T2",
+      "mode": "clean",
+      "positive": [
+        false
+      ],
+      "ordinary": [
+        false
+      ],
+      "reference": [
+        false
+      ]
+    },
+    {
+      "id": "T3",
+      "mode": "same-owner",
+      "positive": [
+        true,
+        false
+      ],
+      "ordinary": [
+        true,
+        true
+      ],
+      "reference": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "T4",
+      "mode": "saved",
+      "positive": [
+        false
+      ],
+      "ordinary": [
+        true
+      ],
+      "reference": [
+        true
+      ]
+    }
+  ],
+  "newForms": "C: unmodified Chart.js 4.5.1 lifecycle of a bar chart, ordinary closing versus one public destroy, full RGBA pixel hashes before/after a real data update, a separate checked live sibling, reversible detach/reattach of the same canvas and same chart followed by successful redraw. Chart's numeric registry key only in external same-process oracle. Terminal missed destroy is application misuse, not an upstream bug. T: independently reserved keyboard audition control on a persistent native DOM toolbar, public add/removeEventListener, independently checked cancellation response, second same-scope consumer and separately saved instance. Both are scored only after engine freeze; family-specific collectors cannot change entry rules.",
+  "gates": "Per acquisition: at least one new cold held-out positive at conservative top 3/10 versus R11, zero lost previous hits, no per-case increase in pure-normal or mixed non-target Top 3/10 or optional non-target path/receiver diagnostic volume, exact fallback, exact budgets and equal sampled count. Report both families independently; no public-library generalization without a new named-library hit. Shared-verifier ceiling cannot rescue a cold failure. Incident data are caller assertions. Never infer anomaly, exclusive holder, or production leak.",
+  "metrics": "Per case object membership, first/rank/tie and conservative MRR, positive denominators including failures, normal and mixed non-target review @3/@10, optional receiver/path counts, displaced candidates, actual bytes/work, wall and peak worker RSS; compare R4, R11 and selection-only R12 on the same hashed usual/pair files."
+}

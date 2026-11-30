@@ -1,0 +1,60 @@
+{
+  "initialEngine": "4c5e2c5d8a888127ec7fa4c73fe973802a7373c1",
+  "initialInputs": "3008042",
+  "reason": "Code inspection before reading held-out ranking results found the visible-control census alone cannot establish exclusive scope when a background consumer has a different callback source. Independently matched, live routes on a second receiver in both arms make consumer attribution unknown for that public scope. Preserve the original engine and inputs; rerun all original denominators with the corrected engine.",
+  "gate": "Original 16-case and historical denominators and quality gate stay fixed. The following independent conformance cohort is reported separately and cannot rescue failures on the preregistered primary gate. Freeze the corrected engine before collecting/scoring it. Require zero added normal/mixed review per case and full abstention on a persisting second receiver in the same scope.",
+  "cases": [
+    {
+      "id": "S1",
+      "split": "confirmation",
+      "family": "explicit-listener",
+      "mode": "standard",
+      "positive": [
+        true
+      ],
+      "expectedUsual": [
+        true
+      ],
+      "expectedReference": [
+        false
+      ]
+    },
+    {
+      "id": "S2",
+      "split": "confirmation",
+      "family": "explicit-listener",
+      "mode": "background",
+      "positive": [
+        true,
+        false
+      ],
+      "expectedUsual": [
+        true,
+        true
+      ],
+      "expectedReference": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "S3",
+      "split": "confirmation",
+      "family": "explicit-listener",
+      "mode": "side",
+      "positive": [
+        true,
+        false
+      ],
+      "expectedUsual": [
+        true,
+        true
+      ],
+      "expectedReference": [
+        false,
+        true
+      ]
+    }
+  ],
+  "action": "Public EventTarget.removeEventListener with the exact lexical callback. Probe cancellation of a real cancelable browser event independently before/after. Background callbacks have a different source site and event type. S2 shares the same public event owner without a second visible view; S3 has a separate owner. Full targets, acquisition methods and order, resource limits, ties and missing-input behavior follow the original plan."
+}

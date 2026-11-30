@@ -2,11 +2,12 @@ import { buildIncomingIndex } from './incoming-index.mjs';
 
 // Snapshot-edge families, not a claim about JS [[Prototype]] or constructor identity.
 // V8 can expose an own property and its prototype reference under the same name.
-export function censusCandidateFamilies(heap, { excludedIds = new Set(), keys = null, collectIds = false } = {}) {
+export function censusCandidateFamilies(heap, { excludedIds = new Set(), keys = null, collectIds = false, onValidatedIndex = null } = {}) {
   if (!(excludedIds instanceof Set) || (keys !== null && !(keys instanceof Set)) || typeof collectIds !== 'boolean') throw Error('Candidate family exclusions/keys must be Sets and collectIds must be boolean');
   // Reuse the strict raw graph validator before decoding edge ranges. The reverse
   // index is temporary and is not retained in the returned per-snapshot census.
-  buildIncomingIndex(heap);
+  const validatedIndex = buildIncomingIndex(heap);
+  if (onValidatedIndex) onValidatedIndex(validatedIndex);
   const meta = heap.snapshot.meta;
   const nf = Object.fromEntries(meta.node_fields.map((name, index) => [name, index]));
   const ef = Object.fromEntries(meta.edge_fields.map((name, index) => [name, index]));

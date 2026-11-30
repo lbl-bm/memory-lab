@@ -19,7 +19,11 @@ function typeTable(table, label) {
   return table;
 }
 
-export function buildIncomingIndex(heap) {
+export function validateSnapshotLayout(heap) { indexSnapshot(heap, false); }
+
+export function buildIncomingIndex(heap) { return indexSnapshot(heap, true); }
+
+function indexSnapshot(heap, reverse) {
   const meta = heap?.snapshot?.meta;
   if (!meta || !Array.isArray(heap.nodes) || !Array.isArray(heap.edges) || !Array.isArray(heap.strings)) fail('invalid-structure', 'Expected V8 node/edge/string arrays');
   const nf = fields(meta.node_fields, ['type', 'name', 'id', 'self_size', 'edge_count'], 'node');
@@ -32,7 +36,7 @@ export function buildIncomingIndex(heap) {
   if (heap.nodes.length > 0xffffffff || heap.edges.length > 0xffffffff || n >= 0xffffffff || m >= 0xffffffff) fail('index-capacity', 'Snapshot exceeds 32-bit array-offset capacity; node IDs are not truncated');
   for (const [key, count] of [['node_count', n], ['edge_count', m]]) if (heap.snapshot[key] !== count) fail('count-mismatch', `Declared ${key} differs from the array`, { declared: heap.snapshot[key], actual: count });
   if (heap.strings.some(s => typeof s !== 'string')) fail('invalid-string-table', 'String table contains a non-string');
-  const ids = new Map(), starts = new Uint32Array(n + 1), sourceByEdge = new Uint32Array(m);
+  const ids = new Map(), starts = reverse ? new Uint32Array(n + 1) : null, sourceByEdge = reverse ? new Uint32Array(m) : null;
   let nextEdge = 0;
   for (let i = 0; i < n; i++) {
     const off = i * nw, id = heap.nodes[off + nf.id], t = heap.nodes[off + nf.type], name = heap.nodes[off + nf.name], count = heap.nodes[off + nf.edge_count], size = heap.nodes[off + nf.self_size];
@@ -40,7 +44,8 @@ export function buildIncomingIndex(heap) {
     if (ids.has(id)) fail('duplicate-node-id', 'Node ID is not unique within this snapshot', { id, nodeOffset: off });
     ids.set(id, i);
     if (count > m - nextEdge) fail('edge-count-mismatch', 'Node edge counts exceed edge array', { nodeOffset: off });
-    sourceByEdge.fill(i, nextEdge, nextEdge + count); nextEdge += count;
+    if (reverse) sourceByEdge.fill(i, nextEdge, nextEdge + count);
+    nextEdge += count;
   }
   if (nextEdge !== m) fail('edge-count-mismatch', 'Node edge counts do not consume the edge array');
   for (let i = 0; i < m; i++) {
@@ -48,8 +53,9 @@ export function buildIncomingIndex(heap) {
     if (!uint(t) || t >= et.length) fail('invalid-edge-type', 'Edge type index is invalid', { edgeOffset: off });
     if (!uint(target) || target % nw || target >= heap.nodes.length) fail('invalid-target-offset', 'Edge target is not an aligned existing node', { edgeOffset: off, target });
     if (!uint(name) || (!['element', 'hidden'].includes(et[t]) && name >= heap.strings.length)) fail('invalid-edge-name', 'Edge name/index is invalid', { edgeOffset: off });
-    starts[target / nw + 1]++;
+    if (reverse) starts[target / nw + 1]++;
   }
+  if (!reverse) return;
   for (let i = 1; i <= n; i++) starts[i] += starts[i - 1];
   const cursor = starts.slice(0, n), edgeByIncoming = new Uint32Array(m);
   // Source/edge order makes each incoming list deterministic, including parallel edges.
@@ -78,5 +84,13 @@ export function buildIncomingIndex(heap) {
     const target = describeNode(nodeId), edges = [...incomingEdges(nodeId)];
     return { target, incomingCount: edges.length, explicitWeakCount: edges.filter(e => e.type === 'weak').length, edges, interpretation: 'Literal snapshot references only; weak/shortcut/internal semantics remain explicit. No GC strength, root path, leak, retained-size or source-causality verdict.' };
   }
-  return { incoming, incomingEdges, incomingCount, describeNode, stats: { nodeCount: n, edgeCount: m, nodeFieldWidth: nw, edgeFieldWidth: ew, persistentTypedIndexBytes: starts.byteLength + sourceByEdge.byteLength + edgeByIncoming.byteLength, buildCursorBytes: cursor.byteLength, idMapEntries: ids.size, sizeNote: 'Typed-array bytes exclude the ID Map, parsed JSON graph, strings and JS overhead; see process peak RSS.' } };
+  // The ordinary validator already materialized this monotonically ordered source directory.
+  // A scoped reader can locate one outgoing slice without constructing another full-heap index.
+  function outgoingStart(ordinal,meter) {
+    let lo=0,hi=sourceByEdge.length;
+    while(lo<hi){const mid=lo+Math.floor((hi-lo)/2);meter.add('indexProbes',1);
+      if(sourceByEdge[mid]<ordinal)lo=mid+1;else hi=mid;}
+    return lo;
+  }
+  return { incoming, incomingEdges, incomingCount, describeNode, outgoingStart, stats: { nodeCount: n, edgeCount: m, nodeFieldWidth: nw, edgeFieldWidth: ew, persistentTypedIndexBytes: starts.byteLength + sourceByEdge.byteLength + edgeByIncoming.byteLength, buildCursorBytes: cursor.byteLength, idMapEntries: ids.size, sizeNote: 'Typed-array bytes exclude the ID Map, parsed JSON graph, strings and JS overhead; see process peak RSS.' } };
 }

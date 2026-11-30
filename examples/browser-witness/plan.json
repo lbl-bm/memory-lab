@@ -1,0 +1,133 @@
+{
+  "protocol": "listener-witness-v1",
+  "baseline": "ab7fd172ef589809c5b720841f4b0ccb60fbb622",
+  "baselineSource": "de06472259120fd44b73b69381b3ba1cda24bb2e",
+  "historical": {
+    "quality-v1": "0af4b180d5c88ee467c62933fae06fbcaf1b28c38ef6c0cafc9681efbd1e098b",
+    "quality-repeat": "6f54257bdd16460748cfdf1b8e337d8429cb6821242e9ac9137172204b58b0a5"
+  },
+  "cycles": 5,
+  "selection": {
+    "maxGroups": 16,
+    "maxInstancesPerGroup": 8,
+    "maxInstances": 64
+  },
+  "profile": {
+    "product": "Chrome/158.0.8127.37",
+    "jsVersion": "15.8.62.31",
+    "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+  },
+  "inputs": "Same frozen series and snapshot bytes per engine. Compare both historical runs separately. New manifest may carry original callback registration inventories. Heap-only ablation omits only that field. Each arm uses a fresh offline context and one unbroken collector session.",
+  "algorithm": "Preserve R3 object ranking. Only consider independently observed root-to-original-listener registrations and exact JS receiver or lexical-context suffixes. Require repeated closes, same witness at followup and recent cohort growth using the existing last-two-interval rule. No target labels, instance IDs from the oracle, names or fixture identifiers supplied to ranking.",
+  "metric": "One independent first-cycle mounted object per positive. Report ordinal and tie interval, misses score zero. Hit@k and MRR also computed at worst position within evidence ties. Report capture/CLI failures separately. Negative top-k counts all ranked objects; abnormal decisions only are false alarms. Record elapsed time, sampled counts, omissions, unknowns and declared scope.",
+  "cases": [
+    {
+      "id": "C01",
+      "split": "known",
+      "kind": "real-library",
+      "workload": "ol-before",
+      "positive": true,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "C02",
+      "split": "known",
+      "kind": "real-library",
+      "workload": "ol-after",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": false
+    },
+    {
+      "id": "C03",
+      "split": "known",
+      "kind": "real-library",
+      "workload": "choices-open",
+      "positive": true,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "C04",
+      "split": "known",
+      "kind": "real-library",
+      "workload": "choices-destroy",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": false
+    },
+    {
+      "id": "D01",
+      "split": "development",
+      "kind": "browser-control",
+      "workload": "bound-keep",
+      "positive": true,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "D02",
+      "split": "development",
+      "kind": "browser-control",
+      "workload": "bound-release",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": false
+    },
+    {
+      "id": "D03",
+      "split": "development",
+      "kind": "browser-control",
+      "workload": "lexical-keep",
+      "positive": true,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "D04",
+      "split": "development",
+      "kind": "browser-control",
+      "workload": "lexical-release",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": false
+    },
+    {
+      "id": "D05",
+      "split": "development",
+      "kind": "browser-control",
+      "workload": "transfer",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "D06",
+      "split": "development",
+      "kind": "browser-control",
+      "workload": "singleton",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "H01",
+      "split": "holdout",
+      "kind": "browser-api",
+      "workload": "signal-keep",
+      "positive": true,
+      "labelCycle": 1,
+      "expectedFinalPresence": true
+    },
+    {
+      "id": "H02",
+      "split": "holdout",
+      "kind": "browser-api",
+      "workload": "signal-abort",
+      "positive": false,
+      "labelCycle": 1,
+      "expectedFinalPresence": false
+    }
+  ]
+}

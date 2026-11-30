@@ -28,8 +28,8 @@ help.commands.push('capture-sites --config <file>');
 help.commands.push('regression --before <series.json> --after <series.json> --contract <contract.json> --output <parent-directory>');
 help.commands.push('regression --before-run <browser-sites.json> --after-run <browser-sites.json> --rules <project-rules.json> --output <parent-directory>');
 help.commands.push('capture-resources --config <file>');
-help.commands.push('candidates --series <same-isolate-series.json> --output <parent-directory>');
-help.commands.push('candidates --resource-run <browser-resources.json> --case <name> --root-ids <ids> --output <parent-directory>');
+help.commands.push('candidates --series <same-isolate-series.json> --output <parent-directory> [--rank-retention [--paired-workflow <pair.json> | --paired-entry <pair.json> | --entry-ablation <pair.json> | --local-reference <receipt.json>]]');
+help.commands.push('candidates --resource-run <browser-resources.json> --case <name> --root-ids <ids> --output <parent-directory> [--rank-retention]');
 help.commands.push('resource-heap --capture <resource-heap-capture.json> --output <parent-directory>');
 help.commands.push('verify-project --config <project.json> --output <parent-directory>');
 help.commands.push('resource-regression --before-run <browser-resources.json> --after-run <browser-resources.json> --rules <resource-rules.json> --output <parent-directory>');
@@ -78,14 +78,15 @@ try {
   const [command = 'help', ...args] = process.argv.slice(2);
   if (command === 'help' || command === '--help') { emit(help); }
   else {
-    const allowed = command === 'resource-regression' ? ['--before-run', '--after-run', '--rules', '--output'] : command === 'verify-project' ? ['--config', '--output'] : command === 'resource-heap' ? ['--capture', '--output'] : command === 'candidates' ? ['--series', '--resource-run', '--case', '--root-ids', '--output'] : command === 'semantics' ? ['--snapshot', '--v8-version', '--root-ids', '--output', '--node-ids', '--cut-ids'] : command === 'regression' ? ['--before', '--after', '--contract', '--before-run', '--after-run', '--rules', '--output'] : ['capture-sites', 'capture-resources'].includes(command) ? ['--config'] : command === 'dominators' ? ['--snapshot', '--root-ids', '--output', '--edge-policy', '--node-ids', '--cut-ids', '--top'] : command === 'sites' ? ['--capture', '--output', '--node-id'] : command === 'run' ? ['--config', '--snapshots'] : command === 'doctor' ? ['--config'] : command === 'analyze' ? ['--run', '--final-phase'] : command === 'growth' ? ['--run'] : command === 'paths' ? ['--snapshot', '--node-id', '--root-ids', '--output', '--edge-policy', '--max-depth', '--max-nodes', '--max-edges'] : command === 'incoming' ? ['--snapshot', '--node-id', '--output'] : command === 'evidence' ? ['--run', '--growth', '--identity'] : command === 'lifecycle' ? ['--run', '--identity', '--contract'] : command === 'source' ? ['--run', '--identity', '--scripts', '--contract', '--evidence', '--max-source-bytes', '--growth', '--root-ids', '--max-depth', '--max-nodes', '--max-edges', '--source-map-context'] : command === 'intervention' ? ['--run', '--identity', '--scripts', '--contract', '--observations'] : [];
+    const allowed = command === 'resource-regression' ? ['--before-run', '--after-run', '--rules', '--output'] : command === 'verify-project' ? ['--config', '--output'] : command === 'resource-heap' ? ['--capture', '--output'] : command === 'candidates' ? ['--series', '--resource-run', '--case', '--root-ids', '--output', '--rank-retention', '--paired-workflow', '--paired-entry', '--entry-ablation', '--local-reference', '--aba-ownership', '--aba-cold-audit', '--aba-traversal-diagnostic', '--terminal-receipts', '--terminal-scope-diagnostic'] : command === 'semantics' ? ['--snapshot', '--v8-version', '--root-ids', '--output', '--node-ids', '--cut-ids'] : command === 'regression' ? ['--before', '--after', '--contract', '--before-run', '--after-run', '--rules', '--output'] : ['capture-sites', 'capture-resources'].includes(command) ? ['--config'] : command === 'dominators' ? ['--snapshot', '--root-ids', '--output', '--edge-policy', '--node-ids', '--cut-ids', '--top'] : command === 'sites' ? ['--capture', '--output', '--node-id'] : command === 'run' ? ['--config', '--snapshots'] : command === 'doctor' ? ['--config'] : command === 'analyze' ? ['--run', '--final-phase'] : command === 'growth' ? ['--run'] : command === 'paths' ? ['--snapshot', '--node-id', '--root-ids', '--output', '--edge-policy', '--max-depth', '--max-nodes', '--max-edges'] : command === 'incoming' ? ['--snapshot', '--node-id', '--output'] : command === 'evidence' ? ['--run', '--growth', '--identity'] : command === 'lifecycle' ? ['--run', '--identity', '--contract'] : command === 'source' ? ['--run', '--identity', '--scripts', '--contract', '--evidence', '--max-source-bytes', '--growth', '--root-ids', '--max-depth', '--max-nodes', '--max-edges', '--source-map-context'] : command === 'intervention' ? ['--run', '--identity', '--scripts', '--contract', '--observations'] : [];
     if (!allowed.length) throw new Error('Unknown command: ' + command);
     const options = {};
     for (let i = 0; i < args.length; i++) {
       if (!allowed.includes(args[i]) || options[args[i]] !== undefined) throw new Error('Unknown or duplicate option: ' + args[i]);
       const key = args[i];
-      options[key] = key === '--snapshots' ? true : args[++i];
-      if (!options[key] || (key !== '--snapshots' && options[key].startsWith('--'))) throw new Error('Missing value for ' + key);
+      const flag = key === '--snapshots' || key === '--rank-retention' || key === '--aba-ownership' || key === '--aba-cold-audit' || key === '--aba-traversal-diagnostic' || key === '--terminal-receipts' || key === '--terminal-scope-diagnostic';
+      options[key] = flag ? true : args[++i];
+      if (!options[key] || (!flag && options[key].startsWith('--'))) throw new Error('Missing value for ' + key);
     }
     if (command === 'resource-regression') {
       if (['--before-run', '--after-run', '--rules', '--output'].some(flag => !options[flag])) throw Error('--before-run, --after-run, --rules and --output are required');
@@ -99,6 +100,14 @@ try {
       emit(result); process.exitCode = result.status === 'completed' ? result.gate?.pass === true ? 0 : 3 : result.status === 'incomplete' ? 2 : 1;
     } else if (command === 'candidates') {
       if (!options['--output']) throw Error('--output is required');
+      const pairedModes = ['--paired-workflow','--paired-entry','--entry-ablation','--local-reference'].filter(k=>options[k]);
+      if((options['--aba-cold-audit']||options['--aba-traversal-diagnostic'])&&!options['--aba-ownership'])throw Error('Choose --aba-ownership for this experiment');
+      if(options['--terminal-scope-diagnostic']&&!options['--terminal-receipts'])throw Error('The scope diagnostic requires --terminal-receipts');
+      if(options['--terminal-receipts']&&(!options['--rank-retention']||!options['--series']||options['--aba-ownership']||pairedModes.length))throw Error('Terminal receipts require a single ordinary ranked series');
+      if(options['--aba-traversal-diagnostic']&&options['--aba-cold-audit'])throw Error('Choose one active-heap accounting mode');
+      if(options['--aba-ownership']&&(!options['--rank-retention']||!options['--series']||pairedModes.length))throw Error('--aba-ownership requires an ordinary --series and --rank-retention');
+      if (pairedModes.length > 1) throw Error('Choose one paired comparison mode');
+      if (pairedModes.length && (!options['--rank-retention'] || !options['--series'])) throw Error('--paired-workflow requires --rank-retention and --series');
       let seriesPath = options['--series'], prepared;
       if (options['--resource-run']) {
         if (seriesPath || !options['--case'] || !options['--root-ids']) throw Error('Resource mode requires --case and --root-ids, without --series');
@@ -108,7 +117,11 @@ try {
         prepared = await prepareResourceCandidateSeries(options['--resource-run'], options['--case'], ids.map(Number), options['--output']); seriesPath = prepared.seriesPath;
       } else if (!seriesPath || options['--case'] || options['--root-ids']) throw Error('Use --series, or --resource-run with --case and --root-ids');
       const { runCandidatesCommand } = await import('./candidates-command.mjs');
-      const result = await runCandidatesCommand(seriesPath, options['--output']);
+      let result = await runCandidatesCommand(seriesPath, options['--output'], { rankRetention: options['--rank-retention'], entryPair: options['--paired-entry'], ablationPair: options['--entry-ablation'], localPair: options['--local-reference'], terminal:options['--terminal-scope-diagnostic']?'diagnostic':options['--terminal-receipts'], aba: options['--aba-traversal-diagnostic']?'traversal-diagnostic':options['--aba-ownership'] });
+      if (options['--paired-workflow']) {
+        const { runPairedCommand } = await import('./paired-command.mjs');
+        result = await runPairedCommand(result, seriesPath, options['--paired-workflow']);
+      }
       if (prepared) result.projectInputs = prepared;
       emit(result); process.exitCode = result.status === 'completed' ? 0 : result.status === 'incomplete' ? 2 : 1;
     } else if (command === 'regression') {
@@ -228,6 +241,11 @@ try {
     }
   }
 } catch (error) {
-  emit({ schemaVersion, status: 'failed', error: { name: error.name, message: error.message } });
+  const failure = { schemaVersion, status: 'failed', error: { name: error.name, message: error.message } };
+  if (process.argv[2] === 'candidates' && process.argv.includes('--rank-retention')) {
+    const { unknownRetentionRanking } = await import('./retention-ranking.mjs');
+    failure.retentionRanking = unknownRetentionRanking('candidate-input-unavailable');
+  }
+  emit(failure);
   process.exitCode = 1;
 }

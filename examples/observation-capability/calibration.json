@@ -1,0 +1,426 @@
+{
+  "version": {
+    "product": "Chrome/158.0.8127.37",
+    "jsVersion": "15.8.62.31",
+    "revision": "@b8c2be851f62f6a394ec57955d7f31335d7cb6d4"
+  },
+  "node": "v24.13.0",
+  "cases": [
+    {
+      "listener": "function",
+      "on": false,
+      "groupsOpened": 0,
+      "groupsReleased": 0,
+      "commandLine": null,
+      "protocol": null,
+      "timeline": [
+        {
+          "point": "after-add",
+          "counts": {
+            "getter": 0,
+            "business": 0,
+            "sibling": 0,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 0
+          }
+        },
+        {
+          "point": "after-protocol-or-off",
+          "counts": {
+            "getter": 0,
+            "business": 0,
+            "sibling": 0,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 0
+          }
+        },
+        {
+          "point": "after-real-click",
+          "counts": {
+            "getter": 0,
+            "business": 1,
+            "sibling": 1,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 1
+          }
+        }
+      ],
+      "metrics": {
+        "kind": "calibration",
+        "calls": 1,
+        "responses": 1,
+        "requestBytes": 43,
+        "responseBytes": 272,
+        "responseRows": 1,
+        "listenerRows": 0,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Browser.getVersion": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 43,
+            "responseBytes": 272,
+            "responseRows": 1,
+            "ms": 0.721599999999853
+          }
+        },
+        "elapsedMs": 6,
+        "nodePeakKiB": 113188
+      }
+    },
+    {
+      "listener": "function",
+      "on": true,
+      "groupsOpened": 1,
+      "groupsReleased": 1,
+      "commandLine": [
+        {
+          "type": "click",
+          "capture": false
+        },
+        {
+          "type": "click",
+          "capture": false
+        }
+      ],
+      "protocol": [
+        {
+          "type": "click",
+          "capture": false,
+          "originalType": "function"
+        },
+        {
+          "type": "click",
+          "capture": false,
+          "originalType": "function"
+        }
+      ],
+      "timeline": [
+        {
+          "point": "after-add",
+          "counts": {
+            "getter": 0,
+            "business": 0,
+            "sibling": 0,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 0
+          }
+        },
+        {
+          "point": "after-command-line",
+          "counts": {
+            "getter": 0,
+            "business": 0,
+            "sibling": 0,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 0
+          }
+        },
+        {
+          "point": "after-protocol-or-off",
+          "counts": {
+            "getter": 0,
+            "business": 0,
+            "sibling": 0,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 0
+          }
+        },
+        {
+          "point": "after-real-click",
+          "counts": {
+            "getter": 0,
+            "business": 1,
+            "sibling": 1,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 1
+          }
+        }
+      ],
+      "metrics": {
+        "kind": "calibration",
+        "calls": 5,
+        "responses": 5,
+        "requestBytes": 631,
+        "responseBytes": 1398,
+        "responseRows": 6,
+        "listenerRows": 2,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Browser.getVersion": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 43,
+            "responseBytes": 272,
+            "responseRows": 1,
+            "ms": 0.3249000000000706
+          },
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 395,
+            "responseBytes": 249,
+            "responseRows": 2,
+            "ms": 1.3218999999999141
+          },
+          "DOMDebugger.getEventListeners": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 115,
+            "responseBytes": 875,
+            "responseRows": 2,
+            "ms": 0.5061000000000604
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 78,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.3455000000003565
+          }
+        },
+        "elapsedMs": 7,
+        "nodePeakKiB": 115540
+      }
+    },
+    {
+      "listener": "stable-accessor",
+      "on": false,
+      "groupsOpened": 0,
+      "groupsReleased": 0,
+      "commandLine": null,
+      "protocol": null,
+      "timeline": [
+        {
+          "point": "after-add",
+          "counts": {
+            "getter": 0,
+            "business": 0,
+            "sibling": 0,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 0
+          }
+        },
+        {
+          "point": "after-protocol-or-off",
+          "counts": {
+            "getter": 0,
+            "business": 0,
+            "sibling": 0,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 0
+          }
+        },
+        {
+          "point": "after-real-click",
+          "counts": {
+            "getter": 1,
+            "business": 1,
+            "sibling": 1,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 1
+          }
+        }
+      ],
+      "metrics": {
+        "kind": "calibration",
+        "calls": 1,
+        "responses": 1,
+        "requestBytes": 43,
+        "responseBytes": 272,
+        "responseRows": 1,
+        "listenerRows": 0,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Browser.getVersion": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 43,
+            "responseBytes": 272,
+            "responseRows": 1,
+            "ms": 0.3540000000002692
+          }
+        },
+        "elapsedMs": 8,
+        "nodePeakKiB": 124616
+      }
+    },
+    {
+      "listener": "stable-accessor",
+      "on": true,
+      "groupsOpened": 1,
+      "groupsReleased": 1,
+      "commandLine": [
+        {
+          "type": "click",
+          "capture": false
+        },
+        {
+          "type": "click",
+          "capture": false
+        }
+      ],
+      "protocol": [
+        {
+          "type": "click",
+          "capture": false,
+          "originalType": "object"
+        },
+        {
+          "type": "click",
+          "capture": false,
+          "originalType": "function"
+        }
+      ],
+      "timeline": [
+        {
+          "point": "after-add",
+          "counts": {
+            "getter": 0,
+            "business": 0,
+            "sibling": 0,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 0
+          }
+        },
+        {
+          "point": "after-command-line",
+          "counts": {
+            "getter": 1,
+            "business": 0,
+            "sibling": 0,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 0
+          }
+        },
+        {
+          "point": "after-protocol-or-off",
+          "counts": {
+            "getter": 2,
+            "business": 0,
+            "sibling": 0,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 0
+          }
+        },
+        {
+          "point": "after-real-click",
+          "counts": {
+            "getter": 3,
+            "business": 1,
+            "sibling": 1,
+            "adds": 2,
+            "removes": 0,
+            "dispatches": 1
+          }
+        }
+      ],
+      "metrics": {
+        "kind": "calibration",
+        "calls": 5,
+        "responses": 5,
+        "requestBytes": 630,
+        "responseBytes": 1356,
+        "responseRows": 6,
+        "listenerRows": 2,
+        "enumerationRows": 0,
+        "eventBytes": 0,
+        "events": 0,
+        "byMethod": {
+          "Browser.getVersion": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 43,
+            "responseBytes": 272,
+            "responseRows": 1,
+            "ms": 0.4552000000003318
+          },
+          "Runtime.evaluate": {
+            "calls": 2,
+            "responses": 2,
+            "requestBytes": 395,
+            "responseBytes": 248,
+            "responseRows": 2,
+            "ms": 1.5590000000001965
+          },
+          "DOMDebugger.getEventListeners": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 114,
+            "responseBytes": 834,
+            "responseRows": 2,
+            "ms": 0.4998000000000502
+          },
+          "Runtime.releaseObjectGroup": {
+            "calls": 1,
+            "responses": 1,
+            "requestBytes": 78,
+            "responseBytes": 2,
+            "responseRows": 1,
+            "ms": 0.308100000000195
+          }
+        },
+        "elapsedMs": 7,
+        "nodePeakKiB": 124940
+      }
+    }
+  ],
+  "browserMemory": {
+    "status": "measured",
+    "rows": [
+      {
+        "id": 6060,
+        "type": "browser",
+        "workingKiB": 121204,
+        "peakKiB": 122972
+      },
+      {
+        "id": 40148,
+        "type": "storage.mojom.StorageService",
+        "workingKiB": 17616,
+        "peakKiB": 17616
+      },
+      {
+        "id": 42404,
+        "type": "network.mojom.NetworkService",
+        "workingKiB": 35088,
+        "peakKiB": 35088
+      },
+      {
+        "id": 46324,
+        "type": "GPU",
+        "workingKiB": 78080,
+        "peakKiB": 83044
+      }
+    ],
+    "sampledTotalKiB": 251988,
+    "maxIndividualPeakKiB": 122972,
+    "source": "SystemInfo.getProcessInfo + Windows Get-Process. Summed live RSS is a point sample. Peak is an OS per-process high-water mark, not a simultaneous tree maximum.",
+    "monitoringCDP": {
+      "calls": 1,
+      "responseRows": 4,
+      "responseBytes": 250
+    }
+  },
+  "boundary": "Closed local page. An accessor with a fixed callable value and a same-node function receive exactly one native click. The two debugger surfaces execute the accessor before dispatch. Membership changing with a getter was not exercised. Counts do not certify completeness."
+}
