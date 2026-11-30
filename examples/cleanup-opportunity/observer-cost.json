@@ -1,0 +1,4531 @@
+{
+  "scope": "Fresh observer on versus observer off. Different browser contexts and bytes. The common heap profiler and independent scoring probes run in both conditions. These controls are separate from ranking denominators.",
+  "sets": [
+    {
+      "rep": "primary",
+      "rows": [
+        {
+          "id": "D01",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 104,
+            "activeMs": 124.86150000000043,
+            "maxOpenGroups": 1,
+            "actionMs": 14.129699999999957,
+            "sidecarBytes": 3249,
+            "captureMs": 3047
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2918
+          }
+        },
+        {
+          "id": "D02",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              false
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              false
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "behavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 74,
+            "activeMs": 124.72590000000037,
+            "maxOpenGroups": 1,
+            "actionMs": 13.166000000000167,
+            "sidecarBytes": 3269,
+            "captureMs": 2928
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2877
+          }
+        },
+        {
+          "id": "D04",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 104,
+            "activeMs": 138.22199999999793,
+            "maxOpenGroups": 1,
+            "actionMs": 14.210599999998522,
+            "sidecarBytes": 3237,
+            "captureMs": 2962
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2828
+          }
+        },
+        {
+          "id": "L01",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 104,
+            "activeMs": 136.89520000000084,
+            "maxOpenGroups": 1,
+            "actionMs": 14.768700000000536,
+            "sidecarBytes": 3249,
+            "captureMs": 2925
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2852
+          }
+        },
+        {
+          "id": "L02",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              false
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              false
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "behavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 74,
+            "activeMs": 128.33600000000297,
+            "maxOpenGroups": 1,
+            "actionMs": 14.072900000002846,
+            "sidecarBytes": 3279,
+            "captureMs": 2901
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2801
+          }
+        },
+        {
+          "id": "L04",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 74,
+            "activeMs": 116.81969999999637,
+            "maxOpenGroups": 1,
+            "actionMs": 13.790799999998853,
+            "sidecarBytes": 3279,
+            "captureMs": 2890
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 3275
+          }
+        },
+        {
+          "id": "L05",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 104,
+            "activeMs": 143.75650000000678,
+            "maxOpenGroups": 1,
+            "actionMs": 17.043499999999767,
+            "sidecarBytes": 3249,
+            "captureMs": 2881
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2763
+          }
+        },
+        {
+          "id": "L07",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false,
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true,
+              false
+            ],
+            "back-5.heapsnapshot": [
+              true,
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              true,
+              false
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false,
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true,
+              false
+            ],
+            "back-5.heapsnapshot": [
+              true,
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              true,
+              false
+            ]
+          },
+          "behavior": {
+            "response": [
+              1,
+              0
+            ],
+            "afterDrain": [
+              1,
+              0
+            ],
+            "presence": [
+              true,
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1,
+              0
+            ],
+            "afterDrain": [
+              1,
+              0
+            ],
+            "presence": [
+              true,
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 74,
+            "activeMs": 128.72140000000218,
+            "maxOpenGroups": 1,
+            "actionMs": 15.912200000002485,
+            "sidecarBytes": 3279,
+            "captureMs": 2926
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2820
+          }
+        },
+        {
+          "id": "L09",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 104,
+            "activeMs": 147.5608999999895,
+            "maxOpenGroups": 1,
+            "actionMs": 14.650900000000547,
+            "sidecarBytes": 3237,
+            "captureMs": 2905
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2760
+          }
+        },
+        {
+          "id": "L10",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "behavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 84,
+            "activeMs": 136.9046999999846,
+            "maxOpenGroups": 1,
+            "actionMs": 14.302100000000792,
+            "sidecarBytes": 3265,
+            "captureMs": 2918
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2655
+          }
+        }
+      ],
+      "summary": {
+        "pairs": 10,
+        "survivalEqual": 10,
+        "behaviorAndMembershipEqual": 10,
+        "onMs": 29283,
+        "offMs": 28549,
+        "rpc": 900,
+        "activeMs": 1326.803799999982,
+        "sidecarBytes": 32592
+      }
+    },
+    {
+      "rep": "repeat",
+      "rows": [
+        {
+          "id": "D01",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 104,
+            "activeMs": 135.4586000000004,
+            "maxOpenGroups": 1,
+            "actionMs": 13.86349999999993,
+            "sidecarBytes": 3249,
+            "captureMs": 3057
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2797
+          }
+        },
+        {
+          "id": "D02",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              false
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              false
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "behavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 74,
+            "activeMs": 132.65099999999802,
+            "maxOpenGroups": 1,
+            "actionMs": 14.787800000000061,
+            "sidecarBytes": 3279,
+            "captureMs": 3000
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2815
+          }
+        },
+        {
+          "id": "D04",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 104,
+            "activeMs": 157.23790000000008,
+            "maxOpenGroups": 1,
+            "actionMs": 13.503399999999601,
+            "sidecarBytes": 3227,
+            "captureMs": 2963
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2749
+          }
+        },
+        {
+          "id": "L01",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 104,
+            "activeMs": 137.94810000000325,
+            "maxOpenGroups": 1,
+            "actionMs": 15.159900000000562,
+            "sidecarBytes": 3249,
+            "captureMs": 2966
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2801
+          }
+        },
+        {
+          "id": "L02",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              false
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              false
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "behavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 74,
+            "activeMs": 135.30329999999958,
+            "maxOpenGroups": 1,
+            "actionMs": 14.297200000000885,
+            "sidecarBytes": 3279,
+            "captureMs": 2973
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2806
+          }
+        },
+        {
+          "id": "L04",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 1,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 74,
+            "activeMs": 132.80869999999413,
+            "maxOpenGroups": 1,
+            "actionMs": 15.335599999998522,
+            "sidecarBytes": 3279,
+            "captureMs": 2983
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2788
+          }
+        },
+        {
+          "id": "L05",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                },
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 3,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 104,
+            "activeMs": 140.5216000000073,
+            "maxOpenGroups": 1,
+            "actionMs": 19.216199999998935,
+            "sidecarBytes": 3249,
+            "captureMs": 3017
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2759
+          }
+        },
+        {
+          "id": "L07",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false,
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true,
+              false
+            ],
+            "back-5.heapsnapshot": [
+              true,
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              true,
+              false
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false,
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true,
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true,
+              false
+            ],
+            "back-5.heapsnapshot": [
+              true,
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              true,
+              false
+            ]
+          },
+          "behavior": {
+            "response": [
+              1,
+              0
+            ],
+            "afterDrain": [
+              1,
+              0
+            ],
+            "presence": [
+              true,
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1,
+              0
+            ],
+            "afterDrain": [
+              1,
+              0
+            ],
+            "presence": [
+              true,
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 74,
+            "activeMs": 131.2314000000115,
+            "maxOpenGroups": 1,
+            "actionMs": 15.325199999999313,
+            "sidecarBytes": 3279,
+            "captureMs": 3398
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2787
+          }
+        },
+        {
+          "id": "L09",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              true
+            ],
+            "followup-5.heapsnapshot": [
+              true
+            ]
+          },
+          "behavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              1
+            ],
+            "afterDrain": [
+              1
+            ],
+            "presence": [
+              true
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 3
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 104,
+            "activeMs": 141.82780000001367,
+            "maxOpenGroups": 1,
+            "actionMs": 14.573700000000827,
+            "sidecarBytes": 3237,
+            "captureMs": 2962
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2759
+          }
+        },
+        {
+          "id": "L10",
+          "identicalSurvival": true,
+          "identicalBehaviorAndMembership": true,
+          "trajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "comparisonTrajectory": {
+            "baseline-0.heapsnapshot": [
+              false
+            ],
+            "target-1.heapsnapshot": [
+              true
+            ],
+            "back-1.heapsnapshot": [
+              true
+            ],
+            "back-2.heapsnapshot": [
+              true
+            ],
+            "back-3.heapsnapshot": [
+              true
+            ],
+            "back-4.heapsnapshot": [
+              true
+            ],
+            "back-5.heapsnapshot": [
+              false
+            ],
+            "followup-5.heapsnapshot": [
+              false
+            ]
+          },
+          "behavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "comparisonBehavior": {
+            "response": [
+              0
+            ],
+            "afterDrain": [
+              0
+            ],
+            "presence": [
+              false
+            ],
+            "registrationIdentity": {
+              "back-3": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-4": [
+                {
+                  "key": 1,
+                  "namespace": "lane1",
+                  "record": 1,
+                  "handler": 1,
+                  "scope": 1,
+                  "promise": 1
+                },
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "back-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ],
+              "followup-5": [
+                {
+                  "key": 2,
+                  "namespace": "lane2",
+                  "record": 2,
+                  "handler": 2,
+                  "scope": 2,
+                  "promise": 2
+                }
+              ]
+            }
+          },
+          "on": {
+            "enabled": true,
+            "rpc": 84,
+            "activeMs": 126.66319999999541,
+            "maxOpenGroups": 1,
+            "actionMs": 14.30449999999837,
+            "sidecarBytes": 3265,
+            "captureMs": 2909
+          },
+          "off": {
+            "enabled": false,
+            "rpc": 0,
+            "activeMs": 0,
+            "maxOpenGroups": 1,
+            "actionMs": 0,
+            "sidecarBytes": 0,
+            "captureMs": 2753
+          }
+        }
+      ],
+      "summary": {
+        "pairs": 10,
+        "survivalEqual": 10,
+        "behaviorAndMembershipEqual": 10,
+        "onMs": 30228,
+        "offMs": 27814,
+        "rpc": 900,
+        "activeMs": 1371.6516000000233,
+        "sidecarBytes": 32592
+      }
+    }
+  ]
+}

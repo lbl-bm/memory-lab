@@ -1,0 +1,1420 @@
+{
+  "sources": {
+    "ranking-quality/comparison": "fa562251afeb00b6a1d1df122a939a6460c3acf16b8b371714c278d813b101bd",
+    "ranking-quality/replication": "1c892797f7f04614fd27f3d35c761f4fdf4b5038c1fd541e0037c497a73a6eff",
+    "browser-witness/comparison": "ddfe326ccb9c86f74b2308657f0976c9abfa819dfdea3a932f203b5037f7de54",
+    "registration-review/results": "7d891997ceea82dc5b61b1f3a76f71abd79344962622f4eafa6c0c859974ef9e",
+    "dispatch-witness/results": "4296ead5c8a7e6c7453f6e265dd584bccfc5f5227a48dce119a5d2c333c6d0fa",
+    "cleanup-opportunity/results": "c82d7bbb3435c7c4ca293b961ecd5d91a82cde6df50f499624b52229e9b1db76"
+  },
+  "caps": {
+    "selectionComplete": {
+      "cases": 66,
+      "positives": 18,
+      "unselected": 0,
+      "noVerifiedPath": 2,
+      "ranks4to10": 2,
+      "top3": 14
+    },
+    "selectionTruncated": {
+      "cases": 50,
+      "positives": 34,
+      "unselected": 0,
+      "noVerifiedPath": 22,
+      "ranks4to10": 0,
+      "top3": 12
+    }
+  },
+  "methods": {
+    "r4": {
+      "top3": 26,
+      "ranks4to10": 2,
+      "noVerifiedPath": 24
+    },
+    "r6": {
+      "top3": 44,
+      "ranks4to10": 2,
+      "noVerifiedPath": 6
+    },
+    "r7": {
+      "top3": 34,
+      "ranks4to10": 2,
+      "noVerifiedPath": 16
+    }
+  },
+  "rows": [
+    {
+      "set": "quality-v1",
+      "id": "A01",
+      "objectId": 61245,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-v1",
+      "id": "A02",
+      "objectId": 61245,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-v1",
+      "id": "B01",
+      "objectId": 61245,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-v1",
+      "id": "B02",
+      "objectId": 61245,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-v1",
+      "id": "B03",
+      "objectId": 75813,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 5,
+          "stage": "ranks4to10",
+          "reason": null
+        },
+        "r6": {
+          "rank": 5,
+          "stage": "ranks4to10",
+          "reason": null
+        },
+        "r7": {
+          "rank": 5,
+          "stage": "ranks4to10",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-v1",
+      "id": "C01",
+      "objectId": 227351,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "native-chain-without-native-registration-observation",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-v1",
+      "id": "C03",
+      "objectId": 111651,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "native-chain-without-native-registration-observation",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-repeat",
+      "id": "A01",
+      "objectId": 61251,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-repeat",
+      "id": "A02",
+      "objectId": 61245,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-repeat",
+      "id": "B01",
+      "objectId": 61245,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-repeat",
+      "id": "B02",
+      "objectId": 61245,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-repeat",
+      "id": "B03",
+      "objectId": 75813,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 5,
+          "stage": "ranks4to10",
+          "reason": null
+        },
+        "r6": {
+          "rank": 5,
+          "stage": "ranks4to10",
+          "reason": null
+        },
+        "r7": {
+          "rank": 5,
+          "stage": "ranks4to10",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-repeat",
+      "id": "C01",
+      "objectId": 227351,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "native-chain-without-native-registration-observation",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "quality-repeat",
+      "id": "C03",
+      "objectId": 111651,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "native-chain-without-native-registration-observation",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "browser-witness",
+      "id": "C01",
+      "objectId": 280553,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "browser-witness",
+      "id": "C03",
+      "objectId": 130523,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "browser-witness",
+      "id": "D01",
+      "objectId": 68549,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "browser-witness",
+      "id": "D03",
+      "objectId": 68569,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "browser-witness",
+      "id": "H01",
+      "objectId": 71783,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "browser-repeat",
+      "id": "C01",
+      "objectId": 280561,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "browser-repeat",
+      "id": "C03",
+      "objectId": 130523,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "browser-repeat",
+      "id": "D01",
+      "objectId": 68549,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "browser-repeat",
+      "id": "D03",
+      "objectId": 68569,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "browser-repeat",
+      "id": "H01",
+      "objectId": 71783,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "review-primary",
+      "id": "P01",
+      "objectId": 99149,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "review-primary",
+      "id": "P01",
+      "objectId": 98943,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "review-primary",
+      "id": "P02",
+      "objectId": 99065,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "review-primary",
+      "id": "P02",
+      "objectId": 98859,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "review-primary",
+      "id": "J01",
+      "objectId": 122361,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "review-repeat",
+      "id": "P01",
+      "objectId": 99111,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "review-repeat",
+      "id": "P01",
+      "objectId": 98903,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "review-repeat",
+      "id": "P02",
+      "objectId": 99065,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "review-repeat",
+      "id": "P02",
+      "objectId": 98859,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": null,
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "review-repeat",
+      "id": "J01",
+      "objectId": 122361,
+      "partial": false,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "dispatch-primary",
+      "id": "H01",
+      "objectId": 122615,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "dispatch-primary",
+      "id": "H01",
+      "objectId": 122345,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "dispatch-primary",
+      "id": "H02",
+      "objectId": 122331,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "dispatch-primary",
+      "id": "X01",
+      "objectId": 99225,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "opaque-dispatch-map-and-shortcut-without-supported-chain",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "dispatch-repeat",
+      "id": "H01",
+      "objectId": 122615,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "dispatch-repeat",
+      "id": "H01",
+      "objectId": 122345,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "dispatch-repeat",
+      "id": "H02",
+      "objectId": 122331,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "dispatch-repeat",
+      "id": "X01",
+      "objectId": 99225,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "opaque-dispatch-map-and-shortcut-without-supported-chain",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "r7-primary",
+      "id": "D01",
+      "objectId": 122763,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "completed-scope-with-continuing-registration"
+    },
+    {
+      "set": "r7-primary",
+      "id": "L01",
+      "objectId": 122969,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "completed-scope-with-continuing-registration"
+    },
+    {
+      "set": "r7-primary",
+      "id": "L03",
+      "objectId": 122891,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "completed-scope-with-continuing-registration"
+    },
+    {
+      "set": "r7-primary",
+      "id": "L06",
+      "objectId": 123211,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "completed-scope-with-continuing-registration"
+    },
+    {
+      "set": "r7-primary",
+      "id": "L08",
+      "objectId": 122969,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "missing-cleanup-evidence"
+    },
+    {
+      "set": "r7-repeat",
+      "id": "D01",
+      "objectId": 122741,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "completed-scope-with-continuing-registration"
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L01",
+      "objectId": 122969,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "completed-scope-with-continuing-registration"
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L03",
+      "objectId": 123219,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 2,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "completed-scope-with-continuing-registration"
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L06",
+      "objectId": 123211,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "completed-scope-with-continuing-registration"
+    },
+    {
+      "set": "r7-repeat",
+      "id": "L08",
+      "objectId": 122969,
+      "partial": true,
+      "ranks": {
+        "r4": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        },
+        "r6": {
+          "rank": 1,
+          "stage": "top3",
+          "reason": null
+        },
+        "r7": {
+          "rank": null,
+          "stage": "noVerifiedPath",
+          "reason": "no-supported-strong-path"
+        }
+      },
+      "missingWitness": "application-receiver-proof-outside-R4",
+      "independentR7Condition": "missing-cleanup-evidence"
+    }
+  ],
+  "originalR3": [
+    {
+      "id": "A01",
+      "older": 1,
+      "round3": 1,
+      "stage": "ranked"
+    },
+    {
+      "id": "A02",
+      "older": null,
+      "round3": 2,
+      "stage": "ranked"
+    },
+    {
+      "id": "B01",
+      "older": null,
+      "round3": 2,
+      "stage": "ranked"
+    },
+    {
+      "id": "B02",
+      "older": null,
+      "round3": 2,
+      "stage": "ranked"
+    },
+    {
+      "id": "B03",
+      "older": 5,
+      "round3": 5,
+      "stage": "ranked"
+    },
+    {
+      "id": "C01",
+      "older": null,
+      "round3": null,
+      "stage": "selected-unranked"
+    },
+    {
+      "id": "C03",
+      "older": null,
+      "round3": null,
+      "stage": "selected-unranked"
+    }
+  ],
+  "originalR4": [
+    {
+      "id": "history-quality-v1",
+      "selected": 7,
+      "ranked": 5,
+      "total": 7
+    },
+    {
+      "id": "history-quality-repeat",
+      "selected": 7,
+      "ranked": 5,
+      "total": 7
+    },
+    {
+      "id": "browser-primary",
+      "selected": 5,
+      "ranked": 5,
+      "total": 5
+    },
+    {
+      "id": "browser-repeat",
+      "selected": 5,
+      "ranked": 5,
+      "total": 5
+    }
+  ],
+  "originalR5": "Object-order hashes checked against every overlapping R5 row. Groups are not object ranks.",
+  "originalR6": "Both object-order hashes cross-checked on every overlapping row.",
+  "interpretation": "Truncation is a case property. Target selection is independently scored. Missing evidence is an orthogonal axis and is not an extra missed target. Omitted-family populations and unlabeled losses are unknown."
+}

@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "r4": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "r6": "8299c1140b6d6c48c3f36acba7adc2999b6f65c0",
+  "history": {
+    "quality-v1": "0af4b180d5c88ee467c62933fae06fbcaf1b28c38ef6c0cafc9681efbd1e098b",
+    "quality-repeat": "6f54257bdd16460748cfdf1b8e337d8429cb6821242e9ac9137172204b58b0a5",
+    "browser-witness": "80a757461b623fb520b4118728cf1a8ccdcc2712e53ae36f743283d0102d528d",
+    "browser-repeat": "9e0f53a784d10f9446424728d695a5c244eea7d67e6d3f9dccb4522e0889fb4a",
+    "review-primary": "38e3b10b8410bd55ba8b990bfca1680653d3203847befb7ea42d5f93b73dd970",
+    "review-repeat": "5e44afeb7c12420dfd28bca4f361a34bc467f8970a5c92aa1be531dac9d2f849",
+    "dispatch-primary": "710a17ea553a538f9793b07de8b44e3292490323899279aff5fa8cb4377a151b",
+    "dispatch-repeat": "6e262bdc690f94751f7977b8003fce4ea59cda7c7a599c370ab777c41a604d21"
+  },
+  "selection": {
+    "maxGroups": 16,
+    "maxInstancesPerGroup": 8,
+    "maxInstances": 64
+  },
+  "phases": [
+    "baseline",
+    "back 1–3 before teardown",
+    "actual caller disposal after back 3",
+    "back 4 settle",
+    "back 5",
+    "followup"
+  ],
+  "rule": "One object is eligible for the front evidence tier when a caller actually invoked the preexisting scope disposal method and received its existing still-pending completion promise, which is observed fulfilled at settle, final back and followup. Verify same process/isolate/document/epoch, checkpoint brackets and SHA-256. The same jQuery direct registration record in the same table must have ordinary business event data equal to the scope and the same callback/receiver path before disposal and at all later sampled stages. Verify disappearance of at least one other preexisting actual registration belonging to that scope from the same fully decoded table after disposal. The elapsed interval, cohort growth, fixture names, labels and expected outcomes are unused. Never transfer receipts between registrations, generations, scopes or checkpoints. All other object rows retain R4 order. No claim of anomaly.",
+  "units": "Positive object labels frozen at first mount; per-target Hit@3/10, exact and worst-tie MRR with misses zero. Report registration identity separately for shared callbacks. Independent captures separate; no grouping or hidden children. Any other row in a negative case counts as manual review. For mixed cases also report normal labels and all non-target rows in the visible top K. Count historical R6-only losses and old R4 misses, partial/missing runs and omitted groups/instances explicitly.",
+  "decision": "Report two distinct gates. Conditional opt-in gain requires every R4 historical and fresh hit, improved conservative hits or reciprocal rank for a held-out different lifecycle on both captures, no extra normal reviews on any negative case vs R4, and zero false credits to live siblings, rebinds or incomplete scopes. Historical R6-only hits without completion evidence must still be scored as misses. An unrestricted replacement additionally must retain all prior R6 positive target hits across all frozen and new inputs. If that fails retain R4 as accepted default even when the narrower experiment helps.",
+  "cost": "Store byte verification, window/observer/whole-capture time, protocol call counts and sidecar bytes separately from CLI wall time. Repeat paired observer-free business controls for each capture and compare receiver survival and observable responses; release all transient CDP handles before measured GC/snapshot. Never retain an in-page registry for observation.",
+  "splits": "Tune or diagnose adapter only on D01/D02/D03/D04. Freeze implementation before examining L01–L10 ranking results. Same datasets given to R4, R6 and R7. No lifecycle sidecars added to the 88 historical case-captures.",
+  "cases": [
+    {
+      "id": "D01",
+      "split": "development",
+      "form": "panel",
+      "mode": "residual",
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "D02",
+      "split": "development",
+      "form": "panel",
+      "mode": "release",
+      "positive": [
+        false
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "id": "D03",
+      "split": "development",
+      "form": "panel",
+      "mode": "mounted",
+      "positive": [
+        false
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "D04",
+      "split": "development",
+      "form": "panel",
+      "mode": "pending",
+      "positive": [
+        false
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "L01",
+      "split": "holdout",
+      "form": "stream",
+      "mode": "residual",
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "L02",
+      "split": "holdout",
+      "form": "stream",
+      "mode": "release",
+      "positive": [
+        false
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "id": "L03",
+      "split": "holdout",
+      "form": "stream",
+      "mode": "siblings",
+      "positive": [
+        true,
+        false
+      ],
+      "presence": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "L04",
+      "split": "holdout",
+      "form": "stream",
+      "mode": "dual-clean",
+      "positive": [
+        false
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "L05",
+      "split": "holdout",
+      "form": "panel",
+      "mode": "rebind",
+      "positive": [
+        false
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "L06",
+      "split": "holdout",
+      "form": "stream",
+      "mode": "dual-residual",
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "L07",
+      "split": "holdout",
+      "form": "stream",
+      "mode": "other-scope",
+      "positive": [
+        false,
+        false
+      ],
+      "presence": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "L08",
+      "split": "holdout",
+      "form": "stream",
+      "mode": "no-receipt",
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "L09",
+      "split": "holdout",
+      "form": "panel",
+      "mode": "remount",
+      "positive": [
+        false
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "L10",
+      "split": "holdout",
+      "form": "stream",
+      "mode": "late-release",
+      "positive": [
+        false
+      ],
+      "presence": [
+        false
+      ]
+    }
+  ],
+  "observerControls": [
+    "D01",
+    "D02",
+    "D04",
+    "L01",
+    "L02",
+    "L04",
+    "L05",
+    "L07",
+    "L09",
+    "L10"
+  ]
+}

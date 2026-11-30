@@ -1,0 +1,303 @@
+{
+  "schema": 1,
+  "r4": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "r7": "393b4e82d36d45e0a69cddf892e77f04928cfd59",
+  "r8": "3c3db2b93c49274668bc6b3267da8c6843ac3eb9",
+  "history": "All 12 manifests and 134 case-captures in ../offline-paths/results.json. R3–R8 labels, series, roots and snapshots unmodified. A3/V3/V4 original rows remain byte replays and are scored separately from E1/E2/E3 extended recaptures.",
+  "hypothesis": "An older receiver continuously reached by the same R8 owner / array member / handler / bound-function / receiver chain may outlive younger batches. While that exact older chain is present, observe a nonempty cohort of newly added distinct same-owner members between two actual back snapshots. Require the entire cohort subsequently absent at final back and followup, without reentry; at least one of its departures must coincide with a new member in that holder, and at least one such replacement must remain through final back and followup. Only complete per-stage member sets on the identical route count. No inference from age, cardinality plateau or survival alone.",
+  "ranking": "R4 prefix first; then validated turnovers by number of fully displaced younger admission cohorts, stable ID for display only. All other R8 rows remain visible in their original order, every sampled unknown stays in the same report. Preserve R8 ranks and the prior rank of each promotion in output. Empty evidence falls back to the complete R8 list. No added path kinds or sampling. Local heap metadata and numeric object identity only; literal business slot strings may only be matched for equality in frozen R8 path replay. No capacity, action log, policy name, label or expected release supplied to scorer engine.",
+  "guards": "Require continuous same verified target chain from before the first qualifying younger arrival through followup, same original bound function and exact array/member/handler/receiver identities. Reject incomplete, duplicate or unsupported element membership, shared-slot budget exhaustion, departed/re-entering peer identities and stale member/handler bindings. Peer disappearance is owner-relative, cannot establish GC or wrongdoing. Report all anomalies unknown.",
+  "budgets": {
+    "selection": {
+      "maxGroups": 16,
+      "maxInstancesPerGroup": 8,
+      "maxInstances": 64
+    },
+    "maxLiteralPlusReplayEdges": 200000,
+    "maxReplaySlots": 8192,
+    "maxStageIndexBytes": 8388608,
+    "maxMembershipIdentityEntries": 8192,
+    "maxOldSpaceMiB": 512,
+    "maxRssMiB": 768,
+    "timeoutMs": 60000,
+    "maxSeriesPoints": 12,
+    "maxInputMiB": 256,
+    "maxAdditionalHeaps": 5
+  },
+  "horizons": {
+    "prefix": "baseline, backs after business steps 1..5, quiet prefix followup. Ranker sees 7 checkpoints.",
+    "full": "same first seven snapshot paths and hashes; the quiet prefix snapshot is back 6 in full. Four subsequent back snapshots follow business steps 8,11,14,17; final quiet followup. Ranker sees 12 checkpoints. One additional target heap for scorer identity only is common to both. Thirteen physical snapshots in all; 5 after the short observation window."
+  },
+  "scoring": "Score once per positive object at each horizon, preserve historical 30 positives per capture. Never pool horizons, captures or old bytes and recaptures as independent positives. Nominal Hit@3/10 and last rank in tie for conservative Hit and MRR (missing zero). Pure negatives: all visible objects at 3/10. Mixed: all non-target objects and normal-labeled ranks. Publish selection, omissions, unranked reasons, R8-visible coverage, unknown, failures, wall/RSS/slot and exact extra acquisition time, hashes and sizes.",
+  "gate": "Separate same-byte incremental and replacement decisions. For incremental gain require every previous R8 hit at 3/10, conservative improvement on held-out full inputs in both captures, no extra negative or mixed non-target reviews vs R8 on any full case, all R8-ranked rows visible, original selection and budgets. For replacement additionally retain R4 hits and no added reviews vs R4 on every historical and both fresh horizons. Report baseline extension effects separately. A deliberately permitted resident and a faulty skipped resident have identical operational traces; failure of specificity must be reported. No post-holdout tuning.",
+  "forms": "Q is a direct frame callback FIFO. B is a MessageChannel-drained array of callback records with reusable slots; held out until immutable engine commit. Healthy FIFO, saturated GC, other owner, whole batches, selective defective residual, handler rebind on the same receiver, and legally reserved first member paired to an otherwise operationally identical defective first member. Oracle-only business capacity ten, first-mount labels. Two fresh browser processes. E1/E2/E3 use unedited R8 workload code.",
+  "cases": [
+    {
+      "id": "Q1",
+      "form": "frame-fifo",
+      "split": "development",
+      "policy": "fifo",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        false
+      ]
+    },
+    {
+      "id": "Q2",
+      "form": "frame-fifo",
+      "split": "development",
+      "policy": "stuck",
+      "positive": [
+        true
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        true
+      ]
+    },
+    {
+      "id": "Q3",
+      "form": "frame-fifo",
+      "split": "development",
+      "policy": "reserved",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        true
+      ]
+    },
+    {
+      "id": "Q4",
+      "form": "frame-fifo",
+      "split": "development",
+      "policy": "secondary",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        true
+      ]
+    },
+    {
+      "id": "Q5",
+      "form": "frame-fifo",
+      "split": "development",
+      "policy": "batches",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        false
+      ]
+    },
+    {
+      "id": "Q6",
+      "form": "frame-fifo",
+      "split": "development",
+      "policy": "selective",
+      "positive": [
+        false,
+        true
+      ],
+      "prefixPresence": [
+        true,
+        true
+      ],
+      "fullPresence": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "Q7",
+      "form": "frame-fifo",
+      "split": "development",
+      "policy": "rebind",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        true
+      ]
+    },
+    {
+      "id": "B1",
+      "form": "port-record-ring",
+      "split": "held-out",
+      "policy": "fifo",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        false
+      ]
+    },
+    {
+      "id": "B2",
+      "form": "port-record-ring",
+      "split": "held-out",
+      "policy": "stuck",
+      "positive": [
+        true
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        true
+      ]
+    },
+    {
+      "id": "B3",
+      "form": "port-record-ring",
+      "split": "held-out",
+      "policy": "reserved",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        true
+      ]
+    },
+    {
+      "id": "B4",
+      "form": "port-record-ring",
+      "split": "held-out",
+      "policy": "secondary",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        true
+      ]
+    },
+    {
+      "id": "B5",
+      "form": "port-record-ring",
+      "split": "held-out",
+      "policy": "batches",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        false
+      ]
+    },
+    {
+      "id": "B6",
+      "form": "port-record-ring",
+      "split": "held-out",
+      "policy": "selective",
+      "positive": [
+        false,
+        true
+      ],
+      "prefixPresence": [
+        true,
+        true
+      ],
+      "fullPresence": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "B7",
+      "form": "port-record-ring",
+      "split": "held-out",
+      "policy": "rebind",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        true
+      ]
+    },
+    {
+      "id": "E1",
+      "form": "original-frame",
+      "split": "R8-recapture",
+      "policy": "warm",
+      "source": "A3",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        false
+      ]
+    },
+    {
+      "id": "E2",
+      "form": "original-vue-port",
+      "split": "R8-recapture",
+      "policy": "warm",
+      "source": "V3",
+      "positive": [
+        false
+      ],
+      "prefixPresence": [
+        true
+      ],
+      "fullPresence": [
+        false
+      ]
+    },
+    {
+      "id": "E3",
+      "form": "original-vue-port",
+      "split": "R8-recapture",
+      "policy": "selective",
+      "source": "V4",
+      "positive": [
+        false,
+        true
+      ],
+      "prefixPresence": [
+        false,
+        true
+      ],
+      "fullPresence": [
+        false,
+        true
+      ]
+    }
+  ]
+}
