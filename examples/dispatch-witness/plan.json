@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "old": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "experimentBase": "aaefc83a626b3b0b27ec53ee4c9eed90b94e2a16",
+  "frozen": {
+    "quality-v1": "0af4b180d5c88ee467c62933fae06fbcaf1b28c38ef6c0cafc9681efbd1e098b",
+    "quality-repeat": "6f54257bdd16460748cfdf1b8e337d8429cb6821242e9ac9137172204b58b0a5",
+    "browser-witness": "80a757461b623fb520b4118728cf1a8ccdcc2712e53ae36f743283d0102d528d",
+    "browser-repeat": "9e0f53a784d10f9446424728d695a5c244eea7d67e6d3f9dccb4522e0889fb4a",
+    "review-primary": "38e3b10b8410bd55ba8b990bfca1680653d3203847befb7ea42d5f93b73dd970",
+    "review-repeat": "5e44afeb7c12420dfd28bca4f361a34bc467f8970a5c92aa1be531dac9d2f849"
+  },
+  "library": {
+    "name": "jquery",
+    "version": "3.7.1",
+    "url": "https://code.jquery.com/jquery-3.7.1.min.js",
+    "integrity": "sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=",
+    "on": "https://api.jquery.com/on/",
+    "off": "https://api.jquery.com/off/"
+  },
+  "cycles": 5,
+  "selection": {
+    "maxGroups": 16,
+    "maxInstancesPerGroup": 8,
+    "maxInstances": 64
+  },
+  "claim": "Separate candidate selection, witnessed application receiver and ranked object. Compare exact IDs by an independent post-analysis scorer. Retain existing R4 order as a prefix. Each positive label has denominator one. Report exact first nominal rank and worst evidence-tie rank, per-target MRR including zero, separate negative Top3/10, removed callbacks on mixed cases, and outcome for unsupported libraries.",
+  "gate": "Require preservation of R4 hits and ranks, positive improvement on frozen J01 and previously held-out shared-dispatch labels in both independent captures. Require no extra review objects on frozen negatives or the new negative set for a Pareto ranking gain. Include a legitimate unfilled collection with the same observed prefix. A trade-off retains the R4 accepted ranking; experimental coverage can still be measured. No merge.",
+  "adapter": "Only a registered original with a supported Chromium/V8 profile and matching snapshot digest may be expanded. Identify the exact library code and ordinary dispatch implementation, resolve its actual private cache, require the owner/cache/native callback/handler array/record/application closure relation by identity and typed edges. Preserve direct R4 receiver checks, phase-specific IDs, followup and recent growth. No oracle, names of fixtures or target labels in analysis.",
+  "cases": [
+    {
+      "id": "H01",
+      "workload": "button-two",
+      "kind": "jquery",
+      "split": "holdout",
+      "positiveLabels": [
+        true,
+        true
+      ],
+      "presence": [
+        true,
+        true
+      ],
+      "labels": 2
+    },
+    {
+      "id": "H02",
+      "workload": "remove-lane",
+      "kind": "jquery",
+      "split": "holdout",
+      "positiveLabels": [
+        false,
+        true
+      ],
+      "presence": [
+        true,
+        true
+      ],
+      "labels": 2
+    },
+    {
+      "id": "H03",
+      "workload": "paired-off",
+      "kind": "jquery",
+      "split": "holdout",
+      "positiveLabels": [
+        false,
+        false
+      ],
+      "presence": [
+        false,
+        false
+      ],
+      "labels": 2
+    },
+    {
+      "id": "H04",
+      "workload": "stable-pair",
+      "kind": "jquery",
+      "split": "holdout",
+      "positiveLabels": [
+        false,
+        false
+      ],
+      "presence": [
+        true,
+        true
+      ],
+      "labels": 2
+    },
+    {
+      "id": "H05",
+      "workload": "rotate",
+      "kind": "jquery",
+      "split": "holdout",
+      "positiveLabels": [
+        false,
+        false
+      ],
+      "presence": [
+        false,
+        false
+      ],
+      "labels": 2
+    },
+    {
+      "id": "H06",
+      "workload": "warm",
+      "kind": "jquery",
+      "split": "holdout",
+      "positiveLabels": [
+        false
+      ],
+      "presence": [
+        true
+      ],
+      "labels": 1
+    },
+    {
+      "id": "X01",
+      "workload": "other-hub",
+      "kind": "independent-dispatch",
+      "split": "holdout",
+      "positiveLabels": [
+        false,
+        true
+      ],
+      "presence": [
+        false,
+        true
+      ],
+      "labels": 2
+    },
+    {
+      "id": "X02",
+      "workload": "other-clean",
+      "kind": "independent-dispatch",
+      "split": "holdout",
+      "positiveLabels": [
+        false,
+        false
+      ],
+      "presence": [
+        false,
+        false
+      ],
+      "labels": 2
+    },
+    {
+      "id": "X03",
+      "workload": "weak-hub",
+      "kind": "independent-dispatch",
+      "split": "holdout",
+      "positiveLabels": [
+        false,
+        false
+      ],
+      "presence": [
+        true,
+        true
+      ],
+      "labels": 2
+    }
+  ]
+}

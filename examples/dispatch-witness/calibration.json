@@ -1,0 +1,75 @@
+{
+  "jquery": "3.7.1",
+  "integrity": "sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=",
+  "browser": "158.0.8127.37",
+  "stages": [
+    {
+      "stage": 0,
+      "response": [
+        1,
+        1
+      ],
+      "nativeCount": 1,
+      "dispatcher": 86205,
+      "applicationCount": 2,
+      "paths": [
+        {
+          "owner": 39103,
+          "privateStore": 42897,
+          "dispatcher": 86205,
+          "events": 86203,
+          "array": 86211,
+          "record": 86213,
+          "applicationCallback": 86193,
+          "receiver": 86189
+        },
+        {
+          "owner": 39103,
+          "privateStore": 42897,
+          "dispatcher": 86205,
+          "events": 86203,
+          "array": 86211,
+          "record": 86215,
+          "applicationCallback": 86197,
+          "receiver": 86191
+        }
+      ],
+      "heapSha256": "b13621a49c63d13c8424fd4ee8f7953467509db4ca4af48b1b839aaf133a1a9b"
+    },
+    {
+      "stage": 1,
+      "response": [
+        0,
+        1
+      ],
+      "nativeCount": 1,
+      "dispatcher": 86205,
+      "applicationCount": 1,
+      "paths": [
+        {
+          "owner": 39103,
+          "privateStore": 42897,
+          "dispatcher": 86205,
+          "events": 86203,
+          "array": 86211,
+          "record": 86215,
+          "applicationCallback": 86197,
+          "receiver": 86191
+        }
+      ],
+      "heapSha256": "5acf40776e6d5c19ac1d118957afd06617e7494b97705ee4e283b3376c81f3eb"
+    },
+    {
+      "stage": 2,
+      "response": [
+        0,
+        0
+      ],
+      "nativeCount": 0,
+      "dispatcher": null,
+      "applicationCount": 0,
+      "paths": [],
+      "heapSha256": "3d9a90206bb3cb225cd6dd0324f681d4c05dd6736479b5e92846ff2293b42ece"
+    }
+  ]
+}

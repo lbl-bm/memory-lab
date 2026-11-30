@@ -1,0 +1,131 @@
+{
+  "r4": "bf4010cbd2e2352be84d0b52c4109aa41fa093e5",
+  "r7": "393b4e82d36d45e0a69cddf892e77f04928cfd59",
+  "historicalManifestAuthority": "../cleanup-opportunity/results.json sets[].manifestSha256, all ten manifests, 58 cases twice without changes",
+  "hypothesis": "Replaying an already returned final-back literal chain from a declared JavaScript object root through ordinary named object slots, exactly one Array element membership and a verified bound function receiver can rank previously unsupported persistent targets without caller cleanup or listener records. J01 and H01 show this suffix directly, but their native root remains ineligible. No alternate route search, no native root, no lexical closure, no arbitrary internal, prototype, hidden, weak or shortcut traversal.",
+  "verification": "Current heap describes a native_bind closure, exactly one internal bound_function to a closure and one internal bound_this to the same object. Reject duplicate named slots, synthetic getter/setter edges and system objects. Recheck root/collection/member/handler/bound function/bound receiver identities at each stage, permit member index movement. Retain only a fully inspected array and trace. Require final back and followup plus at least two consecutive closes and existing recentGrowth on the same collection. Occupancy is distinct object/closure element identities. All claims are checkpoint-specific; anomaly unknown.",
+  "work": "Inspect at most 12 literal edges per selected path. Share at most 8192 replay slot inspections across all phases and all selected templates out of the SAME 200000 literal/replay edge budget. Charge every outgoing slot inspected including ignored edges, use remaining allowance after unmodified literal search. Reuse existing census metadata scan to prepare direct typed row-to-edge offsets (aggregate 8 MiB ceiling including root coordinate reserves). Share existing ranker heap reads where possible. If incomplete, produce no new score from incomplete observations. Fixed 16 groups/8 per group/64 objects; same 512 MiB old space, 60s worker, 12 checkpoints and 256 MiB per file. Report actual cumulative slots, added bytes, reads, wall and peak RSS.",
+  "ordering": "Keep all R4 ranked objects first with the same order, selected/unranked rows visible. Append qualifying object rows by repeated closes then existing recentGrowth; stable ID display only, worst end of tie for metrics. No changes to sampling, thresholds, grouping, cleanup credentials, other path semantics or defaults.",
+  "scoring": "Same raw input bytes, oracle read only after executing CLIs. Report target denominators, ranks and ties, Hit@3/10 and worst-tie MRR (miss zero), full negative Top3/10, mixed non-target reviews, selection/omissions, no path, failures, elapsed and resources. Distinguish already-available evidence from missing observations. R7 runs independently with original conditional flag. Never pool recaptures as independent workloads.",
+  "gate": "Both independent collections retain every previous R4 target Hit@3/10, accrue a held-out conservative hit or reciprocal-rank improvement, keep every negative and mixed control review count no higher, preserve sample IDs and R4 prefix, anomaly unknown and resource ceilings. Otherwise R4 stays default. Compare R7 conditional historical results separately, not imported into R8.",
+  "selection": {
+    "maxGroups": 16,
+    "maxInstancesPerGroup": 8,
+    "maxInstances": 64
+  },
+  "cycles": 5,
+  "labelCycle": 1,
+  "splits": "Real requestAnimationFrame activity with user-owned callbacks; held-out Vue 2.7.16 public instance event bus driven by MessageChannel. First-mount targets, expected followup presence and test outcomes fixed now. Vue workload ratings only after engine commit. Local control cases describe fixture behavior, not upstream defects. Warm capacity ten remains mounted; it and accidental retention have the same observed prefix. Weak/opaque and slot-identity changes checked separately.",
+  "cases": [
+    {
+      "id": "A1",
+      "split": "development",
+      "form": "frame",
+      "mode": "keep",
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "A2",
+      "split": "development",
+      "form": "frame",
+      "mode": "remove",
+      "positive": [
+        false
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "id": "A3",
+      "split": "development",
+      "form": "frame",
+      "mode": "warm",
+      "positive": [
+        false
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "A4",
+      "split": "development",
+      "form": "frame",
+      "mode": "evict",
+      "positive": [
+        false
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "id": "V1",
+      "split": "held-out",
+      "form": "vue-port",
+      "mode": "keep",
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "V2",
+      "split": "held-out",
+      "form": "vue-port",
+      "mode": "remove",
+      "positive": [
+        false
+      ],
+      "presence": [
+        false
+      ]
+    },
+    {
+      "id": "V3",
+      "split": "held-out",
+      "form": "vue-port",
+      "mode": "warm",
+      "positive": [
+        false
+      ],
+      "presence": [
+        true
+      ]
+    },
+    {
+      "id": "V4",
+      "split": "held-out",
+      "form": "vue-port",
+      "mode": "selective",
+      "positive": [
+        false,
+        true
+      ],
+      "presence": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "V5",
+      "split": "held-out",
+      "form": "vue-port",
+      "mode": "lexical",
+      "positive": [
+        true
+      ],
+      "presence": [
+        true
+      ]
+    }
+  ]
+}
