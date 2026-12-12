@@ -187,6 +187,25 @@ export function installResourceObserver({ realm = globalThis, registry, epochId,
     prepare,
     probeOwnedObjects,
     resolve: key => objects.get(key)?.ref.deref(),
+    // Opt-in assertions only. Look up the existing native registration, never
+    // retain the owner or infer its lifetime from the EventTarget.
+    declareListenerOwner({ target, type, callback, capture, owner, scopeId, ownership }) {
+      if (typeof scopeId !== 'string' || !scopeId || scopeId.length > 128 ||
+          typeof type !== 'string' || typeof capture !== 'boolean' ||
+          !['exclusive', 'shared'].includes(ownership)) throw Error('invalid-listener-owner');
+      reconcileSignals();
+      const record = mapFor(target, type, callback, false)?.get(capture);
+      if (!record || record.state !== 'active') return false;
+      const ownerId = this.trackObject(owner, scopeId);
+      note('listener-owner', record, { scopeId, ownerId, ownership, targetId: record.targetId,
+        type, callbackId: record.callbackId, capture });
+      return true;
+    },
+    endListenerScope(scopeId) {
+      if (typeof scopeId !== 'string' || !scopeId || scopeId.length > 128) throw Error('invalid-listener-scope');
+      reconcileSignals();
+      note('listener-scope-ended', null, { scopeId });
+    },
     trackObject(value, label, role = 'target') {
       if (!object(value) || typeof label !== 'string' || !label || label.length > 128 || !['target', 'holder'].includes(role)) throw Error('invalid-resource-object-declaration');
       const existing = declarations.find(value => value.label === label);

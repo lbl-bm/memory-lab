@@ -1,0 +1,1913 @@
+{
+  "edgePolicy": "exclude-weak",
+  "interpretation": "result uses literal edges. conditional.result tests an upper bound on reachability after corroborating WeakMap pairs. Both depend on declared roots and neither implies GC behavior or a safe edit.",
+  "runs": [
+    {
+      "before": {
+        "followupSha256": "ddbce31449ce97148024c65063f7ca3b95aec450d9b88beb09be84c35202f06d",
+        "rootIds": [
+          1
+        ],
+        "owners": [
+          {
+            "receiverId": 687355,
+            "edge": [
+              892651,
+              "internal",
+              "9",
+              683331
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              845,
+              12182
+            ],
+            "conditional": {
+              "result": "disconnected",
+              "pairs": [
+                {
+                  "key": 683347,
+                  "value": 836563,
+                  "table": 892115
+                },
+                {
+                  "key": 833677,
+                  "value": 852769,
+                  "table": 892115
+                }
+              ],
+              "examined": 12944
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "Editor",
+                156311
+              ],
+              [
+                156311,
+                "internal",
+                "context",
+                262227
+              ],
+              [
+                262227,
+                "internal",
+                "extension",
+                85081
+              ],
+              [
+                85081,
+                "hidden",
+                6,
+                445847
+              ],
+              [
+                445847,
+                "internal",
+                "40",
+                362273
+              ],
+              [
+                362273,
+                "internal",
+                "value",
+                299165
+              ],
+              [
+                299165,
+                "internal",
+                "context",
+                299141
+              ],
+              [
+                299141,
+                "context",
+                "resolveCache",
+                370017
+              ],
+              [
+                370017,
+                "internal",
+                "table",
+                892115
+              ],
+              [
+                892115,
+                "internal",
+                "9 / part of key (Node @683347) -> value (ResolveCache @836563) pair in WeakMap (table @892115)",
+                836563
+              ],
+              [
+                836563,
+                "property",
+                "elts",
+                825825
+              ],
+              [
+                825825,
+                "element",
+                0,
+                683249
+              ],
+              [
+                683249,
+                "property",
+                "path",
+                683287
+              ],
+              [
+                683287,
+                "element",
+                3,
+                683349
+              ],
+              [
+                683349,
+                "property",
+                "type",
+                683309
+              ],
+              [
+                683309,
+                "property",
+                "spec",
+                683375
+              ],
+              [
+                683375,
+                "property",
+                "toDOM",
+                819079
+              ],
+              [
+                819079,
+                "internal",
+                "context",
+                819081
+              ],
+              [
+                819081,
+                "internal",
+                "previous",
+                826007
+              ],
+              [
+                826007,
+                "context",
+                "editor",
+                683279
+              ],
+              [
+                683279,
+                "property",
+                "editorState",
+                833635
+              ],
+              [
+                833635,
+                "property",
+                "y-undo$",
+                870063
+              ],
+              [
+                870063,
+                "property",
+                "undoManager",
+                687355
+              ]
+            ]
+          },
+          {
+            "receiverId": 887553,
+            "edge": [
+              892651,
+              "internal",
+              "13",
+              885901
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              849,
+              12207
+            ],
+            "conditional": {
+              "result": "disconnected",
+              "pairs": [
+                {
+                  "key": 888879,
+                  "value": 888891,
+                  "table": 892115
+                },
+                {
+                  "key": 887905,
+                  "value": 887911,
+                  "table": 892115
+                }
+              ],
+              "examined": 13002
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "Editor",
+                156311
+              ],
+              [
+                156311,
+                "internal",
+                "context",
+                262227
+              ],
+              [
+                262227,
+                "internal",
+                "extension",
+                85081
+              ],
+              [
+                85081,
+                "hidden",
+                6,
+                445847
+              ],
+              [
+                445847,
+                "internal",
+                "40",
+                362273
+              ],
+              [
+                362273,
+                "internal",
+                "value",
+                299165
+              ],
+              [
+                299165,
+                "internal",
+                "context",
+                299141
+              ],
+              [
+                299141,
+                "context",
+                "resolveCache",
+                370017
+              ],
+              [
+                370017,
+                "internal",
+                "table",
+                892115
+              ],
+              [
+                892115,
+                "internal",
+                "6 / part of key (Node @888879) -> value (ResolveCache @888891) pair in WeakMap (table @892115)",
+                888891
+              ],
+              [
+                888891,
+                "property",
+                "elts",
+                889673
+              ],
+              [
+                889673,
+                "element",
+                0,
+                889675
+              ],
+              [
+                889675,
+                "property",
+                "path",
+                889679
+              ],
+              [
+                889679,
+                "element",
+                3,
+                889651
+              ],
+              [
+                889651,
+                "property",
+                "type",
+                887871
+              ],
+              [
+                887871,
+                "property",
+                "spec",
+                889495
+              ],
+              [
+                889495,
+                "property",
+                "toDOM",
+                887427
+              ],
+              [
+                887427,
+                "internal",
+                "context",
+                887429
+              ],
+              [
+                887429,
+                "internal",
+                "previous",
+                889423
+              ],
+              [
+                889423,
+                "context",
+                "editor",
+                887555
+              ],
+              [
+                887555,
+                "property",
+                "editorState",
+                887933
+              ],
+              [
+                887933,
+                "property",
+                "y-undo$",
+                887939
+              ],
+              [
+                887939,
+                "property",
+                "undoManager",
+                887553
+              ]
+            ]
+          },
+          {
+            "receiverId": 894995,
+            "edge": [
+              892651,
+              "internal",
+              "17",
+              894553
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              854,
+              12223
+            ],
+            "conditional": {
+              "result": "disconnected",
+              "pairs": [
+                {
+                  "key": 895215,
+                  "value": 895231,
+                  "table": 892115
+                },
+                {
+                  "key": 895227,
+                  "value": 895229,
+                  "table": 892115
+                }
+              ],
+              "examined": 13045
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "Editor",
+                156311
+              ],
+              [
+                156311,
+                "internal",
+                "context",
+                262227
+              ],
+              [
+                262227,
+                "internal",
+                "extension",
+                85081
+              ],
+              [
+                85081,
+                "hidden",
+                6,
+                445847
+              ],
+              [
+                445847,
+                "internal",
+                "40",
+                362273
+              ],
+              [
+                362273,
+                "internal",
+                "value",
+                299165
+              ],
+              [
+                299165,
+                "internal",
+                "context",
+                299141
+              ],
+              [
+                299141,
+                "context",
+                "resolveCache",
+                370017
+              ],
+              [
+                370017,
+                "internal",
+                "table",
+                892115
+              ],
+              [
+                892115,
+                "internal",
+                "19 / part of key (Node @895215) -> value (ResolveCache @895231) pair in WeakMap (table @892115)",
+                895231
+              ],
+              [
+                895231,
+                "property",
+                "elts",
+                896089
+              ],
+              [
+                896089,
+                "element",
+                0,
+                896091
+              ],
+              [
+                896091,
+                "property",
+                "path",
+                896095
+              ],
+              [
+                896095,
+                "element",
+                3,
+                896067
+              ],
+              [
+                896067,
+                "property",
+                "type",
+                895211
+              ],
+              [
+                895211,
+                "property",
+                "spec",
+                895901
+              ],
+              [
+                895901,
+                "property",
+                "toDOM",
+                894651
+              ],
+              [
+                894651,
+                "internal",
+                "context",
+                894653
+              ],
+              [
+                894653,
+                "internal",
+                "previous",
+                895885
+              ],
+              [
+                895885,
+                "context",
+                "editor",
+                894695
+              ],
+              [
+                894695,
+                "property",
+                "editorState",
+                895801
+              ],
+              [
+                895801,
+                "property",
+                "y-undo$",
+                898021
+              ],
+              [
+                898021,
+                "property",
+                "undoManager",
+                894995
+              ]
+            ]
+          }
+        ],
+        "wrong-deadline": [
+          {
+            "receiverId": 825737,
+            "edge": [
+              893217,
+              "internal",
+              "5",
+              825731
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              64,
+              61
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                156335
+              ],
+              [
+                156335,
+                "element",
+                0,
+                825733
+              ],
+              [
+                825733,
+                "property",
+                "history",
+                825737
+              ]
+            ]
+          },
+          {
+            "receiverId": 825737,
+            "edge": [
+              892651,
+              "internal",
+              "7",
+              683329
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              64,
+              61
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                156335
+              ],
+              [
+                156335,
+                "element",
+                0,
+                825733
+              ],
+              [
+                825733,
+                "property",
+                "history",
+                825737
+              ]
+            ]
+          },
+          {
+            "receiverId": 687355,
+            "edge": [
+              892651,
+              "internal",
+              "9",
+              683331
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              845,
+              12182
+            ],
+            "conditional": {
+              "result": "disconnected",
+              "pairs": [
+                {
+                  "key": 683347,
+                  "value": 836563,
+                  "table": 892115
+                },
+                {
+                  "key": 833677,
+                  "value": 852769,
+                  "table": 892115
+                }
+              ],
+              "examined": 12944
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "Editor",
+                156311
+              ],
+              [
+                156311,
+                "internal",
+                "context",
+                262227
+              ],
+              [
+                262227,
+                "internal",
+                "extension",
+                85081
+              ],
+              [
+                85081,
+                "hidden",
+                6,
+                445847
+              ],
+              [
+                445847,
+                "internal",
+                "40",
+                362273
+              ],
+              [
+                362273,
+                "internal",
+                "value",
+                299165
+              ],
+              [
+                299165,
+                "internal",
+                "context",
+                299141
+              ],
+              [
+                299141,
+                "context",
+                "resolveCache",
+                370017
+              ],
+              [
+                370017,
+                "internal",
+                "table",
+                892115
+              ],
+              [
+                892115,
+                "internal",
+                "9 / part of key (Node @683347) -> value (ResolveCache @836563) pair in WeakMap (table @892115)",
+                836563
+              ],
+              [
+                836563,
+                "property",
+                "elts",
+                825825
+              ],
+              [
+                825825,
+                "element",
+                0,
+                683249
+              ],
+              [
+                683249,
+                "property",
+                "path",
+                683287
+              ],
+              [
+                683287,
+                "element",
+                3,
+                683349
+              ],
+              [
+                683349,
+                "property",
+                "type",
+                683309
+              ],
+              [
+                683309,
+                "property",
+                "spec",
+                683375
+              ],
+              [
+                683375,
+                "property",
+                "toDOM",
+                819079
+              ],
+              [
+                819079,
+                "internal",
+                "context",
+                819081
+              ],
+              [
+                819081,
+                "internal",
+                "previous",
+                826007
+              ],
+              [
+                826007,
+                "context",
+                "editor",
+                683279
+              ],
+              [
+                683279,
+                "property",
+                "editorState",
+                833635
+              ],
+              [
+                833635,
+                "property",
+                "y-undo$",
+                870063
+              ],
+              [
+                870063,
+                "property",
+                "undoManager",
+                687355
+              ]
+            ]
+          },
+          {
+            "receiverId": 889139,
+            "edge": [
+              893217,
+              "internal",
+              "7",
+              886653
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              64,
+              61
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                156335
+              ],
+              [
+                156335,
+                "element",
+                1,
+                886829
+              ],
+              [
+                886829,
+                "property",
+                "history",
+                889139
+              ]
+            ]
+          },
+          {
+            "receiverId": 889139,
+            "edge": [
+              892651,
+              "internal",
+              "11",
+              885899
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              64,
+              61
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                156335
+              ],
+              [
+                156335,
+                "element",
+                1,
+                886829
+              ],
+              [
+                886829,
+                "property",
+                "history",
+                889139
+              ]
+            ]
+          },
+          {
+            "receiverId": 887553,
+            "edge": [
+              892651,
+              "internal",
+              "13",
+              885901
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              849,
+              12207
+            ],
+            "conditional": {
+              "result": "disconnected",
+              "pairs": [
+                {
+                  "key": 888879,
+                  "value": 888891,
+                  "table": 892115
+                },
+                {
+                  "key": 887905,
+                  "value": 887911,
+                  "table": 892115
+                }
+              ],
+              "examined": 13002
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "Editor",
+                156311
+              ],
+              [
+                156311,
+                "internal",
+                "context",
+                262227
+              ],
+              [
+                262227,
+                "internal",
+                "extension",
+                85081
+              ],
+              [
+                85081,
+                "hidden",
+                6,
+                445847
+              ],
+              [
+                445847,
+                "internal",
+                "40",
+                362273
+              ],
+              [
+                362273,
+                "internal",
+                "value",
+                299165
+              ],
+              [
+                299165,
+                "internal",
+                "context",
+                299141
+              ],
+              [
+                299141,
+                "context",
+                "resolveCache",
+                370017
+              ],
+              [
+                370017,
+                "internal",
+                "table",
+                892115
+              ],
+              [
+                892115,
+                "internal",
+                "6 / part of key (Node @888879) -> value (ResolveCache @888891) pair in WeakMap (table @892115)",
+                888891
+              ],
+              [
+                888891,
+                "property",
+                "elts",
+                889673
+              ],
+              [
+                889673,
+                "element",
+                0,
+                889675
+              ],
+              [
+                889675,
+                "property",
+                "path",
+                889679
+              ],
+              [
+                889679,
+                "element",
+                3,
+                889651
+              ],
+              [
+                889651,
+                "property",
+                "type",
+                887871
+              ],
+              [
+                887871,
+                "property",
+                "spec",
+                889495
+              ],
+              [
+                889495,
+                "property",
+                "toDOM",
+                887427
+              ],
+              [
+                887427,
+                "internal",
+                "context",
+                887429
+              ],
+              [
+                887429,
+                "internal",
+                "previous",
+                889423
+              ],
+              [
+                889423,
+                "context",
+                "editor",
+                887555
+              ],
+              [
+                887555,
+                "property",
+                "editorState",
+                887933
+              ],
+              [
+                887933,
+                "property",
+                "y-undo$",
+                887939
+              ],
+              [
+                887939,
+                "property",
+                "undoManager",
+                887553
+              ]
+            ]
+          },
+          {
+            "receiverId": 895581,
+            "edge": [
+              893217,
+              "internal",
+              "9",
+              894547
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              64,
+              61
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                156335
+              ],
+              [
+                156335,
+                "element",
+                2,
+                893343
+              ],
+              [
+                893343,
+                "property",
+                "history",
+                895581
+              ]
+            ]
+          },
+          {
+            "receiverId": 895581,
+            "edge": [
+              892651,
+              "internal",
+              "15",
+              894551
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              64,
+              61
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                156335
+              ],
+              [
+                156335,
+                "element",
+                2,
+                893343
+              ],
+              [
+                893343,
+                "property",
+                "history",
+                895581
+              ]
+            ]
+          },
+          {
+            "receiverId": 894995,
+            "edge": [
+              892651,
+              "internal",
+              "17",
+              894553
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              854,
+              12223
+            ],
+            "conditional": {
+              "result": "disconnected",
+              "pairs": [
+                {
+                  "key": 895215,
+                  "value": 895231,
+                  "table": 892115
+                },
+                {
+                  "key": 895227,
+                  "value": 895229,
+                  "table": 892115
+                }
+              ],
+              "examined": 13045
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "Editor",
+                156311
+              ],
+              [
+                156311,
+                "internal",
+                "context",
+                262227
+              ],
+              [
+                262227,
+                "internal",
+                "extension",
+                85081
+              ],
+              [
+                85081,
+                "hidden",
+                6,
+                445847
+              ],
+              [
+                445847,
+                "internal",
+                "40",
+                362273
+              ],
+              [
+                362273,
+                "internal",
+                "value",
+                299165
+              ],
+              [
+                299165,
+                "internal",
+                "context",
+                299141
+              ],
+              [
+                299141,
+                "context",
+                "resolveCache",
+                370017
+              ],
+              [
+                370017,
+                "internal",
+                "table",
+                892115
+              ],
+              [
+                892115,
+                "internal",
+                "19 / part of key (Node @895215) -> value (ResolveCache @895231) pair in WeakMap (table @892115)",
+                895231
+              ],
+              [
+                895231,
+                "property",
+                "elts",
+                896089
+              ],
+              [
+                896089,
+                "element",
+                0,
+                896091
+              ],
+              [
+                896091,
+                "property",
+                "path",
+                896095
+              ],
+              [
+                896095,
+                "element",
+                3,
+                896067
+              ],
+              [
+                896067,
+                "property",
+                "type",
+                895211
+              ],
+              [
+                895211,
+                "property",
+                "spec",
+                895901
+              ],
+              [
+                895901,
+                "property",
+                "toDOM",
+                894651
+              ],
+              [
+                894651,
+                "internal",
+                "context",
+                894653
+              ],
+              [
+                894653,
+                "internal",
+                "previous",
+                895885
+              ],
+              [
+                895885,
+                "context",
+                "editor",
+                894695
+              ],
+              [
+                894695,
+                "property",
+                "editorState",
+                895801
+              ],
+              [
+                895801,
+                "property",
+                "y-undo$",
+                898021
+              ],
+              [
+                898021,
+                "property",
+                "undoManager",
+                894995
+              ]
+            ]
+          }
+        ]
+      },
+      "fixed": {
+        "followupSha256": "dc9f19ea74135f5aadf047521f412898f7605db02c1458e69a54f37a65efa3b0",
+        "rootIds": [
+          1
+        ],
+        "owners": [],
+        "wrong-deadline": [
+          {
+            "receiverId": 713255,
+            "edge": [
+              895459,
+              "internal",
+              "5",
+              534665
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              65,
+              62
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                167365
+              ],
+              [
+                167365,
+                "element",
+                0,
+                752701
+              ],
+              [
+                752701,
+                "property",
+                "history",
+                713255
+              ]
+            ]
+          },
+          {
+            "receiverId": 713255,
+            "edge": [
+              895565,
+              "internal",
+              "5",
+              720083
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              65,
+              62
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                167365
+              ],
+              [
+                167365,
+                "element",
+                0,
+                752701
+              ],
+              [
+                752701,
+                "property",
+                "history",
+                713255
+              ]
+            ]
+          },
+          {
+            "receiverId": 891513,
+            "edge": [
+              895459,
+              "internal",
+              "7",
+              888993
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              65,
+              62
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                167365
+              ],
+              [
+                167365,
+                "element",
+                1,
+                889879
+              ],
+              [
+                889879,
+                "property",
+                "history",
+                891513
+              ]
+            ]
+          },
+          {
+            "receiverId": 891513,
+            "edge": [
+              895565,
+              "internal",
+              "7",
+              889731
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              65,
+              62
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                167365
+              ],
+              [
+                167365,
+                "element",
+                1,
+                889879
+              ],
+              [
+                889879,
+                "property",
+                "history",
+                891513
+              ]
+            ]
+          },
+          {
+            "receiverId": 897763,
+            "edge": [
+              895459,
+              "internal",
+              "9",
+              897507
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              64,
+              61
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                167365
+              ],
+              [
+                167365,
+                "element",
+                2,
+                895943
+              ],
+              [
+                895943,
+                "property",
+                "history",
+                897763
+              ]
+            ]
+          },
+          {
+            "receiverId": 897763,
+            "edge": [
+              895565,
+              "internal",
+              "9",
+              897511
+            ],
+            "result": "alternate-path",
+            "before": "path-found",
+            "after": "path-found",
+            "examined": [
+              64,
+              61
+            ],
+            "conditional": {
+              "result": "alternate-without-pairs",
+              "pairs": [],
+              "examined": 0
+            },
+            "alternate": [
+              [
+                1,
+                "element",
+                1,
+                3
+              ],
+              [
+                3,
+                "element",
+                19,
+                41
+              ],
+              [
+                41,
+                "internal",
+                "36",
+                7213
+              ],
+              [
+                7213,
+                "context",
+                "histories",
+                167365
+              ],
+              [
+                167365,
+                "element",
+                2,
+                895943
+              ],
+              [
+                895943,
+                "property",
+                "history",
+                897763
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "before": {
+        "followupSha256": "8325f4b89b088dff249361d801796cf7e417c6b4e015502aa8b99927f1523f34",
+        "rootIds": [
+          1
+        ],
+        "owners": [
+          {
+            "receiverId": 625423,
+            "edge": [
+              543273,
+              "property",
+              "child",
+              625423
+            ],
+            "result": "disconnected",
+            "before": "path-found",
+            "after": "no-path-under-policy",
+            "examined": [
+              58,
+              2
+            ],
+            "conditional": {
+              "result": "disconnected",
+              "pairs": [],
+              "examined": 0
+            }
+          }
+        ]
+      },
+      "fixed": {
+        "followupSha256": "b9b95eb45ac9aa6ed20d232fdbd0104577b359f5f5bbf7a597b8fbc5c9b3621a",
+        "rootIds": [
+          1
+        ],
+        "owners": []
+      }
+    }
+  ]
+}

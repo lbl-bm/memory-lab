@@ -29,7 +29,7 @@ help.commands.push('capture-sites --config <file>');
 help.commands.push('regression --before <series.json> --after <series.json> --contract <contract.json> --output <parent-directory>');
 help.commands.push('regression --before-run <browser-sites.json> --after-run <browser-sites.json> --rules <project-rules.json> --output <parent-directory>');
 help.commands.push('capture-resources --config <file>');
-help.commands.push('candidates --series <same-isolate-series.json> --output <parent-directory>');
+help.commands.push('candidates --series <same-isolate-series.json> --output <parent-directory> [--ownership <owners.json> | --listener-evidence <listeners.json>]');
 help.commands.push('candidates --resource-run <browser-resources.json> --case <name> --root-ids <ids> --output <parent-directory>');
 help.commands.push('resource-heap --capture <resource-heap-capture.json> --output <parent-directory>');
 help.commands.push('verify-project --config <project.json> --output <parent-directory>');
@@ -90,6 +90,7 @@ try {
   if (command === 'help' || command === '--help') { emit(help); }
   else {
     const allowed = command === 'repair-check' ? ['--before', '--after', '--contract', '--json'] : command === 'handoff' ? ['--run', '--analysis', '--json'] : command === 'resource-regression' ? ['--before-run', '--after-run', '--rules', '--output'] : command === 'verify-project' ? ['--config', '--output'] : command === 'resource-heap' ? ['--capture', '--output'] : command === 'candidates' ? ['--series', '--resource-run', '--case', '--root-ids', '--output'] : command === 'semantics' ? ['--snapshot', '--v8-version', '--root-ids', '--output', '--node-ids', '--cut-ids'] : command === 'regression' ? ['--before', '--after', '--contract', '--before-run', '--after-run', '--rules', '--output'] : ['capture-sites', 'capture-resources'].includes(command) ? ['--config'] : command === 'dominators' ? ['--snapshot', '--root-ids', '--output', '--edge-policy', '--node-ids', '--cut-ids', '--top'] : command === 'sites' ? ['--capture', '--output', '--node-id'] : command === 'run' ? ['--config', '--snapshots'] : command === 'doctor' ? ['--config'] : command === 'analyze' ? ['--run', '--final-phase'] : command === 'growth' ? ['--run'] : command === 'paths' ? ['--snapshot', '--node-id', '--root-ids', '--output', '--edge-policy', '--max-depth', '--max-nodes', '--max-edges'] : command === 'incoming' ? ['--snapshot', '--node-id', '--output'] : command === 'evidence' ? ['--run', '--growth', '--identity'] : command === 'lifecycle' ? ['--run', '--identity', '--contract'] : command === 'source' ? ['--run', '--identity', '--scripts', '--contract', '--evidence', '--max-source-bytes', '--growth', '--root-ids', '--max-depth', '--max-nodes', '--max-edges', '--source-map-context'] : command === 'intervention' ? ['--run', '--identity', '--scripts', '--contract', '--observations'] : [];
+    if (command === 'candidates') allowed.push('--listener-evidence', '--ownership');
     if (!allowed.length) throw new Error('Unknown command: ' + command);
     const options = {};
     for (let i = 0; i < args.length; i++) {
@@ -126,7 +127,9 @@ try {
     } else if (command === 'candidates') {
       if (!options['--output']) throw Error('--output is required');
       let seriesPath = options['--series'], prepared;
+      if (options['--ownership'] && (!seriesPath || options['--listener-evidence'])) throw Error('--ownership requires --series without --listener-evidence');
       if (options['--resource-run']) {
+        if (options['--listener-evidence']) throw Error('Experimental listener evidence requires --series');
         if (seriesPath || !options['--case'] || !options['--root-ids']) throw Error('Resource mode requires --case and --root-ids, without --series');
         const ids = options['--root-ids'].split(',');
         if (ids.some(id => !/^(0|[1-9][0-9]*)$/.test(id) || !Number.isSafeInteger(Number(id)))) throw Error('Expected decimal nonnegative safe root IDs');
@@ -134,7 +137,7 @@ try {
         prepared = await prepareResourceCandidateSeries(options['--resource-run'], options['--case'], ids.map(Number), options['--output']); seriesPath = prepared.seriesPath;
       } else if (!seriesPath || options['--case'] || options['--root-ids']) throw Error('Use --series, or --resource-run with --case and --root-ids');
       const { runCandidatesCommand } = await import('./candidates-command.mjs');
-      const result = await runCandidatesCommand(seriesPath, options['--output']);
+      const result = await runCandidatesCommand(seriesPath, options['--output'], options['--listener-evidence'], options['--ownership']);
       if (prepared) result.projectInputs = prepared;
       emit(result); process.exitCode = result.status === 'completed' ? 0 : result.status === 'incomplete' ? 2 : 1;
     } else if (command === 'regression') {

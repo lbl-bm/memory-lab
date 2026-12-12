@@ -1,0 +1,1519 @@
+{
+  "case": "y-tiptap-shared-doc",
+  "calibration": true,
+  "encoding": "o200k_base",
+  "agentCalls": null,
+  "before": {
+    "arm": "before",
+    "blob": "1b66253356eec4d0346bd129845d3efec23261cc",
+    "bindingSha256": "13ae32cc419b6282a199c5a857158b4b5fa17c8bbc01516b8fc44e1bdeb7d54a",
+    "node": "v24.22.3",
+    "captureMs": 6849,
+    "snapshots": [
+      "0357ca3332e0416ddf60ba16272d7519f03b52e5d12b77945f2447d21a050e99",
+      "925ee67df1c8bad43379f33e81400c9ae34e2894eb3a47e7db91e190cab9ccd7",
+      "b1d76cf2dcd4c8cf362e8d88b05a27a3657e9e5239b902f73cab18e6cc92d9ed",
+      "61f40d19d1ab99185cc1b012634e81ba92d1f32babada2a47ff2f0348540fe89",
+      "c30852bbe0bab13846a0634e7fc845cdc414c9e258f94e329d7d6df2888f006b"
+    ],
+    "pendingExport": {
+      "predictions": [
+        {
+          "receiverId": 824923,
+          "edge": [
+            895395,
+            "internal",
+            "9",
+            822497
+          ],
+          "result": "alternate-path",
+          "before": "path-found",
+          "after": "path-found",
+          "examined": [
+            848,
+            9686
+          ],
+          "conditional": {
+            "result": "disconnected",
+            "pairs": [
+              {
+                "key": 824973,
+                "value": 632131,
+                "table": 895335
+              },
+              {
+                "key": 823133,
+                "value": 831533,
+                "table": 895335
+              }
+            ],
+            "examined": 10448
+          },
+          "alternate": [
+            [
+              1,
+              "element",
+              1,
+              3
+            ],
+            [
+              3,
+              "element",
+              19,
+              41
+            ],
+            [
+              41,
+              "internal",
+              "36",
+              7213
+            ],
+            [
+              7213,
+              "context",
+              "queuedRevision",
+              886227
+            ],
+            [
+              886227,
+              "property",
+              "doc",
+              890579
+            ],
+            [
+              890579,
+              "internal",
+              "1 / part of key (Node @890579) -> value (ResolveCache @890581) pair in WeakMap (table @895335)",
+              890581
+            ],
+            [
+              890581,
+              "property",
+              "__proto__",
+              214239
+            ],
+            [
+              214239,
+              "property",
+              "constructor",
+              214235
+            ],
+            [
+              214235,
+              "internal",
+              "context",
+              208821
+            ],
+            [
+              208821,
+              "context",
+              "resolveCache",
+              214255
+            ],
+            [
+              214255,
+              "internal",
+              "table",
+              895335
+            ],
+            [
+              895335,
+              "internal",
+              "13 / part of key (Node @824973) -> value (ResolveCache @632131) pair in WeakMap (table @895335)",
+              632131
+            ],
+            [
+              632131,
+              "property",
+              "elts",
+              632133
+            ],
+            [
+              632133,
+              "element",
+              0,
+              865649
+            ],
+            [
+              865649,
+              "property",
+              "path",
+              865653
+            ],
+            [
+              865653,
+              "element",
+              3,
+              865451
+            ],
+            [
+              865451,
+              "property",
+              "type",
+              865453
+            ],
+            [
+              865453,
+              "property",
+              "spec",
+              865455
+            ],
+            [
+              865455,
+              "property",
+              "toDOM",
+              820261
+            ],
+            [
+              820261,
+              "internal",
+              "context",
+              820263
+            ],
+            [
+              820263,
+              "internal",
+              "previous",
+              825425
+            ],
+            [
+              825425,
+              "context",
+              "editor",
+              824983
+            ],
+            [
+              824983,
+              "property",
+              "editorState",
+              825011
+            ],
+            [
+              825011,
+              "property",
+              "y-undo$",
+              867005
+            ],
+            [
+              867005,
+              "property",
+              "undoManager",
+              824923
+            ]
+          ]
+        },
+        {
+          "receiverId": 890401,
+          "edge": [
+            895395,
+            "internal",
+            "13",
+            888217
+          ],
+          "result": "alternate-path",
+          "before": "path-found",
+          "after": "path-found",
+          "examined": [
+            164,
+            160
+          ],
+          "conditional": {
+            "result": "alternate-without-pairs",
+            "pairs": [],
+            "examined": 0
+          },
+          "alternate": [
+            [
+              1,
+              "element",
+              1,
+              3
+            ],
+            [
+              3,
+              "element",
+              19,
+              41
+            ],
+            [
+              41,
+              "internal",
+              "36",
+              7213
+            ],
+            [
+              7213,
+              "context",
+              "queuedRevision",
+              886227
+            ],
+            [
+              886227,
+              "property",
+              "y-undo$",
+              891479
+            ],
+            [
+              891479,
+              "property",
+              "undoManager",
+              890401
+            ]
+          ]
+        },
+        {
+          "receiverId": 897279,
+          "edge": [
+            895395,
+            "internal",
+            "17",
+            896057
+          ],
+          "result": "alternate-path",
+          "before": "path-found",
+          "after": "path-found",
+          "examined": [
+            857,
+            9737
+          ],
+          "conditional": {
+            "result": "disconnected",
+            "pairs": [
+              {
+                "key": 898179,
+                "value": 898121,
+                "table": 895335
+              },
+              {
+                "key": 896875,
+                "value": 897327,
+                "table": 895335
+              }
+            ],
+            "examined": 10559
+          },
+          "alternate": [
+            [
+              1,
+              "element",
+              1,
+              3
+            ],
+            [
+              3,
+              "element",
+              19,
+              41
+            ],
+            [
+              41,
+              "internal",
+              "36",
+              7213
+            ],
+            [
+              7213,
+              "context",
+              "queuedRevision",
+              886227
+            ],
+            [
+              886227,
+              "property",
+              "doc",
+              890579
+            ],
+            [
+              890579,
+              "internal",
+              "1 / part of key (Node @890579) -> value (ResolveCache @890581) pair in WeakMap (table @895335)",
+              890581
+            ],
+            [
+              890581,
+              "property",
+              "__proto__",
+              214239
+            ],
+            [
+              214239,
+              "property",
+              "constructor",
+              214235
+            ],
+            [
+              214235,
+              "internal",
+              "context",
+              208821
+            ],
+            [
+              208821,
+              "context",
+              "resolveCache",
+              214255
+            ],
+            [
+              214255,
+              "internal",
+              "table",
+              895335
+            ],
+            [
+              895335,
+              "internal",
+              "19 / part of key (Node @898179) -> value (ResolveCache @898121) pair in WeakMap (table @895335)",
+              898121
+            ],
+            [
+              898121,
+              "property",
+              "elts",
+              898123
+            ],
+            [
+              898123,
+              "element",
+              0,
+              898101
+            ],
+            [
+              898101,
+              "property",
+              "path",
+              898553
+            ],
+            [
+              898553,
+              "element",
+              3,
+              897825
+            ],
+            [
+              897825,
+              "property",
+              "type",
+              897293
+            ],
+            [
+              897293,
+              "property",
+              "spec",
+              897067
+            ],
+            [
+              897067,
+              "property",
+              "toDOM",
+              896417
+            ],
+            [
+              896417,
+              "internal",
+              "context",
+              896419
+            ],
+            [
+              896419,
+              "internal",
+              "previous",
+              897049
+            ],
+            [
+              897049,
+              "context",
+              "editor",
+              897051
+            ],
+            [
+              897051,
+              "property",
+              "editorState",
+              897113
+            ],
+            [
+              897113,
+              "property",
+              "y-undo$",
+              897277
+            ],
+            [
+              897277,
+              "property",
+              "undoManager",
+              897279
+            ]
+          ]
+        }
+      ],
+      "beforeCompletion": {
+        "managers": 1,
+        "editors": 1
+      },
+      "afterCompletion": {
+        "managers": 0,
+        "editors": 0
+      },
+      "identityChecks": [
+        {
+          "receiverId": 824923,
+          "prediction": "disconnected",
+          "atRemoval": false,
+          "whilePending": false,
+          "completed": false
+        },
+        {
+          "receiverId": 890401,
+          "prediction": "alternate-without-pairs",
+          "atRemoval": true,
+          "whilePending": true,
+          "completed": false
+        },
+        {
+          "receiverId": 897279,
+          "prediction": "disconnected",
+          "atRemoval": false,
+          "whilePending": false,
+          "completed": false
+        }
+      ],
+      "output": "edit-2edit-1",
+      "noProbeWithoutCutsAfterCompletion": {
+        "managers": 3,
+        "editors": 3
+      }
+    },
+    "upstreamOracle": {
+      "closeDelta": [
+        1,
+        1,
+        1
+      ],
+      "followup": {
+        "managers": 3,
+        "editors": 3
+      },
+      "sham": {
+        "managers": 3,
+        "editors": 3
+      },
+      "afterCut": {
+        "managers": 1,
+        "editors": 1
+      },
+      "cuts": [
+        11,
+        5,
+        17
+      ],
+      "remainingDestroyListeners": 3,
+      "reuse": [
+        {
+          "liveHistories": 3,
+          "roundTrip": true,
+          "peerNotifications": 13
+        },
+        {
+          "liveHistories": 3,
+          "roundTrip": true,
+          "peerNotifications": 20
+        }
+      ],
+      "sequence": [
+        {
+          "registration": 11,
+          "expected": 890401,
+          "affected": [],
+          "listeners": 5,
+          "matches": false
+        },
+        {
+          "registration": 5,
+          "expected": 824923,
+          "affected": [
+            824923
+          ],
+          "listeners": 4,
+          "matches": false
+        },
+        {
+          "registration": 17,
+          "expected": 897279,
+          "affected": [
+            824923,
+            897279
+          ],
+          "listeners": 3,
+          "matches": false
+        }
+      ],
+      "reconnect": {
+        "delayedTwoWaySync": true,
+        "editorReopenedAndReplicated": true
+      },
+      "noProbe": {
+        "managers": 3,
+        "editors": 3,
+        "behaviorMatched": true,
+        "delayedTwoWaySync": true,
+        "editorReopenedAndReplicated": true
+      }
+    },
+    "baseline": {
+      "wallMs": 5824,
+      "status": "incomplete",
+      "exit": 2,
+      "stdoutBytes": 1788,
+      "full": {
+        "bytes": 1407038,
+        "tokens": 286881
+      },
+      "totalFamilies": 74,
+      "displayed": 16,
+      "sampled": {
+        "managers": 0,
+        "editors": 0,
+        "sharedHistories": 0
+      },
+      "onDisplayedPaths": {
+        "managers": 3,
+        "editors": 2,
+        "sharedHistories": 2
+      },
+      "markdown": {
+        "bytes": 24752,
+        "tokens": 7349
+      }
+    },
+    "memlab": {
+      "wallMs": 4852,
+      "status": "completed",
+      "exit": 0,
+      "stdoutBytes": 1811,
+      "full": {
+        "bytes": 3,
+        "tokens": 1
+      },
+      "version": "2.0.6",
+      "input": [
+        {
+          "phase": "baseline",
+          "bytes": 22060636,
+          "sha256": "0357ca3332e0416ddf60ba16272d7519f03b52e5d12b77945f2447d21a050e99"
+        },
+        {
+          "phase": "target",
+          "bytes": 36163559,
+          "sha256": "01767eda8a4fce8c358a93dc4321ce689588691b6516072e14874fca427e5f83"
+        },
+        {
+          "phase": "followup",
+          "bytes": 35842448,
+          "sha256": "c30852bbe0bab13846a0634e7fc845cdc414c9e258f94e329d7d6df2888f006b"
+        }
+      ],
+      "candidates": 0,
+      "hits": 0
+    },
+    "ownership": {
+      "wallMs": 5244,
+      "status": "incomplete",
+      "exit": 2,
+      "stdoutBytes": 2721,
+      "full": {
+        "bytes": 1421447,
+        "tokens": 290055
+      },
+      "first": {
+        "bytes": 783,
+        "tokens": 216
+      },
+      "assessment": {
+        "status": "evaluated",
+        "counts": {
+          "shared": 7,
+          "released": 9,
+          "retained-after-end": 3
+        },
+        "firstEvidence": {
+          "priority": 1,
+          "baselineRank": 47,
+          "receiver": "UndoManager",
+          "ownerKind": "editor",
+          "basis": "Active after declared end at both back and followup. Map → Set → callback → captured receiver. Sibling teardown is a review hint.",
+          "closedScopes": 3,
+          "sampleScope": "view-1",
+          "endedAt": 14,
+          "event": "destroy",
+          "holderId": 204233,
+          "callbackId": 822497,
+          "receiverId": 824923,
+          "registration": [
+            "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+            "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)"
+          ],
+          "reviewTeardown": [
+            "at UndoManager.destroy (yjs/src/utils/UndoManager.js:393:14)",
+            "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:93:21)"
+          ],
+          "detail": "ownership.findings[0]"
+        }
+      },
+      "selected": {
+        "managers": 3,
+        "editors": 0,
+        "sharedHistories": 0
+      },
+      "unexpectedReceivers": [],
+      "tiesToEditors": [
+        "path-found",
+        "path-found",
+        "path-found"
+      ],
+      "withheld": {
+        "status": "unknown",
+        "reason": "missing-contract"
+      },
+      "falseDeadlineReplay": {
+        "managers": 3,
+        "editors": 0,
+        "sharedHistories": 3
+      },
+      "postHocSiblingFilter": {
+        "real": {
+          "managers": 3,
+          "editors": 0,
+          "sharedHistories": 0
+        },
+        "wrongDeadline": {
+          "managers": 3,
+          "editors": 0,
+          "sharedHistories": 0
+        },
+        "releaseStackWithheld": {
+          "managers": 0,
+          "editors": 0,
+          "sharedHistories": 0
+        }
+      }
+    }
+  },
+  "fixed": {
+    "arm": "fixed",
+    "blob": "826366f8e25ff1813ae5275f65b2210349aa30eb",
+    "bindingSha256": "a953f134cb4d39a06c94cec0ab7231791a7926f2a4ab91e1fca3293176eebab9",
+    "node": "v24.22.3",
+    "captureMs": 6344,
+    "snapshots": [
+      "31abf2c9a3b1121720637793d2f32e36fb193a2ce9f8fee579437fff4e792fe0",
+      "d73dafbc425e1244187ac479a7b34858bc904863c5c513bd795a4024dc267832",
+      "d584548ebf2c8754b179a85b3d9cce2862e9c7470590fdc9b194460a436a85e8",
+      "0443292d5361fcee74d331b6f1dd7f8df92ae4b16a1c9e90406d56acedbdd4fa",
+      "506f458112209f8731f2d8c86e2e2b96dec3da84f6807f3b2a4162530ade820d"
+    ],
+    "pendingExport": {
+      "predictions": [],
+      "beforeCompletion": {
+        "managers": 1,
+        "editors": 1
+      },
+      "afterCompletion": {
+        "managers": 0,
+        "editors": 0
+      },
+      "identityChecks": [],
+      "output": "edit-2edit-1",
+      "noProbeWithoutCutsAfterCompletion": {
+        "managers": 0,
+        "editors": 0
+      }
+    },
+    "upstreamOracle": {
+      "closeDelta": [
+        0,
+        0,
+        0
+      ],
+      "followup": {
+        "managers": 1,
+        "editors": 1
+      },
+      "sham": {
+        "managers": 1,
+        "editors": 1
+      },
+      "afterCut": {
+        "managers": 1,
+        "editors": 1
+      },
+      "cuts": [],
+      "remainingDestroyListeners": 3,
+      "reuse": [
+        {
+          "liveHistories": 3,
+          "roundTrip": true,
+          "peerNotifications": 13
+        },
+        {
+          "liveHistories": 3,
+          "roundTrip": true,
+          "peerNotifications": 20
+        }
+      ],
+      "sequence": [],
+      "reconnect": {
+        "delayedTwoWaySync": true,
+        "editorReopenedAndReplicated": true
+      },
+      "noProbe": {
+        "managers": 1,
+        "editors": 1,
+        "behaviorMatched": true,
+        "delayedTwoWaySync": true,
+        "editorReopenedAndReplicated": true
+      }
+    },
+    "baseline": {
+      "wallMs": 4993,
+      "status": "incomplete",
+      "exit": 2,
+      "stdoutBytes": 1778,
+      "full": {
+        "bytes": 1052528,
+        "tokens": 216633
+      },
+      "totalFamilies": 74,
+      "displayed": 16,
+      "sampled": {
+        "managers": 0,
+        "editors": 0,
+        "sharedHistories": 0
+      },
+      "onDisplayedPaths": {
+        "managers": 1,
+        "editors": 0,
+        "sharedHistories": 3
+      },
+      "markdown": {
+        "bytes": 22783,
+        "tokens": 6923
+      }
+    },
+    "memlab": {
+      "wallMs": 4135,
+      "status": "completed",
+      "exit": 0,
+      "stdoutBytes": 1803,
+      "full": {
+        "bytes": 3,
+        "tokens": 1
+      },
+      "version": "2.0.6",
+      "input": [
+        {
+          "phase": "baseline",
+          "bytes": 22064064,
+          "sha256": "31abf2c9a3b1121720637793d2f32e36fb193a2ce9f8fee579437fff4e792fe0"
+        },
+        {
+          "phase": "target",
+          "bytes": 36281672,
+          "sha256": "1b173243a58f6e322c06d217cc95bb3d83914da32fce48bd20541183dae21e1b"
+        },
+        {
+          "phase": "followup",
+          "bytes": 35795222,
+          "sha256": "506f458112209f8731f2d8c86e2e2b96dec3da84f6807f3b2a4162530ade820d"
+        }
+      ],
+      "candidates": 0,
+      "hits": 0
+    },
+    "ownership": {
+      "wallMs": 5148,
+      "status": "incomplete",
+      "exit": 2,
+      "stdoutBytes": 2008,
+      "full": {
+        "bytes": 1056039,
+        "tokens": 217669
+      },
+      "first": {
+        "bytes": 80,
+        "tokens": 21
+      },
+      "assessment": {
+        "status": "evaluated",
+        "counts": {
+          "shared": 7,
+          "released": 12
+        },
+        "firstEvidence": null
+      },
+      "selected": {
+        "managers": 0,
+        "editors": 0,
+        "sharedHistories": 0
+      },
+      "unexpectedReceivers": [],
+      "tiesToEditors": [
+        "path-found"
+      ],
+      "withheld": {
+        "status": "unknown",
+        "reason": "missing-contract"
+      },
+      "falseDeadlineReplay": {
+        "managers": 0,
+        "editors": 0,
+        "sharedHistories": 3
+      },
+      "postHocSiblingFilter": {
+        "real": {
+          "managers": 0,
+          "editors": 0,
+          "sharedHistories": 0
+        },
+        "wrongDeadline": {
+          "managers": 0,
+          "editors": 0,
+          "sharedHistories": 0
+        },
+        "releaseStackWithheld": {
+          "managers": 0,
+          "editors": 0,
+          "sharedHistories": 0
+        }
+      }
+    }
+  },
+  "variant": "controlled-pending-export",
+  "witnesses": [
+    {
+      "baselineRank": 47,
+      "familyKey": "[\"object\",\"direct-prototype-edge\",173775]",
+      "name": "UndoManager",
+      "rows": [
+        {
+          "registration": 5,
+          "scope": "view-1",
+          "ownerKind": "editor",
+          "event": "destroy",
+          "added": 8,
+          "end": 14,
+          "back": {
+            "nodeId": 824923,
+            "name": "UndoManager",
+            "holderId": 204233,
+            "callbackId": 822497,
+            "edges": [
+              [
+                204233,
+                "property",
+                "_observers",
+                205201
+              ],
+              [
+                205201,
+                "internal",
+                "table",
+                887707
+              ],
+              [
+                887707,
+                "internal",
+                "24",
+                817267
+              ],
+              [
+                817267,
+                "internal",
+                "table",
+                895395
+              ],
+              [
+                895395,
+                "internal",
+                "9",
+                822497
+              ],
+              [
+                822497,
+                "internal",
+                "context",
+                778621
+              ],
+              [
+                778621,
+                "context",
+                "this",
+                824923
+              ]
+            ]
+          },
+          "followup": {
+            "nodeId": 824923,
+            "name": "UndoManager",
+            "holderId": 204233,
+            "callbackId": 822497,
+            "edges": [
+              [
+                204233,
+                "property",
+                "_observers",
+                205201
+              ],
+              [
+                205201,
+                "internal",
+                "table",
+                887707
+              ],
+              [
+                887707,
+                "internal",
+                "24",
+                817267
+              ],
+              [
+                817267,
+                "internal",
+                "table",
+                895395
+              ],
+              [
+                895395,
+                "internal",
+                "9",
+                822497
+              ],
+              [
+                822497,
+                "internal",
+                "context",
+                778621
+              ],
+              [
+                778621,
+                "context",
+                "this",
+                824923
+              ]
+            ]
+          },
+          "registeredAt": [
+            "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+            "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)",
+            "at EditorState.reconfigure (prosemirror-state/dist/index.js:868:81)"
+          ],
+          "siblingRelease": [
+            "at UndoManager.destroy (yjs/src/utils/UndoManager.js:393:14)",
+            "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:93:21)",
+            "at Object.destroy (@tiptap/extension-collaboration/src/collaboration.ts:208:21)"
+          ]
+        },
+        {
+          "registration": 11,
+          "scope": "view-2",
+          "ownerKind": "editor",
+          "event": "destroy",
+          "added": 20,
+          "end": 26,
+          "back": {
+            "nodeId": 890401,
+            "name": "UndoManager",
+            "holderId": 204233,
+            "callbackId": 888217,
+            "edges": [
+              [
+                204233,
+                "property",
+                "_observers",
+                205201
+              ],
+              [
+                205201,
+                "internal",
+                "table",
+                887707
+              ],
+              [
+                887707,
+                "internal",
+                "24",
+                817267
+              ],
+              [
+                817267,
+                "internal",
+                "table",
+                895395
+              ],
+              [
+                895395,
+                "internal",
+                "13",
+                888217
+              ],
+              [
+                888217,
+                "internal",
+                "context",
+                889065
+              ],
+              [
+                889065,
+                "context",
+                "this",
+                890401
+              ]
+            ]
+          },
+          "followup": {
+            "nodeId": 890401,
+            "name": "UndoManager",
+            "holderId": 204233,
+            "callbackId": 888217,
+            "edges": [
+              [
+                204233,
+                "property",
+                "_observers",
+                205201
+              ],
+              [
+                205201,
+                "internal",
+                "table",
+                887707
+              ],
+              [
+                887707,
+                "internal",
+                "24",
+                817267
+              ],
+              [
+                817267,
+                "internal",
+                "table",
+                895395
+              ],
+              [
+                895395,
+                "internal",
+                "13",
+                888217
+              ],
+              [
+                888217,
+                "internal",
+                "context",
+                889065
+              ],
+              [
+                889065,
+                "context",
+                "this",
+                890401
+              ]
+            ]
+          },
+          "registeredAt": [
+            "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+            "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)",
+            "at EditorState.reconfigure (prosemirror-state/dist/index.js:868:81)"
+          ],
+          "siblingRelease": [
+            "at UndoManager.destroy (yjs/src/utils/UndoManager.js:393:14)",
+            "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:93:21)",
+            "at Object.destroy (@tiptap/extension-collaboration/src/collaboration.ts:208:21)"
+          ]
+        },
+        {
+          "registration": 17,
+          "scope": "view-3",
+          "ownerKind": "editor",
+          "event": "destroy",
+          "added": 32,
+          "end": 38,
+          "back": {
+            "nodeId": 897279,
+            "name": "UndoManager",
+            "holderId": 204233,
+            "callbackId": 896057,
+            "edges": [
+              [
+                204233,
+                "property",
+                "_observers",
+                205201
+              ],
+              [
+                205201,
+                "internal",
+                "table",
+                887707
+              ],
+              [
+                887707,
+                "internal",
+                "24",
+                817267
+              ],
+              [
+                817267,
+                "internal",
+                "table",
+                895395
+              ],
+              [
+                895395,
+                "internal",
+                "17",
+                896057
+              ],
+              [
+                896057,
+                "internal",
+                "context",
+                899041
+              ],
+              [
+                899041,
+                "context",
+                "this",
+                897279
+              ]
+            ]
+          },
+          "followup": {
+            "nodeId": 897279,
+            "name": "UndoManager",
+            "holderId": 204233,
+            "callbackId": 896057,
+            "edges": [
+              [
+                204233,
+                "property",
+                "_observers",
+                205201
+              ],
+              [
+                205201,
+                "internal",
+                "table",
+                887707
+              ],
+              [
+                887707,
+                "internal",
+                "24",
+                817267
+              ],
+              [
+                817267,
+                "internal",
+                "table",
+                895395
+              ],
+              [
+                895395,
+                "internal",
+                "17",
+                896057
+              ],
+              [
+                896057,
+                "internal",
+                "context",
+                899041
+              ],
+              [
+                899041,
+                "context",
+                "this",
+                897279
+              ]
+            ]
+          },
+          "registeredAt": [
+            "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+            "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)",
+            "at EditorState.reconfigure (prosemirror-state/dist/index.js:868:81)"
+          ],
+          "siblingRelease": [
+            "at UndoManager.destroy (yjs/src/utils/UndoManager.js:393:14)",
+            "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:93:21)",
+            "at Object.destroy (@tiptap/extension-collaboration/src/collaboration.ts:208:21)"
+          ]
+        }
+      ]
+    }
+  ],
+  "evaluatedEditorPaths": [
+    {
+      "cycle": 1,
+      "outcome": "path-found",
+      "edges": [
+        [
+          824923,
+          "property",
+          "restore",
+          882329
+        ],
+        [
+          882329,
+          "internal",
+          "context",
+          882331
+        ],
+        [
+          882331,
+          "internal",
+          "previous",
+          856031
+        ],
+        [
+          856031,
+          "internal",
+          "previous",
+          777667
+        ],
+        [
+          777667,
+          "context",
+          "this",
+          865199
+        ],
+        [
+          865199,
+          "property",
+          "editor",
+          824983
+        ]
+      ]
+    },
+    {
+      "cycle": 2,
+      "outcome": "path-found",
+      "edges": [
+        [
+          890401,
+          "property",
+          "restore",
+          890411
+        ],
+        [
+          890411,
+          "internal",
+          "context",
+          890735
+        ],
+        [
+          890735,
+          "internal",
+          "previous",
+          890619
+        ],
+        [
+          890619,
+          "internal",
+          "previous",
+          887385
+        ],
+        [
+          887385,
+          "context",
+          "this",
+          892157
+        ],
+        [
+          892157,
+          "property",
+          "editor",
+          889723
+        ]
+      ]
+    },
+    {
+      "cycle": 3,
+      "outcome": "path-found",
+      "edges": [
+        [
+          897279,
+          "property",
+          "restore",
+          893889
+        ],
+        [
+          893889,
+          "internal",
+          "context",
+          893891
+        ],
+        [
+          893891,
+          "internal",
+          "previous",
+          897415
+        ],
+        [
+          897415,
+          "internal",
+          "previous",
+          898689
+        ],
+        [
+          898689,
+          "context",
+          "this",
+          898685
+        ],
+        [
+          898685,
+          "property",
+          "editor",
+          897051
+        ]
+      ]
+    }
+  ],
+  "fixedUnsubscribe": [
+    {
+      "id": 5,
+      "scope": "view-1",
+      "added": 8,
+      "event": "destroy",
+      "frames": [
+        "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+        "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:48:24)",
+        "at EditorState.reconfigure (prosemirror-state/dist/index.js:868:81)"
+      ],
+      "removed": 12,
+      "ambiguous": false,
+      "releaseFrames": [
+        "at <anonymous> (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:70)",
+        "at Array.forEach (<anonymous>)",
+        "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:34)"
+      ],
+      "active": false,
+      "callback": null,
+      "set": null
+    },
+    {
+      "id": 11,
+      "scope": "view-2",
+      "added": 21,
+      "event": "destroy",
+      "frames": [
+        "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+        "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:48:24)",
+        "at EditorState.reconfigure (prosemirror-state/dist/index.js:868:81)"
+      ],
+      "removed": 25,
+      "ambiguous": false,
+      "releaseFrames": [
+        "at <anonymous> (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:70)",
+        "at Array.forEach (<anonymous>)",
+        "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:34)"
+      ],
+      "active": false,
+      "callback": null,
+      "set": null
+    },
+    {
+      "id": 17,
+      "scope": "view-3",
+      "added": 34,
+      "event": "destroy",
+      "frames": [
+        "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+        "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:48:24)",
+        "at EditorState.reconfigure (prosemirror-state/dist/index.js:868:81)"
+      ],
+      "removed": 38,
+      "ambiguous": false,
+      "releaseFrames": [
+        "at <anonymous> (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:70)",
+        "at Array.forEach (<anonymous>)",
+        "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:34)"
+      ],
+      "active": false,
+      "callback": null,
+      "set": null
+    }
+  ],
+  "controlIds": {
+    "before": [
+      {
+        "cycle": 1,
+        "before": 1,
+        "open": 2,
+        "managerId": 824923,
+        "editorId": 824983,
+        "historyId": 821473,
+        "closed": 2,
+        "managerAlive": true,
+        "editorAlive": true
+      },
+      {
+        "cycle": 2,
+        "before": 3,
+        "open": 4,
+        "closed": 4,
+        "managerId": 890401,
+        "editorId": 889723,
+        "historyId": 890883,
+        "managerAlive": true,
+        "editorAlive": true
+      },
+      {
+        "cycle": 3,
+        "before": 5,
+        "open": 6,
+        "closed": 6,
+        "managerId": 897279,
+        "editorId": 897051,
+        "historyId": 897201,
+        "managerAlive": true,
+        "editorAlive": true
+      }
+    ],
+    "fixed": [
+      {
+        "cycle": 1,
+        "before": 1,
+        "open": 2,
+        "managerId": 750823,
+        "editorId": 686827,
+        "historyId": 736057,
+        "closed": 1,
+        "managerAlive": false,
+        "editorAlive": false
+      },
+      {
+        "cycle": 2,
+        "before": 2,
+        "open": 3,
+        "closed": 2,
+        "managerId": 893315,
+        "editorId": 892479,
+        "historyId": 892193,
+        "managerAlive": true,
+        "editorAlive": true
+      },
+      {
+        "cycle": 3,
+        "before": 3,
+        "open": 4,
+        "closed": 3,
+        "managerId": null,
+        "editorId": null,
+        "historyId": 901257,
+        "managerAlive": false,
+        "editorAlive": false
+      }
+    ]
+  }
+}

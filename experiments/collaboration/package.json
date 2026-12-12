@@ -1,0 +1,33 @@
+{
+  "name": "memory-lab-collaboration-calibration",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "benchmark": "node benchmark.mjs",
+    "benchmark:export": "node benchmark.mjs --pending-export",
+    "benchmark:slots": "node slots.mjs",
+    "inspect:cuts": "node cuts.mjs",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "@tiptap/core": "3.23.6",
+    "@tiptap/extension-collaboration": "3.23.6",
+    "@tiptap/extension-document": "3.23.6",
+    "@tiptap/extension-paragraph": "3.23.6",
+    "@tiptap/extension-text": "3.23.6",
+    "@tiptap/pm": "3.23.6",
+    "@tiptap/y-tiptap": "3.0.4",
+    "js-tiktoken": "1.0.21",
+    "jsdom": "26.1.0",
+    "lib0": "0.2.117",
+    "prosemirror-model": "1.24.1",
+    "prosemirror-state": "1.4.3",
+    "prosemirror-view": "1.38.1",
+    "y-protocols": "1.0.6",
+    "y-tiptap-before": "npm:@tiptap/y-tiptap@3.0.2",
+    "yjs": "13.6.23"
+  }
+}

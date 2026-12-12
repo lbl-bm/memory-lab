@@ -6,10 +6,11 @@ import { fileURLToPath } from 'node:url';
 import { randomUUID } from 'node:crypto';
 import { candidateLimits } from './candidates.mjs';
 
-export async function runCandidatesCommand(series, outputParent) {
+export async function runCandidatesCommand(series, outputParent, listenerEvidence, ownership) {
   const output = resolve(outputParent, 'candidates-' + Date.now() + '-' + randomUUID().slice(0, 8)); await mkdir(output, { recursive: true });
   const resultPath = join(output, 'candidates.json'), markdownPath = join(output, 'candidates.md'), logPath = join(output, 'worker.log');
   const args = ['--expose-gc', '--max-old-space-size=512', fileURLToPath(new URL('./candidates-worker.mjs', import.meta.url)), resolve(series), resultPath, markdownPath];
+  if (listenerEvidence || ownership) args.push(listenerEvidence ? resolve(listenerEvidence) : '', ownership ? resolve(ownership) : '');
   const log = createWriteStream(logPath, { flags: 'wx' }), started = performance.now();
   const child = spawn(process.execPath, args, { windowsHide: true, stdio: ['ignore', 'pipe', 'pipe'] });
   child.stdout.pipe(log, { end: false }); child.stderr.pipe(log, { end: false });
@@ -25,5 +26,12 @@ export async function runCandidatesCommand(series, outputParent) {
     resources: report?.resources ?? null, elapsedMs: performance.now() - started, limits: candidateLimits,
     probeAccounting: report?.probeAccounting ? { applied: report.probeAccounting.applied, completeWithinDeclaredSlots: report.probeAccounting.completeWithinDeclaredSlots, rawCandidateGroupCount: report.probeAccounting.rawCandidateGroupCount, excludedObjectCounts: report.probeAccounting.points.map(point => point.excludedObjectCount) } : null,
     error: report?.error ?? (timedOut ? { code: 'worker-deadline', message: 'Candidate worker exceeded 60 s' } : spawnError ? { code: 'spawn-error', message: spawnError } : !consistent ? { code: 'worker-no-result', message: 'Worker did not return a consistent result' } : null) };
+  if (report?.listenerLifecycle) result.listenerLifecycle = report.listenerLifecycle.summary;
+  if (report?.ownership) {
+    const { status, counts, firstEvidence, reason } = report.ownership;
+    result.ownership = { status, counts, firstEvidence, reason };
+    result.firstEvidencePath = join(output, 'first-evidence.json');
+    await writeFile(result.firstEvidencePath, JSON.stringify(result.ownership) + '\n', { flag: 'wx' });
+  }
   await writeFile(join(output, 'analysis.json'), JSON.stringify(result, null, 2) + '\n', { flag: 'wx' }); return result;
 }

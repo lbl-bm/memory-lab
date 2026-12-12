@@ -1,0 +1,42 @@
+[
+  {
+    "id": "y-tiptap-shared-doc",
+    "kind": "public-calibration",
+    "upstream": "https://github.com/ueberdosis/y-tiptap/pull/32",
+    "integration": "https://github.com/ueberdosis/tiptap/pull/7876",
+    "operation": "Edit and close a Tiptap view three times, keeping the same Y.Doc, a second replica, and working per-section history alive.",
+    "oracle": "Check excess document destroy listeners per close and exact weak identities of plugin managers and editors. Session histories must still undo/redo and replicate.",
+    "before": {
+      "binding": "3.0.2",
+      "packageCommit": "957a13f64b1901b0dd7dc70597104f2950dacf4a",
+      "upstreamCommit": "cafaf890c947e8c0f7d4f0f6648f00db5b7377e4",
+      "sourceBlob": "1b66253356eec4d0346bd129845d3efec23261cc"
+    },
+    "fixed": {
+      "binding": "3.0.4",
+      "packageCommit": "d640bae538acb4a541c80b9073e06e223d37430c",
+      "upstreamCommit": "ecf0cea94d32a2edce2aa06594e04139cca87a8d",
+      "sourceBlob": "826366f8e25ff1813ae5275f65b2210349aa30eb"
+    }
+  },
+  {
+    "id": "tiptap-singleton-replacement",
+    "kind": "public-calibration",
+    "upstream": "https://github.com/ueberdosis/tiptap/pull/7795",
+    "issue": "https://github.com/ueberdosis/tiptap/issues/7769",
+    "operation": "Extend a persistent application extension for each editor, edit, destroy and remove the element. Keep a live sibling editor.",
+    "oracle": "Check latest extension and detached element by weak identity, exact singleton link, and a live sibling edit. Replace the slot by normal creation.",
+    "before": {
+      "core": "3.22.5",
+      "upstreamCommit": "479601383470cc508f09ef020c22d55d46c38631",
+      "extendableBlob": "b6056f3533105ed44ae28772251a9453efa538ed",
+      "managerBlob": "6c8d0eeb30fe5804fa8e19003421bf98949cb5c4"
+    },
+    "fixed": {
+      "core": "3.23.1",
+      "upstreamCommit": "207a2bc147fa8b098553b83019d03791bb876f5d",
+      "extendableBlob": "130988b5fd932e1c28b13f43fb9cf40ee64002ac",
+      "managerBlob": "7ad85c916859c601374d5f0512d5fcbbb5587339"
+    }
+  }
+]

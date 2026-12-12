@@ -1,5 +1,6 @@
 import { readFile, stat } from 'node:fs/promises';
 import { readFileSync } from 'node:fs';
+import { sha256 } from './heap-identity.mjs';
 import { dirname, resolve } from 'node:path';
 import { censusObjects, compareCensuses, validatePoints } from './snapshot-growth.mjs';
 import { censusCandidateFamilies } from './candidate-families.mjs';
@@ -81,19 +82,25 @@ export function selectCandidateInstances(points, comparison, indexes, options) {
     omittedInstanceCount: groups.reduce((sum, group) => sum + group.omittedInstanceCount, 0), unselectedGroupInstanceCounts: 'not-enumerated' };
 }
 
-export async function analyzeCandidateSeries(seriesPath) {
+export async function analyzeCandidateSeries(seriesPath, listenerEvidence, ownershipPath) {
   const started = performance.now(), absolute = resolve(seriesPath);
   if ((await stat(absolute)).size > 1024 ** 2) throw Error('Candidate series exceeds 1 MiB');
   const series = JSON.parse(await readFile(absolute, 'utf8')), options = validateCandidateSeries(series);
   const points = series.points.map(point => ({ phase: point.phase, cycle: point.cycle, path: resolve(dirname(absolute), point.path), ...(point.probeAccountingPath ? { probeAccountingPath: resolve(dirname(absolute), point.probeAccountingPath) } : {}) }));
   const accounting = new Map(), accountingSummaries = [], rawCensuses = [], nameCensuses = [], familyMetadata = [];
+  const ownership = ownershipPath ? await (await import('./ownership.mjs')).openOwnership(ownershipPath, series.identity.epochId, points) : null;
   const readHeap = async (point, bindAccounting = false) => {
     const info = await stat(point.path);
     if (info.size > candidateLimits.maxInputBytes) throw Error('Candidate snapshot exceeds 256 MiB');
-    if (bindAccounting && point.probeAccountingPath) {
+    if (listenerEvidence || ownership || (bindAccounting && point.probeAccountingPath)) {
       const bytes = await readFile(point.path);
       if (bytes.length > candidateLimits.maxInputBytes) throw Error('Candidate snapshot exceeds 256 MiB');
-      accounting.set(point, await loadProbeAccounting(point.probeAccountingPath, bytes));
+      if (listenerEvidence || ownership) {
+        const digest = sha256(bytes);
+        if (point.sha256 && point.sha256 !== digest) throw Error('Candidate snapshot changed during analysis');
+        point.sha256 = digest;
+      }
+      if (bindAccounting && point.probeAccountingPath) accounting.set(point, await loadProbeAccounting(point.probeAccountingPath, bytes));
       return JSON.parse(bytes.toString('utf8'));
     }
     return JSON.parse(readCandidateText(point.path));
@@ -101,6 +108,7 @@ export async function analyzeCandidateSeries(seriesPath) {
   const censuses = [], indexes = [];
   for (const point of points) {
     let heap = await readHeap(point, true); global.gc?.(); // Release the input Buffer/JSON text before building graph indexes.
+    ownership?.observe(point, heap);
     const raw = censusObjects(heap), owned = accounting.get(point);
     if (owned) { const filtered = subtractProbeOwned(heap, raw, owned); nameCensuses.push(filtered.groups); accountingSummaries.push(filtered.summary); }
     else nameCensuses.push(raw);
@@ -118,6 +126,7 @@ export async function analyzeCandidateSeries(seriesPath) {
   const rawComparison = compareCensuses(points, rawCensuses);
   const nameComparison = compareCensuses(points, nameCensuses);
   const selection = selectCandidateInstances(points, comparison, indexes, options);
+  if (ownership) selection.ownership = ownership.finish(comparison, indexes);
   indexes.length = 0; censuses.length = 0; rawCensuses.length = 0; nameCensuses.length = 0; accounting.clear(); global.gc?.();
   const last = points.findLastIndex(point => point.phase === 'back');
   let heap = await readHeap(points[last]); global.gc?.();
@@ -128,6 +137,10 @@ export async function analyzeCandidateSeries(seriesPath) {
   const sourceHints = collectCandidateSourceHints(heap, selection.groups.flatMap(group => group.instances), { scripts: series.scripts ?? [] }, index);
   const hintsById = new Map(sourceHints.records.map(record => [record.nodeId, record]));
   for (const group of selection.groups) for (const instance of group.instances) instance.sourceHints = hintsById.get(instance.nodeId);
+  if (listenerEvidence) {
+    const { analyzeListenerEvidence } = await import('./listener-lifecycle.mjs');
+    selection.listenerLifecycle = await analyzeListenerEvidence(listenerEvidence, series.identity.epochId, points, selection.groups);
+  }
   index = null; global.gc?.();
   let graphSummary;
   try {

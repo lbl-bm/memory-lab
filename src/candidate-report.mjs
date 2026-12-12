@@ -9,6 +9,28 @@ export function renderCandidateReport(report) {
     `源码位置提示覆盖 ${report.sourceMapping?.coverage?.instancesWithHints ?? 0}/${report.selectedInstanceCount} 个入选对象。提示来自路径节点的 V8 位置；不等于分配栈、引用写入行或修复行。`, '');
   if (report.completeness?.witnessPathCount !== undefined) lines.push(`已证最短路径 ${report.completeness.provenShortestPathCount} 条；另有 ${report.completeness.witnessPathCount} 条有效字面路径尚未证明最短；${report.completeness.pathUnavailableCount} 个对象没有可展示路径。未证最短的搜索仍标为 incomplete。`, '');
   if (report.graphSummary?.status === 'incomplete') lines.push(`保留大小未计算：${cell(report.graphSummary.reason)}；已完成的候选、路径与源码提示继续保留。`, '');
+  if (report.ownership) {
+    const { firstEvidence: first, status, reason } = report.ownership;
+    lines.push('## 作用域结束后的持有证据', '', '实验状态 ' + cell(status) + (reason ? ' · ' + cell(reason) : ''), '');
+    if (first?.property) lines.push(`优先复查对象 ${first.holderId} 的属性 ${cell(first.property)}。${first.closedScopes} 个已结束作用域留下不同实例，末次对象 ${first.receiverId} 在复查时仍被持有。`, '',
+      '写入栈 ' + cell(first.registration?.join(' ← ')), '');
+    else if (first) lines.push(`优先复查 ${cell(first.receiver)}（原始全量分组第 ${first.baselineRank} 名）。${first.closedScopes} 个已结束作用域仍有订阅证据。只针对命中的实例，同组可有正常共享对象。`, '',
+      '注册栈 ' + cell(first.registration?.join(' ← ')), '', '同一创建路径下其他订阅的清理栈（待核实） ' + cell(first.reviewTeardown?.join(' ← ')), '');
+    else lines.push('未得到满足条件的责任边。不能据此确认无泄漏。', '');
+  }
+  if (report.listenerLifecycle) {
+    const { ranking, listeners, summary } = report.listenerLifecycle;
+    lines.push('## 监听器生命周期实验', '', '仅对原有入选组重排。优先级依据为声明的独占作用域结束后仍触发回调，并且堆中有对应持有路径。该信号不能独立证实泄漏。', '');
+    if (summary.reason) lines.push('无法判断：' + cell(summary.reason), '');
+    for (const row of ranking) lines.push(`- 第 ${row.rank} 名（原第 ${row.baselineRank} 名） ${cell(row.name)}${row.supported ? ' · 有越界证据' : ''}`);
+    lines.push('');
+    for (const r of listeners) {
+      const location = r.registration ? `${cell(r.registration.filename)}:${r.registration.line}:${r.registration.column}` : 'unknown';
+      lines.push(`- ${cell(r.resourceId)} · ${location} · ${cell(r.scopeId)} · ${cell(r.status)}${r.reason ? ' · ' + cell(r.reason) : ''}`);
+      if (r.path) lines.push(`  注册 #${r.registrationSequence}，作用域结束 #${r.endSequence}，复查触发 #${r.firedSequence}。对象 ${r.path.nodeId}，持有路径 ${r.path.edges.map(edge => cell(edge.name)).join(' → ')}。`);
+    }
+    lines.push('', '## 原始排序与证据', '');
+  }
   for (const group of report.groups ?? []) {
     lines.push(`## ${cell(group.name)} · ${cell(classifications[group.classification] ?? group.classification)}`, '',
       `数量序列：${group.counts.join(' / ')}；基线后新身份序列：${group.baselineAbsentByPoint?.join(' / ') ?? 'unknown'}。`, '',

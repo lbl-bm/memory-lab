@@ -1,0 +1,730 @@
+{
+  "case": "tiptap-singleton-replacement",
+  "calibration": true,
+  "encoding": "o200k_base",
+  "agentCalls": null,
+  "before": {
+    "arm": "before",
+    "node": "v24.22.3",
+    "snapshots": [
+      "626e0c316fffef03a6317f034da3adeca63c353567ccef2ad1b9bec3eb216dd8",
+      "5037a8f2e2fd687552e868fef66cc5fc036305e1af47c132b15dcc329b5a9a44",
+      "ebe9cfcad95d408c04187d65e27d623e870414dba4f59b89352c08381a4e03fb",
+      "6f7f73c490813bf5ab35b0e21719a4929a1c2c4855f4bfae16be24c062aec483",
+      "8325f4b89b088dff249361d801796cf7e417c6b4e015502aa8b99927f1523f34"
+    ],
+    "oracle": {
+      "core": "3.22.5",
+      "captureMs": 5305,
+      "returns": [
+        [
+          {
+            "scope": "view-1",
+            "link": true,
+            "extension": true,
+            "element": true,
+            "id": 616719,
+            "elementId": 617965
+          }
+        ],
+        [
+          {
+            "scope": "view-1",
+            "link": true,
+            "extension": false,
+            "element": false,
+            "id": 616719,
+            "elementId": 617965
+          },
+          {
+            "scope": "view-2",
+            "link": true,
+            "extension": true,
+            "element": true,
+            "id": 620919,
+            "elementId": 622419
+          }
+        ],
+        [
+          {
+            "scope": "view-1",
+            "link": true,
+            "extension": false,
+            "element": false,
+            "id": 616719,
+            "elementId": 617965
+          },
+          {
+            "scope": "view-2",
+            "link": true,
+            "extension": false,
+            "element": false,
+            "id": 620919,
+            "elementId": 622419
+          },
+          {
+            "scope": "view-3",
+            "link": true,
+            "extension": true,
+            "element": true,
+            "id": 625423,
+            "elementId": 625987
+          }
+        ]
+      ],
+      "followup": [
+        {
+          "scope": "view-1",
+          "link": true,
+          "extension": false,
+          "element": false,
+          "id": 616719,
+          "elementId": 617965
+        },
+        {
+          "scope": "view-2",
+          "link": true,
+          "extension": false,
+          "element": false,
+          "id": 620919,
+          "elementId": 622419
+        },
+        {
+          "scope": "view-3",
+          "link": true,
+          "extension": true,
+          "element": true,
+          "id": 625423,
+          "elementId": 625987
+        }
+      ],
+      "sham": [
+        {
+          "scope": "view-1",
+          "link": true,
+          "extension": false,
+          "element": false,
+          "id": 616719,
+          "elementId": 617965
+        },
+        {
+          "scope": "view-2",
+          "link": true,
+          "extension": false,
+          "element": false,
+          "id": 620919,
+          "elementId": 622419
+        },
+        {
+          "scope": "view-3",
+          "link": true,
+          "extension": true,
+          "element": true,
+          "id": 625423,
+          "elementId": 625987
+        }
+      ],
+      "replaced": [
+        {
+          "scope": "view-1",
+          "link": true,
+          "extension": false,
+          "element": false,
+          "id": 616719,
+          "elementId": 617965
+        },
+        {
+          "scope": "view-2",
+          "link": true,
+          "extension": false,
+          "element": false,
+          "id": 620919,
+          "elementId": 622419
+        },
+        {
+          "scope": "view-3",
+          "link": true,
+          "extension": false,
+          "element": false,
+          "id": 625423,
+          "elementId": 625987
+        }
+      ],
+      "peerEditable": true,
+      "replacementEditable": true
+    },
+    "noProbeMatched": true,
+    "extensionToElement": {
+      "outcome": "path-found",
+      "edges": [
+        [
+          625423,
+          "property",
+          "config",
+          627335
+        ],
+        [
+          627335,
+          "property",
+          "addOptions",
+          627327
+        ],
+        [
+          627327,
+          "internal",
+          "context",
+          626851
+        ],
+        [
+          626851,
+          "context",
+          "element",
+          625987
+        ]
+      ]
+    },
+    "baseline": {
+      "wallMs": 4368,
+      "status": "incomplete",
+      "exit": 2,
+      "stdoutBytes": 1786,
+      "full": {
+        "bytes": 683599,
+        "tokens": 140255
+      },
+      "totalFamilies": 7,
+      "displayed": 7,
+      "sampledLast": false,
+      "pathContainsLast": false,
+      "markdown": {
+        "bytes": 10010,
+        "tokens": 2971
+      }
+    },
+    "memlab": {
+      "wallMs": 3916,
+      "status": "completed",
+      "exit": 0,
+      "stdoutBytes": 1811,
+      "full": {
+        "bytes": 3,
+        "tokens": 1
+      },
+      "input": [
+        {
+          "phase": "baseline",
+          "bytes": 26231398,
+          "sha256": "626e0c316fffef03a6317f034da3adeca63c353567ccef2ad1b9bec3eb216dd8"
+        },
+        {
+          "phase": "target",
+          "bytes": 26827700,
+          "sha256": "c3ef9ee50ac9f9e62eaf6d7ed73af981e680c2080b11fb61581bc6911b40d798"
+        },
+        {
+          "phase": "followup",
+          "bytes": 26186061,
+          "sha256": "8325f4b89b088dff249361d801796cf7e417c6b4e015502aa8b99927f1523f34"
+        }
+      ],
+      "version": "2.0.6",
+      "candidates": 0
+    },
+    "ownership": {
+      "wallMs": 4709,
+      "status": "incomplete",
+      "exit": 2,
+      "stdoutBytes": 2434,
+      "full": {
+        "bytes": 689739,
+        "tokens": 142058
+      },
+      "first": {
+        "bytes": 505,
+        "tokens": 133
+      },
+      "assessment": {
+        "evidenceSha256": "91007b0f727487c76d1fde7b7669c248911dfb484ff1705c0450befee2e507b4",
+        "adapter": "persistent-properties",
+        "findings": [
+          {
+            "baselineRank": null,
+            "rows": [
+              {
+                "scope": "view-1",
+                "key": "child",
+                "holder": 543273,
+                "node": 616719,
+                "added": 2,
+                "end": 3,
+                "frames": [
+                  "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+                  "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+                  "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+                ],
+                "cycle": 1,
+                "status": "retained-after-end",
+                "name": "_Extension",
+                "edgeIndex": 1140603
+              },
+              {
+                "scope": "view-2",
+                "key": "child",
+                "holder": 543273,
+                "node": 620919,
+                "added": 5,
+                "end": 6,
+                "frames": [
+                  "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+                  "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+                  "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+                ],
+                "cycle": 2,
+                "status": "retained-after-end",
+                "name": "_Extension",
+                "edgeIndex": 1146616
+              },
+              {
+                "scope": "view-3",
+                "key": "child",
+                "holder": 543273,
+                "node": 625423,
+                "added": 8,
+                "end": 9,
+                "frames": [
+                  "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+                  "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+                  "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+                ],
+                "cycle": 3,
+                "status": "retained-after-end",
+                "name": "_Extension",
+                "edgeIndex": 1131894
+              }
+            ],
+            "followup": {
+              "scope": "view-3",
+              "key": "child",
+              "holder": 543273,
+              "node": 625423,
+              "added": 8,
+              "end": 9,
+              "frames": [
+                "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+                "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+                "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+              ],
+              "cycle": 3,
+              "status": "retained-after-end",
+              "name": "_Extension",
+              "edgeIndex": 1114985
+            }
+          }
+        ],
+        "firstEvidence": {
+          "priority": 1,
+          "baselineRank": null,
+          "receiver": "_Extension",
+          "basis": "Different expired objects in one persistent property. Latest direct edge rechecked at followup.",
+          "closedScopes": 3,
+          "holderId": 543273,
+          "property": "child",
+          "receiverId": 625423,
+          "registration": [
+            "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+            "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)"
+          ],
+          "detail": "ownership.findings[0]"
+        },
+        "status": "evaluated",
+        "counts": {
+          "shared": 1,
+          "replaced-late": 2,
+          "retained-after-end": 1
+        },
+        "decisions": [
+          {
+            "scope": "persistent",
+            "key": "child",
+            "holder": 268895,
+            "node": 269867,
+            "added": 1,
+            "end": null,
+            "frames": [
+              "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+              "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+              "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+            ],
+            "cycle": 3,
+            "status": "shared"
+          },
+          {
+            "scope": "view-1",
+            "key": "child",
+            "holder": 543273,
+            "node": null,
+            "added": 2,
+            "end": 3,
+            "frames": [
+              "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+              "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+              "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+            ],
+            "cycle": 3,
+            "status": "replaced-late",
+            "releaseFrames": [
+              "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+              "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+              "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+            ]
+          },
+          {
+            "scope": "view-2",
+            "key": "child",
+            "holder": 543273,
+            "node": null,
+            "added": 5,
+            "end": 6,
+            "frames": [
+              "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+              "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+              "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+            ],
+            "cycle": 3,
+            "status": "replaced-late",
+            "releaseFrames": [
+              "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+              "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+              "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+            ]
+          },
+          {
+            "scope": "view-3",
+            "key": "child",
+            "holder": 543273,
+            "node": 625423,
+            "added": 8,
+            "end": 9,
+            "frames": [
+              "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+              "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+              "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+            ],
+            "cycle": 3,
+            "status": "retained-after-end",
+            "name": "_Extension",
+            "edgeIndex": 1114985
+          }
+        ],
+        "interpretation": "A direct property and declared scope deadline support investigation. No universal leak or repair verdict."
+      },
+      "matchesLatest": true,
+      "livePeerFlagged": false
+    }
+  },
+  "fixed": {
+    "arm": "fixed",
+    "node": "v24.22.3",
+    "snapshots": [
+      "4c95645e30e4a1952ca9b5375ec89d1f974eedcb7bd9b56c40deacce797fdc14",
+      "b0d23e7a2509500b00fbca4c1ba81d8649f6b0f035d88e0fd15a9a71fdaaf09a",
+      "a3e3cd99b48d71c23482c9d24a815b7ddaf6f766ae5473802bc88c7d730dd9f3",
+      "084ada9f4c25380b35949416c55ef00b47286ea6b3138170dbe1769121e5b1da",
+      "b9b95eb45ac9aa6ed20d232fdbd0104577b359f5f5bbf7a597b8fbc5c9b3621a"
+    ],
+    "oracle": {
+      "core": "3.23.1",
+      "captureMs": 5150,
+      "returns": [
+        [
+          {
+            "scope": "view-1",
+            "link": false,
+            "extension": false,
+            "element": false,
+            "id": null,
+            "elementId": null
+          }
+        ],
+        [
+          {
+            "scope": "view-1",
+            "link": false,
+            "extension": false,
+            "element": false,
+            "id": null,
+            "elementId": null
+          },
+          {
+            "scope": "view-2",
+            "link": false,
+            "extension": false,
+            "element": false,
+            "id": null,
+            "elementId": null
+          }
+        ],
+        [
+          {
+            "scope": "view-1",
+            "link": false,
+            "extension": false,
+            "element": false,
+            "id": null,
+            "elementId": null
+          },
+          {
+            "scope": "view-2",
+            "link": false,
+            "extension": false,
+            "element": false,
+            "id": null,
+            "elementId": null
+          },
+          {
+            "scope": "view-3",
+            "link": false,
+            "extension": false,
+            "element": false,
+            "id": null,
+            "elementId": null
+          }
+        ]
+      ],
+      "followup": [
+        {
+          "scope": "view-1",
+          "link": false,
+          "extension": false,
+          "element": false,
+          "id": null,
+          "elementId": null
+        },
+        {
+          "scope": "view-2",
+          "link": false,
+          "extension": false,
+          "element": false,
+          "id": null,
+          "elementId": null
+        },
+        {
+          "scope": "view-3",
+          "link": false,
+          "extension": false,
+          "element": false,
+          "id": null,
+          "elementId": null
+        }
+      ],
+      "sham": [
+        {
+          "scope": "view-1",
+          "link": false,
+          "extension": false,
+          "element": false,
+          "id": null,
+          "elementId": null
+        },
+        {
+          "scope": "view-2",
+          "link": false,
+          "extension": false,
+          "element": false,
+          "id": null,
+          "elementId": null
+        },
+        {
+          "scope": "view-3",
+          "link": false,
+          "extension": false,
+          "element": false,
+          "id": null,
+          "elementId": null
+        }
+      ],
+      "replaced": [
+        {
+          "scope": "view-1",
+          "link": false,
+          "extension": false,
+          "element": false,
+          "id": null,
+          "elementId": null
+        },
+        {
+          "scope": "view-2",
+          "link": false,
+          "extension": false,
+          "element": false,
+          "id": null,
+          "elementId": null
+        },
+        {
+          "scope": "view-3",
+          "link": false,
+          "extension": false,
+          "element": false,
+          "id": null,
+          "elementId": null
+        }
+      ],
+      "peerEditable": true,
+      "replacementEditable": true
+    },
+    "noProbeMatched": true,
+    "extensionToElement": null,
+    "baseline": {
+      "wallMs": 3798,
+      "status": "incomplete",
+      "exit": 2,
+      "stdoutBytes": 1775,
+      "full": {
+        "bytes": 698109,
+        "tokens": 143120
+      },
+      "totalFamilies": 7,
+      "displayed": 7,
+      "sampledLast": false,
+      "pathContainsLast": false,
+      "markdown": {
+        "bytes": 10539,
+        "tokens": 3111
+      }
+    },
+    "memlab": {
+      "wallMs": 3321,
+      "status": "completed",
+      "exit": 0,
+      "stdoutBytes": 1803,
+      "full": {
+        "bytes": 3,
+        "tokens": 1
+      },
+      "input": [
+        {
+          "phase": "baseline",
+          "bytes": 26260056,
+          "sha256": "4c95645e30e4a1952ca9b5375ec89d1f974eedcb7bd9b56c40deacce797fdc14"
+        },
+        {
+          "phase": "target",
+          "bytes": 26864382,
+          "sha256": "489071df49853c467e74f8b343f9c75f696c0a4732ff55d289aa128fbf6adc9f"
+        },
+        {
+          "phase": "followup",
+          "bytes": 26213233,
+          "sha256": "b9b95eb45ac9aa6ed20d232fdbd0104577b359f5f5bbf7a597b8fbc5c9b3621a"
+        }
+      ],
+      "version": "2.0.6",
+      "candidates": 0
+    },
+    "ownership": {
+      "wallMs": 3944,
+      "status": "incomplete",
+      "exit": 2,
+      "stdoutBytes": 2004,
+      "full": {
+        "bytes": 701480,
+        "tokens": 144179
+      },
+      "first": {
+        "bytes": 79,
+        "tokens": 21
+      },
+      "assessment": {
+        "evidenceSha256": "0acca88fc3bcc2d8b79e8cc784907f117ef9e15518979cb181f1d52f2914cbfd",
+        "adapter": "persistent-properties",
+        "findings": [],
+        "firstEvidence": null,
+        "status": "evaluated",
+        "counts": {
+          "shared": 1,
+          "released": 3
+        },
+        "decisions": [
+          {
+            "scope": "persistent",
+            "key": "child",
+            "holder": 378229,
+            "node": 378217,
+            "added": 1,
+            "end": null,
+            "frames": [
+              "at Proxy.extend (@tiptap/core/src/Extendable.ts:599:10)",
+              "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+              "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+            ],
+            "cycle": 3,
+            "status": "shared"
+          },
+          {
+            "scope": "view-1",
+            "key": "child",
+            "holder": 379343,
+            "node": null,
+            "added": 2,
+            "end": 4,
+            "frames": [
+              "at Proxy.extend (@tiptap/core/src/Extendable.ts:599:10)",
+              "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+              "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+            ],
+            "cycle": 3,
+            "status": "released",
+            "releaseFrames": [
+              "at <anonymous> (@tiptap/core/src/ExtensionManager.ts:388:18)",
+              "at Array.forEach (<anonymous>)",
+              "at ExtensionManager.destroy (@tiptap/core/src/ExtensionManager.ts:381:21)"
+            ]
+          },
+          {
+            "scope": "view-2",
+            "key": "child",
+            "holder": 379343,
+            "node": null,
+            "added": 5,
+            "end": 7,
+            "frames": [
+              "at Proxy.extend (@tiptap/core/src/Extendable.ts:599:10)",
+              "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+              "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+            ],
+            "cycle": 3,
+            "status": "released",
+            "releaseFrames": [
+              "at <anonymous> (@tiptap/core/src/ExtensionManager.ts:388:18)",
+              "at Array.forEach (<anonymous>)",
+              "at ExtensionManager.destroy (@tiptap/core/src/ExtensionManager.ts:381:21)"
+            ]
+          },
+          {
+            "scope": "view-3",
+            "key": "child",
+            "holder": 379343,
+            "node": null,
+            "added": 8,
+            "end": 10,
+            "frames": [
+              "at Proxy.extend (@tiptap/core/src/Extendable.ts:599:10)",
+              "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)",
+              "at open (experiments/collaboration/slot-capture.mjs:52:33)"
+            ],
+            "cycle": 3,
+            "status": "released",
+            "releaseFrames": [
+              "at <anonymous> (@tiptap/core/src/ExtensionManager.ts:388:18)",
+              "at Array.forEach (<anonymous>)",
+              "at ExtensionManager.destroy (@tiptap/core/src/ExtensionManager.ts:381:21)"
+            ]
+          }
+        ],
+        "interpretation": "A direct property and declared scope deadline support investigation. No universal leak or repair verdict."
+      },
+      "matchesLatest": false,
+      "livePeerFlagged": false
+    }
+  }
+}

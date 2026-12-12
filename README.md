@@ -22,6 +22,8 @@ For the test suite and optional MemLab comparison, install development dependenc
 
 The public repository contains tool code, tests, and the self-contained RxJS example. Historical application replays, third-party checkouts, generated reports, and raw heap snapshots are not included. Heap snapshots can contain application and user data; keep them local unless you have permission to share them.
 
+The opt-in [collaborative editor experiment](experiments/collaboration/README.md) replays two public Tiptap fixes in Node and jsdom. It compares the default CLI, Meta MemLab and scope evidence on recorded heaps. See the [results and limitations](experiments/collaboration/REPORT.md).
+
 ### Resume a run as an engineer or an agent
 
 To run new Meta MemLab analysis, install with
