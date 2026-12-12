@@ -1,0 +1,630 @@
+{
+  "filterSha256": "f4052200785205be5106865901754d3ab95b923985f4e966006250296c9f5814",
+  "records": [
+    {
+      "run": 0,
+      "input": "input-0",
+      "policy": "active",
+      "hashes": [
+        "6c9bc820a1209db020e1a6933f4ad9da7799375429ebe0acf4bf79cec4ec306a",
+        "8ee9a52bf818da7b908f3d51be38e487198f1003c1ba1875c26fd2d91701081e",
+        "4ee28f5a8e6fe4351c743c4ecbb122204d88b04a195c5d4dfb03907d65d06bbe"
+      ],
+      "ledgerHash": "6a429548fdba12b3b419c6eed8671b917b7b937d17524b833ab95fe2a9de224c",
+      "rawBytes": 96029037,
+      "extraBytes": 29746,
+      "ms": 4037,
+      "exit": 0,
+      "calls": 195412,
+      "projected": [
+        793545,
+        799387,
+        849627,
+        851559,
+        858443,
+        841813
+      ],
+      "accepted": [
+        793545,
+        799387,
+        841813,
+        849627,
+        851559,
+        858443
+      ],
+      "paths": [
+        [
+          3,
+          47,
+          898689,
+          898701,
+          898697,
+          7211,
+          254877,
+          255797,
+          803711,
+          857537,
+          859891,
+          851613,
+          851557,
+          851559
+        ],
+        [
+          3,
+          47,
+          898689,
+          898701,
+          898697,
+          7211,
+          256103,
+          801523,
+          858443
+        ]
+      ],
+      "documentBytes": 1788,
+      "documentSha256": "a963122fc4eab8f0f12284ae8f56d88b11bd4807cb169f19a72c0517b3393920",
+      "totalOutput": 126356,
+      "stdout": 3846,
+      "stderr": 2696,
+      "score": {
+        "kind": "shared",
+        "arm": "before",
+        "positives": 3,
+        "accepted": [
+          799387,
+          851559,
+          841813
+        ],
+        "direct": [
+          851559
+        ],
+        "controlAccepted": [
+          793545,
+          849627,
+          858443
+        ],
+        "controlDirect": [
+          858443
+        ]
+      }
+    },
+    {
+      "run": 0,
+      "input": "input-0",
+      "policy": "deadline",
+      "hashes": [
+        "6c9bc820a1209db020e1a6933f4ad9da7799375429ebe0acf4bf79cec4ec306a",
+        "8ee9a52bf818da7b908f3d51be38e487198f1003c1ba1875c26fd2d91701081e",
+        "4ee28f5a8e6fe4351c743c4ecbb122204d88b04a195c5d4dfb03907d65d06bbe"
+      ],
+      "ledgerHash": "6a429548fdba12b3b419c6eed8671b917b7b937d17524b833ab95fe2a9de224c",
+      "rawBytes": 96029037,
+      "extraBytes": 29746,
+      "ms": 2945,
+      "exit": 0,
+      "calls": 195412,
+      "projected": [
+        799387,
+        851559,
+        841813
+      ],
+      "accepted": [
+        799387,
+        841813,
+        851559
+      ],
+      "paths": [
+        [
+          3,
+          47,
+          898689,
+          898701,
+          898697,
+          7211,
+          254877,
+          255797,
+          803711,
+          857537,
+          859891,
+          851613,
+          851557,
+          851559
+        ]
+      ],
+      "documentBytes": 1098,
+      "documentSha256": "da58491a4e37197dc0174a020d8093c908225f290f4be5ecc7cce320cfee1bd7",
+      "totalOutput": 84304,
+      "stdout": 3846,
+      "stderr": 2005,
+      "score": {
+        "kind": "shared",
+        "arm": "before",
+        "positives": 3,
+        "accepted": [
+          799387,
+          851559,
+          841813
+        ],
+        "direct": [
+          851559
+        ],
+        "controlAccepted": [],
+        "controlDirect": []
+      }
+    },
+    {
+      "run": 0,
+      "input": "input-1",
+      "policy": "active",
+      "hashes": [
+        "3b0fc13d625afda1d77f32cb32c512491bd4d3d876044fa52bf764494f7f2e5f",
+        "32ef12288c9b08943067360ebc7ff8d00175532a44564a529db5e0663ba8f37a",
+        "78c85fb359db807d17dba727fb6c77e739e6cba9c868130b6f5ce26ff566614a"
+      ],
+      "ledgerHash": "34cf076dec75cbc351b3e712d80fbb3ebf788afd0c71c9792bba439d022d921f",
+      "rawBytes": 95607356,
+      "extraBytes": 31056,
+      "ms": 2826,
+      "exit": 0,
+      "calls": 193001,
+      "projected": [
+        729111,
+        887205,
+        882723
+      ],
+      "accepted": [
+        729111,
+        887205,
+        882723
+      ],
+      "paths": [
+        [
+          3,
+          47,
+          896985,
+          896997,
+          896993,
+          7211,
+          284599,
+          771487,
+          882723
+        ]
+      ],
+      "documentBytes": 782,
+      "documentSha256": "3ff2b92daef672599fbb7f82758952062ab6baa42350d3bbc603e35f6f355fe9",
+      "totalOutput": 48044,
+      "stdout": 3846,
+      "stderr": 1689,
+      "score": {
+        "kind": "shared",
+        "arm": "fixed",
+        "positives": 0,
+        "accepted": [],
+        "direct": [],
+        "controlAccepted": [
+          729111,
+          887205,
+          882723
+        ],
+        "controlDirect": [
+          882723
+        ]
+      }
+    },
+    {
+      "run": 0,
+      "input": "input-1",
+      "policy": "deadline",
+      "hashes": [
+        "3b0fc13d625afda1d77f32cb32c512491bd4d3d876044fa52bf764494f7f2e5f",
+        "32ef12288c9b08943067360ebc7ff8d00175532a44564a529db5e0663ba8f37a",
+        "78c85fb359db807d17dba727fb6c77e739e6cba9c868130b6f5ce26ff566614a"
+      ],
+      "ledgerHash": "34cf076dec75cbc351b3e712d80fbb3ebf788afd0c71c9792bba439d022d921f",
+      "rawBytes": 95607356,
+      "extraBytes": 31056,
+      "ms": 2826,
+      "exit": 0,
+      "calls": 193001,
+      "projected": [],
+      "accepted": [],
+      "paths": [],
+      "documentBytes": 94,
+      "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+      "totalOutput": 5877,
+      "stdout": 3846,
+      "stderr": 939,
+      "score": {
+        "kind": "shared",
+        "arm": "fixed",
+        "positives": 0,
+        "accepted": [],
+        "direct": [],
+        "controlAccepted": [],
+        "controlDirect": []
+      }
+    },
+    {
+      "run": 0,
+      "input": "input-2",
+      "policy": "active",
+      "hashes": [
+        "948d82e651c2ea671bd8657ba0ca4afde1cd63fe40e4b408544c5a04cccc506d",
+        "b97e5fa589020018d31bad9012b736f218cb33705bc4f7075f7c35ec90223b45",
+        "21e1641d25b6c51cf04ba1edb56f6d384eddf54cbd154e8d9b2d9f9465e28059"
+      ],
+      "ledgerHash": "a3c84f32fbdda1bd1503eebb9bf4b64d3a8791706b0dadfd2dcdd66c0d31044d",
+      "rawBytes": 79817989,
+      "extraBytes": 6162,
+      "ms": 2836,
+      "exit": 0,
+      "calls": 5271,
+      "projected": [
+        423861,
+        616829
+      ],
+      "accepted": [
+        616829
+      ],
+      "paths": [
+        [
+          3,
+          47,
+          627379,
+          627391,
+          627387,
+          7209,
+          468513,
+          423415,
+          616829
+        ]
+      ],
+      "documentBytes": 783,
+      "documentSha256": "fc26c1540058c15a2561fa6b3a380f88d0c3bd2211b9f7c92620e868c6c0111f",
+      "totalOutput": 44612,
+      "stdout": 2676,
+      "stderr": 1690,
+      "score": {
+        "kind": "slot",
+        "arm": "before",
+        "positives": 1,
+        "accepted": [
+          616829
+        ],
+        "direct": [
+          616829
+        ],
+        "controlAccepted": [],
+        "controlDirect": []
+      }
+    },
+    {
+      "run": 0,
+      "input": "input-2",
+      "policy": "deadline",
+      "hashes": [
+        "948d82e651c2ea671bd8657ba0ca4afde1cd63fe40e4b408544c5a04cccc506d",
+        "b97e5fa589020018d31bad9012b736f218cb33705bc4f7075f7c35ec90223b45",
+        "21e1641d25b6c51cf04ba1edb56f6d384eddf54cbd154e8d9b2d9f9465e28059"
+      ],
+      "ledgerHash": "a3c84f32fbdda1bd1503eebb9bf4b64d3a8791706b0dadfd2dcdd66c0d31044d",
+      "rawBytes": 79817989,
+      "extraBytes": 6162,
+      "ms": 2203,
+      "exit": 0,
+      "calls": 5271,
+      "projected": [
+        616829
+      ],
+      "accepted": [
+        616829
+      ],
+      "paths": [
+        [
+          3,
+          47,
+          627379,
+          627391,
+          627387,
+          7209,
+          468513,
+          423415,
+          616829
+        ]
+      ],
+      "documentBytes": 783,
+      "documentSha256": "fc26c1540058c15a2561fa6b3a380f88d0c3bd2211b9f7c92620e868c6c0111f",
+      "totalOutput": 44605,
+      "stdout": 2676,
+      "stderr": 1690,
+      "score": {
+        "kind": "slot",
+        "arm": "before",
+        "positives": 1,
+        "accepted": [
+          616829
+        ],
+        "direct": [
+          616829
+        ],
+        "controlAccepted": [],
+        "controlDirect": []
+      }
+    },
+    {
+      "run": 0,
+      "input": "input-3",
+      "policy": "active",
+      "hashes": [
+        "224ca4980f5110ebbd180cecae46f2b27835859179c4a79a392d1e57a4699b6c",
+        "1ac2e3e446e61b45ab4331e97a5195776f1d93e9af0f54f6bb8e6eeb2cd7d395",
+        "8c69e78f0bea9cd78b173b94b1b50c1bdf49ff09aaf7564990c1ae0756d2fd51"
+      ],
+      "ledgerHash": "cf725f9b5a0375c1fda2b8a298af02cebe25b3e805d8c945d6526bc596227e28",
+      "rawBytes": 79820923,
+      "extraBytes": 6399,
+      "ms": 2482,
+      "exit": 0,
+      "calls": 5321,
+      "projected": [
+        463481
+      ],
+      "accepted": [],
+      "paths": [],
+      "documentBytes": 94,
+      "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+      "totalOutput": 4246,
+      "stdout": 2211,
+      "stderr": 939,
+      "score": {
+        "kind": "slot",
+        "arm": "fixed",
+        "positives": 0,
+        "accepted": [],
+        "direct": [],
+        "controlAccepted": [],
+        "controlDirect": []
+      }
+    },
+    {
+      "run": 0,
+      "input": "input-3",
+      "policy": "deadline",
+      "hashes": [
+        "224ca4980f5110ebbd180cecae46f2b27835859179c4a79a392d1e57a4699b6c",
+        "1ac2e3e446e61b45ab4331e97a5195776f1d93e9af0f54f6bb8e6eeb2cd7d395",
+        "8c69e78f0bea9cd78b173b94b1b50c1bdf49ff09aaf7564990c1ae0756d2fd51"
+      ],
+      "ledgerHash": "cf725f9b5a0375c1fda2b8a298af02cebe25b3e805d8c945d6526bc596227e28",
+      "rawBytes": 79820923,
+      "extraBytes": 6399,
+      "ms": 2326,
+      "exit": 0,
+      "calls": 5321,
+      "projected": [],
+      "accepted": [],
+      "paths": [],
+      "documentBytes": 94,
+      "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+      "totalOutput": 4240,
+      "stdout": 2211,
+      "stderr": 939,
+      "score": {
+        "kind": "slot",
+        "arm": "fixed",
+        "positives": 0,
+        "accepted": [],
+        "direct": [],
+        "controlAccepted": [],
+        "controlDirect": []
+      }
+    },
+    {
+      "run": 1,
+      "input": "input-0",
+      "policy": "active",
+      "hashes": [
+        "a48a41a78a0cee2ad6f2a1a91219925af3e03317549d64904fe3bed9d91474bc",
+        "ceec4475aa3a1f07735b7d82f257c2f19c0bfa44a0479ff4659ba95e85fd67e9",
+        "9033e8e13b49cb1a6f0d56a1f089d0ae698181cd2c37ef19ae0c944f3a131e71"
+      ],
+      "ledgerHash": "05a55928e61ddef3249f2fd048e50695fd8f7dabf43cfc92823dc0951569bbc4",
+      "rawBytes": 105422567,
+      "extraBytes": 7203,
+      "ms": 3377,
+      "exit": 0,
+      "calls": 1308,
+      "projected": [
+        617773,
+        831459,
+        830963,
+        829643
+      ],
+      "accepted": [
+        830963,
+        829643,
+        831459
+      ],
+      "paths": [
+        [
+          1,
+          7069,
+          127147,
+          250595,
+          126385,
+          259513,
+          832239,
+          832645,
+          832647,
+          832691,
+          176117,
+          603305,
+          610939,
+          610945,
+          830143,
+          831513,
+          831509,
+          829869,
+          831459
+        ]
+      ],
+      "documentBytes": 1488,
+      "documentSha256": "229334c44581600581f00d1bc79b33f88e7450af0ae52a9cbef03056e70bf2ae",
+      "totalOutput": 142338,
+      "stdout": 2478,
+      "stderr": 2389,
+      "score": {
+        "kind": "provider",
+        "arm": "before",
+        "positives": 3,
+        "accepted": [
+          831459,
+          830963,
+          829643
+        ],
+        "direct": [
+          831459
+        ],
+        "controlAccepted": [],
+        "controlDirect": []
+      }
+    },
+    {
+      "run": 1,
+      "input": "input-0",
+      "policy": "deadline",
+      "hashes": [
+        "a48a41a78a0cee2ad6f2a1a91219925af3e03317549d64904fe3bed9d91474bc",
+        "ceec4475aa3a1f07735b7d82f257c2f19c0bfa44a0479ff4659ba95e85fd67e9",
+        "9033e8e13b49cb1a6f0d56a1f089d0ae698181cd2c37ef19ae0c944f3a131e71"
+      ],
+      "ledgerHash": "05a55928e61ddef3249f2fd048e50695fd8f7dabf43cfc92823dc0951569bbc4",
+      "rawBytes": 105422567,
+      "extraBytes": 7203,
+      "ms": 2810,
+      "exit": 0,
+      "calls": 1308,
+      "projected": [
+        831459,
+        830963,
+        829643
+      ],
+      "accepted": [
+        830963,
+        829643,
+        831459
+      ],
+      "paths": [
+        [
+          1,
+          7069,
+          127147,
+          250595,
+          126385,
+          259513,
+          832239,
+          832645,
+          832647,
+          832691,
+          176117,
+          603305,
+          610939,
+          610945,
+          830143,
+          831513,
+          831509,
+          829869,
+          831459
+        ]
+      ],
+      "documentBytes": 1488,
+      "documentSha256": "229334c44581600581f00d1bc79b33f88e7450af0ae52a9cbef03056e70bf2ae",
+      "totalOutput": 142331,
+      "stdout": 2478,
+      "stderr": 2389,
+      "score": {
+        "kind": "provider",
+        "arm": "before",
+        "positives": 3,
+        "accepted": [
+          831459,
+          830963,
+          829643
+        ],
+        "direct": [
+          831459
+        ],
+        "controlAccepted": [],
+        "controlDirect": []
+      }
+    },
+    {
+      "run": 1,
+      "input": "input-1",
+      "policy": "active",
+      "hashes": [
+        "1267552f0a6504d7afc5f536778e2b17cfe848c8d6537e76944e5593fa7e1cbc",
+        "6d9977e22d862872656f0316d4bd38e093775ae0f24b8dab50a4e2e8fe06b28a",
+        "94249de0e72bb9fb8bd1a070bc7ffe6841db7f713b28fab7223599588a54ecdb"
+      ],
+      "ledgerHash": "4ceef01bf14334bf947ab416dec3b1c36c0d2840454c8804b431720687db5b83",
+      "rawBytes": 105444221,
+      "extraBytes": 7933,
+      "ms": 2757,
+      "exit": 0,
+      "calls": 1306,
+      "projected": [
+        361929
+      ],
+      "accepted": [],
+      "paths": [],
+      "documentBytes": 94,
+      "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+      "totalOutput": 4048,
+      "stdout": 2025,
+      "stderr": 933,
+      "score": {
+        "kind": "provider",
+        "arm": "after",
+        "positives": 0,
+        "accepted": [],
+        "direct": [],
+        "controlAccepted": [],
+        "controlDirect": []
+      }
+    },
+    {
+      "run": 1,
+      "input": "input-1",
+      "policy": "deadline",
+      "hashes": [
+        "1267552f0a6504d7afc5f536778e2b17cfe848c8d6537e76944e5593fa7e1cbc",
+        "6d9977e22d862872656f0316d4bd38e093775ae0f24b8dab50a4e2e8fe06b28a",
+        "94249de0e72bb9fb8bd1a070bc7ffe6841db7f713b28fab7223599588a54ecdb"
+      ],
+      "ledgerHash": "4ceef01bf14334bf947ab416dec3b1c36c0d2840454c8804b431720687db5b83",
+      "rawBytes": 105444221,
+      "extraBytes": 7933,
+      "ms": 2894,
+      "exit": 0,
+      "calls": 1306,
+      "projected": [],
+      "accepted": [],
+      "paths": [],
+      "documentBytes": 94,
+      "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+      "totalOutput": 4042,
+      "stdout": 2025,
+      "stderr": 933,
+      "score": {
+        "kind": "provider",
+        "arm": "after",
+        "positives": 0,
+        "accepted": [],
+        "direct": [],
+        "controlAccepted": [],
+        "controlDirect": []
+      }
+    }
+  ]
+}

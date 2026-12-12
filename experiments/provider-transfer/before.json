@@ -1,0 +1,480 @@
+{
+  "arm": "before",
+  "mark": {
+    "code": {
+      "PLAN.md": "b85c3a4111ff8a25a6cacfc87ce8b68e14f849c53fa3447e49976a5820c66d1f",
+      "capture.mjs": "48260b98ded2139a49caa6e83d74b222471a6502c23a3b0488a1b1bead207574",
+      "event-probe.mjs": "93a051ea1e2b63b3507b58862ff2b2ab1d7786c1e0795ee294127303d258dfc0",
+      "predict.mjs": "3ec310674e38f7af59e100547ad8fc21c6a9ef0001e14f57fdfd3bb86d2b74b9",
+      "run.mjs": "16197687fe70f2950e1b5a41bfd6a0b1459972efe484550a6644afa33969c681",
+      "pnpm-lock.yaml": "c28a8f371e85d2e2c9365d098499eaa1eb6c1b4c7c1a0d66332d587642d754b2"
+    },
+    "prediction": "6d01aa26484991c9e15efa58d9174b4806efe04c69810b7e7135c4f02ecce8bc",
+    "wallMs": 2265,
+    "heaps": [
+      "a48a41a78a0cee2ad6f2a1a91219925af3e03317549d64904fe3bed9d91474bc",
+      "ceec4475aa3a1f07735b7d82f257c2f19c0bfa44a0479ff4659ba95e85fd67e9",
+      "9033e8e13b49cb1a6f0d56a1f089d0ae698181cd2c37ef19ae0c944f3a131e71"
+    ],
+    "labels": "f9454e368378bbacac068e5896f6a6f6958d705d7548146a9415aeb1c5134cab"
+  },
+  "natural": {
+    "liveId": 617773,
+    "current": [
+      {
+        "cycle": 1,
+        "id": 831459,
+        "alive": true
+      },
+      {
+        "cycle": 2,
+        "id": 830963,
+        "alive": true
+      },
+      {
+        "cycle": 3,
+        "id": 829643,
+        "alive": true
+      }
+    ],
+    "checks": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": 0,
+    "version": "1.3.15",
+    "bundleSha256": "2cbc1d6910cf17d6cb9e2ad2411d92c5ed702ee921b66f8ea8e1427009815954"
+  },
+  "bare": {
+    "current": [
+      {
+        "cycle": 1,
+        "alive": true
+      },
+      {
+        "cycle": 2,
+        "alive": true
+      },
+      {
+        "cycle": 3,
+        "alive": true
+      }
+    ],
+    "checks": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": 0,
+    "version": "1.3.15",
+    "bundleSha256": "2cbc1d6910cf17d6cb9e2ad2411d92c5ed702ee921b66f8ea8e1427009815954"
+  },
+  "prediction": {
+    "status": "review",
+    "groups": [
+      [
+        {
+          "registration": 2,
+          "receiver": 831459,
+          "class": "WebsocketProvider",
+          "callback": 831509,
+          "scope": "session-1",
+          "ended": 5,
+          "event": "beforeunload",
+          "host": "window",
+          "site": {
+            "file": "y-websocket/src/y-websocket.js",
+            "line": 280,
+            "column": 14
+          },
+          "edges": [
+            [
+              603305,
+              "property",
+              "_eventListeners",
+              610939
+            ],
+            [
+              610939,
+              "property",
+              "beforeunload",
+              610945
+            ],
+            [
+              610945,
+              "element",
+              1,
+              830143
+            ],
+            [
+              830143,
+              "property",
+              "callback",
+              831513
+            ],
+            [
+              831513,
+              "property",
+              "objectReference",
+              831509
+            ],
+            [
+              831509,
+              "internal",
+              "context",
+              829869
+            ],
+            [
+              829869,
+              "context",
+              "this",
+              831459
+            ]
+          ],
+          "targetEdges": [
+            [
+              603305,
+              "property",
+              "_eventListeners",
+              610939
+            ],
+            [
+              610939,
+              "property",
+              "beforeunload",
+              610945
+            ],
+            [
+              610945,
+              "element",
+              1,
+              830143
+            ],
+            [
+              830143,
+              "property",
+              "callback",
+              831513
+            ],
+            [
+              831513,
+              "property",
+              "objectReference",
+              831509
+            ],
+            [
+              831509,
+              "internal",
+              "context",
+              829869
+            ],
+            [
+              829869,
+              "context",
+              "this",
+              831459
+            ]
+          ]
+        },
+        {
+          "registration": 3,
+          "receiver": 830963,
+          "class": "WebsocketProvider",
+          "callback": 831251,
+          "scope": "session-2",
+          "ended": 8,
+          "event": "beforeunload",
+          "host": "window",
+          "site": {
+            "file": "y-websocket/src/y-websocket.js",
+            "line": 280,
+            "column": 14
+          },
+          "edges": [
+            [
+              603305,
+              "property",
+              "_eventListeners",
+              610939
+            ],
+            [
+              610939,
+              "property",
+              "beforeunload",
+              610945
+            ],
+            [
+              610945,
+              "element",
+              2,
+              830145
+            ],
+            [
+              830145,
+              "property",
+              "callback",
+              831255
+            ],
+            [
+              831255,
+              "property",
+              "objectReference",
+              831251
+            ],
+            [
+              831251,
+              "internal",
+              "context",
+              830959
+            ],
+            [
+              830959,
+              "context",
+              "this",
+              830963
+            ]
+          ],
+          "targetEdges": [
+            [
+              603305,
+              "property",
+              "_eventListeners",
+              610939
+            ],
+            [
+              610939,
+              "property",
+              "beforeunload",
+              610945
+            ],
+            [
+              610945,
+              "element",
+              2,
+              830145
+            ],
+            [
+              830145,
+              "property",
+              "callback",
+              831255
+            ],
+            [
+              831255,
+              "property",
+              "objectReference",
+              831251
+            ],
+            [
+              831251,
+              "internal",
+              "context",
+              830959
+            ],
+            [
+              830959,
+              "context",
+              "this",
+              830963
+            ]
+          ]
+        }
+      ]
+    ],
+    "order": [
+      2,
+      3
+    ],
+    "stripped": [
+      831459,
+      830963
+    ],
+    "withheld": 0
+  },
+  "intervention": {
+    "sham": [
+      {
+        "cycle": 1,
+        "id": 831459,
+        "alive": true
+      },
+      {
+        "cycle": 2,
+        "id": 830963,
+        "alive": true
+      },
+      {
+        "cycle": 3,
+        "id": 829643,
+        "alive": true
+      }
+    ],
+    "steps": [
+      {
+        "id": 2,
+        "current": [
+          {
+            "cycle": 1,
+            "id": 831459,
+            "alive": false
+          },
+          {
+            "cycle": 2,
+            "id": 830963,
+            "alive": true
+          },
+          {
+            "cycle": 3,
+            "id": 829643,
+            "alive": true
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "current": [
+          {
+            "cycle": 1,
+            "id": 831459,
+            "alive": false
+          },
+          {
+            "cycle": 2,
+            "id": 830963,
+            "alive": false
+          },
+          {
+            "cycle": 3,
+            "id": 829643,
+            "alive": true
+          }
+        ]
+      }
+    ],
+    "attempts": 0,
+    "checks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "events": {
+    "seq": 11,
+    "entries": [
+      {
+        "id": 1,
+        "scope": "open",
+        "at": 2,
+        "site": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 280,
+          "column": 14
+        },
+        "type": "beforeunload",
+        "capture": false,
+        "ambiguous": false,
+        "removed": null,
+        "target": "window",
+        "impl": 603305,
+        "entry": 617927,
+        "wrapper": 617903,
+        "callback": 617895,
+        "active": true
+      },
+      {
+        "id": 2,
+        "scope": "session-1",
+        "at": 4,
+        "site": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 280,
+          "column": 14
+        },
+        "type": "beforeunload",
+        "capture": false,
+        "ambiguous": false,
+        "removed": null,
+        "target": "window",
+        "impl": 603305,
+        "entry": 830143,
+        "wrapper": 831513,
+        "callback": 831509,
+        "active": true
+      },
+      {
+        "id": 3,
+        "scope": "session-2",
+        "at": 7,
+        "site": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 280,
+          "column": 14
+        },
+        "type": "beforeunload",
+        "capture": false,
+        "ambiguous": false,
+        "removed": null,
+        "target": "window",
+        "impl": 603305,
+        "entry": 830145,
+        "wrapper": 831255,
+        "callback": 831251,
+        "active": true
+      },
+      {
+        "id": 4,
+        "scope": "session-3",
+        "at": 10,
+        "site": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 280,
+          "column": 14
+        },
+        "type": "beforeunload",
+        "capture": false,
+        "ambiguous": false,
+        "removed": null,
+        "target": "window",
+        "impl": 603305,
+        "entry": 830147,
+        "wrapper": 830897,
+        "callback": 830899,
+        "active": true
+      }
+    ],
+    "scopes": [
+      {
+        "key": "open",
+        "shared": true,
+        "start": 1,
+        "end": null
+      },
+      {
+        "key": "session-1",
+        "shared": false,
+        "start": 3,
+        "end": 5
+      },
+      {
+        "key": "session-2",
+        "shared": false,
+        "start": 6,
+        "end": 8
+      },
+      {
+        "key": "session-3",
+        "shared": false,
+        "start": 9,
+        "end": 11
+      }
+    ]
+  }
+}

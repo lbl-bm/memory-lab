@@ -1,5 +1,7 @@
 # 协作编辑器生命周期实验
 
+后续评测另见 [相同三份堆的比较及 provider 迁移](../triplet/REPORT.md) 与 [复跑步骤](../triplet/README.md)。下列命令继续使用原来的多点数据。
+
 [实测报告](REPORT.md) · [评测设计与变更顺序](PLAN.md) · [公开案例、提交和源文件校验值](cases.json) · [首证据](first-evidence.json) · [共享文档](results.json) · [单例属性](slot-results.json) · [单边查询](cut-results.json) · [延迟导出](export-results.json)
 
 ## 复跑

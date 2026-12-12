@@ -1,0 +1,239 @@
+{
+  "arm": "after",
+  "mark": {
+    "code": {
+      "PLAN.md": "b85c3a4111ff8a25a6cacfc87ce8b68e14f849c53fa3447e49976a5820c66d1f",
+      "capture.mjs": "48260b98ded2139a49caa6e83d74b222471a6502c23a3b0488a1b1bead207574",
+      "event-probe.mjs": "93a051ea1e2b63b3507b58862ff2b2ab1d7786c1e0795ee294127303d258dfc0",
+      "predict.mjs": "3ec310674e38f7af59e100547ad8fc21c6a9ef0001e14f57fdfd3bb86d2b74b9",
+      "run.mjs": "16197687fe70f2950e1b5a41bfd6a0b1459972efe484550a6644afa33969c681",
+      "pnpm-lock.yaml": "c28a8f371e85d2e2c9365d098499eaa1eb6c1b4c7c1a0d66332d587642d754b2"
+    },
+    "prediction": "0a43ea8614b59303d823a72711e100912020ebc9f4717cfeae483ccabf7628eb",
+    "wallMs": 1986,
+    "heaps": [
+      "1267552f0a6504d7afc5f536778e2b17cfe848c8d6537e76944e5593fa7e1cbc",
+      "6d9977e22d862872656f0316d4bd38e093775ae0f24b8dab50a4e2e8fe06b28a",
+      "94249de0e72bb9fb8bd1a070bc7ffe6841db7f713b28fab7223599588a54ecdb"
+    ],
+    "labels": "6b59ea7c851e455d972f034427d2fd7107494c116c38b013ba04913bf4d47356"
+  },
+  "natural": {
+    "liveId": 361929,
+    "current": [
+      {
+        "cycle": 1,
+        "id": null,
+        "alive": false
+      },
+      {
+        "cycle": 2,
+        "id": null,
+        "alive": false
+      },
+      {
+        "cycle": 3,
+        "id": 829879,
+        "alive": false
+      }
+    ],
+    "checks": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": 0,
+    "version": "1.3.16",
+    "bundleSha256": "b46476a8ded5a512debdc6dcf6fd9098a20c5380be0fb9b34e674a3b55aec1dd"
+  },
+  "bare": {
+    "current": [
+      {
+        "cycle": 1,
+        "alive": false
+      },
+      {
+        "cycle": 2,
+        "alive": false
+      },
+      {
+        "cycle": 3,
+        "alive": false
+      }
+    ],
+    "checks": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": 0,
+    "version": "1.3.16",
+    "bundleSha256": "b46476a8ded5a512debdc6dcf6fd9098a20c5380be0fb9b34e674a3b55aec1dd"
+  },
+  "prediction": {
+    "status": "abstain",
+    "groups": [],
+    "order": [],
+    "stripped": [],
+    "withheld": 0
+  },
+  "intervention": {
+    "sham": [
+      {
+        "cycle": 1,
+        "id": null,
+        "alive": false
+      },
+      {
+        "cycle": 2,
+        "id": null,
+        "alive": false
+      },
+      {
+        "cycle": 3,
+        "id": 829879,
+        "alive": false
+      }
+    ],
+    "steps": [],
+    "attempts": 0,
+    "checks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "events": {
+    "seq": 14,
+    "entries": [
+      {
+        "id": 1,
+        "scope": "open",
+        "at": 2,
+        "site": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 283,
+          "column": 14
+        },
+        "type": "beforeunload",
+        "capture": false,
+        "ambiguous": false,
+        "removed": null,
+        "target": "window",
+        "impl": 582289,
+        "entry": 609823,
+        "wrapper": 609801,
+        "callback": 609733,
+        "active": true
+      },
+      {
+        "id": 2,
+        "scope": "session-1",
+        "at": 4,
+        "site": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 283,
+          "column": 14
+        },
+        "type": "beforeunload",
+        "capture": false,
+        "ambiguous": false,
+        "removed": 5,
+        "releasedAt": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 322,
+          "column": 14
+        },
+        "target": "window",
+        "impl": 582289,
+        "entry": null,
+        "wrapper": null,
+        "callback": null,
+        "active": false
+      },
+      {
+        "id": 3,
+        "scope": "session-2",
+        "at": 8,
+        "site": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 283,
+          "column": 14
+        },
+        "type": "beforeunload",
+        "capture": false,
+        "ambiguous": false,
+        "removed": 9,
+        "releasedAt": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 322,
+          "column": 14
+        },
+        "target": "window",
+        "impl": 582289,
+        "entry": null,
+        "wrapper": null,
+        "callback": null,
+        "active": false
+      },
+      {
+        "id": 4,
+        "scope": "session-3",
+        "at": 12,
+        "site": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 283,
+          "column": 14
+        },
+        "type": "beforeunload",
+        "capture": false,
+        "ambiguous": false,
+        "removed": 13,
+        "releasedAt": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 322,
+          "column": 14
+        },
+        "target": "window",
+        "impl": 582289,
+        "entry": null,
+        "wrapper": null,
+        "callback": null,
+        "active": false
+      }
+    ],
+    "scopes": [
+      {
+        "key": "open",
+        "shared": true,
+        "start": 1,
+        "end": null
+      },
+      {
+        "key": "session-1",
+        "shared": false,
+        "start": 3,
+        "end": 6
+      },
+      {
+        "key": "session-2",
+        "shared": false,
+        "start": 7,
+        "end": 10
+      },
+      {
+        "key": "session-3",
+        "shared": false,
+        "start": 11,
+        "end": 14
+      }
+    ]
+  }
+}

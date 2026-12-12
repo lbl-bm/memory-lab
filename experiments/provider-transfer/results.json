@@ -1,0 +1,930 @@
+{
+  "node": "v24.22.3",
+  "seal": {
+    "sha256": "a4f73e0d9817c75eb5d7510a28e93385b7f1ad9c5234baf5a57526a4e408a2dd",
+    "plan": "2af15918f84c84e936dd09e5e5e5b4a71af3d4e9ddf52ec2e7889eb52d274962"
+  },
+  "results": [
+    {
+      "id": "input-0",
+      "kind": "provider",
+      "mode": "mounted",
+      "arm": "before",
+      "heaps": [
+        {
+          "phase": "baseline",
+          "bytes": 35048219,
+          "sha256": "a48a41a78a0cee2ad6f2a1a91219925af3e03317549d64904fe3bed9d91474bc"
+        },
+        {
+          "phase": "target",
+          "bytes": 35163290,
+          "sha256": "ceec4475aa3a1f07735b7d82f257c2f19c0bfa44a0479ff4659ba95e85fd67e9"
+        },
+        {
+          "phase": "followup",
+          "bytes": 35211058,
+          "sha256": "9033e8e13b49cb1a6f0d56a1f089d0ae698181cd2c37ef19ae0c944f3a131e71"
+        }
+      ],
+      "positives": [
+        {
+          "receiver": 831459,
+          "subscription": [
+            830143,
+            831509,
+            831459
+          ]
+        },
+        {
+          "receiver": 830963,
+          "subscription": [
+            830145,
+            831251,
+            830963
+          ]
+        },
+        {
+          "receiver": 829643,
+          "subscription": [
+            830147,
+            830899,
+            829643
+          ]
+        }
+      ],
+      "shared": [
+        617773
+      ],
+      "behavior": {
+        "checks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "attempts": 0
+      },
+      "ledgerSha256": "651addb38a8b5894be148b7a78fae14246949eb5ddd9e726e28c72f9105b88d4",
+      "visibility": [
+        [
+          617773
+        ],
+        [
+          831459,
+          830963,
+          829643,
+          617773
+        ],
+        [
+          831459,
+          830963,
+          829643,
+          617773
+        ]
+      ],
+      "outcomes": {
+        "meta": {
+          "ms": 2858,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2478,
+          "stderr": 933,
+          "fileBytes": 1021,
+          "totalOutput": 4432,
+          "rawBytes": 105422567,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 94,
+          "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 831459,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 830963,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 829643,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": []
+        },
+        "meta-all-js": {
+          "ms": 3000,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2478,
+          "stderr": 5512,
+          "fileBytes": 361773,
+          "totalOutput": 369763,
+          "rawBytes": 105422567,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 4501,
+          "documentSha256": "969539850cd70af62035c1201a82ec0b548b4b4e53b0fe0b95f4dca78e0042fc",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 5,
+            "targets": [
+              {
+                "receiver": 831459,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 830963,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 829643,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": [
+            [
+              3,
+              47,
+              832117,
+              832129,
+              832125,
+              7223,
+              617733,
+              830121,
+              831525
+            ],
+            [
+              1,
+              7069,
+              127147,
+              250595,
+              126385,
+              259513,
+              832239,
+              832645,
+              832647,
+              832691,
+              176117,
+              603305,
+              610939,
+              610945,
+              830143,
+              831517
+            ],
+            [
+              3,
+              47,
+              832117,
+              832129,
+              832125,
+              7223,
+              616645,
+              617433,
+              617453,
+              617455,
+              616637,
+              830083,
+              831545
+            ],
+            [
+              3,
+              47,
+              832117,
+              832129,
+              832125,
+              7223,
+              617711,
+              617719,
+              617683,
+              617685,
+              830109,
+              831523
+            ],
+            [
+              1,
+              812,
+              854,
+              7179,
+              278595,
+              279827,
+              279175,
+              280971,
+              829633
+            ]
+          ]
+        },
+        "original": {
+          "ms": 444,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1138,
+          "stderr": 0,
+          "fileBytes": 1788,
+          "totalOutput": 2926,
+          "rawBytes": 105422567,
+          "extraBytes": 531,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "original-owner": {
+          "ms": 511,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1144,
+          "stderr": 0,
+          "fileBytes": 1784,
+          "totalOutput": 2928,
+          "rawBytes": 105422567,
+          "extraBytes": 9002,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "triplet": {
+          "ms": 2650,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 17571,
+          "totalOutput": 17571,
+          "rawBytes": 105422567,
+          "extraBytes": 531,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 17571,
+          "documentSha256": "fb72ed78cdb6348d1717a34399a4d345c70196dd35584c87f78e066a9505650f",
+          "totalFamilies": 12,
+          "survivorCount": 98,
+          "score": {
+            "paths": 64,
+            "targets": [
+              {
+                "receiver": 831459,
+                "direct": 9,
+                "onPath": 9,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 830963,
+                "direct": 9,
+                "onPath": 9,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 829643,
+                "direct": 9,
+                "onPath": 9,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "state": "limited",
+          "displayed": [
+            [
+              "Object",
+              36,
+              [
+                829849,
+                829921,
+                830097,
+                830099,
+                830101,
+                830103,
+                830105,
+                830107
+              ]
+            ],
+            [
+              "Array",
+              10,
+              [
+                831101,
+                831243,
+                831247,
+                831405,
+                831415,
+                831423,
+                831441,
+                831449
+              ]
+            ],
+            [
+              "Array",
+              9,
+              [
+                830873,
+                831025,
+                831047,
+                831271,
+                831285,
+                831315,
+                831467,
+                831529
+              ]
+            ],
+            [
+              "system / Context",
+              9,
+              [
+                829869,
+                830901,
+                830959,
+                830969,
+                831023,
+                831029,
+                831253,
+                831477
+              ]
+            ],
+            [
+              "WeakRef",
+              9,
+              [
+                831213,
+                831229,
+                831245,
+                831265,
+                831267,
+                831291,
+                831503
+              ]
+            ],
+            [
+              "_ContentAny",
+              6,
+              [
+                830871,
+                831155,
+                831273,
+                831289,
+                831531,
+                831545
+              ]
+            ],
+            [
+              "_Item",
+              6,
+              [
+                830077,
+                830079,
+                830081,
+                830083,
+                830085,
+                830087
+              ]
+            ],
+            [
+              "ID",
+              6,
+              [
+                830875,
+                831153,
+                831275,
+                831281,
+                831533,
+                831537
+              ]
+            ],
+            [
+              "WebsocketProvider",
+              3,
+              [
+                829643,
+                830963,
+                831459
+              ]
+            ],
+            [
+              "Map",
+              2,
+              [
+                831043,
+                831461
+              ]
+            ],
+            [
+              "Hash",
+              1,
+              [
+                829689
+              ]
+            ],
+            [
+              "Object",
+              1,
+              [
+                829633
+              ]
+            ]
+          ]
+        },
+        "triplet-owner": {
+          "ms": 2332,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 18377,
+          "totalOutput": 18377,
+          "rawBytes": 105422567,
+          "extraBytes": 9002,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 18377,
+          "documentSha256": "3222168970c57aea0b8ddde3145d54f2c20c4c358dd2f73c3769e7a9acb3a3b0",
+          "totalFamilies": 12,
+          "survivorCount": 98,
+          "state": "partial",
+          "counts": {
+            "shared": 1,
+            "released": 2,
+            "unknown": 1
+          },
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 831459,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 830963,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 829643,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        },
+        "triplet-withheld": {
+          "ms": 2503,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 17745,
+          "totalOutput": 17745,
+          "rawBytes": 105422567,
+          "extraBytes": 9001,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 17745,
+          "documentSha256": "dbaa2b40934ac233e315eef4feff87298b2294b492a90c411e3a064f4786243b",
+          "totalFamilies": 12,
+          "survivorCount": 98,
+          "state": "unknown",
+          "reason": "missing-contract",
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 831459,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 830963,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 829643,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        }
+      }
+    },
+    {
+      "id": "input-1",
+      "kind": "provider",
+      "mode": "mounted",
+      "arm": "after",
+      "heaps": [
+        {
+          "phase": "baseline",
+          "bytes": 35057014,
+          "sha256": "1267552f0a6504d7afc5f536778e2b17cfe848c8d6537e76944e5593fa7e1cbc"
+        },
+        {
+          "phase": "target",
+          "bytes": 35171337,
+          "sha256": "6d9977e22d862872656f0316d4bd38e093775ae0f24b8dab50a4e2e8fe06b28a"
+        },
+        {
+          "phase": "followup",
+          "bytes": 35215870,
+          "sha256": "94249de0e72bb9fb8bd1a070bc7ffe6841db7f713b28fab7223599588a54ecdb"
+        }
+      ],
+      "positives": [],
+      "shared": [
+        361929
+      ],
+      "behavior": {
+        "checks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "attempts": 0
+      },
+      "ledgerSha256": "995e2946898eb02f441564a0e72f9d5c23d7faf66b88c583b61c425142d26b50",
+      "visibility": [
+        [
+          361929
+        ],
+        [
+          361929
+        ],
+        [
+          361929
+        ]
+      ],
+      "outcomes": {
+        "meta": {
+          "ms": 2866,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2025,
+          "stderr": 933,
+          "fileBytes": 1021,
+          "totalOutput": 3979,
+          "rawBytes": 105444221,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 94,
+          "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": []
+        },
+        "meta-all-js": {
+          "ms": 2673,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2025,
+          "stderr": 4349,
+          "fileBytes": 260583,
+          "totalOutput": 266957,
+          "rawBytes": 105444221,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 3339,
+          "documentSha256": "f6ee935d4e9a9f52117c1b0e442dacd3ed7afc7ace810e7a1beb7abf987ae9c3",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 4,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": [
+            [
+              3,
+              47,
+              832243,
+              832255,
+              832251,
+              7223,
+              361919,
+              830663,
+              831641
+            ],
+            [
+              3,
+              47,
+              832243,
+              832255,
+              832251,
+              7223,
+              361911,
+              609563,
+              609581,
+              609583,
+              609367,
+              830625,
+              831661
+            ],
+            [
+              3,
+              47,
+              832243,
+              832255,
+              832251,
+              7223,
+              361917,
+              609717,
+              405283,
+              609693,
+              830651,
+              831635
+            ],
+            [
+              1,
+              812,
+              854,
+              7179,
+              314089,
+              124521,
+              314529,
+              124507,
+              830895
+            ]
+          ]
+        },
+        "original": {
+          "ms": 457,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1138,
+          "stderr": 0,
+          "fileBytes": 1788,
+          "totalOutput": 2926,
+          "rawBytes": 105444221,
+          "extraBytes": 531,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "original-owner": {
+          "ms": 501,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1163,
+          "stderr": 0,
+          "fileBytes": 1813,
+          "totalOutput": 2976,
+          "rawBytes": 105444221,
+          "extraBytes": 9002,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "triplet": {
+          "ms": 1871,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 17280,
+          "totalOutput": 17280,
+          "rawBytes": 105444221,
+          "extraBytes": 531,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 17280,
+          "documentSha256": "1578e6a31215822b4ed4352e63d4f99bd3c64f989baee7d1ca209bcd37e55e8d",
+          "totalFamilies": 9,
+          "survivorCount": 77,
+          "score": {
+            "paths": 50,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "state": "limited",
+          "displayed": [
+            [
+              "Object",
+              32,
+              [
+                829805,
+                830545,
+                830639,
+                830641,
+                830643,
+                830645,
+                830647,
+                830649
+              ]
+            ],
+            [
+              "Array",
+              10,
+              [
+                831131,
+                831383,
+                831387,
+                831549,
+                831559,
+                831567,
+                831585,
+                831593
+              ]
+            ],
+            [
+              "WeakRef",
+              9,
+              [
+                831083,
+                831369,
+                831385,
+                831393,
+                831409,
+                831435,
+                831627,
+                831635
+              ]
+            ],
+            [
+              "_ContentAny",
+              6,
+              [
+                831035,
+                831241,
+                831415,
+                831433,
+                831647,
+                831661
+              ]
+            ],
+            [
+              "_Item",
+              6,
+              [
+                830619,
+                830621,
+                830623,
+                830625,
+                830627,
+                830629
+              ]
+            ],
+            [
+              "Array",
+              6,
+              [
+                831063,
+                831413,
+                831429,
+                831461,
+                831645,
+                831657
+              ]
+            ],
+            [
+              "ID",
+              6,
+              [
+                831033,
+                831239,
+                831417,
+                831425,
+                831649,
+                831653
+              ]
+            ],
+            [
+              "Hash",
+              1,
+              [
+                829829
+              ]
+            ],
+            [
+              "Object",
+              1,
+              [
+                830895
+              ]
+            ]
+          ]
+        },
+        "triplet-owner": {
+          "ms": 2665,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 18086,
+          "totalOutput": 18086,
+          "rawBytes": 105444221,
+          "extraBytes": 9002,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 18086,
+          "documentSha256": "8ea1af22adee53c117eb74de93eae5342dde1d44a3520e339cc41afa5707d4af",
+          "totalFamilies": 9,
+          "survivorCount": 77,
+          "state": "partial",
+          "counts": {
+            "shared": 1,
+            "released": 2,
+            "unknown": 1
+          },
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        },
+        "triplet-withheld": {
+          "ms": 1898,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 17454,
+          "totalOutput": 17454,
+          "rawBytes": 105444221,
+          "extraBytes": 9001,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 17454,
+          "documentSha256": "fedcdc7bb4abd178f094c9382606b7f02ee93af49355bf20f942313d4157308c",
+          "totalFamilies": 9,
+          "survivorCount": 77,
+          "state": "unknown",
+          "reason": "missing-contract",
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        }
+      }
+    }
+  ]
+}
