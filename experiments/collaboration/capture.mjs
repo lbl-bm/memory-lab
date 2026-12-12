@@ -13,6 +13,7 @@ import { observe } from './observe.mjs';
 
 const [arm, folder, ...flags] = process.argv.slice(2);
 const unobserved = flags.includes('--without-probe');
+const triplet = flags.includes('--triplet');
 const pendingExport = flags.includes('--pending-export');
 let queuedRevision = null;
 assert.ok(['before', 'fixed'].includes(arm));
@@ -95,7 +96,8 @@ function open(cycle) {
   assert.equal(peer.getXmlFragment('default').toString(), doc.getXmlFragment('default').toString());
   const manager = yUndoPluginKey.getState(editor.state).undoManager;
   assert.ok(manager.undoStack.length);
-  oracle.push({ cycle, before, open: counts(), own: new WeakRef(manager), editor: new WeakRef(editor) });
+  oracle.push({ cycle, before, open: counts(), own: new WeakRef(manager), editor: new WeakRef(editor),
+    ...(triplet ? { handler: new WeakRef([...doc._observers.get('destroy')].at(-1)) } : {}) });
   return { editor, element };
 }
 function close({ editor, element }, cycle) {
@@ -114,11 +116,11 @@ async function finishExport() {
   return { beforeCompletion, output, afterCompletion: live() };
 }
 function live() {
-  return oracle.map(({ own, editor, ...row }) => ({ ...row, managerAlive: !!own.deref(), editorAlive: !!editor.deref() }));
+  return oracle.map(({ own, editor, handler, ...row }) => ({ ...row, managerAlive: !!own.deref(), editorAlive: !!editor.deref() }));
 }
 async function snapshot(phase, cycle) {
   await settle();
-  if (unobserved) return;
+  if (unobserved || (triplet && phase === 'back')) return;
   const name = phase + '-' + cycle + '.heapsnapshot', path = join(folder, name);
   writeHeapSnapshot(path);
   const raw = readFileSync(path), digest = sha256(raw);
@@ -126,7 +128,7 @@ async function snapshot(phase, cycle) {
   if (phase === 'target' || phase === 'baseline' || phase === 'followup' || cycle === 3) {
     artifacts.push({ phase: phase === 'back' ? 'final' : phase, kind: 'heap-snapshot', bytes: raw.length, path, sha256: digest });
   }
-  if (phase !== 'target') {
+  if (phase !== 'target' || triplet) {
     points.push({ phase, cycle, path: name });
     if (cycle === 3) checkpoint.observation = await trace.sample(heapId);
     checkpoints.push(checkpoint);
@@ -135,13 +137,14 @@ async function snapshot(phase, cycle) {
     row.managerId ??= await heapId(row.own.deref());
     row.editorId ??= await heapId(row.editor.deref());
     row.historyId ??= await heapId(histories[row.cycle - 1].history);
+    if (triplet) row.handlerId ??= await heapId(row.handler.deref());
   }
   await inspector.post('Runtime.releaseObjectGroup', { objectGroup: 'ids' });
 }
 await snapshot('baseline', 0);
 for (let cycle = 1; cycle <= 3; cycle++) {
   let view = open(cycle);
-  if (cycle === 1) await snapshot('target', cycle);
+  if (cycle === (triplet ? 3 : 1)) await snapshot('target', cycle);
   close(view, cycle); view = null;
   await snapshot('back', cycle);
 }
@@ -159,7 +162,8 @@ if (unobserved) {
   save('report.json', { runId: epochId, runDir: folder, snapshotIntegrity: 'sha256-v1', status: 'completed',
     captureKind: 'node-v8-jsdom', artifacts });
   const capture = { arm, bindingSha256: sha256(readFileSync(new URL(binding))), node: process.version,
-    captureMs: performance.now() - started, reuse, followup: live() };
+    captureMs: performance.now() - started, reuse, followup: live(),
+    ...(triplet ? { reopen: await reconnect() } : {}) };
   save('oracle.json', capture);
   if (process.send) {
     // Rank out-of-process, with no access to this evaluator's labels.

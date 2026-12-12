@@ -1,0 +1,222 @@
+{
+  "status": "review",
+  "groups": [
+    [
+      {
+        "registration": 2,
+        "receiver": 831459,
+        "class": "WebsocketProvider",
+        "callback": 831509,
+        "scope": "session-1",
+        "ended": 5,
+        "event": "beforeunload",
+        "host": "window",
+        "site": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 280,
+          "column": 14
+        },
+        "edges": [
+          [
+            603305,
+            "property",
+            "_eventListeners",
+            610939
+          ],
+          [
+            610939,
+            "property",
+            "beforeunload",
+            610945
+          ],
+          [
+            610945,
+            "element",
+            1,
+            830143
+          ],
+          [
+            830143,
+            "property",
+            "callback",
+            831513
+          ],
+          [
+            831513,
+            "property",
+            "objectReference",
+            831509
+          ],
+          [
+            831509,
+            "internal",
+            "context",
+            829869
+          ],
+          [
+            829869,
+            "context",
+            "this",
+            831459
+          ]
+        ],
+        "targetEdges": [
+          [
+            603305,
+            "property",
+            "_eventListeners",
+            610939
+          ],
+          [
+            610939,
+            "property",
+            "beforeunload",
+            610945
+          ],
+          [
+            610945,
+            "element",
+            1,
+            830143
+          ],
+          [
+            830143,
+            "property",
+            "callback",
+            831513
+          ],
+          [
+            831513,
+            "property",
+            "objectReference",
+            831509
+          ],
+          [
+            831509,
+            "internal",
+            "context",
+            829869
+          ],
+          [
+            829869,
+            "context",
+            "this",
+            831459
+          ]
+        ]
+      },
+      {
+        "registration": 3,
+        "receiver": 830963,
+        "class": "WebsocketProvider",
+        "callback": 831251,
+        "scope": "session-2",
+        "ended": 8,
+        "event": "beforeunload",
+        "host": "window",
+        "site": {
+          "file": "y-websocket/src/y-websocket.js",
+          "line": 280,
+          "column": 14
+        },
+        "edges": [
+          [
+            603305,
+            "property",
+            "_eventListeners",
+            610939
+          ],
+          [
+            610939,
+            "property",
+            "beforeunload",
+            610945
+          ],
+          [
+            610945,
+            "element",
+            2,
+            830145
+          ],
+          [
+            830145,
+            "property",
+            "callback",
+            831255
+          ],
+          [
+            831255,
+            "property",
+            "objectReference",
+            831251
+          ],
+          [
+            831251,
+            "internal",
+            "context",
+            830959
+          ],
+          [
+            830959,
+            "context",
+            "this",
+            830963
+          ]
+        ],
+        "targetEdges": [
+          [
+            603305,
+            "property",
+            "_eventListeners",
+            610939
+          ],
+          [
+            610939,
+            "property",
+            "beforeunload",
+            610945
+          ],
+          [
+            610945,
+            "element",
+            2,
+            830145
+          ],
+          [
+            830145,
+            "property",
+            "callback",
+            831255
+          ],
+          [
+            831255,
+            "property",
+            "objectReference",
+            831251
+          ],
+          [
+            831251,
+            "internal",
+            "context",
+            830959
+          ],
+          [
+            830959,
+            "context",
+            "this",
+            830963
+          ]
+        ]
+      }
+    ]
+  ],
+  "order": [
+    2,
+    3
+  ],
+  "stripped": [
+    831459,
+    830963
+  ],
+  "withheld": 0
+}

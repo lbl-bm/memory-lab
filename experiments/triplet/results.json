@@ -1,0 +1,4995 @@
+{
+  "node": "v24.22.3",
+  "seal": {
+    "sha256": "60dca61ee65b1621d965e71c842cd51d5dc603ad155b0428cbd5155e9d8f85bf",
+    "plan": "2af15918f84c84e936dd09e5e5e5b4a71af3d4e9ddf52ec2e7889eb52d274962"
+  },
+  "results": [
+    {
+      "id": "input-0",
+      "mode": "mounted",
+      "kind": "shared",
+      "arm": "before",
+      "heaps": [
+        {
+          "phase": "baseline",
+          "bytes": 22045270,
+          "sha256": "6c9bc820a1209db020e1a6933f4ad9da7799375429ebe0acf4bf79cec4ec306a"
+        },
+        {
+          "phase": "target",
+          "bytes": 36980724,
+          "sha256": "8ee9a52bf818da7b908f3d51be38e487198f1003c1ba1875c26fd2d91701081e"
+        },
+        {
+          "phase": "followup",
+          "bytes": 37003043,
+          "sha256": "4ee28f5a8e6fe4351c743c4ecbb122204d88b04a195c5d4dfb03907d65d06bbe"
+        }
+      ],
+      "positives": [
+        {
+          "receiver": 799387,
+          "victim": 799475,
+          "subscription": [
+            857537,
+            869825,
+            799387
+          ]
+        },
+        {
+          "receiver": 851559,
+          "victim": 849885,
+          "subscription": [
+            857537,
+            851613,
+            851559
+          ]
+        },
+        {
+          "receiver": 841813,
+          "victim": 842257,
+          "subscription": [
+            857537,
+            842259,
+            841813
+          ]
+        }
+      ],
+      "shared": [
+        793545,
+        849627,
+        858443
+      ],
+      "behavior": {
+        "delta": [
+          1,
+          1,
+          1
+        ],
+        "liveHistories": 3,
+        "roundTrip": true,
+        "peerNotifications": 13,
+        "delayedTwoWaySync": true,
+        "editorReopenedAndReplicated": true
+      },
+      "ledgerSha256": "6a429548fdba12b3b419c6eed8671b917b7b937d17524b833ab95fe2a9de224c",
+      "visibility": [
+        [],
+        [
+          799387,
+          851559,
+          841813,
+          793545,
+          849627,
+          858443
+        ],
+        [
+          799387,
+          851559,
+          841813,
+          793545,
+          849627,
+          858443
+        ]
+      ],
+      "outcomes": {
+        "meta": {
+          "ms": 7414,
+          "exit": 0,
+          "signal": null,
+          "stdout": 3846,
+          "stderr": 939,
+          "fileBytes": 1027,
+          "totalOutput": 5812,
+          "rawBytes": 96029037,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 94,
+          "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 799387,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 851559,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 841813,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": []
+        },
+        "meta-all-js": {
+          "ms": 5241,
+          "exit": 0,
+          "signal": null,
+          "stdout": 3846,
+          "stderr": 23459,
+          "fileBytes": 877624,
+          "totalOutput": 904929,
+          "rawBytes": 96029037,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 10032,
+          "documentSha256": "355546103ba9c3d1090ff78df9aaa66faec79df459663b2462da134650d65c15",
+          "sampled": true,
+          "traceCountBeforeSampling": 87044,
+          "samplePercent": 5.74,
+          "state": "completed",
+          "score": {
+            "paths": 10,
+            "targets": [
+              {
+                "receiver": 799387,
+                "direct": null,
+                "onPath": 3,
+                "victim": 3,
+                "responsibilityChain": 3
+              },
+              {
+                "receiver": 851559,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 841813,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": [
+              858443
+            ]
+          },
+          "representatives": [
+            [
+              1,
+              7069,
+              84859,
+              432271,
+              84915,
+              144691,
+              606273
+            ],
+            [
+              1,
+              7069,
+              84859,
+              84861,
+              272749,
+              272751,
+              272797,
+              142403,
+              142501,
+              142503,
+              321159,
+              395381,
+              85129,
+              395365,
+              790351,
+              872597,
+              874081
+            ],
+            [
+              3,
+              47,
+              898689,
+              898701,
+              898697,
+              7211,
+              254877,
+              255797,
+              803711,
+              857537,
+              859891,
+              869825,
+              799385,
+              799387,
+              834799,
+              872561,
+              870873,
+              860187,
+              860189,
+              799475,
+              799485,
+              799493,
+              799495,
+              860331,
+              875723,
+              875727
+            ],
+            [
+              1,
+              7069,
+              121387,
+              354167,
+              801185,
+              871057,
+              871661,
+              871635,
+              871651,
+              875731,
+              875663
+            ],
+            [
+              3,
+              47,
+              898689,
+              898701,
+              898697,
+              7211,
+              291041,
+              258955,
+              85051,
+              273215,
+              273243,
+              274013,
+              260167,
+              260803,
+              837399,
+              842363,
+              872209,
+              872211,
+              872217,
+              839683,
+              872171,
+              872141
+            ],
+            [
+              3,
+              47,
+              898689,
+              898701,
+              898697,
+              7211,
+              255979,
+              255993,
+              256015,
+              256017,
+              801481,
+              801487,
+              872459,
+              872461
+            ],
+            [
+              3,
+              47,
+              898689,
+              898701,
+              898697,
+              7211,
+              255979,
+              255991,
+              899613,
+              803733,
+              872527
+            ],
+            [
+              3,
+              47,
+              898689,
+              898701,
+              898697,
+              7211,
+              256103,
+              801523,
+              858443,
+              858907
+            ],
+            [
+              3,
+              47,
+              898689,
+              898701,
+              898697,
+              7211,
+              254877,
+              255813,
+              256059,
+              256063,
+              793465
+            ],
+            [
+              1,
+              7069,
+              121387,
+              354167,
+              801185,
+              871127,
+              871401
+            ]
+          ]
+        },
+        "original": {
+          "ms": 1458,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1138,
+          "stderr": 0,
+          "fileBytes": 1787,
+          "totalOutput": 2925,
+          "rawBytes": 96029037,
+          "extraBytes": 579,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "original-owner": {
+          "ms": 577,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1162,
+          "stderr": 0,
+          "fileBytes": 1811,
+          "totalOutput": 2973,
+          "rawBytes": 96029037,
+          "extraBytes": 30325,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "triplet": {
+          "ms": 3223,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 36266,
+          "totalOutput": 36266,
+          "rawBytes": 96029037,
+          "extraBytes": 579,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 36266,
+          "documentSha256": "5343afbade91f70ad68841cbe0f88752408e605bd3ca987ccaaab66996808a9d",
+          "totalFamilies": 73,
+          "survivorCount": 87478,
+          "score": {
+            "paths": 64,
+            "targets": [
+              {
+                "receiver": 799387,
+                "direct": null,
+                "onPath": 3,
+                "victim": 4,
+                "responsibilityChain": 3
+              },
+              {
+                "receiver": 851559,
+                "direct": null,
+                "onPath": 14,
+                "victim": null,
+                "responsibilityChain": 14
+              },
+              {
+                "receiver": 841813,
+                "direct": null,
+                "onPath": 9,
+                "victim": null,
+                "responsibilityChain": 9
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": [
+              793545
+            ]
+          },
+          "state": "limited",
+          "displayed": [
+            [
+              "Array",
+              85683,
+              [
+                514115,
+                514119,
+                514123,
+                514127
+              ]
+            ],
+            [
+              "Object",
+              651,
+              [
+                508955,
+                606275,
+                606277,
+                606279
+              ]
+            ],
+            [
+              "system / Context",
+              293,
+              [
+                606221,
+                791669,
+                799365,
+                799385
+              ]
+            ],
+            [
+              "Object",
+              139,
+              [
+                513081,
+                799441,
+                799503,
+                834163
+              ]
+            ],
+            [
+              "Map",
+              82,
+              [
+                793473,
+                793593,
+                799375,
+                801473
+              ]
+            ],
+            [
+              "Plugin",
+              72,
+              [
+                799409,
+                834723,
+                834725,
+                834727
+              ]
+            ],
+            [
+              "Set",
+              59,
+              [
+                793555,
+                793695,
+                799355,
+                835015
+              ]
+            ],
+            [
+              "EventHandler",
+              34,
+              [
+                793475,
+                793477,
+                799379,
+                799381
+              ]
+            ],
+            [
+              "SymbolTreeNode",
+              33,
+              [
+                841891,
+                841957,
+                842385,
+                842495
+              ]
+            ],
+            [
+              "ID",
+              28,
+              [
+                663299,
+                801857,
+                841821,
+                841825
+              ]
+            ],
+            [
+              "WeakRef",
+              27,
+              [
+                801529,
+                801535,
+                842249,
+                842251
+              ]
+            ],
+            [
+              "Item",
+              24,
+              [
+                663297,
+                799377,
+                801443,
+                801445
+              ]
+            ],
+            [
+              "PluginKey",
+              21,
+              [
+                835031,
+                835049,
+                835075,
+                835085
+              ]
+            ],
+            [
+              "Attr",
+              15,
+              [
+                850589,
+                850617,
+                850643,
+                850689
+              ]
+            ],
+            [
+              "AttrImpl",
+              15,
+              [
+                850547,
+                850549,
+                850551,
+                850553
+              ]
+            ],
+            [
+              "Node",
+              15,
+              [
+                799449,
+                834871,
+                839683,
+                839691
+              ]
+            ]
+          ]
+        },
+        "triplet-owner": {
+          "ms": 4517,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 41593,
+          "totalOutput": 41593,
+          "rawBytes": 96029037,
+          "extraBytes": 30325,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 41593,
+          "documentSha256": "da731f988df88d0ff797556e246e4c9156538d4a0dc1e6d8e41142103018072c",
+          "totalFamilies": 73,
+          "survivorCount": 87478,
+          "state": "partial",
+          "counts": {
+            "shared": 7,
+            "released": 6,
+            "unknown": 4,
+            "retained-after-end": 2
+          },
+          "first": {
+            "priority": 1,
+            "baselineRank": 44,
+            "receiver": "UndoManager",
+            "ownerKind": "editor",
+            "basis": "Active after declared end at both back and followup. Map → Set → callback → captured receiver. Sibling teardown is a review hint.",
+            "closedScopes": 2,
+            "sampleScope": "view-1",
+            "endedAt": 14,
+            "event": "destroy",
+            "holderId": 254877,
+            "callbackId": 869825,
+            "receiverId": 799387,
+            "registration": [
+              "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+              "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)"
+            ],
+            "reviewTeardown": [
+              "at UndoManager.destroy (yjs/src/utils/UndoManager.js:393:14)",
+              "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:93:21)"
+            ],
+            "detail": "ownership.findings[0]"
+          },
+          "findings": [
+            {
+              "baselineRank": 44,
+              "familyKey": "[\"object\",\"direct-prototype-edge\",357821]",
+              "name": "UndoManager",
+              "rows": [
+                {
+                  "registration": 5,
+                  "scope": "view-1",
+                  "ownerKind": "editor",
+                  "event": "destroy",
+                  "added": 8,
+                  "end": 14,
+                  "back": {
+                    "nodeId": 799387,
+                    "name": "UndoManager",
+                    "holderId": 254877,
+                    "callbackId": 869825,
+                    "edges": [
+                      [
+                        254877,
+                        "property",
+                        "_observers",
+                        255797
+                      ],
+                      [
+                        255797,
+                        "internal",
+                        "table",
+                        803711
+                      ],
+                      [
+                        803711,
+                        "internal",
+                        "24",
+                        857537
+                      ],
+                      [
+                        857537,
+                        "internal",
+                        "table",
+                        859891
+                      ],
+                      [
+                        859891,
+                        "internal",
+                        "9",
+                        869825
+                      ],
+                      [
+                        869825,
+                        "internal",
+                        "context",
+                        799385
+                      ],
+                      [
+                        799385,
+                        "context",
+                        "this",
+                        799387
+                      ]
+                    ]
+                  },
+                  "followup": {
+                    "nodeId": 799387,
+                    "name": "UndoManager",
+                    "holderId": 254877,
+                    "callbackId": 869825,
+                    "edges": [
+                      [
+                        254877,
+                        "property",
+                        "_observers",
+                        255797
+                      ],
+                      [
+                        255797,
+                        "internal",
+                        "table",
+                        803711
+                      ],
+                      [
+                        803711,
+                        "internal",
+                        "24",
+                        857537
+                      ],
+                      [
+                        857537,
+                        "internal",
+                        "table",
+                        859891
+                      ],
+                      [
+                        859891,
+                        "internal",
+                        "9",
+                        869825
+                      ],
+                      [
+                        869825,
+                        "internal",
+                        "context",
+                        799385
+                      ],
+                      [
+                        799385,
+                        "context",
+                        "this",
+                        799387
+                      ]
+                    ]
+                  },
+                  "registeredAt": [
+                    "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+                    "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)",
+                    "at EditorState.reconfigure (prosemirror-state/dist/index.js:868:81)"
+                  ],
+                  "siblingRelease": [
+                    "at UndoManager.destroy (yjs/src/utils/UndoManager.js:393:14)",
+                    "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:93:21)",
+                    "at Object.destroy (@tiptap/extension-collaboration/src/collaboration.ts:208:21)"
+                  ]
+                },
+                {
+                  "registration": 11,
+                  "scope": "view-2",
+                  "ownerKind": "editor",
+                  "event": "destroy",
+                  "added": 20,
+                  "end": 26,
+                  "back": {
+                    "nodeId": 851559,
+                    "name": "UndoManager",
+                    "holderId": 254877,
+                    "callbackId": 851613,
+                    "edges": [
+                      [
+                        254877,
+                        "property",
+                        "_observers",
+                        255797
+                      ],
+                      [
+                        255797,
+                        "internal",
+                        "table",
+                        803711
+                      ],
+                      [
+                        803711,
+                        "internal",
+                        "24",
+                        857537
+                      ],
+                      [
+                        857537,
+                        "internal",
+                        "table",
+                        859891
+                      ],
+                      [
+                        859891,
+                        "internal",
+                        "13",
+                        851613
+                      ],
+                      [
+                        851613,
+                        "internal",
+                        "context",
+                        851557
+                      ],
+                      [
+                        851557,
+                        "context",
+                        "this",
+                        851559
+                      ]
+                    ]
+                  },
+                  "followup": {
+                    "nodeId": 851559,
+                    "name": "UndoManager",
+                    "holderId": 254877,
+                    "callbackId": 851613,
+                    "edges": [
+                      [
+                        254877,
+                        "property",
+                        "_observers",
+                        255797
+                      ],
+                      [
+                        255797,
+                        "internal",
+                        "table",
+                        803711
+                      ],
+                      [
+                        803711,
+                        "internal",
+                        "24",
+                        857537
+                      ],
+                      [
+                        857537,
+                        "internal",
+                        "table",
+                        859891
+                      ],
+                      [
+                        859891,
+                        "internal",
+                        "13",
+                        851613
+                      ],
+                      [
+                        851613,
+                        "internal",
+                        "context",
+                        851557
+                      ],
+                      [
+                        851557,
+                        "context",
+                        "this",
+                        851559
+                      ]
+                    ]
+                  },
+                  "registeredAt": [
+                    "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+                    "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)",
+                    "at EditorState.reconfigure (prosemirror-state/dist/index.js:868:81)"
+                  ],
+                  "siblingRelease": [
+                    "at UndoManager.destroy (yjs/src/utils/UndoManager.js:393:14)",
+                    "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:93:21)",
+                    "at Object.destroy (@tiptap/extension-collaboration/src/collaboration.ts:208:21)"
+                  ]
+                }
+              ]
+            }
+          ],
+          "score": {
+            "paths": 2,
+            "targets": [
+              {
+                "receiver": 799387,
+                "direct": 1,
+                "onPath": 1,
+                "victim": null,
+                "responsibilityChain": 1
+              },
+              {
+                "receiver": 851559,
+                "direct": 1,
+                "onPath": 1,
+                "victim": null,
+                "responsibilityChain": 1
+              },
+              {
+                "receiver": 841813,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        },
+        "triplet-withheld": {
+          "ms": 2895,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 36440,
+          "totalOutput": 36440,
+          "rawBytes": 96029037,
+          "extraBytes": 30324,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 36440,
+          "documentSha256": "26c55dad3e7f29b308282a73fb2255d583063032bfb6881e574648407f373cde",
+          "totalFamilies": 73,
+          "survivorCount": 87478,
+          "state": "unknown",
+          "reason": "missing-contract",
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 799387,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 851559,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 841813,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        }
+      }
+    },
+    {
+      "id": "input-1",
+      "mode": "mounted",
+      "kind": "shared",
+      "arm": "fixed",
+      "heaps": [
+        {
+          "phase": "baseline",
+          "bytes": 22043855,
+          "sha256": "3b0fc13d625afda1d77f32cb32c512491bd4d3d876044fa52bf764494f7f2e5f"
+        },
+        {
+          "phase": "target",
+          "bytes": 36847264,
+          "sha256": "32ef12288c9b08943067360ebc7ff8d00175532a44564a529db5e0663ba8f37a"
+        },
+        {
+          "phase": "followup",
+          "bytes": 36716237,
+          "sha256": "78c85fb359db807d17dba727fb6c77e739e6cba9c868130b6f5ce26ff566614a"
+        }
+      ],
+      "positives": [],
+      "shared": [
+        729111,
+        887205,
+        882723
+      ],
+      "behavior": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "liveHistories": 3,
+        "roundTrip": true,
+        "peerNotifications": 13,
+        "delayedTwoWaySync": true,
+        "editorReopenedAndReplicated": true
+      },
+      "ledgerSha256": "34cf076dec75cbc351b3e712d80fbb3ebf788afd0c71c9792bba439d022d921f",
+      "visibility": [
+        [],
+        [
+          729111,
+          887205,
+          882723
+        ],
+        [
+          729111,
+          887205,
+          882723
+        ]
+      ],
+      "outcomes": {
+        "meta": {
+          "ms": 5272,
+          "exit": 0,
+          "signal": null,
+          "stdout": 3846,
+          "stderr": 939,
+          "fileBytes": 1027,
+          "totalOutput": 5812,
+          "rawBytes": 95607356,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 94,
+          "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": []
+        },
+        "meta-all-js": {
+          "ms": 5764,
+          "exit": 0,
+          "signal": null,
+          "stdout": 3846,
+          "stderr": 18883,
+          "fileBytes": 393234,
+          "totalOutput": 415963,
+          "rawBytes": 95607356,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 5488,
+          "documentSha256": "d790e1a9391506a183ceff0a4783d8674dee7a19f6ccfa27cc5bf1b859899377",
+          "sampled": true,
+          "traceCountBeforeSampling": 86122,
+          "samplePercent": 5.81,
+          "state": "completed",
+          "score": {
+            "paths": 6,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": [
+            [
+              1,
+              7069,
+              84869,
+              440601,
+              84925,
+              319269,
+              510577,
+              510581,
+              771131
+            ],
+            [
+              1,
+              7069,
+              84869,
+              84871,
+              354437,
+              354439,
+              354485,
+              148083,
+              373473,
+              238315,
+              238533,
+              361541,
+              85139,
+              361497,
+              509457,
+              842693,
+              843899
+            ],
+            [
+              3,
+              47,
+              896985,
+              896997,
+              896993,
+              7211,
+              284599,
+              771485,
+              771393,
+              887195
+            ],
+            [
+              3,
+              47,
+              896985,
+              896997,
+              896993,
+              7211,
+              283425,
+              284343,
+              284377,
+              284381,
+              771401,
+              732677,
+              880549,
+              882567
+            ],
+            [
+              3,
+              47,
+              896985,
+              896997,
+              896993,
+              7211,
+              283425,
+              284355,
+              284553,
+              284555,
+              771453,
+              881831
+            ],
+            [
+              3,
+              47,
+              896985,
+              896997,
+              896993,
+              7211,
+              284473,
+              284485,
+              897667,
+              771411,
+              732647,
+              879757
+            ]
+          ]
+        },
+        "original": {
+          "ms": 704,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1139,
+          "stderr": 0,
+          "fileBytes": 1789,
+          "totalOutput": 2928,
+          "rawBytes": 95607356,
+          "extraBytes": 579,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "original-owner": {
+          "ms": 733,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1162,
+          "stderr": 0,
+          "fileBytes": 1811,
+          "totalOutput": 2973,
+          "rawBytes": 95607356,
+          "extraBytes": 31635,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "triplet": {
+          "ms": 2404,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 26489,
+          "totalOutput": 26489,
+          "rawBytes": 95607356,
+          "extraBytes": 579,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 26489,
+          "documentSha256": "5f0045a07725982ead6e4331b780c3bece93263d4067aa8427c7400b948586bc",
+          "totalFamilies": 30,
+          "survivorCount": 86269,
+          "score": {
+            "paths": 64,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": [
+              729111,
+              882723
+            ]
+          },
+          "state": "limited",
+          "displayed": [
+            [
+              "Array",
+              85870,
+              [
+                509127,
+                509187,
+                510511,
+                510513,
+                510515
+              ]
+            ],
+            [
+              "Object",
+              177,
+              [
+                509085,
+                509125,
+                509161,
+                509167,
+                509185
+              ]
+            ],
+            [
+              "EventHandler",
+              34,
+              [
+                729023,
+                729025,
+                840819,
+                840821
+              ]
+            ],
+            [
+              "WeakRef",
+              27,
+              [
+                732599,
+                732613,
+                834285,
+                834543
+              ]
+            ],
+            [
+              "ID",
+              24,
+              [
+                601767,
+                732715,
+                840877,
+                840883
+              ]
+            ],
+            [
+              "Item",
+              24,
+              [
+                601765,
+                732629,
+                732631,
+                732633
+              ]
+            ],
+            [
+              "Map",
+              23,
+              [
+                729021,
+                729157,
+                732653,
+                840817
+              ]
+            ],
+            [
+              "system / Context",
+              21,
+              [
+                510575,
+                568805,
+                789357,
+                841747
+              ]
+            ],
+            [
+              "ContentType",
+              12,
+              [
+                840881,
+                840891,
+                840949,
+                840973
+              ]
+            ],
+            [
+              "ContentString",
+              6,
+              [
+                840893,
+                840981,
+                879787,
+                880565
+              ]
+            ],
+            [
+              "YXmlElement",
+              6,
+              [
+                840815,
+                840935,
+                879755,
+                880513
+              ]
+            ],
+            [
+              "YXmlText",
+              6,
+              [
+                840829,
+                840957,
+                879763,
+                880531
+              ]
+            ],
+            [
+              "Set",
+              5,
+              [
+                601793,
+                729121,
+                729273,
+                883165
+              ]
+            ],
+            [
+              "SourceMap",
+              4,
+              [
+                509087,
+                509457,
+                509463,
+                510577
+              ]
+            ],
+            [
+              "ContentAny",
+              3,
+              [
+                601771,
+                883705,
+                887299
+              ]
+            ],
+            [
+              "DOMTokenList",
+              3,
+              [
+                877955,
+                877963,
+                877971
+              ]
+            ]
+          ]
+        },
+        "triplet-owner": {
+          "ms": 3651,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 28511,
+          "totalOutput": 28511,
+          "rawBytes": 95607356,
+          "extraBytes": 31635,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 28511,
+          "documentSha256": "6779a3d77676dcf55642e733b259d5fedde41e6115b7e0694c51d122950a7046",
+          "totalFamilies": 30,
+          "survivorCount": 86269,
+          "state": "partial",
+          "counts": {
+            "shared": 7,
+            "released": 8,
+            "unknown": 4
+          },
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        },
+        "triplet-withheld": {
+          "ms": 3969,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 26663,
+          "totalOutput": 26663,
+          "rawBytes": 95607356,
+          "extraBytes": 31634,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 26663,
+          "documentSha256": "87057e013ca21a0f3fbaabf6075cc3bc197c869200c9ac01732ce8ac871768cd",
+          "totalFamilies": 30,
+          "survivorCount": 86269,
+          "state": "unknown",
+          "reason": "missing-contract",
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        }
+      }
+    },
+    {
+      "id": "input-2",
+      "mode": "mounted",
+      "kind": "slot",
+      "arm": "before",
+      "heaps": [
+        {
+          "phase": "baseline",
+          "bytes": 26233907,
+          "sha256": "948d82e651c2ea671bd8657ba0ca4afde1cd63fe40e4b408544c5a04cccc506d"
+        },
+        {
+          "phase": "target",
+          "bytes": 26819318,
+          "sha256": "b97e5fa589020018d31bad9012b736f218cb33705bc4f7075f7c35ec90223b45"
+        },
+        {
+          "phase": "followup",
+          "bytes": 26764764,
+          "sha256": "21e1641d25b6c51cf04ba1edb56f6d384eddf54cbd154e8d9b2d9f9465e28059"
+        }
+      ],
+      "positives": [
+        {
+          "receiver": 616829,
+          "victim": 621345,
+          "property": [
+            423415,
+            "child",
+            616829
+          ]
+        }
+      ],
+      "shared": [
+        423861
+      ],
+      "behavior": {
+        "peer": true,
+        "next": true,
+        "afterReplacement": 0
+      },
+      "ledgerSha256": "a3c84f32fbdda1bd1503eebb9bf4b64d3a8791706b0dadfd2dcdd66c0d31044d",
+      "visibility": [
+        [
+          423861
+        ],
+        [
+          616829,
+          423861
+        ],
+        [
+          616829,
+          423861
+        ]
+      ],
+      "outcomes": {
+        "meta": {
+          "ms": 3900,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2676,
+          "stderr": 939,
+          "fileBytes": 1027,
+          "totalOutput": 4642,
+          "rawBytes": 79817989,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 94,
+          "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 616829,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": []
+        },
+        "meta-all-js": {
+          "ms": 5207,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2676,
+          "stderr": 9010,
+          "fileBytes": 561380,
+          "totalOutput": 573066,
+          "rawBytes": 79817989,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 7989,
+          "documentSha256": "0f3e01cdd2eeacc69a81e79153cf7466c99a02618f9ffbb1168959736ead06ff",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 9,
+            "targets": [
+              {
+                "receiver": 616829,
+                "direct": null,
+                "onPath": 2,
+                "victim": 2,
+                "responsibilityChain": 2
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": [
+            [
+              3,
+              47,
+              627379,
+              627391,
+              627387,
+              7209,
+              468507,
+              617373,
+              624101
+            ],
+            [
+              3,
+              47,
+              627379,
+              627391,
+              627387,
+              7209,
+              468513,
+              423415,
+              616829,
+              621763,
+              621159,
+              622447,
+              621345,
+              616809,
+              622421,
+              622443
+            ],
+            [
+              1,
+              7069,
+              229807,
+              248587,
+              466653,
+              254421,
+              254811,
+              255023,
+              615457,
+              623315
+            ],
+            [
+              1,
+              7069,
+              85445,
+              85447,
+              497671,
+              592661,
+              619747,
+              620141,
+              623691
+            ],
+            [
+              1,
+              7069,
+              229807,
+              248587,
+              466611,
+              422199,
+              422235,
+              248553,
+              616815,
+              623283,
+              623287
+            ],
+            [
+              3,
+              47,
+              627379,
+              627391,
+              627387,
+              7209,
+              497659,
+              421759,
+              421657,
+              421739,
+              421577,
+              421583,
+              421659,
+              616801,
+              623307,
+              623311
+            ],
+            [
+              3,
+              47,
+              627379,
+              627391,
+              627387,
+              7209,
+              424793,
+              244875,
+              425951,
+              616883,
+              622795
+            ],
+            [
+              3,
+              47,
+              627379,
+              627391,
+              627387,
+              7209,
+              497659,
+              254161,
+              466603,
+              422513,
+              617349,
+              623275,
+              623279
+            ],
+            [
+              1,
+              7069,
+              229807,
+              248587,
+              466611,
+              422199,
+              616821,
+              623259,
+              623263
+            ]
+          ]
+        },
+        "original": {
+          "ms": 1190,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1138,
+          "stderr": 0,
+          "fileBytes": 1787,
+          "totalOutput": 2925,
+          "rawBytes": 79817989,
+          "extraBytes": 552,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "original-owner": {
+          "ms": 788,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1162,
+          "stderr": 0,
+          "fileBytes": 1811,
+          "totalOutput": 2973,
+          "rawBytes": 79817989,
+          "extraBytes": 6714,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "triplet": {
+          "ms": 3567,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 25624,
+          "totalOutput": 25624,
+          "rawBytes": 79817989,
+          "extraBytes": 552,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 25624,
+          "documentSha256": "5428949a925eb4834bc86fe6db8e49f34000ec5b884c41e6d17cd57390cd4de8",
+          "totalFamilies": 15,
+          "survivorCount": 177,
+          "score": {
+            "paths": 63,
+            "targets": [
+              {
+                "receiver": 616829,
+                "direct": 8,
+                "onPath": 4,
+                "victim": 4,
+                "responsibilityChain": 4
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "state": "limited",
+          "displayed": [
+            [
+              "Object",
+              84,
+              [
+                614637,
+                614739,
+                615299,
+                615457,
+                615461,
+                615467,
+                616835,
+                616837
+              ]
+            ],
+            [
+              "Array",
+              46,
+              [
+                617869,
+                619747,
+                619833,
+                620141,
+                620143,
+                620643,
+                620647,
+                620653
+              ]
+            ],
+            [
+              "OrderedSet",
+              7,
+              [
+                616807,
+                623259,
+                623267,
+                623275,
+                623283,
+                623291,
+                623307
+              ]
+            ],
+            [
+              "system / Context",
+              7,
+              [
+                620525,
+                620639,
+                620671,
+                621881,
+                622447,
+                622791,
+                623253
+              ]
+            ],
+            [
+              "WeakRef",
+              7,
+              [
+                620735,
+                621835,
+                623321,
+                623323,
+                623755,
+                624099,
+                624101
+              ]
+            ],
+            [
+              "DOMTokenList",
+              6,
+              [
+                623257,
+                623265,
+                623273,
+                623281,
+                623289,
+                623305
+              ]
+            ],
+            [
+              "DOMTokenListImpl",
+              6,
+              [
+                616797,
+                616801,
+                616815,
+                616821,
+                616825,
+                617349
+              ]
+            ],
+            [
+              "_Extension",
+              3,
+              [
+                616829,
+                616883,
+                616885
+              ]
+            ],
+            [
+              "Map",
+              3,
+              [
+                622419,
+                622441,
+                622443
+              ]
+            ],
+            [
+              "Object",
+              2,
+              [
+                621415,
+                622405
+              ]
+            ],
+            [
+              "Set",
+              2,
+              [
+                622413,
+                622423
+              ]
+            ],
+            [
+              "CSSStyleDeclaration",
+              1,
+              [
+                622421
+              ]
+            ],
+            [
+              "HTMLDivElement",
+              1,
+              [
+                621345
+              ]
+            ],
+            [
+              "HTMLDivElementImpl",
+              1,
+              [
+                616809
+              ]
+            ],
+            [
+              "SymbolTreeNode",
+              1,
+              [
+                622407
+              ]
+            ]
+          ]
+        },
+        "triplet-owner": {
+          "ms": 2607,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 27646,
+          "totalOutput": 27646,
+          "rawBytes": 79817989,
+          "extraBytes": 6714,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 27646,
+          "documentSha256": "e456456cccbafbedc4f7a9e5801a463cddf89ae6da25a871c8422e319decb638",
+          "totalFamilies": 15,
+          "survivorCount": 177,
+          "state": "partial",
+          "counts": {
+            "shared": 1,
+            "replaced-late": 2,
+            "retained-after-end": 1
+          },
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 616829,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        },
+        "triplet-withheld": {
+          "ms": 1904,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 25838,
+          "totalOutput": 25838,
+          "rawBytes": 79817989,
+          "extraBytes": 6713,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 25838,
+          "documentSha256": "bd10098036bf6b8c0c085e9ede31ad4648ae52034efbfa0291f9889850b7f3df",
+          "totalFamilies": 15,
+          "survivorCount": 177,
+          "state": "unknown",
+          "reason": "missing-contract",
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 616829,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        }
+      }
+    },
+    {
+      "id": "input-3",
+      "mode": "mounted",
+      "kind": "slot",
+      "arm": "fixed",
+      "heaps": [
+        {
+          "phase": "baseline",
+          "bytes": 26229339,
+          "sha256": "224ca4980f5110ebbd180cecae46f2b27835859179c4a79a392d1e57a4699b6c"
+        },
+        {
+          "phase": "target",
+          "bytes": 26824787,
+          "sha256": "1ac2e3e446e61b45ab4331e97a5195776f1d93e9af0f54f6bb8e6eeb2cd7d395"
+        },
+        {
+          "phase": "followup",
+          "bytes": 26766797,
+          "sha256": "8c69e78f0bea9cd78b173b94b1b50c1bdf49ff09aaf7564990c1ae0756d2fd51"
+        }
+      ],
+      "positives": [],
+      "shared": [
+        463481
+      ],
+      "behavior": {
+        "peer": true,
+        "next": true,
+        "afterReplacement": 0
+      },
+      "ledgerSha256": "cf725f9b5a0375c1fda2b8a298af02cebe25b3e805d8c945d6526bc596227e28",
+      "visibility": [
+        [
+          463481
+        ],
+        [
+          463481
+        ],
+        [
+          463481
+        ]
+      ],
+      "outcomes": {
+        "meta": {
+          "ms": 3606,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2211,
+          "stderr": 939,
+          "fileBytes": 1027,
+          "totalOutput": 4177,
+          "rawBytes": 79820923,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 94,
+          "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": []
+        },
+        "meta-all-js": {
+          "ms": 3850,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2211,
+          "stderr": 7096,
+          "fileBytes": 384834,
+          "totalOutput": 394141,
+          "rawBytes": 79820923,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 6103,
+          "documentSha256": "a866c7ced6c52a19155a5b233243642284735c7c8605bc772a9cb4445d6c8778",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 7,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": [
+            [
+              3,
+              47,
+              628213,
+              628225,
+              628221,
+              7209,
+              244811,
+              619779,
+              622193
+            ],
+            [
+              1,
+              7069,
+              289407,
+              336513,
+              336559,
+              461423,
+              462017,
+              461989,
+              617453,
+              461993,
+              617457,
+              623331
+            ],
+            [
+              1,
+              7069,
+              85445,
+              85447,
+              234809,
+              590819,
+              623595,
+              622887,
+              622889
+            ],
+            [
+              1,
+              7069,
+              289407,
+              336513,
+              336517,
+              336639,
+              337029,
+              337187,
+              617373,
+              624849,
+              624847
+            ],
+            [
+              3,
+              47,
+              628213,
+              628225,
+              628221,
+              7209,
+              244819,
+              336727,
+              336507,
+              336707,
+              336753,
+              336505,
+              336509,
+              617345,
+              624865,
+              624871
+            ],
+            [
+              3,
+              47,
+              628213,
+              628225,
+              628221,
+              7209,
+              244819,
+              346389,
+              462119,
+              337473,
+              617459,
+              624765,
+              624767
+            ],
+            [
+              1,
+              7069,
+              289407,
+              336513,
+              336517,
+              336639,
+              617355,
+              623747,
+              623749
+            ]
+          ]
+        },
+        "original": {
+          "ms": 500,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1137,
+          "stderr": 0,
+          "fileBytes": 1786,
+          "totalOutput": 2923,
+          "rawBytes": 79820923,
+          "extraBytes": 552,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "original-owner": {
+          "ms": 791,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1163,
+          "stderr": 0,
+          "fileBytes": 1813,
+          "totalOutput": 2976,
+          "rawBytes": 79820923,
+          "extraBytes": 6951,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "triplet": {
+          "ms": 3363,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 18672,
+          "totalOutput": 18672,
+          "rawBytes": 79820923,
+          "extraBytes": 552,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 18672,
+          "documentSha256": "d34502213573d39d2fb4dad40b9c68139c6d7a0d783383407f2b216bcbe2de70",
+          "totalFamilies": 7,
+          "survivorCount": 154,
+          "score": {
+            "paths": 45,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "state": "limited",
+          "displayed": [
+            [
+              "Object",
+              80,
+              [
+                615487,
+                615491,
+                615749,
+                615801,
+                615805,
+                615809,
+                615813,
+                615817
+              ]
+            ],
+            [
+              "Array",
+              45,
+              [
+                618745,
+                618901,
+                620993,
+                621121,
+                621907,
+                622195,
+                622487,
+                622759
+              ]
+            ],
+            [
+              "OrderedSet",
+              7,
+              [
+                617349,
+                623747,
+                624629,
+                624643,
+                624713,
+                624763,
+                624865
+              ]
+            ],
+            [
+              "WeakRef",
+              7,
+              [
+                622193,
+                623751,
+                624609,
+                624877,
+                625479,
+                625481,
+                625589
+              ]
+            ],
+            [
+              "DOMTokenList",
+              6,
+              [
+                623735,
+                624653,
+                624717,
+                624767,
+                624847,
+                624869
+              ]
+            ],
+            [
+              "DOMTokenListImpl",
+              6,
+              [
+                617341,
+                617345,
+                617355,
+                617369,
+                617373,
+                617459
+              ]
+            ],
+            [
+              "system / Context",
+              3,
+              [
+                623311,
+                623341,
+                624623
+              ]
+            ]
+          ]
+        },
+        "triplet-owner": {
+          "ms": 3586,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 20792,
+          "totalOutput": 20792,
+          "rawBytes": 79820923,
+          "extraBytes": 6951,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 20792,
+          "documentSha256": "5d2b5d67317930b87c7ce8215f275d3e139e06d98ca0e69fb60d04a24162fda5",
+          "totalFamilies": 7,
+          "survivorCount": 154,
+          "state": "evaluated",
+          "counts": {
+            "shared": 1,
+            "released": 3
+          },
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        },
+        "triplet-withheld": {
+          "ms": 2475,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 18886,
+          "totalOutput": 18886,
+          "rawBytes": 79820923,
+          "extraBytes": 6950,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 18886,
+          "documentSha256": "c637d08a3a571da02672399d516daecd632e8b3cad738ac3637dc8da58166293",
+          "totalFamilies": 7,
+          "survivorCount": 154,
+          "state": "unknown",
+          "reason": "missing-contract",
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        }
+      }
+    },
+    {
+      "id": "input-4",
+      "mode": "post-close",
+      "kind": "shared",
+      "arm": "before",
+      "heaps": [
+        {
+          "phase": "baseline",
+          "bytes": 22033508,
+          "sha256": "7d7b41c8e6031b211c05396e00c4525844c1758da3fd96f7af34cd8d6742151e"
+        },
+        {
+          "phase": "back",
+          "bytes": 36283505,
+          "sha256": "8e4fd93b2727fa5a9ebe50db0daf87d5c962680fdc3d6c16e59b2f2aaca53192"
+        },
+        {
+          "phase": "followup",
+          "bytes": 35795189,
+          "sha256": "ddbce31449ce97148024c65063f7ca3b95aec450d9b88beb09be84c35202f06d"
+        }
+      ],
+      "positives": [
+        {
+          "receiver": 687355,
+          "victim": 683279,
+          "subscription": [
+            683095,
+            683331,
+            687355
+          ]
+        },
+        {
+          "receiver": 887553,
+          "victim": 887555,
+          "subscription": [
+            683095,
+            885901,
+            887553
+          ]
+        },
+        {
+          "receiver": 894995,
+          "victim": 894695,
+          "subscription": [
+            683095,
+            894553,
+            894995
+          ]
+        }
+      ],
+      "shared": [
+        825737,
+        889139,
+        895581
+      ],
+      "behavior": {
+        "delta": [
+          1,
+          1,
+          1
+        ],
+        "liveHistories": 3,
+        "roundTrip": true,
+        "peerNotifications": 13
+      },
+      "ledgerSha256": "87125187a7fdc6d054daebad0187d2b7e82fc1524e1c09f2a07a641fc590d85e",
+      "visibility": [
+        [],
+        [
+          687355,
+          887553,
+          894995,
+          825737,
+          889139,
+          895581
+        ],
+        [
+          687355,
+          887553,
+          894995,
+          825737,
+          889139,
+          895581
+        ]
+      ],
+      "outcomes": {
+        "meta": {
+          "ms": 3992,
+          "exit": 0,
+          "signal": null,
+          "stdout": 3846,
+          "stderr": 937,
+          "fileBytes": 1025,
+          "totalOutput": 5808,
+          "rawBytes": 94112202,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 94,
+          "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 687355,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 887553,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 894995,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": []
+        },
+        "meta-all-js": {
+          "ms": 9270,
+          "exit": 0,
+          "signal": null,
+          "stdout": 3846,
+          "stderr": 29378,
+          "fileBytes": 1320578,
+          "totalOutput": 1353802,
+          "rawBytes": 94112202,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 15938,
+          "documentSha256": "cfbe1fb50d74bdad5cbf7702b776aafcb0aeac7d37ef3bae7089256d52c71f07",
+          "sampled": true,
+          "traceCountBeforeSampling": 87066,
+          "samplePercent": 5.74,
+          "state": "completed",
+          "score": {
+            "paths": 14,
+            "targets": [
+              {
+                "receiver": 687355,
+                "direct": null,
+                "onPath": 12,
+                "victim": 12,
+                "responsibilityChain": 12
+              },
+              {
+                "receiver": 887553,
+                "direct": null,
+                "onPath": 7,
+                "victim": null,
+                "responsibilityChain": 7
+              },
+              {
+                "receiver": 894995,
+                "direct": null,
+                "onPath": 3,
+                "victim": null,
+                "responsibilityChain": 3
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": [
+            [
+              1,
+              7069,
+              84887,
+              480481,
+              84943,
+              347607,
+              603887,
+              511711,
+              603721
+            ],
+            [
+              1,
+              7069,
+              84887,
+              84889,
+              270405,
+              267417,
+              268153,
+              261799,
+              480467,
+              374873,
+              374933,
+              316399,
+              85159,
+              385227,
+              879753,
+              880911,
+              882351
+            ],
+            [
+              3,
+              47,
+              899319,
+              899331,
+              899327,
+              7213,
+              156327,
+              292285,
+              886867,
+              683095,
+              892651,
+              894553,
+              894993,
+              894995,
+              895001,
+              895021,
+              897983,
+              897965,
+              895235,
+              896619,
+              896627,
+              898209
+            ],
+            [
+              3,
+              47,
+              899319,
+              899331,
+              899327,
+              7213,
+              156311,
+              262227,
+              85081,
+              445847,
+              362273,
+              299165,
+              299141,
+              370017,
+              892115,
+              895231,
+              896089,
+              896091,
+              896095,
+              895215,
+              895937,
+              894921,
+              895925,
+              895941,
+              896059
+            ],
+            [
+              3,
+              47,
+              899319,
+              899331,
+              899327,
+              7213,
+              156329,
+              293541,
+              293561,
+              293563,
+              836633,
+              893203,
+              898009,
+              898087,
+              898153
+            ],
+            [
+              3,
+              47,
+              899319,
+              899331,
+              899327,
+              7213,
+              156337,
+              899795,
+              901021,
+              901025,
+              901063,
+              895179
+            ],
+            [
+              3,
+              47,
+              899319,
+              899331,
+              899327,
+              7213,
+              156327,
+              292285,
+              886867,
+              683095,
+              892651,
+              885901,
+              888691,
+              887553,
+              888701,
+              887563,
+              887567,
+              888923,
+              888939,
+              888927,
+              888929,
+              889713,
+              887559,
+              889773,
+              888015,
+              889967,
+              888899,
+              888907
+            ],
+            [
+              1,
+              7069,
+              121441,
+              833863
+            ],
+            [
+              3,
+              47,
+              899319,
+              899331,
+              899327,
+              7213,
+              156327,
+              292287,
+              899913,
+              688003,
+              893207
+            ],
+            [
+              1,
+              7069,
+              121451,
+              262433,
+              445017,
+              826893,
+              872941,
+              872937
+            ],
+            [
+              3,
+              47,
+              899319,
+              899331,
+              899327,
+              7213,
+              156335,
+              825733,
+              825735,
+              826403,
+              826419,
+              899781,
+              901185,
+              825703
+            ],
+            [
+              3,
+              47,
+              899319,
+              899331,
+              899327,
+              7213,
+              156327,
+              292285,
+              886867,
+              683095,
+              892651,
+              683331,
+              687353,
+              687355,
+              880091,
+              880093,
+              872585,
+              836715,
+              825681,
+              683279,
+              833635,
+              687383,
+              687387,
+              687949,
+              710677,
+              733379,
+              733395,
+              733473,
+              733481,
+              733579,
+              733599,
+              733601,
+              733619,
+              733621,
+              683281
+            ],
+            [
+              1,
+              7069,
+              121451,
+              262433,
+              826729,
+              872653,
+              873061,
+              873039,
+              880861,
+              884029,
+              883981
+            ],
+            [
+              1,
+              7069,
+              121451,
+              262433,
+              826729,
+              873067,
+              854425,
+              872701
+            ]
+          ]
+        },
+        "original": {
+          "ms": 1412,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1137,
+          "stderr": 0,
+          "fileBytes": 1786,
+          "totalOutput": 2923,
+          "rawBytes": 94112202,
+          "extraBytes": 575,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "original-owner": {
+          "ms": 890,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1162,
+          "stderr": 0,
+          "fileBytes": 1811,
+          "totalOutput": 2973,
+          "rawBytes": 94112202,
+          "extraBytes": 31257,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "triplet": {
+          "ms": 4507,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 38445,
+          "totalOutput": 38445,
+          "rawBytes": 94112202,
+          "extraBytes": 575,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 38445,
+          "documentSha256": "38b1bc9cf8415d52dcca51ebc7deb9827ad29f80173a9b95c36a5bc0445ba027",
+          "totalFamilies": 73,
+          "survivorCount": 87503,
+          "score": {
+            "paths": 64,
+            "targets": [
+              {
+                "receiver": 687355,
+                "direct": null,
+                "onPath": 3,
+                "victim": 3,
+                "responsibilityChain": 3
+              },
+              {
+                "receiver": 887553,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 894995,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "state": "limited",
+          "displayed": [
+            [
+              "Array",
+              85692,
+              [
+                511605,
+                511611,
+                511619,
+                511623
+              ]
+            ],
+            [
+              "Object",
+              665,
+              [
+                508677,
+                603889,
+                603891,
+                603893
+              ]
+            ],
+            [
+              "system / Context",
+              294,
+              [
+                603899,
+                683275,
+                683359,
+                683419
+              ]
+            ],
+            [
+              "Object",
+              139,
+              [
+                605941,
+                611145,
+                683231,
+                683235
+              ]
+            ],
+            [
+              "Map",
+              83,
+              [
+                685627,
+                688009,
+                688011,
+                688019
+              ]
+            ],
+            [
+              "Plugin",
+              72,
+              [
+                683255,
+                687365,
+                687947,
+                687949
+              ]
+            ],
+            [
+              "Set",
+              59,
+              [
+                683095,
+                687339,
+                710765,
+                710767
+              ]
+            ],
+            [
+              "EventHandler",
+              34,
+              [
+                685631,
+                685635,
+                826405,
+                826407
+              ]
+            ],
+            [
+              "SymbolTreeNode",
+              33,
+              [
+                825789,
+                833701,
+                833839,
+                833977
+              ]
+            ],
+            [
+              "ID",
+              28,
+              [
+                825697,
+                825855,
+                870147,
+                870151
+              ]
+            ],
+            [
+              "Item",
+              24,
+              [
+                825747,
+                825749,
+                825751,
+                825753
+              ]
+            ],
+            [
+              "WeakRef",
+              24,
+              [
+                825717,
+                825729,
+                853989,
+                853991
+              ]
+            ],
+            [
+              "PluginKey",
+              21,
+              [
+                733279,
+                733295,
+                733319,
+                733327
+              ]
+            ],
+            [
+              "Attr",
+              15,
+              [
+                833987,
+                834001,
+                834015,
+                834029
+              ]
+            ],
+            [
+              "AttrImpl",
+              15,
+              [
+                833783,
+                833785,
+                833787,
+                833789
+              ]
+            ],
+            [
+              "Node",
+              15,
+              [
+                683347,
+                683349,
+                833677,
+                833821
+              ]
+            ]
+          ]
+        },
+        "triplet-owner": {
+          "ms": 4497,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 44970,
+          "totalOutput": 44970,
+          "rawBytes": 94112202,
+          "extraBytes": 31257,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 44970,
+          "documentSha256": "4b0876b95075cefaab9b864b8bff72de4e5bd9db51d49b8dd17e71c713f6d357",
+          "totalFamilies": 73,
+          "survivorCount": 87503,
+          "state": "evaluated",
+          "counts": {
+            "shared": 7,
+            "released": 9,
+            "retained-after-end": 3
+          },
+          "first": {
+            "priority": 1,
+            "baselineRank": 44,
+            "receiver": "UndoManager",
+            "ownerKind": "editor",
+            "basis": "Active after declared end at both back and followup. Map → Set → callback → captured receiver. Sibling teardown is a review hint.",
+            "closedScopes": 3,
+            "sampleScope": "view-1",
+            "endedAt": 14,
+            "event": "destroy",
+            "holderId": 156327,
+            "callbackId": 683331,
+            "receiverId": 687355,
+            "registration": [
+              "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+              "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)"
+            ],
+            "reviewTeardown": [
+              "at UndoManager.destroy (yjs/src/utils/UndoManager.js:393:14)",
+              "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:93:21)"
+            ],
+            "detail": "ownership.findings[0]"
+          },
+          "findings": [
+            {
+              "baselineRank": 44,
+              "familyKey": "[\"object\",\"direct-prototype-edge\",277917]",
+              "name": "UndoManager",
+              "rows": [
+                {
+                  "registration": 5,
+                  "scope": "view-1",
+                  "ownerKind": "editor",
+                  "event": "destroy",
+                  "added": 8,
+                  "end": 14,
+                  "back": {
+                    "nodeId": 687355,
+                    "name": "UndoManager",
+                    "holderId": 156327,
+                    "callbackId": 683331,
+                    "edges": [
+                      [
+                        156327,
+                        "property",
+                        "_observers",
+                        292285
+                      ],
+                      [
+                        292285,
+                        "internal",
+                        "table",
+                        886867
+                      ],
+                      [
+                        886867,
+                        "internal",
+                        "24",
+                        683095
+                      ],
+                      [
+                        683095,
+                        "internal",
+                        "table",
+                        892651
+                      ],
+                      [
+                        892651,
+                        "internal",
+                        "9",
+                        683331
+                      ],
+                      [
+                        683331,
+                        "internal",
+                        "context",
+                        687353
+                      ],
+                      [
+                        687353,
+                        "context",
+                        "this",
+                        687355
+                      ]
+                    ]
+                  },
+                  "followup": {
+                    "nodeId": 687355,
+                    "name": "UndoManager",
+                    "holderId": 156327,
+                    "callbackId": 683331,
+                    "edges": [
+                      [
+                        156327,
+                        "property",
+                        "_observers",
+                        292285
+                      ],
+                      [
+                        292285,
+                        "internal",
+                        "table",
+                        886867
+                      ],
+                      [
+                        886867,
+                        "internal",
+                        "24",
+                        683095
+                      ],
+                      [
+                        683095,
+                        "internal",
+                        "table",
+                        892651
+                      ],
+                      [
+                        892651,
+                        "internal",
+                        "9",
+                        683331
+                      ],
+                      [
+                        683331,
+                        "internal",
+                        "context",
+                        687353
+                      ],
+                      [
+                        687353,
+                        "context",
+                        "this",
+                        687355
+                      ]
+                    ]
+                  },
+                  "registeredAt": [
+                    "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+                    "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)",
+                    "at EditorState.reconfigure (prosemirror-state/dist/index.js:868:81)"
+                  ],
+                  "siblingRelease": [
+                    "at UndoManager.destroy (yjs/src/utils/UndoManager.js:393:14)",
+                    "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:93:21)",
+                    "at Object.destroy (@tiptap/extension-collaboration/src/collaboration.ts:208:21)"
+                  ]
+                },
+                {
+                  "registration": 11,
+                  "scope": "view-2",
+                  "ownerKind": "editor",
+                  "event": "destroy",
+                  "added": 20,
+                  "end": 26,
+                  "back": {
+                    "nodeId": 887553,
+                    "name": "UndoManager",
+                    "holderId": 156327,
+                    "callbackId": 885901,
+                    "edges": [
+                      [
+                        156327,
+                        "property",
+                        "_observers",
+                        292285
+                      ],
+                      [
+                        292285,
+                        "internal",
+                        "table",
+                        886867
+                      ],
+                      [
+                        886867,
+                        "internal",
+                        "24",
+                        683095
+                      ],
+                      [
+                        683095,
+                        "internal",
+                        "table",
+                        892651
+                      ],
+                      [
+                        892651,
+                        "internal",
+                        "13",
+                        885901
+                      ],
+                      [
+                        885901,
+                        "internal",
+                        "context",
+                        888691
+                      ],
+                      [
+                        888691,
+                        "context",
+                        "this",
+                        887553
+                      ]
+                    ]
+                  },
+                  "followup": {
+                    "nodeId": 887553,
+                    "name": "UndoManager",
+                    "holderId": 156327,
+                    "callbackId": 885901,
+                    "edges": [
+                      [
+                        156327,
+                        "property",
+                        "_observers",
+                        292285
+                      ],
+                      [
+                        292285,
+                        "internal",
+                        "table",
+                        886867
+                      ],
+                      [
+                        886867,
+                        "internal",
+                        "24",
+                        683095
+                      ],
+                      [
+                        683095,
+                        "internal",
+                        "table",
+                        892651
+                      ],
+                      [
+                        892651,
+                        "internal",
+                        "13",
+                        885901
+                      ],
+                      [
+                        885901,
+                        "internal",
+                        "context",
+                        888691
+                      ],
+                      [
+                        888691,
+                        "context",
+                        "this",
+                        887553
+                      ]
+                    ]
+                  },
+                  "registeredAt": [
+                    "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+                    "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)",
+                    "at EditorState.reconfigure (prosemirror-state/dist/index.js:868:81)"
+                  ],
+                  "siblingRelease": [
+                    "at UndoManager.destroy (yjs/src/utils/UndoManager.js:393:14)",
+                    "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:93:21)",
+                    "at Object.destroy (@tiptap/extension-collaboration/src/collaboration.ts:208:21)"
+                  ]
+                },
+                {
+                  "registration": 17,
+                  "scope": "view-3",
+                  "ownerKind": "editor",
+                  "event": "destroy",
+                  "added": 32,
+                  "end": 38,
+                  "back": {
+                    "nodeId": 894995,
+                    "name": "UndoManager",
+                    "holderId": 156327,
+                    "callbackId": 894553,
+                    "edges": [
+                      [
+                        156327,
+                        "property",
+                        "_observers",
+                        292285
+                      ],
+                      [
+                        292285,
+                        "internal",
+                        "table",
+                        886867
+                      ],
+                      [
+                        886867,
+                        "internal",
+                        "24",
+                        683095
+                      ],
+                      [
+                        683095,
+                        "internal",
+                        "table",
+                        892651
+                      ],
+                      [
+                        892651,
+                        "internal",
+                        "17",
+                        894553
+                      ],
+                      [
+                        894553,
+                        "internal",
+                        "context",
+                        894993
+                      ],
+                      [
+                        894993,
+                        "context",
+                        "this",
+                        894995
+                      ]
+                    ]
+                  },
+                  "followup": {
+                    "nodeId": 894995,
+                    "name": "UndoManager",
+                    "holderId": 156327,
+                    "callbackId": 894553,
+                    "edges": [
+                      [
+                        156327,
+                        "property",
+                        "_observers",
+                        292285
+                      ],
+                      [
+                        292285,
+                        "internal",
+                        "table",
+                        886867
+                      ],
+                      [
+                        886867,
+                        "internal",
+                        "24",
+                        683095
+                      ],
+                      [
+                        683095,
+                        "internal",
+                        "table",
+                        892651
+                      ],
+                      [
+                        892651,
+                        "internal",
+                        "17",
+                        894553
+                      ],
+                      [
+                        894553,
+                        "internal",
+                        "context",
+                        894993
+                      ],
+                      [
+                        894993,
+                        "context",
+                        "this",
+                        894995
+                      ]
+                    ]
+                  },
+                  "registeredAt": [
+                    "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+                    "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)",
+                    "at EditorState.reconfigure (prosemirror-state/dist/index.js:868:81)"
+                  ],
+                  "siblingRelease": [
+                    "at UndoManager.destroy (yjs/src/utils/UndoManager.js:393:14)",
+                    "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:93:21)",
+                    "at Object.destroy (@tiptap/extension-collaboration/src/collaboration.ts:208:21)"
+                  ]
+                }
+              ]
+            }
+          ],
+          "score": {
+            "paths": 3,
+            "targets": [
+              {
+                "receiver": 687355,
+                "direct": 1,
+                "onPath": 1,
+                "victim": null,
+                "responsibilityChain": 1
+              },
+              {
+                "receiver": 887553,
+                "direct": 1,
+                "onPath": 1,
+                "victim": null,
+                "responsibilityChain": 1
+              },
+              {
+                "receiver": 894995,
+                "direct": 1,
+                "onPath": 1,
+                "victim": null,
+                "responsibilityChain": 1
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        },
+        "triplet-withheld": {
+          "ms": 3679,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 38619,
+          "totalOutput": 38619,
+          "rawBytes": 94112202,
+          "extraBytes": 31256,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 38619,
+          "documentSha256": "b42b1f2d6a7499ec358dcbd9e59d00ef7e12a8e4300884851990fa4306c63151",
+          "totalFamilies": 73,
+          "survivorCount": 87503,
+          "state": "unknown",
+          "reason": "missing-contract",
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 687355,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 887553,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              },
+              {
+                "receiver": 894995,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        }
+      }
+    },
+    {
+      "id": "input-5",
+      "mode": "post-close",
+      "kind": "shared",
+      "arm": "fixed",
+      "heaps": [
+        {
+          "phase": "baseline",
+          "bytes": 22068722,
+          "sha256": "268c62814b8387931d316199df78a64936c74809fc819d54164510ffcf8d3e1f"
+        },
+        {
+          "phase": "back",
+          "bytes": 36103793,
+          "sha256": "b1a3f96c64239c69dfdd849c586f1b52a0529867e18b51952eb6c9452f80b3ec"
+        },
+        {
+          "phase": "followup",
+          "bytes": 35617660,
+          "sha256": "dc9f19ea74135f5aadf047521f412898f7605db02c1458e69a54f37a65efa3b0"
+        }
+      ],
+      "positives": [],
+      "shared": [
+        713255,
+        891513,
+        897763
+      ],
+      "behavior": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "liveHistories": 3,
+        "roundTrip": true,
+        "peerNotifications": 13
+      },
+      "ledgerSha256": "e6546e0fe61f369191cf3aa153a2c5a375162b111a58cda28a1b52163d4519d5",
+      "visibility": [
+        [],
+        [
+          713255,
+          891513,
+          897763
+        ],
+        [
+          713255,
+          891513,
+          897763
+        ]
+      ],
+      "outcomes": {
+        "meta": {
+          "ms": 5981,
+          "exit": 0,
+          "signal": null,
+          "stdout": 3846,
+          "stderr": 937,
+          "fileBytes": 1025,
+          "totalOutput": 5808,
+          "rawBytes": 93790175,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 94,
+          "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": []
+        },
+        "meta-all-js": {
+          "ms": 5439,
+          "exit": 0,
+          "signal": null,
+          "stdout": 3846,
+          "stderr": 18800,
+          "fileBytes": 476723,
+          "totalOutput": 499369,
+          "rawBytes": 93790175,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 5403,
+          "documentSha256": "5de9a2e3b4040c641216fda24d9f310642cb74c3338026a2ba67607a3d9140ed",
+          "sampled": true,
+          "traceCountBeforeSampling": 86133,
+          "samplePercent": 5.8,
+          "state": "completed",
+          "score": {
+            "paths": 6,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": [
+            [
+              1,
+              7069,
+              84897,
+              359577,
+              84953,
+              364763,
+              607463,
+              607561,
+              747193
+            ],
+            [
+              1,
+              7069,
+              84897,
+              84899,
+              423989,
+              423639,
+              423641,
+              103455,
+              266711,
+              257193,
+              227369,
+              227359,
+              85167,
+              227299,
+              883725,
+              884893,
+              886347
+            ],
+            [
+              1,
+              7069,
+              129231,
+              130007,
+              509483,
+              832443,
+              831957,
+              832057
+            ],
+            [
+              3,
+              47,
+              899975,
+              899987,
+              899983,
+              7213,
+              167367,
+              900373,
+              901679,
+              901893,
+              901877,
+              892385
+            ],
+            [
+              3,
+              47,
+              899975,
+              899987,
+              899983,
+              7213,
+              167357,
+              244661,
+              244737,
+              244743,
+              752663,
+              890755,
+              891713,
+              891719,
+              891725
+            ],
+            [
+              3,
+              47,
+              899975,
+              899987,
+              899983,
+              7213,
+              167357,
+              244673,
+              244883,
+              244885,
+              752695,
+              831855
+            ]
+          ]
+        },
+        "original": {
+          "ms": 532,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1138,
+          "stderr": 0,
+          "fileBytes": 1788,
+          "totalOutput": 2926,
+          "rawBytes": 93790175,
+          "extraBytes": 575,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "original-owner": {
+          "ms": 476,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1163,
+          "stderr": 0,
+          "fileBytes": 1813,
+          "totalOutput": 2976,
+          "rawBytes": 93790175,
+          "extraBytes": 32829,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "triplet": {
+          "ms": 2508,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 24734,
+          "totalOutput": 24734,
+          "rawBytes": 93790175,
+          "extraBytes": 575,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 24734,
+          "documentSha256": "aec4c495714d257353c4059d5d205cb8edc6227a40045005e7929e3817186437",
+          "totalFamilies": 30,
+          "survivorCount": 86282,
+          "score": {
+            "paths": 64,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": [
+              713255,
+              891513
+            ]
+          },
+          "state": "limited",
+          "displayed": [
+            [
+              "Array",
+              85875,
+              [
+                510619,
+                510623,
+                510627,
+                510633,
+                510637
+              ]
+            ],
+            [
+              "Object",
+              188,
+              [
+                509483,
+                509497,
+                509737,
+                607465,
+                607559
+              ]
+            ],
+            [
+              "EventHandler",
+              34,
+              [
+                713133,
+                713135,
+                719603,
+                719605
+              ]
+            ],
+            [
+              "ID",
+              24,
+              [
+                720071,
+                823291,
+                833263,
+                833269
+              ]
+            ],
+            [
+              "Item",
+              24,
+              [
+                713183,
+                719601,
+                823161,
+                823163
+              ]
+            ],
+            [
+              "WeakRef",
+              24,
+              [
+                823193,
+                823197,
+                831855,
+                833367
+              ]
+            ],
+            [
+              "Map",
+              23,
+              [
+                713131,
+                713309,
+                719599,
+                823171
+              ]
+            ],
+            [
+              "system / Context",
+              21,
+              [
+                534667,
+                607495,
+                719561,
+                769901
+              ]
+            ],
+            [
+              "ContentType",
+              12,
+              [
+                833267,
+                833273,
+                833321,
+                833343
+              ]
+            ],
+            [
+              "ContentString",
+              6,
+              [
+                833275,
+                833351,
+                892005,
+                892075
+              ]
+            ],
+            [
+              "YXmlElement",
+              6,
+              [
+                715581,
+                833307,
+                891713,
+                892031
+              ]
+            ],
+            [
+              "YXmlText",
+              6,
+              [
+                715577,
+                833327,
+                891727,
+                892051
+              ]
+            ],
+            [
+              "Set",
+              5,
+              [
+                713271,
+                713439,
+                719933,
+                892693
+              ]
+            ],
+            [
+              "SourceMap",
+              4,
+              [
+                509495,
+                509735,
+                607463,
+                883725
+              ]
+            ],
+            [
+              "ContentAny",
+              3,
+              [
+                720073,
+                891147,
+                897869
+              ]
+            ],
+            [
+              "DOMTokenList",
+              3,
+              [
+                887981,
+                887991,
+                888003
+              ]
+            ]
+          ]
+        },
+        "triplet-owner": {
+          "ms": 3063,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 26707,
+          "totalOutput": 26707,
+          "rawBytes": 93790175,
+          "extraBytes": 32829,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 26707,
+          "documentSha256": "58ebcc839dee66e6119e990aca55908e7d1b233877af8f66de4e72854f40abc9",
+          "totalFamilies": 30,
+          "survivorCount": 86282,
+          "state": "evaluated",
+          "counts": {
+            "shared": 7,
+            "released": 12
+          },
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        },
+        "triplet-withheld": {
+          "ms": 3053,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 24908,
+          "totalOutput": 24908,
+          "rawBytes": 93790175,
+          "extraBytes": 32828,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 24908,
+          "documentSha256": "ee6bc721011b0a07969ef5dfabc28ff2b1e2bb6b8a4eb3d38a55d4bdb41027ef",
+          "totalFamilies": 30,
+          "survivorCount": 86282,
+          "state": "unknown",
+          "reason": "missing-contract",
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        }
+      }
+    },
+    {
+      "id": "input-6",
+      "mode": "post-close",
+      "kind": "slot",
+      "arm": "before",
+      "heaps": [
+        {
+          "phase": "baseline",
+          "bytes": 26231398,
+          "sha256": "626e0c316fffef03a6317f034da3adeca63c353567ccef2ad1b9bec3eb216dd8"
+        },
+        {
+          "phase": "back",
+          "bytes": 26763096,
+          "sha256": "6f7f73c490813bf5ab35b0e21719a4929a1c2c4855f4bfae16be24c062aec483"
+        },
+        {
+          "phase": "followup",
+          "bytes": 26186061,
+          "sha256": "8325f4b89b088dff249361d801796cf7e417c6b4e015502aa8b99927f1523f34"
+        }
+      ],
+      "positives": [
+        {
+          "receiver": 625423,
+          "victim": 625987,
+          "property": [
+            543273,
+            "child",
+            625423
+          ]
+        }
+      ],
+      "shared": [
+        269867
+      ],
+      "behavior": {
+        "peer": true,
+        "next": true,
+        "afterReplacement": 0
+      },
+      "ledgerSha256": "ad11cc91b75f3f0fcd6cb1775f1d92f0938ccd799fdf5d1922c0d8e5c765a4a9",
+      "visibility": [
+        [
+          269867
+        ],
+        [
+          625423,
+          269867
+        ],
+        [
+          625423,
+          269867
+        ]
+      ],
+      "outcomes": {
+        "meta": {
+          "ms": 3851,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2676,
+          "stderr": 937,
+          "fileBytes": 1025,
+          "totalOutput": 4638,
+          "rawBytes": 79180555,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 94,
+          "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 625423,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": []
+        },
+        "meta-all-js": {
+          "ms": 7698,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2676,
+          "stderr": 11002,
+          "fileBytes": 665250,
+          "totalOutput": 678928,
+          "rawBytes": 79180555,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 9891,
+          "documentSha256": "c846c36a44d93d7402b701774808510662f2f7954581e31052ff6ad2a2a24ec9",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 11,
+            "targets": [
+              {
+                "receiver": 625423,
+                "direct": null,
+                "onPath": 3,
+                "victim": 3,
+                "responsibilityChain": 3
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": [
+            [
+              3,
+              47,
+              630017,
+              630035,
+              630025,
+              7209,
+              359163,
+              253617,
+              629159,
+              629161,
+              629415,
+              629917
+            ],
+            [
+              3,
+              47,
+              630017,
+              630035,
+              630025,
+              7209,
+              554703,
+              629385,
+              629903
+            ],
+            [
+              3,
+              47,
+              630017,
+              630035,
+              630025,
+              7209,
+              554709,
+              543273,
+              625423,
+              627335,
+              627327,
+              626851,
+              625987,
+              625411,
+              629525,
+              629893,
+              629899
+            ],
+            [
+              1,
+              7069,
+              197785,
+              278275,
+              361837,
+              361157,
+              361831,
+              361807,
+              615625,
+              359545,
+              624889,
+              626017
+            ],
+            [
+              1,
+              7069,
+              85441,
+              85443,
+              165399,
+              165397,
+              614567,
+              625693,
+              626847
+            ],
+            [
+              3,
+              47,
+              630017,
+              630035,
+              630025,
+              7209,
+              359163,
+              359165,
+              539851,
+              540051,
+              360817,
+              629163,
+              629841,
+              629845
+            ],
+            [
+              1,
+              7069,
+              197785,
+              278275,
+              539857,
+              540009,
+              540257,
+              455565,
+              616713,
+              618203,
+              618207
+            ],
+            [
+              3,
+              47,
+              630017,
+              630035,
+              630025,
+              7209,
+              359163,
+              253617,
+              419855,
+              420025,
+              426033,
+              359017,
+              629293,
+              629909,
+              629907
+            ],
+            [
+              3,
+              47,
+              630017,
+              630035,
+              630025,
+              7209,
+              253663,
+              253625,
+              540615,
+              625417,
+              627213,
+              627215,
+              627279,
+              627277
+            ],
+            [
+              1,
+              7069,
+              197785,
+              278275,
+              539855,
+              540003,
+              629297,
+              629785
+            ],
+            [
+              1,
+              7069,
+              197785,
+              278275,
+              539857,
+              540009,
+              616699,
+              618179,
+              618183
+            ]
+          ]
+        },
+        "original": {
+          "ms": 1088,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1137,
+          "stderr": 0,
+          "fileBytes": 1786,
+          "totalOutput": 2923,
+          "rawBytes": 79180555,
+          "extraBytes": 548,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "original-owner": {
+          "ms": 1113,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1162,
+          "stderr": 0,
+          "fileBytes": 1811,
+          "totalOutput": 2973,
+          "rawBytes": 79180555,
+          "extraBytes": 6705,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "triplet": {
+          "ms": 3052,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 26006,
+          "totalOutput": 26006,
+          "rawBytes": 79180555,
+          "extraBytes": 548,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 26006,
+          "documentSha256": "f866dc11574c2bd87f844e718db1284f8eb84cfa3abe3fe3e13a18aa3dbc76f3",
+          "totalFamilies": 23,
+          "survivorCount": 233,
+          "score": {
+            "paths": 64,
+            "targets": [
+              {
+                "receiver": 625423,
+                "direct": 8,
+                "onPath": 5,
+                "victim": 5,
+                "responsibilityChain": 5
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "state": "limited",
+          "displayed": [
+            [
+              "Object",
+              113,
+              [
+                614791,
+                614811,
+                614985,
+                614987,
+                615059,
+                615061,
+                615103
+              ]
+            ],
+            [
+              "Array",
+              56,
+              [
+                614567,
+                614599,
+                614775,
+                614967,
+                617015,
+                617699,
+                617953
+              ]
+            ],
+            [
+              "WeakRef",
+              9,
+              [
+                618085,
+                618259,
+                618261,
+                622517,
+                622957,
+                623135,
+                627555
+              ]
+            ],
+            [
+              "OrderedSet",
+              8,
+              [
+                616695,
+                618057,
+                618179,
+                618187,
+                618195,
+                618203,
+                618211
+              ]
+            ],
+            [
+              "system / Context",
+              8,
+              [
+                618173,
+                625997,
+                626149,
+                626495,
+                626779,
+                626851
+              ]
+            ],
+            [
+              "DOMTokenList",
+              7,
+              [
+                618177,
+                618185,
+                618193,
+                618201,
+                618209,
+                618225
+              ]
+            ],
+            [
+              "DOMTokenListImpl",
+              7,
+              [
+                615627,
+                616687,
+                616691,
+                616699,
+                616713,
+                616715
+              ]
+            ],
+            [
+              "_Extension",
+              3,
+              [
+                625415,
+                625417,
+                625423
+              ]
+            ],
+            [
+              "Map",
+              3,
+              [
+                626037,
+                626039,
+                627705
+              ]
+            ],
+            [
+              "Object",
+              3,
+              [
+                627691,
+                627709,
+                629845
+              ]
+            ],
+            [
+              "Fragment",
+              2,
+              [
+                629909,
+                629915
+              ]
+            ],
+            [
+              "Node",
+              2,
+              [
+                629161,
+                629293
+              ]
+            ],
+            [
+              "Set",
+              2,
+              [
+                627699,
+                627707
+              ]
+            ],
+            [
+              "CSSStyleDeclaration",
+              1,
+              [
+                626033
+              ]
+            ],
+            [
+              "EditorState",
+              1,
+              [
+                629159
+              ]
+            ],
+            [
+              "HTMLDivElement",
+              1,
+              [
+                625987
+              ]
+            ]
+          ]
+        },
+        "triplet-owner": {
+          "ms": 3369,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 28029,
+          "totalOutput": 28029,
+          "rawBytes": 79180555,
+          "extraBytes": 6705,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 28029,
+          "documentSha256": "816ea77371e29e091d3a00fd5f5acfc3930f87e8749f1044c03b1c3d0676c7da",
+          "totalFamilies": 23,
+          "survivorCount": 233,
+          "state": "partial",
+          "counts": {
+            "shared": 1,
+            "replaced-late": 2,
+            "retained-after-end": 1
+          },
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 625423,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        },
+        "triplet-withheld": {
+          "ms": 4677,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 26220,
+          "totalOutput": 26220,
+          "rawBytes": 79180555,
+          "extraBytes": 6704,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 26220,
+          "documentSha256": "7ae80edd41283bd000074a5ec79d30bcf5291872e533187e127cda803203a109",
+          "totalFamilies": 23,
+          "survivorCount": 233,
+          "state": "unknown",
+          "reason": "missing-contract",
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [
+              {
+                "receiver": 625423,
+                "direct": null,
+                "onPath": null,
+                "victim": null,
+                "responsibilityChain": null
+              }
+            ],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        }
+      }
+    },
+    {
+      "id": "input-7",
+      "mode": "post-close",
+      "kind": "slot",
+      "arm": "fixed",
+      "heaps": [
+        {
+          "phase": "baseline",
+          "bytes": 26260056,
+          "sha256": "4c95645e30e4a1952ca9b5375ec89d1f974eedcb7bd9b56c40deacce797fdc14"
+        },
+        {
+          "phase": "back",
+          "bytes": 26796294,
+          "sha256": "084ada9f4c25380b35949416c55ef00b47286ea6b3138170dbe1769121e5b1da"
+        },
+        {
+          "phase": "followup",
+          "bytes": 26213233,
+          "sha256": "b9b95eb45ac9aa6ed20d232fdbd0104577b359f5f5bbf7a597b8fbc5c9b3621a"
+        }
+      ],
+      "positives": [],
+      "shared": [
+        378217
+      ],
+      "behavior": {
+        "peer": true,
+        "next": true,
+        "afterReplacement": 0
+      },
+      "ledgerSha256": "ba950838ca55bdd13756c8b5e667ed7904a3d84d1ecb0a3e32e803a1bf83060b",
+      "visibility": [
+        [
+          378217
+        ],
+        [
+          378217
+        ],
+        [
+          378217
+        ]
+      ],
+      "outcomes": {
+        "meta": {
+          "ms": 4008,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2766,
+          "stderr": 937,
+          "fileBytes": 1025,
+          "totalOutput": 4728,
+          "rawBytes": 79269583,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 94,
+          "documentSha256": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": []
+        },
+        "meta-all-js": {
+          "ms": 2370,
+          "exit": 0,
+          "signal": null,
+          "stdout": 2766,
+          "stderr": 8646,
+          "fileBytes": 458355,
+          "totalOutput": 469767,
+          "rawBytes": 79269583,
+          "extraBytes": 0,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 7566,
+          "documentSha256": "40de771032e7e8ff9fef66414d4f382ba402a2f5364dd10b43e95e9f4bece424",
+          "sampled": false,
+          "traceCountBeforeSampling": null,
+          "samplePercent": null,
+          "state": "completed",
+          "score": {
+            "paths": 9,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "representatives": [
+            [
+              3,
+              47,
+              630671,
+              630689,
+              630679,
+              7209,
+              414825,
+              378113,
+              629869,
+              629969,
+              630121,
+              630587
+            ],
+            [
+              3,
+              47,
+              630671,
+              630689,
+              630679,
+              7209,
+              379329,
+              629875,
+              630573
+            ],
+            [
+              1,
+              7069,
+              163341,
+              376525,
+              376607,
+              487503,
+              487861,
+              239717,
+              615525,
+              239701,
+              625637,
+              629213
+            ],
+            [
+              1,
+              7069,
+              85441,
+              85443,
+              225177,
+              586481,
+              617369,
+              626375,
+              627481
+            ],
+            [
+              3,
+              47,
+              630671,
+              630689,
+              630679,
+              7209,
+              414825,
+              378069,
+              378181,
+              506039,
+              505873,
+              629967,
+              630479,
+              630491
+            ],
+            [
+              1,
+              7069,
+              163341,
+              376525,
+              376565,
+              436115,
+              505335,
+              505359,
+              616503,
+              617883,
+              617887
+            ],
+            [
+              3,
+              47,
+              630671,
+              630689,
+              630679,
+              7209,
+              414825,
+              378113,
+              378117,
+              378157,
+              505999,
+              411985,
+              629973,
+              630579,
+              630577
+            ],
+            [
+              1,
+              7069,
+              163341,
+              376525,
+              376563,
+              541219,
+              630017,
+              630437
+            ],
+            [
+              1,
+              7069,
+              163341,
+              376525,
+              376565,
+              436115,
+              616475,
+              617861,
+              617857
+            ]
+          ]
+        },
+        "original": {
+          "ms": 737,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1128,
+          "stderr": 0,
+          "fileBytes": 1768,
+          "totalOutput": 2896,
+          "rawBytes": 79269583,
+          "extraBytes": 548,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "original-owner": {
+          "ms": 822,
+          "exit": 1,
+          "signal": null,
+          "stdout": 1154,
+          "stderr": 0,
+          "fileBytes": 1803,
+          "totalOutput": 2957,
+          "rawBytes": 79269583,
+          "extraBytes": 7191,
+          "hashedBeforeAndAfter": true,
+          "reason": "Growth analysis needs at least 3 completed back snapshots; capture with roundSnapshots and cycles >= 3",
+          "state": "unsupported"
+        },
+        "triplet": {
+          "ms": 1804,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 21629,
+          "totalOutput": 21629,
+          "rawBytes": 79269583,
+          "extraBytes": 548,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 21629,
+          "documentSha256": "c68ead07ed9ab8d386428fa6bd50b93127de4f7e8a1cd605d15891e6dc49526c",
+          "totalFamilies": 16,
+          "survivorCount": 204,
+          "score": {
+            "paths": 58,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          },
+          "state": "limited",
+          "displayed": [
+            [
+              "Object",
+              106,
+              [
+                615525,
+                615533,
+                615723,
+                615727,
+                615731,
+                615735,
+                615739,
+                617595
+              ]
+            ],
+            [
+              "Array",
+              55,
+              [
+                617369,
+                617631,
+                617709,
+                617713,
+                617749,
+                617753,
+                617811,
+                617817
+              ]
+            ],
+            [
+              "WeakRef",
+              9,
+              [
+                617711,
+                618317,
+                618319,
+                623641,
+                624081,
+                624083,
+                627027,
+                630571
+              ]
+            ],
+            [
+              "OrderedSet",
+              7,
+              [
+                616497,
+                617859,
+                617867,
+                617875,
+                617883,
+                617891,
+                617913
+              ]
+            ],
+            [
+              "DOMTokenList",
+              6,
+              [
+                617857,
+                617865,
+                617873,
+                617881,
+                617889,
+                617911
+              ]
+            ],
+            [
+              "DOMTokenListImpl",
+              6,
+              [
+                615713,
+                616475,
+                616489,
+                616493,
+                616503,
+                616509
+              ]
+            ],
+            [
+              "system / Context",
+              4,
+              [
+                617835,
+                629195,
+                629217,
+                630467
+              ]
+            ],
+            [
+              "Fragment",
+              2,
+              [
+                630579,
+                630585
+              ]
+            ],
+            [
+              "Node",
+              2,
+              [
+                629969,
+                629973
+              ]
+            ],
+            [
+              "EditorState",
+              1,
+              [
+                629869
+              ]
+            ],
+            [
+              "Object",
+              1,
+              [
+                630491
+              ]
+            ],
+            [
+              "ResolveCache",
+              1,
+              [
+                630121
+              ]
+            ],
+            [
+              "ResolvedPos",
+              1,
+              [
+                630489
+              ]
+            ],
+            [
+              "SelectionRange",
+              1,
+              [
+                630487
+              ]
+            ],
+            [
+              "TextNode",
+              1,
+              [
+                629899
+              ]
+            ],
+            [
+              "TextSelection",
+              1,
+              [
+                630485
+              ]
+            ]
+          ]
+        },
+        "triplet-owner": {
+          "ms": 2150,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 23749,
+          "totalOutput": 23749,
+          "rawBytes": 79269583,
+          "extraBytes": 7191,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 23749,
+          "documentSha256": "4e233e69d12260311cd3bbcd35510e2fb5f8bedc9cab4678e247347fb80e559d",
+          "totalFamilies": 16,
+          "survivorCount": 204,
+          "state": "evaluated",
+          "counts": {
+            "shared": 1,
+            "released": 3
+          },
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        },
+        "triplet-withheld": {
+          "ms": 1723,
+          "exit": 0,
+          "signal": null,
+          "stdout": 0,
+          "stderr": 0,
+          "fileBytes": 21843,
+          "totalOutput": 21843,
+          "rawBytes": 79269583,
+          "extraBytes": 7190,
+          "hashedBeforeAndAfter": true,
+          "documentBytes": 21843,
+          "documentSha256": "1a73c7665464bb937555bf169d56740c115753d3857942ccdf7cda56bae04de2",
+          "totalFamilies": 16,
+          "survivorCount": 204,
+          "state": "unknown",
+          "reason": "missing-contract",
+          "first": null,
+          "findings": [],
+          "score": {
+            "paths": 0,
+            "targets": [],
+            "controlDirect": [],
+            "controlOnPath": []
+          }
+        }
+      }
+    }
+  ]
+}

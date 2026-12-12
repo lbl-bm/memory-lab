@@ -10,6 +10,7 @@ import { sha256 } from '../../src/heap-identity.mjs';
 const [arm, folder, mode] = process.argv.slice(2);
 assert.ok(['before', 'fixed'].includes(arm));
 const unobserved = mode === '--without-probe', started = performance.now();
+const triplet = mode === '--triplet';
 const base = new URL('./extensions/' + arm + '/', import.meta.url);
 const require = createRequire(new URL('package.json', base));
 const { Editor, Extension } = require('@tiptap/core');
@@ -75,13 +76,13 @@ function states() {
 }
 async function capture(phase, cycle) {
   await settle();
-  if (unobserved) return;
+  if (unobserved || (triplet && phase === 'back')) return;
   const name = phase + '-' + cycle + '.heapsnapshot', path = join(folder, name);
   writeHeapSnapshot(path);
   const bytes = readFileSync(path), digest = sha256(bytes);
   if (phase !== 'back' || cycle === 3) artifacts.push({ phase: phase === 'back' ? 'final' : phase,
     kind: 'heap-snapshot', path, bytes: bytes.length, sha256: digest });
-  if (phase !== 'target') {
+  if (phase !== 'target' || triplet) {
     const slots = [];
     for (const { target, ref, ...entry } of writes) {
       const latest = !entry.removed && ref.deref() && Object.getOwnPropertyDescriptor(target, entry.key)?.value === ref.deref();
