@@ -26,6 +26,8 @@ The opt-in [collaborative editor experiment](experiments/collaboration/README.md
 
 The [same-input comparison](experiments/triplet/REPORT.md) runs Meta MemLab with default, broader and custom filters, checks the existing CLI's three-heap compatibility, and tests a frozen prediction on a separate provider package. [Replay and verify](experiments/triplet/README.md) the recorded results locally.
 
+The [paired-view experiment](experiments/ablation/REPORT.md) hides ownership labels and tests one predicted removal at a time. Two of six closing actions produced a precise suggestion. Only one also cleared the same target on the upstream release. [Replay the experiment](experiments/ablation/README.md) or verify the compact records with `node experiments/ablation/verify.mjs`.
+
 ### Resume a run as an engineer or an agent
 
 To run new Meta MemLab analysis, install with

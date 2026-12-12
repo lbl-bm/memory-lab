@@ -158,3 +158,24 @@ export function propertyPair(arm) {
     dispose() { window.close(); }
   };
 }
+
+// Supplemental falsification only. The user opens an unrelated plain document.
+// Do not inspect or explicitly invalidate the selector cache.
+export async function nextSurface(kind, arm) {
+  const element = surface();
+  const local = createRequire(new URL('./extensions/' + arm + '/package.json', import.meta.url));
+  const load = name => kind === 'slot' ? local(name) : import(name);
+  const { Editor } = await load('@tiptap/core');
+  const extensions = await Promise.all(['document', 'paragraph', 'text'].map(
+    async name => (await load('@tiptap/extension-' + name)).default));
+  const editor = new Editor({ element, extensions });
+  assert.ok(editor.commands.insertContent('<p>other-document</p>'));
+  return {
+    check() {
+      assert.ok(editor.commands.insertContent('!') && editor.getText().includes('other-document'));
+      assert.ok(element.isConnected);
+      return true;
+    },
+    dispose() { editor.destroy(); element.remove(); }
+  };
+}

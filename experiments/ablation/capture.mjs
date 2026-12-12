@@ -5,7 +5,7 @@ import { writeFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { heapBridge, settle, window } from '../collaboration/runtime.mjs';
 
-const [kind, arm, folder] = process.argv.slice(2);
+const [kind, arm, folder, extra] = process.argv.slice(2);
 assert.ok(['before', 'fixed'].includes(arm) && process.send);
 assert.ok(['document', 'slot', 'provider', 'cut-first', 'export-first'].includes(kind));
 const defer = ['cut-first', 'export-first'].includes(kind);
@@ -19,6 +19,7 @@ async function create() {
   return kind === 'slot' ? propertyPair(arm) : documentPair(arm);
 }
 const fixture = await create();
+let next;
 const { inspector, heapId } = await heapBridge(false);
 const oracle = { subjects: {}, phases: {} };
 function alive() {
@@ -36,6 +37,7 @@ function ledger(rows) {
 }
 async function stage(phase) {
   const check = fixture.check();
+  if (next) check.unrelatedEditable = next.check();
   await settle();
   writeHeapSnapshot(join(folder, phase + '.heapsnapshot'));
   const rows = await fixture.sample(heapId);
@@ -59,6 +61,7 @@ async function stage(phase) {
   await settle();
   const after = alive();
   const postCheck = fixture.check();
+  if (next) postCheck.unrelatedEditable = next.check();
   oracle.phases[phase] = { ledger: ledger(rows), check, before, sham, steps, after, postCheck };
 }
 
@@ -70,6 +73,11 @@ try {
   await stage('S');
   fixture.close('b', defer);
   await stage('L');
+  if (extra === '--next') {
+    const { nextSurface } = await import('../collaboration/paired.mjs');
+    next = await nextSurface(kind, arm);
+    await stage('N');
+  }
   if (defer) {
     const text = fixture.finish();
     oracle.exportedCharacters = text.length;
@@ -78,6 +86,7 @@ try {
   writeFileSync(join(folder, 'oracle.json'), JSON.stringify(oracle, null, 2) + '\n', { flag: 'wx' });
 } finally {
   inspector.disconnect();
+  next?.dispose();
   fixture.dispose();
   process.disconnect();
 }

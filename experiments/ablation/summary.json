@@ -1,0 +1,1062 @@
+{
+  "primary": [
+    {
+      "method": "full",
+      "candidates": 6,
+      "hits": 6,
+      "falsePositives": 0,
+      "missed": [],
+      "alertsIncludingRepeats": 7,
+      "everCorrect": 6,
+      "sourceLines": 5,
+      "locations": [
+        {
+          "file": "yjs/src/utils/UndoManager.js",
+          "lines": [
+            269
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/y-tiptap/src/plugins/undo-plugin.js",
+          "lines": [
+            37
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/core/src/Extendable.ts",
+          "lines": [
+            597
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/core/src/Extension.ts",
+          "lines": [
+            53
+          ],
+          "span": 1
+        },
+        {
+          "file": "y-websocket/src/y-websocket.js",
+          "lines": [
+            280
+          ],
+          "span": 1
+        }
+      ],
+      "first": [
+        {
+          "id": "document/before/4",
+          "phase": "S",
+          "correct": true
+        },
+        {
+          "id": "document/before/8",
+          "phase": "L",
+          "correct": true
+        },
+        {
+          "id": "slot/before/1",
+          "phase": "S",
+          "correct": true
+        },
+        {
+          "id": "slot/before/2",
+          "phase": "L",
+          "correct": true
+        },
+        {
+          "id": "provider/before/1",
+          "phase": "S",
+          "correct": true
+        },
+        {
+          "id": "provider/before/2",
+          "phase": "L",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "method": "partial",
+      "candidates": 3,
+      "hits": 3,
+      "falsePositives": 0,
+      "missed": [
+        "document/a",
+        "slot/a",
+        "provider/a"
+      ],
+      "alertsIncludingRepeats": 3,
+      "everCorrect": 3,
+      "sourceLines": 5,
+      "locations": [
+        {
+          "file": "yjs/src/utils/UndoManager.js",
+          "lines": [
+            269
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/y-tiptap/src/plugins/undo-plugin.js",
+          "lines": [
+            37
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/core/src/Extendable.ts",
+          "lines": [
+            597
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/core/src/Extension.ts",
+          "lines": [
+            53
+          ],
+          "span": 1
+        },
+        {
+          "file": "y-websocket/src/y-websocket.js",
+          "lines": [
+            280
+          ],
+          "span": 1
+        }
+      ],
+      "first": [
+        {
+          "id": "document/before/8",
+          "phase": "L",
+          "correct": true
+        },
+        {
+          "id": "slot/before/2",
+          "phase": "L",
+          "correct": true
+        },
+        {
+          "id": "provider/before/2",
+          "phase": "L",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "method": "inverted",
+      "candidates": 16,
+      "hits": 0,
+      "falsePositives": 16,
+      "missed": [
+        "document/a",
+        "document/b",
+        "slot/a",
+        "slot/b",
+        "provider/a",
+        "provider/b"
+      ],
+      "alertsIncludingRepeats": 23,
+      "everCorrect": 3,
+      "sourceLines": 13,
+      "locations": [
+        {
+          "file": "yjs/src/utils/UndoManager.js",
+          "lines": [
+            268,
+            269
+          ],
+          "span": 2
+        },
+        {
+          "file": "@tiptap/y-tiptap/src/plugins/undo-plugin.js",
+          "lines": [
+            37,
+            48
+          ],
+          "span": 12
+        },
+        {
+          "file": "@tiptap/y-tiptap/src/plugins/sync-plugin.js",
+          "lines": [
+            191,
+            681,
+            682
+          ],
+          "span": 492
+        },
+        {
+          "file": "experiments/collaboration/paired.mjs",
+          "lines": [
+            30
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/core/src/Extendable.ts",
+          "lines": [
+            597,
+            599
+          ],
+          "span": 3
+        },
+        {
+          "file": "@tiptap/core/src/Extension.ts",
+          "lines": [
+            53
+          ],
+          "span": 1
+        },
+        {
+          "file": "y-websocket/src/y-websocket.js",
+          "lines": [
+            280,
+            283
+          ],
+          "span": 4
+        }
+      ],
+      "first": [
+        {
+          "id": "document/before/7",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "document/before/9",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "document/before/10",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "document/before/1",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "document/before/2",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "document/before/8",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "document/fixed/7",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "document/fixed/8",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "document/fixed/9",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "document/fixed/10",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "document/fixed/1",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "document/fixed/2",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "slot/before/2",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "slot/fixed/2",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "provider/before/2",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "provider/fixed/2",
+          "phase": "S",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "method": "none",
+      "candidates": 0,
+      "hits": 0,
+      "falsePositives": 0,
+      "missed": [
+        "document/a",
+        "document/b",
+        "slot/a",
+        "slot/b",
+        "provider/a",
+        "provider/b"
+      ],
+      "alertsIncludingRepeats": 0,
+      "everCorrect": 0,
+      "sourceLines": 0,
+      "locations": [],
+      "first": []
+    },
+    {
+      "method": "paired",
+      "candidates": 2,
+      "hits": 2,
+      "falsePositives": 0,
+      "missed": [
+        "document/b",
+        "slot/b",
+        "provider/a",
+        "provider/b"
+      ],
+      "alertsIncludingRepeats": 2,
+      "everCorrect": 2,
+      "sourceLines": 4,
+      "locations": [
+        {
+          "file": "yjs/src/utils/UndoManager.js",
+          "lines": [
+            269
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/y-tiptap/src/plugins/undo-plugin.js",
+          "lines": [
+            37
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/core/src/Extendable.ts",
+          "lines": [
+            597
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/core/src/Extension.ts",
+          "lines": [
+            53
+          ],
+          "span": 1
+        }
+      ],
+      "first": [
+        {
+          "id": "document/before/4",
+          "phase": "S",
+          "correct": true
+        },
+        {
+          "id": "slot/before/1",
+          "phase": "S",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "method": "no-opening",
+      "candidates": 0,
+      "hits": 0,
+      "falsePositives": 0,
+      "missed": [
+        "document/a",
+        "document/b",
+        "slot/a",
+        "slot/b",
+        "provider/a",
+        "provider/b"
+      ],
+      "alertsIncludingRepeats": 0,
+      "everCorrect": 0,
+      "sourceLines": 0,
+      "locations": [],
+      "first": []
+    }
+  ],
+  "exports": [
+    {
+      "method": "full",
+      "candidates": 4,
+      "hits": 4,
+      "falsePositives": 0,
+      "missed": [],
+      "alertsIncludingRepeats": 5,
+      "everCorrect": 4,
+      "sourceLines": 2,
+      "locations": [
+        {
+          "file": "yjs/src/utils/UndoManager.js",
+          "lines": [
+            269
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/y-tiptap/src/plugins/undo-plugin.js",
+          "lines": [
+            37
+          ],
+          "span": 1
+        }
+      ],
+      "first": [
+        {
+          "id": "export-first/before/4",
+          "phase": "S",
+          "correct": true
+        },
+        {
+          "id": "export-first/before/8",
+          "phase": "L",
+          "correct": true
+        },
+        {
+          "id": "cut-first/before/4",
+          "phase": "S",
+          "correct": true
+        },
+        {
+          "id": "cut-first/before/8",
+          "phase": "L",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "method": "partial",
+      "candidates": 2,
+      "hits": 2,
+      "falsePositives": 0,
+      "missed": [
+        "export-first/a",
+        "cut-first/a"
+      ],
+      "alertsIncludingRepeats": 3,
+      "everCorrect": 2,
+      "sourceLines": 2,
+      "locations": [
+        {
+          "file": "yjs/src/utils/UndoManager.js",
+          "lines": [
+            269
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/y-tiptap/src/plugins/undo-plugin.js",
+          "lines": [
+            37
+          ],
+          "span": 1
+        }
+      ],
+      "first": [
+        {
+          "id": "export-first/before/8",
+          "phase": "L",
+          "correct": true
+        },
+        {
+          "id": "cut-first/before/8",
+          "phase": "L",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "method": "inverted",
+      "candidates": 24,
+      "hits": 0,
+      "falsePositives": 24,
+      "missed": [
+        "export-first/a",
+        "export-first/b",
+        "cut-first/a",
+        "cut-first/b"
+      ],
+      "alertsIncludingRepeats": 43,
+      "everCorrect": 2,
+      "sourceLines": 8,
+      "locations": [
+        {
+          "file": "yjs/src/utils/UndoManager.js",
+          "lines": [
+            268,
+            269
+          ],
+          "span": 2
+        },
+        {
+          "file": "@tiptap/y-tiptap/src/plugins/undo-plugin.js",
+          "lines": [
+            37,
+            48
+          ],
+          "span": 12
+        },
+        {
+          "file": "@tiptap/y-tiptap/src/plugins/sync-plugin.js",
+          "lines": [
+            191,
+            681,
+            682
+          ],
+          "span": 492
+        },
+        {
+          "file": "experiments/collaboration/paired.mjs",
+          "lines": [
+            30
+          ],
+          "span": 1
+        }
+      ],
+      "first": [
+        {
+          "id": "export-first/before/7",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "export-first/before/9",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "export-first/before/10",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "export-first/before/1",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "export-first/before/2",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "export-first/before/8",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "export-first/fixed/7",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "export-first/fixed/8",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "export-first/fixed/9",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "export-first/fixed/10",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "export-first/fixed/1",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "export-first/fixed/2",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/before/7",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/before/9",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/before/10",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/before/8",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/before/1",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/before/2",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/fixed/7",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/fixed/8",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/fixed/9",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/fixed/10",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/fixed/1",
+          "phase": "S",
+          "correct": false
+        },
+        {
+          "id": "cut-first/fixed/2",
+          "phase": "S",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "method": "none",
+      "candidates": 0,
+      "hits": 0,
+      "falsePositives": 0,
+      "missed": [
+        "export-first/a",
+        "export-first/b",
+        "cut-first/a",
+        "cut-first/b"
+      ],
+      "alertsIncludingRepeats": 0,
+      "everCorrect": 0,
+      "sourceLines": 0,
+      "locations": [],
+      "first": []
+    },
+    {
+      "method": "paired",
+      "candidates": 2,
+      "hits": 2,
+      "falsePositives": 0,
+      "missed": [
+        "export-first/b",
+        "cut-first/b"
+      ],
+      "alertsIncludingRepeats": 2,
+      "everCorrect": 2,
+      "sourceLines": 2,
+      "locations": [
+        {
+          "file": "yjs/src/utils/UndoManager.js",
+          "lines": [
+            269
+          ],
+          "span": 1
+        },
+        {
+          "file": "@tiptap/y-tiptap/src/plugins/undo-plugin.js",
+          "lines": [
+            37
+          ],
+          "span": 1
+        }
+      ],
+      "first": [
+        {
+          "id": "export-first/before/4",
+          "phase": "S",
+          "correct": true
+        },
+        {
+          "id": "cut-first/before/4",
+          "phase": "S",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "method": "no-opening",
+      "candidates": 0,
+      "hits": 0,
+      "falsePositives": 0,
+      "missed": [
+        "export-first/a",
+        "export-first/b",
+        "cut-first/a",
+        "cut-first/b"
+      ],
+      "alertsIncludingRepeats": 0,
+      "everCorrect": 0,
+      "sourceLines": 0,
+      "locations": [],
+      "first": []
+    }
+  ],
+  "interventions": [
+    {
+      "kind": "document",
+      "phase": "S",
+      "token": 4,
+      "scope": "a",
+      "challenge": false,
+      "localized": true,
+      "held": true,
+      "removed": true,
+      "reclaimed": true,
+      "functional": true,
+      "fixedRelease": [
+        "at <anonymous> (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:70)",
+        "at Array.forEach (<anonymous>)",
+        "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:34)"
+      ],
+      "fixedReclaimed": false,
+      "admitted": false
+    },
+    {
+      "kind": "slot",
+      "phase": "S",
+      "token": 1,
+      "scope": "a",
+      "challenge": false,
+      "localized": true,
+      "held": true,
+      "removed": true,
+      "reclaimed": true,
+      "functional": true,
+      "fixedRelease": [
+        "at <anonymous> (@tiptap/core/src/ExtensionManager.ts:388:18)",
+        "at Array.forEach (<anonymous>)"
+      ],
+      "fixedReclaimed": true,
+      "admitted": true
+    },
+    {
+      "kind": "export-first",
+      "phase": "S",
+      "token": 4,
+      "scope": "a",
+      "challenge": false,
+      "localized": true,
+      "held": true,
+      "removed": true,
+      "reclaimed": true,
+      "functional": true,
+      "fixedRelease": [
+        "at <anonymous> (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:70)",
+        "at Array.forEach (<anonymous>)",
+        "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:34)"
+      ],
+      "fixedReclaimed": false,
+      "admitted": false
+    },
+    {
+      "kind": "cut-first",
+      "phase": "S",
+      "token": 4,
+      "scope": "a",
+      "challenge": false,
+      "localized": true,
+      "held": true,
+      "removed": true,
+      "reclaimed": true,
+      "functional": true,
+      "fixedRelease": [
+        "at <anonymous> (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:70)",
+        "at Array.forEach (<anonymous>)",
+        "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:34)"
+      ],
+      "fixedReclaimed": false,
+      "admitted": false
+    },
+    {
+      "kind": "cut-first",
+      "phase": "L",
+      "token": 8,
+      "scope": "b",
+      "challenge": true,
+      "localized": true,
+      "held": true,
+      "removed": true,
+      "reclaimed": false,
+      "functional": true,
+      "fixedRelease": [
+        "at <anonymous> (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:70)",
+        "at Array.forEach (<anonymous>)",
+        "at Object.destroy (@tiptap/y-tiptap/src/plugins/undo-plugin.js:113:34)"
+      ],
+      "fixedReclaimed": false,
+      "admitted": false
+    }
+  ],
+  "matrix": [
+    {
+      "kind": "document",
+      "phase": "S",
+      "scope": "a",
+      "prediction": "release",
+      "proposed": true,
+      "challenge": false,
+      "before": "11",
+      "sham": "11",
+      "after": "00",
+      "fixed": "11",
+      "activePhysicalEdges": 7,
+      "source": [
+        "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+        "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)"
+      ],
+      "token": 4,
+      "fixedEdges": 0
+    },
+    {
+      "kind": "document",
+      "phase": "L",
+      "scope": "b",
+      "prediction": "retained",
+      "proposed": false,
+      "challenge": false,
+      "before": "11",
+      "sham": "11",
+      "after": "11",
+      "fixed": "11",
+      "activePhysicalEdges": 3,
+      "source": [
+        "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+        "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)"
+      ],
+      "token": 8,
+      "fixedEdges": 0
+    },
+    {
+      "kind": "slot",
+      "phase": "S",
+      "scope": "a",
+      "prediction": "release",
+      "proposed": true,
+      "challenge": false,
+      "before": "11",
+      "sham": "11",
+      "after": "00",
+      "fixed": "00",
+      "activePhysicalEdges": 2,
+      "source": [
+        "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+        "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)"
+      ],
+      "token": 1,
+      "fixedEdges": 0
+    },
+    {
+      "kind": "slot",
+      "phase": "L",
+      "scope": "b",
+      "prediction": "retained",
+      "proposed": false,
+      "challenge": false,
+      "before": "11",
+      "sham": "11",
+      "after": "11",
+      "fixed": "11",
+      "activePhysicalEdges": 1,
+      "source": [
+        "at Proxy.extend (@tiptap/core/src/Extendable.ts:597:10)",
+        "at Proxy.extend (@tiptap/core/src/Extension.ts:53:18)"
+      ],
+      "token": 2,
+      "fixedEdges": 0
+    },
+    {
+      "kind": "provider",
+      "phase": "S",
+      "scope": "a",
+      "prediction": "unknown",
+      "proposed": false,
+      "challenge": false,
+      "before": "11",
+      "sham": "11",
+      "after": "11",
+      "fixed": "00",
+      "activePhysicalEdges": 2,
+      "source": [
+        "y-websocket/src/y-websocket.js:280:14"
+      ],
+      "token": 1,
+      "fixedEdges": 0
+    },
+    {
+      "kind": "provider",
+      "phase": "L",
+      "scope": "b",
+      "prediction": "unknown",
+      "proposed": false,
+      "challenge": false,
+      "before": "11",
+      "sham": "11",
+      "after": "11",
+      "fixed": "00",
+      "activePhysicalEdges": 2,
+      "source": [
+        "y-websocket/src/y-websocket.js:280:14"
+      ],
+      "token": 2,
+      "fixedEdges": 0
+    },
+    {
+      "kind": "export-first",
+      "phase": "S",
+      "scope": "a",
+      "prediction": "release",
+      "proposed": true,
+      "challenge": false,
+      "before": "11",
+      "sham": "11",
+      "after": "00",
+      "fixed": "11",
+      "activePhysicalEdges": 7,
+      "source": [
+        "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+        "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)"
+      ],
+      "token": 4,
+      "fixedEdges": 0
+    },
+    {
+      "kind": "export-first",
+      "phase": "L",
+      "scope": "b",
+      "prediction": "retained",
+      "proposed": false,
+      "challenge": false,
+      "before": "11",
+      "sham": "11",
+      "after": "11",
+      "fixed": "11",
+      "activePhysicalEdges": 3,
+      "source": [
+        "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+        "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)"
+      ],
+      "token": 8,
+      "fixedEdges": 0
+    },
+    {
+      "kind": "export-first",
+      "phase": "X",
+      "scope": "b",
+      "prediction": "retained",
+      "proposed": false,
+      "challenge": false,
+      "before": "11",
+      "sham": "11",
+      "after": "11",
+      "fixed": "11",
+      "activePhysicalEdges": 3,
+      "source": [
+        "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+        "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)"
+      ],
+      "token": 8,
+      "fixedEdges": 0
+    },
+    {
+      "kind": "cut-first",
+      "phase": "S",
+      "scope": "a",
+      "prediction": "release",
+      "proposed": true,
+      "challenge": false,
+      "before": "11",
+      "sham": "11",
+      "after": "00",
+      "fixed": "11",
+      "activePhysicalEdges": 7,
+      "source": [
+        "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+        "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)"
+      ],
+      "token": 4,
+      "fixedEdges": 0
+    },
+    {
+      "kind": "cut-first",
+      "phase": "L",
+      "scope": "b",
+      "prediction": "retained",
+      "proposed": false,
+      "challenge": true,
+      "before": "11",
+      "sham": "11",
+      "after": "11",
+      "fixed": "11",
+      "activePhysicalEdges": 3,
+      "source": [
+        "at new UndoManager (yjs/src/utils/UndoManager.js:269:14)",
+        "at Plugin.init (@tiptap/y-tiptap/src/plugins/undo-plugin.js:37:43)"
+      ],
+      "token": 8,
+      "fixedEdges": 0
+    },
+    {
+      "kind": "cut-first",
+      "phase": "X",
+      "scope": "b",
+      "prediction": "no-unique-edge",
+      "proposed": false,
+      "challenge": false,
+      "before": "11",
+      "sham": "11",
+      "after": "11",
+      "fixed": "11",
+      "activePhysicalEdges": 2,
+      "source": [],
+      "token": null,
+      "fixedEdges": 0
+    }
+  ],
+  "healthy": true,
+  "vetoes": []
+}
