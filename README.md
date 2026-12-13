@@ -47,6 +47,8 @@ node src/cli.mjs experiment suggest --source experiments/controls/r1.ts --mappin
 
 The suggestion command only emits a proposed procedure. It requires matching metadata to describe a route or a request. The local AST checks remain separate from runtime diagnosis.
 
+The [second-owner control](experiments/second-owner/README.md) tests an export registry that holds a panel after its own subscription has been removed. Run `node --test test/second-owner.test.mjs` to check both the optional static hint and live Node behavior.
+
 ### Resume a run as an engineer or an agent
 
 To run new Meta MemLab analysis, install with

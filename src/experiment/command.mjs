@@ -9,7 +9,7 @@ import { schedule, digest } from './protocol.mjs';
 
 const options = {
   validate: ['--manifest'], run: ['--manifest', '--output'], capture: ['--manifest', '--output'],
-  analyze: ['--run'], score: ['--run'], verify: ['--run'], static: ['--source', '--filter'],
+  analyze: ['--run'], score: ['--run'], verify: ['--run'], static: ['--source', '--filter', '--registry'],
   suggest: ['--source', '--mapping']
 };
 
@@ -36,10 +36,17 @@ export async function experiment([stage, ...args]) {
   }
   if (stage === 'static') {
     assert.ok(source, 'Expected --source');
-    if (statSync(source).isDirectory())
+    if (statSync(source).isDirectory()) {
+      assert.ok(!opts['--registry'], '--registry requires a single file');
       return (await import('./static-directory.mjs')).scanDirectory(source, opts['--filter']);
+    }
     assert.ok(!opts['--filter'], '--filter requires a directory');
-    return (await import('./static.mjs')).inspectSource(source);
+    const report = (await import('./static.mjs')).inspectSource(source);
+    if (opts['--registry']) {
+      const { registryHint } = await import('./registry.mjs');
+      report.registryHint = registryHint(source, opts['--registry'], report.sha256);
+    }
+    return report;
   }
   if (options[stage].includes('--run')) {
     assert.ok(existing, 'Expected --run');

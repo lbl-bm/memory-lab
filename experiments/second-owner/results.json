@@ -1,0 +1,96 @@
+{
+  "node": "v24.22.3",
+  "v8": "13.6.233.17-node.63",
+  "source": "381456c50de8a1867709c7e037d7c922e746d0499d2e06cd900238f0f244d403",
+  "driver": "4433b6960965d885291e079fb0d46dee482b4b0ca3f5e5f6a8d9db70a869c04d",
+  "gcTurns": 3,
+  "rows": [
+    {
+      "policy": "stale",
+      "cleanup": {
+        "calls": 1,
+        "removedExact": true
+      },
+      "afterClose": {
+        "response": "page-1",
+        "alive": true,
+        "mapPath": [
+          70697,
+          "table",
+          120495,
+          "9",
+          106973
+        ],
+        "callbackGone": true,
+        "siblingReply": "B-2",
+        "sha256": "4133f05098f6b72fb0c3a1888f063c1d1c55fd4c6119b45f85c1a7c52f9d666c",
+        "boundary": "past-completion"
+      },
+      "afterWait": true,
+      "afterRelease": {
+        "response": "page-1",
+        "alive": false,
+        "mapPath": null,
+        "callbackGone": true,
+        "siblingReply": "B-3",
+        "sha256": "c504d0d926b3ee4a40a1e0fa07e5d69c40ed727281bbf15e45eea01b93cb7239"
+      }
+    },
+    {
+      "policy": "on-time",
+      "cleanup": {
+        "calls": 1,
+        "removedExact": true
+      },
+      "afterClose": {
+        "response": "page-1",
+        "alive": false,
+        "mapPath": null,
+        "callbackGone": true,
+        "siblingReply": "B-5",
+        "sha256": "17841fde18985738d0066ac78c3e0d9bc525172a3bd8e4658ed1b8a611f8024b",
+        "boundary": "released"
+      },
+      "afterWait": false,
+      "afterRelease": {
+        "response": "page-1",
+        "alive": false,
+        "mapPath": null,
+        "callbackGone": true,
+        "siblingReply": "B-6",
+        "sha256": "1942925afc708a35bf03db827161ea411cc6fd3640ee50ea49c5223bd651124c"
+      }
+    },
+    {
+      "policy": "deferred",
+      "cleanup": {
+        "calls": 1,
+        "removedExact": true
+      },
+      "afterClose": {
+        "response": null,
+        "alive": true,
+        "mapPath": [
+          70697,
+          "table",
+          120495,
+          "15",
+          151313
+        ],
+        "callbackGone": true,
+        "siblingReply": "B-8",
+        "sha256": "d6227d496e1c3d1fe0335e573d4a8b7c7580e9cc55cd1b3a48eff25ef668bed5",
+        "boundary": "export-pending"
+      },
+      "afterWait": true,
+      "afterRelease": {
+        "response": "page-1",
+        "alive": false,
+        "mapPath": null,
+        "callbackGone": true,
+        "siblingReply": "B-9",
+        "sha256": "92fde53ee13b07b4cbbd53b964dbe34c47f56e00e6e6c1f92b48f3efa831c88c"
+      }
+    }
+  ]
+}

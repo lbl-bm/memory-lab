@@ -41,6 +41,7 @@ help.commands.push('handoff --run <run-directory> [--analysis <analysis.json>] [
 help.commands.push('experiment validate|capture|run --manifest <file> [--output <parent-directory>]');
 help.commands.push('experiment analyze|score|verify --run <experiment-directory>');
 help.commands.push('experiment static --source <file|directory> [--filter all|subscribe]');
+help.commands.push('experiment static --source <file.ts> --registry <exported-map-name>');
 help.commands.push('experiment suggest --source <file> [--mapping <mapping.json>]');
 help.commands.push('paths --snapshot <file> --node-id <safe-integer> --root-ids <comma-separated-ids> --output <parent-directory> [--edge-policy exclude-weak|all-literal] [--max-depth 0..64] [--max-nodes 1..50000] [--max-edges 0..200000]');
 
