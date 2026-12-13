@@ -1,0 +1,16 @@
+{
+  "name": "memory-lab-undo-baseline",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "benchmark": "node run.mjs",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "@codemirror/state": "6.5.4",
+    "@codemirror/view": "6.39.14",
+    "yjs": "13.5.49",
+    "jsdom": "26.1.0",
+    "esbuild": "0.24.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion":"1.0.0","id":"P06-component","protocol":"2bb6e602a0bcad7b3deaf5c73d59f831d4a8a0f4","calibrationOnly":true,
+  "repository":"https://github.com/jupyterlab/jupyterlab","pr":19370,"upstreamDir":"packages/codemirror/src/extensions",
+  "sharedBlob":"65f5b3ffbe234d4223b5ae0739ce298e85f41686",
+  "variants":[
+    {"name":"before","commit":"cfc5f63ac7348cbbda751d6a022297141ce4b0e3","pluginBlob":"bbaf78bfb0daff714267455d1a94afb48405a8f6","yarnBlob":"d47d2f1d36bc370b5bef287b04c421645fb654d8"},
+    {"name":"fixed","commit":"738dbb182c197f545e49ad9ca07e563e313017f1","pluginBlob":"bc06ea3787da9967a45cddf8badfc0a02f93ff7e","yarnBlob":"eb3880c771f3c167ad6799ddbedf13ab54baa9b0"}
+  ],
+  "runtime":{"node":"24.22.3","timezone":"UTC","dependencies":{"@codemirror/view":"6.39.14","@codemirror/state":"6.5.4","yjs":"13.5.49","jsdom":"26.1.0","esbuild":"0.24.0"}},
+  "workflow":{"fixture":"one shared text, three mirrors, one active peer, one late control","selection":1,"initial":"abc","edits":["X","Y"],"rounds":3,"action":"change selection, dispose and replace a mirror","expected":"abcX","settleMs":35,"gc":3,"sham":true,"probeOff":true},
+  "checkpoints":[["baseline",0],["back",1],["back",2],["target",3],["back",3],["followup",3]],
+  "tracks":{"mounted":[0,3,5],"series":[0,1,2,4,5]},
+  "budget":{"wallMs":120000,"maxBuffer":8388608,"oldSpaceMiB":512,"reportEndpoints":20,"top":3},
+  "common":{"source":null,"sourceMaps":null,"runtimeCue":null,"static":null,"contract":null},
+  "A":["find-leaks","find-leaks-selected-js-objects"],"B":"candidates","supplement":"analyze unbound-object",
+  "C":"unsupported","D":"unsupported"
+}
