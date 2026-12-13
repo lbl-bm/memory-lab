@@ -1,0 +1,408 @@
+{
+  "scope": "retrospective-mounted-only",
+  "decisionEligible": false,
+  "result": [
+    {
+      "caseId": "P01",
+      "build": "before",
+      "sha256": [
+        "6c9bc820a1209db020e1a6933f4ad9da7799375429ebe0acf4bf79cec4ec306a",
+        "8ee9a52bf818da7b908f3d51be38e487198f1003c1ba1875c26fd2d91701081e",
+        "4ee28f5a8e6fe4351c743c4ecbb122204d88b04a195c5d4dfb03907d65d06bbe"
+      ],
+      "positiveCount": 3,
+      "rows": [
+        {
+          "profile": "A-default",
+          "status": "abstain",
+          "sampled": false,
+          "directRanks": [
+            null,
+            null,
+            null
+          ],
+          "intermediateRanks": [
+            null,
+            null,
+            null
+          ],
+          "controlRanks": [
+            null,
+            null,
+            null
+          ],
+          "endpoints": 0,
+          "savedMs": 7414,
+          "reportBytes": 94
+        },
+        {
+          "profile": "A-selected",
+          "status": "completed",
+          "sampled": true,
+          "directRanks": [
+            null,
+            null,
+            null
+          ],
+          "intermediateRanks": [
+            3,
+            null,
+            null
+          ],
+          "controlRanks": [
+            null,
+            null,
+            null
+          ],
+          "endpoints": 10,
+          "savedMs": 5241,
+          "reportBytes": 10032
+        },
+        {
+          "profile": "X",
+          "status": "limited",
+          "sampled": null,
+          "directRanks": [
+            null,
+            null,
+            null
+          ],
+          "intermediateRanks": [
+            11,
+            53,
+            33
+          ],
+          "controlRanks": [
+            null,
+            null,
+            null
+          ],
+          "endpoints": 64,
+          "savedMs": 3223,
+          "reportBytes": 36266
+        }
+      ],
+      "native": "unsupported",
+      "memsafe": "unsupported",
+      "source": null,
+      "safeRepair": null
+    },
+    {
+      "caseId": "P01",
+      "build": "fixed",
+      "sha256": [
+        "3b0fc13d625afda1d77f32cb32c512491bd4d3d876044fa52bf764494f7f2e5f",
+        "32ef12288c9b08943067360ebc7ff8d00175532a44564a529db5e0663ba8f37a",
+        "78c85fb359db807d17dba727fb6c77e739e6cba9c868130b6f5ce26ff566614a"
+      ],
+      "positiveCount": 0,
+      "rows": [
+        {
+          "profile": "A-default",
+          "status": "abstain",
+          "sampled": false,
+          "directRanks": null,
+          "intermediateRanks": null,
+          "controlRanks": [
+            null,
+            null,
+            null
+          ],
+          "endpoints": 0,
+          "savedMs": 5272,
+          "reportBytes": 94
+        },
+        {
+          "profile": "A-selected",
+          "status": "completed",
+          "sampled": true,
+          "directRanks": null,
+          "intermediateRanks": null,
+          "controlRanks": [
+            null,
+            null,
+            null
+          ],
+          "endpoints": 6,
+          "savedMs": 5764,
+          "reportBytes": 5488
+        },
+        {
+          "profile": "X",
+          "status": "limited",
+          "sampled": null,
+          "directRanks": null,
+          "intermediateRanks": null,
+          "controlRanks": [
+            null,
+            null,
+            null
+          ],
+          "endpoints": 64,
+          "savedMs": 2404,
+          "reportBytes": 26489
+        }
+      ],
+      "native": "unsupported",
+      "memsafe": "unsupported",
+      "source": null,
+      "safeRepair": null
+    },
+    {
+      "caseId": "P02",
+      "build": "before",
+      "sha256": [
+        "948d82e651c2ea671bd8657ba0ca4afde1cd63fe40e4b408544c5a04cccc506d",
+        "b97e5fa589020018d31bad9012b736f218cb33705bc4f7075f7c35ec90223b45",
+        "21e1641d25b6c51cf04ba1edb56f6d384eddf54cbd154e8d9b2d9f9465e28059"
+      ],
+      "positiveCount": 1,
+      "rows": [
+        {
+          "profile": "A-default",
+          "status": "abstain",
+          "sampled": false,
+          "directRanks": [
+            null
+          ],
+          "intermediateRanks": [
+            null
+          ],
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 0,
+          "savedMs": 3900,
+          "reportBytes": 94
+        },
+        {
+          "profile": "A-selected",
+          "status": "completed",
+          "sampled": false,
+          "directRanks": [
+            null
+          ],
+          "intermediateRanks": [
+            2
+          ],
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 9,
+          "savedMs": 5207,
+          "reportBytes": 7989
+        },
+        {
+          "profile": "X",
+          "status": "limited",
+          "sampled": null,
+          "directRanks": [
+            50
+          ],
+          "intermediateRanks": [
+            27
+          ],
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 63,
+          "savedMs": 3567,
+          "reportBytes": 25624
+        }
+      ],
+      "native": "unsupported",
+      "memsafe": "unsupported",
+      "source": null,
+      "safeRepair": null
+    },
+    {
+      "caseId": "P02",
+      "build": "fixed",
+      "sha256": [
+        "224ca4980f5110ebbd180cecae46f2b27835859179c4a79a392d1e57a4699b6c",
+        "1ac2e3e446e61b45ab4331e97a5195776f1d93e9af0f54f6bb8e6eeb2cd7d395",
+        "8c69e78f0bea9cd78b173b94b1b50c1bdf49ff09aaf7564990c1ae0756d2fd51"
+      ],
+      "positiveCount": 0,
+      "rows": [
+        {
+          "profile": "A-default",
+          "status": "abstain",
+          "sampled": false,
+          "directRanks": null,
+          "intermediateRanks": null,
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 0,
+          "savedMs": 3606,
+          "reportBytes": 94
+        },
+        {
+          "profile": "A-selected",
+          "status": "completed",
+          "sampled": false,
+          "directRanks": null,
+          "intermediateRanks": null,
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 7,
+          "savedMs": 3850,
+          "reportBytes": 6103
+        },
+        {
+          "profile": "X",
+          "status": "limited",
+          "sampled": null,
+          "directRanks": null,
+          "intermediateRanks": null,
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 45,
+          "savedMs": 3363,
+          "reportBytes": 18672
+        }
+      ],
+      "native": "unsupported",
+      "memsafe": "unsupported",
+      "source": null,
+      "safeRepair": null
+    },
+    {
+      "caseId": "P03",
+      "build": "before",
+      "sha256": [
+        "a48a41a78a0cee2ad6f2a1a91219925af3e03317549d64904fe3bed9d91474bc",
+        "ceec4475aa3a1f07735b7d82f257c2f19c0bfa44a0479ff4659ba95e85fd67e9",
+        "9033e8e13b49cb1a6f0d56a1f089d0ae698181cd2c37ef19ae0c944f3a131e71"
+      ],
+      "positiveCount": 3,
+      "rows": [
+        {
+          "profile": "A-default",
+          "status": "abstain",
+          "sampled": false,
+          "directRanks": [
+            null,
+            null,
+            null
+          ],
+          "intermediateRanks": [
+            null,
+            null,
+            null
+          ],
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 0,
+          "savedMs": 2858,
+          "reportBytes": 94
+        },
+        {
+          "profile": "A-selected",
+          "status": "completed",
+          "sampled": false,
+          "directRanks": [
+            null,
+            null,
+            null
+          ],
+          "intermediateRanks": [
+            null,
+            null,
+            null
+          ],
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 5,
+          "savedMs": 3000,
+          "reportBytes": 4501
+        },
+        {
+          "profile": "X",
+          "status": "limited",
+          "sampled": null,
+          "directRanks": [
+            60,
+            59,
+            58
+          ],
+          "intermediateRanks": [
+            null,
+            null,
+            null
+          ],
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 64,
+          "savedMs": 2650,
+          "reportBytes": 17571
+        }
+      ],
+      "native": "unsupported",
+      "memsafe": "unsupported",
+      "source": null,
+      "safeRepair": null
+    },
+    {
+      "caseId": "P03",
+      "build": "after",
+      "sha256": [
+        "1267552f0a6504d7afc5f536778e2b17cfe848c8d6537e76944e5593fa7e1cbc",
+        "6d9977e22d862872656f0316d4bd38e093775ae0f24b8dab50a4e2e8fe06b28a",
+        "94249de0e72bb9fb8bd1a070bc7ffe6841db7f713b28fab7223599588a54ecdb"
+      ],
+      "positiveCount": 0,
+      "rows": [
+        {
+          "profile": "A-default",
+          "status": "abstain",
+          "sampled": false,
+          "directRanks": null,
+          "intermediateRanks": null,
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 0,
+          "savedMs": 2866,
+          "reportBytes": 94
+        },
+        {
+          "profile": "A-selected",
+          "status": "completed",
+          "sampled": false,
+          "directRanks": null,
+          "intermediateRanks": null,
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 4,
+          "savedMs": 2673,
+          "reportBytes": 3339
+        },
+        {
+          "profile": "X",
+          "status": "limited",
+          "sampled": null,
+          "directRanks": null,
+          "intermediateRanks": null,
+          "controlRanks": [
+            null
+          ],
+          "endpoints": 50,
+          "savedMs": 1871,
+          "reportBytes": 17280
+        }
+      ],
+      "native": "unsupported",
+      "memsafe": "unsupported",
+      "source": null,
+      "safeRepair": null
+    }
+  ]
+}

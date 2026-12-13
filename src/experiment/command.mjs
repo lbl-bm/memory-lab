@@ -51,6 +51,8 @@ export async function experiment([stage, ...args]) {
   if (options[stage].includes('--run')) {
     assert.ok(existing, 'Expected --run');
     const root = realpathSync(existing);
+    if (stage === 'verify' && existsSync(join(root, 'decision.json')))
+      return (await import('../../experiments/decision/run.mjs')).verify(root);
     if (stage === 'verify' && existsSync(join(root, 'controls.json')))
       return (await import('./controls.mjs')).verifyControls(root);
     if (stage === 'analyze') return analyze(root);
@@ -58,6 +60,12 @@ export async function experiment([stage, ...args]) {
   }
   assert.ok(manifest, 'Expected --manifest');
   const m = read(manifest);
+  if (m.name === 'public-retention-pilot') {
+    const { validate } = await import('../../experiments/decision/protocol.mjs');
+    if (stage === 'validate') return validate(m);
+    if (stage !== 'run') return { status:'unsupported', reason:'Decision calibration requires one-shot run' };
+    return (await import('../../experiments/decision/run.mjs')).run(m,output);
+  }
   if (m.schemaVersion === '1.1.0') {
     const { plan } = await import('./controls-protocol.mjs');
     if (stage === 'validate') return { status: 'completed', manifestHash: digest(m), jobs: plan(m).jobs };

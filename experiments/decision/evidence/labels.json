@@ -1,0 +1,222 @@
+[
+  {
+    "epoch": "3f89754d-2095-4cfd-96ad-e13086499c1e",
+    "behavior": {
+      "version": "3.22.5",
+      "atReturns": [
+        [
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        [
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        [
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ]
+      ],
+      "after": [
+        [
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "wait": [
+        [
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "replaced": [
+        [
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false
+        ]
+      ],
+      "peer": true,
+      "next": true
+    },
+    "probeParity": true,
+    "receiver": 625757,
+    "victim": 628227,
+    "edge": [
+      422919,
+      "0afbc7c3c11c0f7d165fc3801ee0a4f400832fcb600a05f20d7d6a2d860711da",
+      625757
+    ],
+    "shared": [
+      320875,
+      "0afbc7c3c11c0f7d165fc3801ee0a4f400832fcb600a05f20d7d6a2d860711da",
+      194119
+    ],
+    "write": "@tiptap/core/src/Extendable.ts:597:10",
+    "release": null
+  },
+  {
+    "epoch": "3f5fc1da-87e1-45d7-ac77-4e76fd2aed16",
+    "behavior": {
+      "version": "3.23.1",
+      "atReturns": [
+        [
+          [
+            false,
+            false,
+            false
+          ]
+        ],
+        [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ]
+        ],
+        [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false
+          ]
+        ]
+      ],
+      "after": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "wait": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "replaced": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "peer": true,
+      "next": true
+    },
+    "probeParity": true,
+    "receiver": null,
+    "victim": null,
+    "edge": null,
+    "shared": [
+      559417,
+      "0afbc7c3c11c0f7d165fc3801ee0a4f400832fcb600a05f20d7d6a2d860711da",
+      425397
+    ],
+    "write": "@tiptap/core/src/Extendable.ts:599:10",
+    "release": "@tiptap/core/src/ExtensionManager.ts:388:18"
+  }
+]

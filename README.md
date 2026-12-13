@@ -49,6 +49,8 @@ The suggestion command only emits a proposed procedure. It requires matching met
 
 The [second-owner control](experiments/second-owner/README.md) tests an export registry that holds a panel after its own subscription has been removed. Run `node --test test/second-owner.test.mjs` to check both the optional static hint and live Node behavior.
 
+The [engine investment pilot](experiments/decision/README.md) separates public calibration from independent browser cases. [Recorded results](experiments/decision/REPORT.md) distinguish candidate endpoints, ownership edges, verified source responsibility and safe repairs. Verify the saved run with `node src/cli.mjs experiment verify --run experiments/decision/evidence`.
+
 ### Resume a run as an engineer or an agent
 
 To run new Meta MemLab analysis, install with
