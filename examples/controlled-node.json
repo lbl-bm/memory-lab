@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "scenario": "shared-queue",
+  "seed": 17,
+  "phases": ["baseline", "target", "followup"],
+  "settleMs": 10,
+  "gc": 3,
+  "evidence": "off",
+  "variants": ["retain", "release-one", "clear-all"]
+}
