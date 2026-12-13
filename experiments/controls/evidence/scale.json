@@ -1,0 +1,214 @@
+{
+  "seed": 70317,
+  "generationMs": 1300.89039,
+  "platform": {
+    "node": "v24.22.3",
+    "platform": "linux",
+    "arch": "x64",
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "quota": "400000 100000",
+    "ramBytes": 17179869184,
+    "maxOldSpaceMiB": 1024
+  },
+  "samples": [
+    {
+      "label": "generated",
+      "filter": "all",
+      "totals": {
+        "files": 2048,
+        "bytes": 39468353,
+        "nonblankLines": 1018398,
+        "programs": 2048,
+        "suspect": 17,
+        "paired": 17,
+        "unknown": 48
+      },
+      "compiler": "6.0.3",
+      "timings": {
+        "startupMs": 3226.950186,
+        "scanMs": 126617.753325,
+        "compilerMs": 124459.93579900006,
+        "cpu": {
+          "user": 171069122,
+          "system": 6942808
+        },
+        "peakRssKiB": 428832
+      },
+      "wallMs": 129982.44428199998,
+      "corpusSha256": "a19b44aa281c90a8a91d626043a3147792e490b387f710c85305d1f986b9fe95",
+      "findingHash": "74f069e635fd3a625f3d95b4c4c8d63fd91d2ce6971d1c2cfeed5f4d2e26ff58",
+      "checkedLabels": 82
+    },
+    {
+      "label": "generated",
+      "filter": "all",
+      "totals": {
+        "files": 2048,
+        "bytes": 39468353,
+        "nonblankLines": 1018398,
+        "programs": 2048,
+        "suspect": 17,
+        "paired": 17,
+        "unknown": 48
+      },
+      "compiler": "6.0.3",
+      "timings": {
+        "startupMs": 1469.315243,
+        "scanMs": 103923.09980099999,
+        "compilerMs": 102162.87839700017,
+        "cpu": {
+          "user": 140553837,
+          "system": 2750866
+        },
+        "peakRssKiB": 427220
+      },
+      "wallMs": 105522.312076,
+      "corpusSha256": "a19b44aa281c90a8a91d626043a3147792e490b387f710c85305d1f986b9fe95",
+      "findingHash": "74f069e635fd3a625f3d95b4c4c8d63fd91d2ce6971d1c2cfeed5f4d2e26ff58",
+      "checkedLabels": 82
+    },
+    {
+      "label": "generated",
+      "filter": "subscribe",
+      "totals": {
+        "files": 2048,
+        "bytes": 39468353,
+        "nonblankLines": 1018398,
+        "programs": 82,
+        "suspect": 17,
+        "paired": 17,
+        "unknown": 48
+      },
+      "compiler": "6.0.3",
+      "timings": {
+        "startupMs": 1453.706761,
+        "scanMs": 7828.666934000001,
+        "compilerMs": 7077.9252620000025,
+        "cpu": {
+          "user": 13068086,
+          "system": 1350314
+        },
+        "peakRssKiB": 402660
+      },
+      "wallMs": 9419.884113000007,
+      "corpusSha256": "a19b44aa281c90a8a91d626043a3147792e490b387f710c85305d1f986b9fe95",
+      "findingHash": "74f069e635fd3a625f3d95b4c4c8d63fd91d2ce6971d1c2cfeed5f4d2e26ff58",
+      "checkedLabels": 82
+    },
+    {
+      "label": "rxjs@7.8.1",
+      "filter": "all",
+      "totals": {
+        "files": 251,
+        "bytes": 817572,
+        "nonblankLines": 20279,
+        "programs": 251,
+        "suspect": 0,
+        "paired": 0,
+        "unknown": 124
+      },
+      "compiler": "6.0.3",
+      "timings": {
+        "startupMs": 1873.942602,
+        "scanMs": 4038.1330580000003,
+        "compilerMs": 3173.182427000008,
+        "cpu": {
+          "user": 6980453,
+          "system": 989646
+        },
+        "peakRssKiB": 299272
+      },
+      "wallMs": 6007.341260999994,
+      "corpusSha256": "7d5cc7e23bd3e00e2631ca74ffe53e564384067ddcde902cc47a5df322fa72d0",
+      "findingHash": "50554327bbed7b2e13c0cb5e481d6f0e648f1bee5621b1d4f96d1acc310cc668",
+      "checkedLabels": null
+    },
+    {
+      "label": "rxjs@7.8.1",
+      "filter": "subscribe",
+      "totals": {
+        "files": 251,
+        "bytes": 817572,
+        "nonblankLines": 20279,
+        "programs": 181,
+        "suspect": 0,
+        "paired": 0,
+        "unknown": 124
+      },
+      "compiler": "6.0.3",
+      "timings": {
+        "startupMs": 1750.032357,
+        "scanMs": 3949.242421,
+        "compilerMs": 3794.115537999996,
+        "cpu": {
+          "user": 6891727,
+          "system": 1063275
+        },
+        "peakRssKiB": 297796
+      },
+      "wallMs": 5807.18295799999,
+      "corpusSha256": "7d5cc7e23bd3e00e2631ca74ffe53e564384067ddcde902cc47a5df322fa72d0",
+      "findingHash": "50554327bbed7b2e13c0cb5e481d6f0e648f1bee5621b1d4f96d1acc310cc668",
+      "checkedLabels": null
+    },
+    {
+      "label": "@tiptap/core@3.23.6",
+      "filter": "all",
+      "totals": {
+        "files": 192,
+        "bytes": 436342,
+        "nonblankLines": 12864,
+        "programs": 192,
+        "suspect": 0,
+        "paired": 0,
+        "unknown": 0
+      },
+      "compiler": "6.0.3",
+      "timings": {
+        "startupMs": 1572.555873,
+        "scanMs": 4793.818643,
+        "compilerMs": 4058.4105410000066,
+        "cpu": {
+          "user": 7629206,
+          "system": 1551080
+        },
+        "peakRssKiB": 295780
+      },
+      "wallMs": 6438.792234000022,
+      "corpusSha256": "c2fbd54c977a48b9db874a50ad4f27e765dc28abbc07cc8b60cf4a2bd65a34c9",
+      "findingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "checkedLabels": null
+    },
+    {
+      "label": "@tiptap/core@3.23.6",
+      "filter": "subscribe",
+      "totals": {
+        "files": 192,
+        "bytes": 436342,
+        "nonblankLines": 12864,
+        "programs": 2,
+        "suspect": 0,
+        "paired": 0,
+        "unknown": 0
+      },
+      "compiler": "6.0.3",
+      "timings": {
+        "startupMs": 1611.100589,
+        "scanMs": 569.5535910000001,
+        "compilerMs": 529.253831,
+        "cpu": {
+          "user": 2362461,
+          "system": 450506
+        },
+        "peakRssKiB": 178336
+      },
+      "wallMs": 2335.8994110000203,
+      "corpusSha256": "c2fbd54c977a48b9db874a50ad4f27e765dc28abbc07cc8b60cf4a2bd65a34c9",
+      "findingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "checkedLabels": null
+    }
+  ],
+  "scanner": "37bada692e56e2646a1a94777e48bd0996063b4c9c0f21bbde1cbb516300011e",
+  "directory": "6c2b6addb185e650a47f458b57ceba38c92bfb81bf874b3faad35c8a53b67be6",
+  "generator": "0af4511b71d157290b00b40b0bc95d35a52dc1a952d4aaa99fa11557d8722544"
+}

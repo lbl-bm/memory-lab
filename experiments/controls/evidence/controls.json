@@ -1,0 +1,6102 @@
+{
+  "manifest": {
+    "schemaVersion": "1.1.0",
+    "scenario": "paired-invocations",
+    "base": "controlled/manifest.json",
+    "baseSha256": "6b62651e050005f8dca16ae7e6c37ea59e70951c6435e16392d5a542ee5a013b",
+    "reference": {
+      "revision": "r1",
+      "sample": "export",
+      "born": "after",
+      "gate": "ready",
+      "worker": "reused",
+      "warmed": true,
+      "probe": true
+    },
+    "changes": [
+      [
+        "fixed",
+        "reference",
+        "revision",
+        "r2"
+      ],
+      [
+        "broad",
+        "fixed",
+        "revision",
+        "r3"
+      ],
+      [
+        "normal",
+        "reference",
+        "sample",
+        "preview"
+      ],
+      [
+        "late",
+        "fixed",
+        "gate",
+        "timeout"
+      ],
+      [
+        "early",
+        "reference",
+        "born",
+        "before"
+      ],
+      [
+        "earlyFixed",
+        "early",
+        "revision",
+        "r2"
+      ],
+      [
+        "noProbe",
+        "reference",
+        "probe",
+        false
+      ],
+      [
+        "unwarmed",
+        "reference",
+        "warmed",
+        false
+      ],
+      [
+        "fresh",
+        "unwarmed",
+        "worker",
+        "fresh"
+      ]
+    ],
+    "captureFirstRepeat": [
+      "reference",
+      "fixed",
+      "early",
+      "earlyFixed",
+      "noProbe"
+    ],
+    "timeoutMs": 25,
+    "source": {
+      "workspace": "off",
+      "sourceMaps": "off"
+    },
+    "evidence": [
+      "raw-actions",
+      "runtime",
+      "manual"
+    ]
+  },
+  "base": {
+    "schemaVersion": "1.0.0",
+    "scenario": {
+      "driver": "node-invoke",
+      "id": "render",
+      "version": "1.0.0"
+    },
+    "build": {
+      "id": "local-render",
+      "version": "1.0.0",
+      "revision": "r1"
+    },
+    "runtime": {
+      "node": "24.22.3",
+      "flags": [
+        "--expose-gc"
+      ],
+      "timezone": "UTC"
+    },
+    "input": {
+      "sample": "export",
+      "seed": 217,
+      "size": 64
+    },
+    "load": {
+      "callsPerCycle": 6,
+      "concurrency": 2,
+      "warmupCycles": 1,
+      "warmupSample": "preview",
+      "cycles": 3,
+      "repetitions": 2
+    },
+    "checkpoints": {
+      "mode": "series",
+      "baseline": {
+        "settleMs": 10,
+        "gc": 2
+      },
+      "target": {
+        "settleMs": 10,
+        "gc": 2
+      },
+      "final": {
+        "settleMs": 10,
+        "gc": 2
+      },
+      "back": {
+        "settleMs": 10,
+        "gc": 2
+      },
+      "followup": {
+        "settleMs": 30,
+        "gc": 3
+      }
+    },
+    "siblings": [
+      {
+        "vary": "build.revision",
+        "value": "r2"
+      },
+      {
+        "vary": "input.sample",
+        "value": "preview"
+      }
+    ],
+    "comparison": {
+      "phases": [
+        "baseline",
+        "target",
+        "followup"
+      ],
+      "evidence": "off"
+    },
+    "tools": {
+      "meta": {
+        "version": "2.0.6",
+        "api": "findLeaksBySnapshotFilePaths",
+        "consoleMode": "SILENT"
+      },
+      "memory": {
+        "version": "0.1.0",
+        "adapter": "triplet-screen",
+        "rootIds": [
+          1
+        ]
+      },
+      "native": {
+        "version": "0.1.0",
+        "command": "candidates",
+        "rootIds": [
+          1
+        ]
+      }
+    }
+  },
+  "contract": {
+    "version": 1,
+    "authority": "synthetic-manual",
+    "resource": "subscription",
+    "deadline": "owner-closed-and-task-complete",
+    "scope": "invocation",
+    "sibling": "session"
+  },
+  "contractHash": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+  "code": {
+    "worker": "7bd2afe1620771f8f4c0aef235fd2f57706210e05c9b403650a5bae7c81797e7",
+    "r1": "9ca4fb8f5210c1a052506b7f37521c2d35299cd5d202acc0af7fa9026f9c4ff6",
+    "r2": "97eb70e1e845cbc94e99d4a3a44afbef4bb223df08178733e609e42b2207a131",
+    "r3": "5670fa2eb0c328cf1bf42b552ad310af4f61e72df04e0cf2d933c26e0c72909d"
+  },
+  "sources": {
+    "files": {
+      "package.json": "af8bc2a83dce2245b8cf00aa00c7fbc193a6bf0df8795897564ba1b75964c09a",
+      "pnpm-lock.yaml": "7c293b76fa573c8bb4fb01c8e15bbe6e71aee338217ee17b10441409c98162e4",
+      "experiments/triplet/screen.mjs": "3b66796fc6a3f2b51cb0f89a8e174d02fb4b74a27dfde7ce552ee8706a657a60",
+      "experiments/controlled/render.mjs": "11c182ad34e4ca753defe84d06883c8ffc5e8abaf399eb3258e2148406cde75c",
+      "experiments/controlled/r1.mjs": "da327eb1abb212269576a8452804433c8967ba824ddecc1b524ab59e5874afeb",
+      "experiments/controlled/r2.mjs": "9e63508596a40c4ce6c012d2761b80fd6d01669d02c44cf74d52688f06832eb6",
+      "src/browser-resources-build.mjs": "409bceb929596e9b2160de6005f4ffa6938e340faca79064e6999ca719e70824",
+      "src/browser-resources-command.mjs": "b80fe2d7736bd05efce67eff1e8f93740313fff3bf09bd7d8da121e8acda6499",
+      "src/browser-resources-worker.mjs": "0dccd9256fb043664566e8504d3a9a41e58867bbabc29e05976ada19a09a316e",
+      "src/browser-sites-build.mjs": "a067e975dfa1409bbafb8f4c6f71febac0a1b34390da17753e33aa89df3982fd",
+      "src/browser-sites-command.mjs": "1e00715d96be60d86e117645b8d5afb8e8a7995a201979c27d5708f5ea0c1d86",
+      "src/browser-sites-worker.mjs": "a8632043f4cbafdf8ec3b6adaa4fafdebe1167d99421936be69feb772a246aeb",
+      "src/build-dependencies.mjs": "2c8ae9de95b152a2ba38cf4cc2f11bb44cf50fe2d689e36e6f158a45386c29e0",
+      "src/build-evidence-cli.mjs": "a347f96b0d912e55e126d03d33354d98957d9a4e486045b774afbca9912b96ef",
+      "src/build-source-capture.mjs": "dc5095187d36dc927c0a74c500f682f9b5fc1711728f17194c6abcecb1ebe16b",
+      "src/call-observer.mjs": "a5ecc00d958844a08f64840b2e6456014239a5d2ac5ffd9d5b65833734937c57",
+      "src/candidate-accounting.mjs": "64ecbfc32dc3b6e2de99bd233d67b1a3a8db42bc1c4c16e8a244d189dc3e99bc",
+      "src/candidate-families.mjs": "d5d73cf6f5c0b692d40dbba61369960aeeeb94390df918cf9504169a40ec87f3",
+      "src/candidate-input.mjs": "1bfa258386c49e0ae03951f05d129f057dd822aa51a28442e4d6bbd6eceb00a8",
+      "src/candidate-paths.mjs": "e9a912b5af3922ae24e69991b7b1c37a8cd76c75403f61052069dcf27faed388",
+      "src/candidate-report.mjs": "a5d702a2b7a6006251e1f9edc1d32ff35bd7dbf374da3e30b10428e5d4e393ea",
+      "src/candidate-source-hints.mjs": "033fa870701f114ba4910a72adc2915eb756422a4f71bcbd503e470569cf7082",
+      "src/candidates-command.mjs": "be6dfc3efa3e7869766a421f0d1d36b9de1b1dca10a76ec9a220c2f6f48a4649",
+      "src/candidates-worker.mjs": "7c6e36531aa60c6cae9159db2333ba3af190fdd98de794a20bc0dac4e72a8df4",
+      "src/candidates.mjs": "01624e71dc6c6cbcbb762a9f2c34b1d5a7c145952e6b039ae87dc455194ec646",
+      "src/capture-evidence.mjs": "e2053b9a97e87d041548be24d5874bb77a04e4b27856ff1730251a2e56bc6f9c",
+      "src/cli.mjs": "6d2d5ab57583a5262b13b6734d72b7511a5999e82b93d06483f8e92f8979c235",
+      "src/config.mjs": "9aa6528ae14fed6225d97003edcd3edd5345786545292fc0e6ab45bb38d73754",
+      "src/deadline.mjs": "b02bca87fdf0a90d657fce64c3bda8d0a5f13fbb8c5d5fe42d27f6b2900748f0",
+      "src/dependency-source.mjs": "1560cd7d7b6d0ccdad84a5d68287c1445140e136cc7eeabb1d62b501d5e54061",
+      "src/diagnostics.mjs": "661bb01983bc1fe1ba4fda6a3f384072cc074e90277d3e1d099c4cdb98982083",
+      "src/dominator-command.mjs": "246b146f70c5d5615112527a8661a9af3d6e4336af842ebf0dd8e5956cf2927a",
+      "src/dominator-worker.mjs": "9fc364f0ada8d000d0afe7faabc190c59bdbad250c5966df52c61f209fa92272",
+      "src/dominator.mjs": "85a84cfe55651b5c7b6464a3f6a31f6ceffb998810524f622948f04d1f1fa0ce",
+      "src/evidence-command.mjs": "7f303ef8c59b49423fb69dd155f9d5404928e23f2938ee99474995d3eb7a8938",
+      "src/evidence-worker.mjs": "a5eed7b4be7d675036d1854dbec27b3c45d2a714d27b589682acdfa9b0f4750b",
+      "src/experiment/capture.mjs": "1e32b94c7cee5ed1c39f5541996147fcd8707793c99ffa511417e10f52457c27",
+      "src/experiment/command.mjs": "f246a09612b6190d665bb8d6749e14e161b47276f27cd1876df3e96ca0fe5aa5",
+      "src/experiment/controls-protocol.mjs": "2a5ca61f47790ae04c3572dc19d144fc4103783c1d041e4f51db07eeba7c51a3",
+      "src/experiment/controls-score.mjs": "88b608f71e34cb3bf8947e3e677a10b5037807c7afaf3e57b026b3474a19ffc9",
+      "src/experiment/controls.mjs": "0c2550b77c665f7d443876d02590616aa68b53d4fe9e7798ab76d3ecb351a9a7",
+      "src/experiment/io.mjs": "853b51c8ead692e09ab7dabb1860bb0e6fe420b271d1c8d2ba0afd1f0b023c05",
+      "src/experiment/node-capture.mjs": "60daa75ac76cf7b7d58400351b59e0ecd7ce8d60dd104b54f54d9402f9802451",
+      "src/experiment/protocol.mjs": "84b966b4d72424cac7b14c4f5b974e4dbc22e18dce342e68549b7ab4deaba90c",
+      "src/experiment/score.mjs": "0305b160b1f3157a390572f776e295c90a3a25fd4a74ff03a4e22683b35de0d8",
+      "src/experiment/spa-aba.mjs": "ed43d70bd3d5767ebb2716c5dfb5adb57dc7ecaee219392116bb38ed7fc1d100",
+      "src/experiment/static-directory.mjs": "6c2b6addb185e650a47f458b57ceba38c92bfb81bf874b3faad35c8a53b67be6",
+      "src/experiment/static.mjs": "37bada692e56e2646a1a94777e48bd0996063b4c9c0f21bbde1cbb516300011e",
+      "src/experiment/suggest.mjs": "b7cab83a5d2e801e5ee9cbcfa80147ffdeb652534f0ede4d2a63a597bc7dbe08",
+      "src/experiment/tools.mjs": "659861bfc01890d0e3df764d00410689975a61d916d27a0fd8c4835ceb3ace17",
+      "src/growth-command.mjs": "ebff916523543ed57bd0d3bdfe46c8ce2a8fbb04dd63088c35d820cdb3ea7120",
+      "src/growth-worker.mjs": "2c5e9149ebd299a3806a95ccde110d49e162fd1e911c4bfeba88151ae5a6facc",
+      "src/handoff.mjs": "8df71b0b69bfed51654fe1eb35c49561092cda3ffdd99415cb78ca83925bff00",
+      "src/heap-identity.mjs": "3de0367d1377fff5fed97d6f48e4985681643fb5b2773f40b8ee38293782321d",
+      "src/heap-semantics-command.mjs": "0a5cd8fa0a97f25d0312d4d1324d99bf6520fdfb3635e8ccd7c0dbaade0e69fd",
+      "src/heap-semantics-worker.mjs": "46524a5fd04c48df8ebc838dea6a7562556f6031dfabc9a733dadda78073b8fd",
+      "src/heap-semantics.mjs": "85522ecf5f1730925cf03abe5fb60a461e1055a93bf28777d16f72420f888991",
+      "src/incoming-command.mjs": "986a8feba982159033f174ea76b32a6d29a50325dc736fdacc7207efcbb31be8",
+      "src/incoming-index.mjs": "c4cecf05d2c8eca8986729f0da6290317d29af1209a45ec5b930144d46ea5b87",
+      "src/incoming-worker.mjs": "32eea276d83527eb3238c87139fc98107f8dd8738b7e3c1a35811cda39e8ad9a",
+      "src/intervention-command.mjs": "cd605fc0468559d65978dcfece7cc3c32a6525bbaeb25e75fe27cd740a8745e8",
+      "src/intervention-worker.mjs": "3b4aba86935825c97552ec36df5f35c2bb9180910ddb7de154aa91fec06a23ec",
+      "src/intervention.mjs": "9e0dba0c5d98cb8d518b91165daf1e7631c6875449247c10070729d76c795b11",
+      "src/lifecycle-command.mjs": "a971ba7e0878b3871951f7ce05a8afc1bcc2cce197db3bd067d4b7a1406ba525",
+      "src/lifecycle-worker.mjs": "c03538ac120bf41fdc7190011a1bf54a5318d3e3e250609c6c65364beb87977c",
+      "src/lifecycle.mjs": "112a5ad5bc9993d7b89775217b2c01b8ba345e76e132451f7f91f48ae395bb94",
+      "src/listener-lifecycle.mjs": "271195f890193d873d892c444b548660d5421b54fa21fb9dde423dc9dd96e3e2",
+      "src/memlab-worker.mjs": "f6aa11779f433efefeacf4635a96b1fa4f2bf7b5e548e0fccc2dbc52c548dff7",
+      "src/native-source-input.mjs": "3b35c60ede64bb03cd8a46efe1ede628cffa80957b2150dc0b350b1a4cc28c02",
+      "src/original-source.mjs": "c67516474b8389184656d8f31c53e5b1c1943be89914b35301244e199a9d3e87",
+      "src/ownership-cut.mjs": "08923c3bcad68bc92ea9177c40b6df09b1ef6f2f31848d7007fa9e53689ce129",
+      "src/ownership-properties.mjs": "34271687155b2ecbb9a22b111a5006aa651386ba1ba71f2e8e7f4ab26b7ff47b",
+      "src/ownership.mjs": "643feaa52503237acfa5fdee8c4ba193a146d8fc45a21950cc20c60dbab82591",
+      "src/path-semantics.mjs": "94591b6b4109fc536f4ed5316ba3bcefdffac0404144b5dcf7d14dd84d8e5f39",
+      "src/project-verification.mjs": "bc83f433ab1f9599ff93b4bbc2ed1b71f7daa2351e02280675c68fed4eb56ecc",
+      "src/receiver-subjects.mjs": "c909887e867b4640a91c26a208ef2c5d20fee830e8588c544e8137fdcbab0142",
+      "src/regression-command.mjs": "819a0293920ce5a49287940e4f6a503f31bd659d88c9b061ff5c1e951ad7a8b6",
+      "src/regression-input.mjs": "034552e2986033f42c84a5c4c13b931abc16846a7eaf5b8bef9cddce302fdc8f",
+      "src/regression-worker.mjs": "3393e40d812ddbe2102c6831cf386562c52d71fbc3f02ce126ca96167ca6978b",
+      "src/regression.mjs": "ca30314d7ee1b0f1fa71013be4f23709ad6ef20d2f4779bd0afa5c2b784c0414",
+      "src/repair-check.mjs": "e986d3465fc73917795664c3fedfd8708d5c0272f729547841055c120af26d07",
+      "src/resource-heap-capture.mjs": "04af02299e2bbd20567a1a97f73fc23b15e89d3838214b29280548661ebea039",
+      "src/resource-heap-command.mjs": "25f32d61745604985da93eae48a26de025c3841636c784c198630f2efdb18267",
+      "src/resource-heap-evidence.mjs": "b1d032cc4a556277afcf2d38e51470415f5cf6dd2e80e09a124fc3080d646f32",
+      "src/resource-heap-worker.mjs": "38458f937d10a56f4e0dd43f39d9c17f4a1ecfc41268b5f9b1fdc19a374379fb",
+      "src/resource-observer.mjs": "94efda753e9bd5c7caf47485dd2b315051e8b9fdd4d2046419837525bdc642b9",
+      "src/resource-regression-command.mjs": "9e11fbff4eb4bc235c7ac0545db1f76b11f1c288fd97ab4bc72a7ce1de111f07",
+      "src/resource-regression-worker.mjs": "e6e3fcd0a40bee1090da83ecbe1618999a7ead0f18a48c41be35c3aa9a1e4548",
+      "src/resource-regression.mjs": "c151f3d0b4b03a494df55a6f69501a945af7f2afd13b141d01226747585b2cde",
+      "src/retention-evidence.mjs": "6067e923a5fceae4ce5d44dd71e0f1c98adc820c326f97f4563b50bb1ddf146e",
+      "src/reverse-command.mjs": "081245361a1ae4b74750521700e8a048d4d01a88b264ab1d4324e75556c1b5f7",
+      "src/reverse-paths.mjs": "964df0bf9150e15abefc5cfc1a0695abe4cc1962263412ffe142196efc7bd62f",
+      "src/reverse-worker.mjs": "5a0e51f33d3c8d4f722b4e201939705b09e81fde4fdb611fa60427d63a4c5f4d",
+      "src/runner.mjs": "2c73b72b51d138966cf0ed41df866d029c96e94d7c41bdeb2f30706aebc80e96",
+      "src/rxjs-observer-core.mjs": "343936de9f1129637b5df5fd5bd8cc5e620ad714dbdbef2eaf4711ccfacdf697",
+      "src/rxjs-observer.mjs": "d4f5eea3c164d1dbf036c669a4cc9af278d3fc11ffdf78e62e291db1bff8eefc",
+      "src/site-evidence.mjs": "11fb2cdb7c8bbe0c1bef56c04767d2ee260ea8b698ceeab3799557477620b384",
+      "src/site-instrumentation.mjs": "d00555b30392bbdb50476c7dddc02650b8c1177e185351960f096806802b38e2",
+      "src/sites-command.mjs": "9235d1b429879a45ece2052676ca1c9ccb1cfff027d6504c1ace12688507d9d6",
+      "src/sites-worker.mjs": "0c89cbfbb5d42d2629277d52d659281f09d187831fab3317300ff054cc3f13ed",
+      "src/snapshot-growth.mjs": "1f00e1408b263806cc4fd356078e8cfbea347212c39832f47eda51b84b86091f",
+      "src/snapshot-id-set.mjs": "7e3d69d18105076bf97a9b78f319e79615d7e1b2ad106f0ffbcfe7b69dc23751",
+      "src/source-artifacts.mjs": "885ff57dba6443a370a64e30b92197e402d50aca4aace4677709248560b8b6de",
+      "src/source-candidates.mjs": "1368d5e1269391aabaf7e012af83178e063ed460ce03c5ad6c45d1a92146b636",
+      "src/source-command.mjs": "772a55162e010461cb84a1109b6411a2d2ac987003bab1756252af1f9d28b2a5",
+      "src/source-evidence-input.mjs": "2a522d5a51201a800060bcd0aed8a6f02de0dff4e8860f4e0e874c8b9ca43ce6",
+      "src/source-worker.mjs": "d757f20cab1de2663d8c9bae80c251301b78020f9ab1add475501c35fcdcc96b",
+      "src/subject-storage.mjs": "9473ffd9f9707f45e228224ed59c5a563824d0a1bc518948e572b9bcb074c1c8",
+      "src/subscription-sources.mjs": "8ed4a7c4cb46b3ad64a376fb472f6b85b8232f07871df6b4a30dc00e9755e5fb",
+      "src/survivor-candidates.mjs": "aa21dae2a5c91454eb8f93c8e6574a813029fd84c4d7bfbe2a13e2fa3fc0e339"
+    },
+    "packages": {
+      "memory": "0.1.0",
+      "native": "0.1.0",
+      "meta": "2.0.6",
+      "typescript": "6.0.3"
+    },
+    "node": "24.22.3",
+    "v8": "13.6.233.17-node.63",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "oracleHash": "405ecae4a3b196fba7bafa19861f5927e3f266120a4959b6997d5915b7464df1",
+  "trials": [
+    {
+      "job": {
+        "name": "reference",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 0,
+        "warmup": 1,
+        "capture": true
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-IDfX88",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 40.07737800000001
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.52800100000013
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 39.40731299999993
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 31.654191999999966
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 66.39934800000015
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.952169999999796
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.016617000000224
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 66.51989099999992
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.74975500000028
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 33.77089999999998
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 65.16804599999978
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": [
+          {
+            "kind": "heap-snapshot",
+            "phase": "baseline",
+            "cycle": 0,
+            "path": "baseline-0.heapsnapshot",
+            "bytes": 6390999,
+            "sha256": "def457945934494c0dc3373404a90c94adde2427adc9e14409143f32e9e4dcd0"
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "target",
+            "cycle": 1,
+            "path": "target-1.heapsnapshot",
+            "bytes": 6402302,
+            "sha256": "836b75a7eb6790dee4e474b974280988247b5eea0c0a1b89c1e6e4c6b2830b77"
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "followup",
+            "cycle": 3,
+            "path": "followup-3.heapsnapshot",
+            "bytes": 6446326,
+            "sha256": "e9f05ba28d158a3d451b713cee65195f2f6af394ec4812507533a67dbf8908dd"
+          }
+        ]
+      },
+      "reportSha256": "c7fa33cb970f982159825225ead17a4caf55018d2c80bcacf06c40996a0aa8d5",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 4
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3552,
+            "waitPrefix": 4,
+            "prefix": 4
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true
+            ],
+            "response": 3616,
+            "waitPrefix": 7,
+            "prefix": 7
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true,
+              true
+            ],
+            "response": 3680,
+            "waitPrefix": 10,
+            "prefix": 10
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "7aa73f0e8f5ced2326bf64d0d2f24d19d15526442219582838c8be4cff73276d",
+        "runtime": "86ba61dfed10fc67ea2f9cef61b82fa19f5f60879aceb2bd47bfc30c12ee3e03",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "fixed",
+        "config": {
+          "revision": "r2",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 0,
+        "warmup": 1,
+        "capture": true
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-GkKt7U",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 39.352462
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 31.176500000000033
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.314392
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 33.99406900000008
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 67.41449599999987
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.903421999999864
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 30.38827500000002
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 62.19864099999995
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.01482099999998
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.58103200000005
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 61.52591200000006
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": [
+          {
+            "kind": "heap-snapshot",
+            "phase": "baseline",
+            "cycle": 0,
+            "path": "baseline-0.heapsnapshot",
+            "bytes": 6391601,
+            "sha256": "18f10f142c65916d0dd3a6864d538fe52589e68e0632e492f31711430ca455be"
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "target",
+            "cycle": 1,
+            "path": "target-1.heapsnapshot",
+            "bytes": 6406880,
+            "sha256": "51c91e1e0ed02fbac77adcabba7f70f10fa2b7094a79717539833c4e9fb3eeca"
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "followup",
+            "cycle": 3,
+            "path": "followup-3.heapsnapshot",
+            "bytes": 6446261,
+            "sha256": "c1d330c3de95126b94e983d0cdb2ee7f924805992fcaa0321917ef1251433ca0"
+          }
+        ]
+      },
+      "reportSha256": "41dd8ca2d4e9a49bed7844fc19584f29a5a998df878fab2a19755a4f81d014f2",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "off",
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false
+            ],
+            "settled": [
+              false
+            ],
+            "response": 3552,
+            "waitPrefix": 5,
+            "prefix": 5
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false
+            ],
+            "response": 3616,
+            "waitPrefix": 9,
+            "prefix": 9
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false,
+              false
+            ],
+            "response": 3680,
+            "waitPrefix": 13,
+            "prefix": 13
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "03a5a4078e5887fd3703a9106a89b6dd2f76559b9530fc681da2b38670bf4594",
+        "runtime": "b12e270859cc7c5cc247c2a148ef943715d831e9c3cc3a2b62d010e77df1becf",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "broad",
+        "config": {
+          "revision": "r3",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 0,
+        "warmup": 1,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-dM7PKe",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 85.44153899999998
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 59.05242999999996
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 71.26960000000008
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 63.27973999999995
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 78.47173700000008
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 39.22466099999997
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.08812499999999
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 80.84134500000005
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 46.05921000000001
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 43.61893700000019
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 100.166608
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "88479983fa97a21571384e86ba96567169263a94bc26f9a7586b3e55a65a96b3",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "off",
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": false,
+            "afterDeadline": false,
+            "afterSettle": false,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false
+            ],
+            "settled": [
+              false
+            ],
+            "response": 3552,
+            "waitPrefix": 6,
+            "prefix": 6
+          },
+          {
+            "cycle": 2,
+            "during": false,
+            "afterClose": false,
+            "afterDeadline": false,
+            "afterSettle": false,
+            "closed": [
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false
+            ],
+            "response": 3616,
+            "waitPrefix": 10,
+            "prefix": 10
+          },
+          {
+            "cycle": 3,
+            "during": false,
+            "afterClose": false,
+            "afterDeadline": false,
+            "afterSettle": false,
+            "closed": [
+              false,
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false,
+              false
+            ],
+            "response": 3680,
+            "waitPrefix": 14,
+            "prefix": 14
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "38e6e5752793caef7663a4040c6ba6f6a2bac529beb91c46c8b5a16a4729aaf3",
+        "runtime": "a819c2b2f1e2374a345b6bec4d6cb640d40313b82fcdf62694364ab8d7451734",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "normal",
+        "config": {
+          "revision": "r1",
+          "sample": "preview",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 0,
+        "warmup": 1,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-cXSwsD",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 64.21783000000005
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 58.627942000000075
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 52.15422699999999
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 46.566411000000016
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 93.31928600000003
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 43.36627999999996
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 49.01800099999991
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 83.8319439999998
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 39.07444099999998
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 34.084397999999965
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 154.14509500000008
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "2e134d002cee4c2065af5d46ff1dd512a795e15a9da74ff225f5b43540036bfc",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false
+            ],
+            "settled": [
+              false
+            ],
+            "response": 3552,
+            "waitPrefix": 3,
+            "prefix": 3
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false
+            ],
+            "response": 3616,
+            "waitPrefix": 5,
+            "prefix": 5
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false,
+              false
+            ],
+            "response": 3680,
+            "waitPrefix": 7,
+            "prefix": 7
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "7e356dd49c7577215ae1254924540b0120f902bdb023dcf9272f2aa5c81de819",
+        "runtime": "fd6d863e4a3c86a4b6b16ecae9e26a2ba6190aa5c0f455861f486e45ae8beee3",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "late",
+        "config": {
+          "revision": "r2",
+          "sample": "export",
+          "born": "after",
+          "gate": "timeout",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 0,
+        "warmup": 1,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-yWnikh",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 76.05241799999999
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 57.37567100000001
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 52.253332
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 38.883365000000026
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 79.87451599999997
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 43.50963599999989
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 48.72153400000002
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 72.59829300000001
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 41.61432300000001
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 163.1992069999999
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 86.26711799999998
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "timeout"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "timeout"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "timeout"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "f3ed1f7ae58345d8ad7f40100f5085b71fc15a9e6dc80c580f6b8fe90c00e518",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "off",
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "timeout",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              false
+            ],
+            "response": 3552,
+            "waitPrefix": 4,
+            "prefix": 5
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              true
+            ],
+            "status": "timeout",
+            "afterWait": [
+              false,
+              true
+            ],
+            "settled": [
+              false,
+              false
+            ],
+            "response": 3616,
+            "waitPrefix": 8,
+            "prefix": 9
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              false,
+              true
+            ],
+            "status": "timeout",
+            "afterWait": [
+              false,
+              false,
+              true
+            ],
+            "settled": [
+              false,
+              false,
+              false
+            ],
+            "response": 3680,
+            "waitPrefix": 12,
+            "prefix": 13
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "1ad8b419836d293c1867162d4e81a8f728c0f8213d7d162f29c80bddf0fd4b57",
+        "runtime": "b12e270859cc7c5cc247c2a148ef943715d831e9c3cc3a2b62d010e77df1becf",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "early",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "before",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 0,
+        "warmup": 1,
+        "capture": true
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-ikyrq3",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 37.755311000000006
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 37.083181000000195
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.83089399999972
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 41.24778000000015
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 71.44859099999985
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 54.24194699999998
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 40.90637699999979
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 81.59018199999991
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 44.07333500000004
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 40.29841600000009
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 67.75964299999987
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": [
+          {
+            "kind": "heap-snapshot",
+            "phase": "baseline",
+            "cycle": 0,
+            "path": "baseline-0.heapsnapshot",
+            "bytes": 6391125,
+            "sha256": "271eefab0cbfe59a83928dea0ca4f64ec762cc530d466432c1fb2238f071de41"
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "target",
+            "cycle": 1,
+            "path": "target-1.heapsnapshot",
+            "bytes": 6405207,
+            "sha256": "7ff98c8c55796a168117f7f8a9156c5b669d038afdbca01417343f7595528a72"
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "followup",
+            "cycle": 3,
+            "path": "followup-3.heapsnapshot",
+            "bytes": 6445289,
+            "sha256": "77e7e6adebf1247cdf251ec0a625e1696dd9eff28ae3a495c052123eb8194d48"
+          }
+        ]
+      },
+      "reportSha256": "d69943fa634388ee8b89ec90513943ac05380586c240b003b10b01f13e7ebe42",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 4
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3552,
+            "waitPrefix": 4,
+            "prefix": 4
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true
+            ],
+            "response": 3616,
+            "waitPrefix": 7,
+            "prefix": 7
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true,
+              true
+            ],
+            "response": 3680,
+            "waitPrefix": 10,
+            "prefix": 10
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "58656531dc3ec17c11c1ac39b4212ddc91e04c7a0296d0b1ebf6add8ce6cb42b",
+        "runtime": "86ba61dfed10fc67ea2f9cef61b82fa19f5f60879aceb2bd47bfc30c12ee3e03",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "earlyFixed",
+        "config": {
+          "revision": "r2",
+          "sample": "export",
+          "born": "before",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 0,
+        "warmup": 1,
+        "capture": true
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-Iv3YeX",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 52.95627000000002
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 46.043456000000106
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 45.498745000000326
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 44.99772100000018
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 80.95046000000002
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 43.81803799999989
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 38.25586999999996
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 78.95648399999982
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 31.95053999999982
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 42.19133000000011
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 83.51960599999984
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": [
+          {
+            "kind": "heap-snapshot",
+            "phase": "baseline",
+            "cycle": 0,
+            "path": "baseline-0.heapsnapshot",
+            "bytes": 6390769,
+            "sha256": "a58a242c7a04e0f524a6b54b636a097bf6f02a4f8178df4b9e09c96a3e116def"
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "target",
+            "cycle": 1,
+            "path": "target-1.heapsnapshot",
+            "bytes": 6405116,
+            "sha256": "243d6e5e7b6f2ea3607baea0a75ca86313370c76ab80606695335c42425bf477"
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "followup",
+            "cycle": 3,
+            "path": "followup-3.heapsnapshot",
+            "bytes": 6444278,
+            "sha256": "0e2a76139703aa3d894c76b5fc812ca911d06b151b8342d0313e9648a260707d"
+          }
+        ]
+      },
+      "reportSha256": "2c21fdcb5012aa9d448b060871de8ff0da9677825ba9a0c3d7ac582c06fc6df2",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "off",
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false
+            ],
+            "settled": [
+              false
+            ],
+            "response": 3552,
+            "waitPrefix": 5,
+            "prefix": 5
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false
+            ],
+            "response": 3616,
+            "waitPrefix": 9,
+            "prefix": 9
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false,
+              false
+            ],
+            "response": 3680,
+            "waitPrefix": 13,
+            "prefix": 13
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "f07fe72e00efe1f7bf16c9f214524800f645e7bfe250a4ee5d088c034b0d0947",
+        "runtime": "b12e270859cc7c5cc247c2a148ef943715d831e9c3cc3a2b62d010e77df1becf",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "noProbe",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": false
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 0,
+        "warmup": 1,
+        "capture": true
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-7KnSyU",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 120.24848700000001
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 49.88448800000015
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 42.93072699999993
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 37.98402699999997
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 67.10905000000002
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 31.680616999999984
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.344243000000006
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 65.72824300000002
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 31.27518400000008
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.018047000000024
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 75.77981099999988
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": [
+          {
+            "kind": "heap-snapshot",
+            "phase": "baseline",
+            "cycle": 0,
+            "path": "baseline-0.heapsnapshot",
+            "bytes": 6388575,
+            "sha256": "b3d523500eed2f3745553cd28a14e6a3684b57aca8e06e766553e9dbb9c4d7ab"
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "target",
+            "cycle": 1,
+            "path": "target-1.heapsnapshot",
+            "bytes": 6403502,
+            "sha256": "efaf1d556538341940604e49e76b248c90cc81a97c639117fb1458b34d3bdde1"
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "followup",
+            "cycle": 3,
+            "path": "followup-3.heapsnapshot",
+            "bytes": 6442795,
+            "sha256": "365debe68b05617e115127e21023b900f95d0ec34aebe1d2e54f76a62fff3133"
+          }
+        ]
+      },
+      "reportSha256": "caa2de004e7909b0d8d8581d6c3bfb3d81c91011dd2aad5b069bec372213eedf",
+      "observed": {
+        "events": null,
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3552,
+            "waitPrefix": null,
+            "prefix": null
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true
+            ],
+            "response": 3616,
+            "waitPrefix": null,
+            "prefix": null
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true,
+              true
+            ],
+            "response": 3680,
+            "waitPrefix": null,
+            "prefix": null
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "7a6139421ec0bcb68530f7cb6f819fe758b7273bd7b0babb5a46eafd8e007ed7",
+        "runtime": null,
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "unwarmed",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": false,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 0,
+        "warmup": 0,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-uNlFCD",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 29.904852000000005
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 39.828824999999995
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 31.552084999999977
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 41.41278
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 71.70896999999997
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.728055999999924
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 38.287693000000104
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 65.77412100000004
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 39.948802
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 34.38934400000005
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 66.83638299999996
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "b0e8e45714f87a4d3e4910c6937990ac101b8789eb2c8234ecfd0088beae998a",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 4
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3552,
+            "waitPrefix": 4,
+            "prefix": 4
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true
+            ],
+            "response": 3616,
+            "waitPrefix": 7,
+            "prefix": 7
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true,
+              true
+            ],
+            "response": 3680,
+            "waitPrefix": 10,
+            "prefix": 10
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "e449f9d94ac8d0ba41674227b02673e60a97ef432e24be03a78e48fdba477dfd",
+        "runtime": "86ba61dfed10fc67ea2f9cef61b82fa19f5f60879aceb2bd47bfc30c12ee3e03",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "fresh",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "fresh",
+          "warmed": false,
+          "probe": true
+        },
+        "cycles": [
+          1
+        ],
+        "repeat": 0,
+        "warmup": 0,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-34mEvf",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 37.12556699999999
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 45.63515199999995
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 48.01238099999989
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 31.756752000000006
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 67.69882399999995
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "0e9d5a7717bdf3fe9fd5a4e787225b934d8f720335ddd631a8d99acfb3fe8742",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3552,
+            "waitPrefix": 4,
+            "prefix": 4
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "b7db9506af7c160c101f03ff73e1ac3ed50055f8cedae08548e687c15a181092",
+        "runtime": "00e2b044876ea02a68642eca6c1924431cdaf3ea5825ca6e0a6435c8d5cc36e9",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "fresh",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "fresh",
+          "warmed": false,
+          "probe": true
+        },
+        "cycles": [
+          2
+        ],
+        "repeat": 0,
+        "warmup": 0,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-C79QBk",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 43.06734399999999
+          },
+          {
+            "phase": "target",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 37.298715000000016
+          },
+          {
+            "phase": "final",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 30.670241000000033
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 34.80167799999998
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 63.77781399999992
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "21b9563366b4cf177b889ab3e1429b5cdcde73c72e84d24ea41935e2474b8feb",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3616,
+            "waitPrefix": 4,
+            "prefix": 4
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "97fb07fd774437e3d931dc9200027651076f1d65e88c2e77f4cd3b230377a1d1",
+        "runtime": "36bef97b8f69d8de1593c19b8ad2366ea1c2aeff669a26a797425f9fa6123815",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "fresh",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "fresh",
+          "warmed": false,
+          "probe": true
+        },
+        "cycles": [
+          3
+        ],
+        "repeat": 0,
+        "warmup": 0,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-iDwx8i",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 33.07037700000001
+          },
+          {
+            "phase": "target",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 37.763802999999996
+          },
+          {
+            "phase": "final",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.57342299999999
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 34.71670999999998
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 64.49806799999999
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "f4d138f7ecfe31f7bb497da0a3c463aea183d9b2b7d5ee50b22a5df1d6ebc6df",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3680,
+            "waitPrefix": 4,
+            "prefix": 4
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "a4b897714c8444209165c8ac6b26356c2682edbfefa372d279b2dbc0573ebc0b",
+        "runtime": "8016c914ab7d75a5a75adf9bd93254453978a97739aed1c1311ee4a90bc87edf",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "reference",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 1,
+        "warmup": 1,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-kicwVo",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 42.552993999999956
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 39.91342199999997
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 33.77070599999996
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 31.503461000000016
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 75.02830900000004
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.11610100000007
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.96468200000004
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 62.46642699999995
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.325910999999905
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 44.51096200000006
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 73.602574
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "3c34245d5dfb2c70a92e6ba3bcad0d82be9d0ad7fb75e34657491b151db7337f",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 4
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3552,
+            "waitPrefix": 4,
+            "prefix": 4
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true
+            ],
+            "response": 3616,
+            "waitPrefix": 7,
+            "prefix": 7
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true,
+              true
+            ],
+            "response": 3680,
+            "waitPrefix": 10,
+            "prefix": 10
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "91ac63eaea953c44f4ca3840d4c7982eeb88c950d6851979a7ba96dfa13800c4",
+        "runtime": "86ba61dfed10fc67ea2f9cef61b82fa19f5f60879aceb2bd47bfc30c12ee3e03",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "fixed",
+        "config": {
+          "revision": "r2",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 1,
+        "warmup": 1,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-WbrLHL",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 41.019116999999994
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.234284
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.87408599999998
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.464387999999985
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 69.33692300000007
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 33.83238400000005
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.53289499999994
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 77.053494
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 31.84743800000001
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 30.05603300000007
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 63.86650099999997
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "63fe81a75f756c1074cc47a4849b29df0b977152e40e00f0f3600ba2c2474fef",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "off",
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false
+            ],
+            "settled": [
+              false
+            ],
+            "response": 3552,
+            "waitPrefix": 5,
+            "prefix": 5
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false
+            ],
+            "response": 3616,
+            "waitPrefix": 9,
+            "prefix": 9
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false,
+              false
+            ],
+            "response": 3680,
+            "waitPrefix": 13,
+            "prefix": 13
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "7ade0a99b553d362df98fdd1ef962340a6971ffb0754799b679cb49b61dc18f0",
+        "runtime": "b12e270859cc7c5cc247c2a148ef943715d831e9c3cc3a2b62d010e77df1becf",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "broad",
+        "config": {
+          "revision": "r3",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 1,
+        "warmup": 1,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-wlNgVs",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 45.29227500000002
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.55542300000002
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 29.54765900000001
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 86.59866599999998
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 64.12073599999997
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 34.076772000000005
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 30.510696000000053
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 69.97903200000007
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 33.00144599999999
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 38.14131999999995
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 68.55411499999991
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "a9c888aead7e4b798a776597952c04272315fd538e3effd04bfd53aaeeeb4d48",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "off",
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": false,
+            "afterDeadline": false,
+            "afterSettle": false,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false
+            ],
+            "settled": [
+              false
+            ],
+            "response": 3552,
+            "waitPrefix": 6,
+            "prefix": 6
+          },
+          {
+            "cycle": 2,
+            "during": false,
+            "afterClose": false,
+            "afterDeadline": false,
+            "afterSettle": false,
+            "closed": [
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false
+            ],
+            "response": 3616,
+            "waitPrefix": 10,
+            "prefix": 10
+          },
+          {
+            "cycle": 3,
+            "during": false,
+            "afterClose": false,
+            "afterDeadline": false,
+            "afterSettle": false,
+            "closed": [
+              false,
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false,
+              false
+            ],
+            "response": 3680,
+            "waitPrefix": 14,
+            "prefix": 14
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "363c8ee01d0c6a90aa28431e3e1f5695c090a3177a3eace63f4320aca2ec4212",
+        "runtime": "a819c2b2f1e2374a345b6bec4d6cb640d40313b82fcdf62694364ab8d7451734",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "normal",
+        "config": {
+          "revision": "r1",
+          "sample": "preview",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 1,
+        "warmup": 1,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-Oc3WrC",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 30.163269000000014
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 30.63723200000004
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 24.183940000000007
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.95446400000003
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 70.555338
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.151194999999916
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 33.15476100000001
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 71.81806200000005
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 30.642480999999975
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 30.804574000000002
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 70.84113500000001
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "7bebf6a2fbad874108365bd88569dd412ce0129968a51d2f03915179b2e0aade",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false
+            ],
+            "settled": [
+              false
+            ],
+            "response": 3552,
+            "waitPrefix": 3,
+            "prefix": 3
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false
+            ],
+            "response": 3616,
+            "waitPrefix": 5,
+            "prefix": 5
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false,
+              false
+            ],
+            "response": 3680,
+            "waitPrefix": 7,
+            "prefix": 7
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "7f59fddbc7d33042df2755945a06ecca64876b16f32151e2666328b8c5b187e7",
+        "runtime": "fd6d863e4a3c86a4b6b16ecae9e26a2ba6190aa5c0f455861f486e45ae8beee3",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "late",
+        "config": {
+          "revision": "r2",
+          "sample": "export",
+          "born": "after",
+          "gate": "timeout",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 1,
+        "warmup": 1,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-9CumGz",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 39.17030799999998
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 50.86178000000001
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 50.441483000000005
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.06617
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 79.466117
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 44.87270000000001
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 44.127734999999916
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 73.41672999999992
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 43.34434399999998
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 134.32851700000003
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 80.48183300000005
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "timeout"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "timeout"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "timeout"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "690b2295652f18a296b67402395ed53306b5ac51385af104aa77e42991f3bfd9",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "off",
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "timeout",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              false
+            ],
+            "response": 3552,
+            "waitPrefix": 4,
+            "prefix": 5
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              true
+            ],
+            "status": "timeout",
+            "afterWait": [
+              false,
+              true
+            ],
+            "settled": [
+              false,
+              false
+            ],
+            "response": 3616,
+            "waitPrefix": 8,
+            "prefix": 9
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              false,
+              true
+            ],
+            "status": "timeout",
+            "afterWait": [
+              false,
+              false,
+              true
+            ],
+            "settled": [
+              false,
+              false,
+              false
+            ],
+            "response": 3680,
+            "waitPrefix": 12,
+            "prefix": 13
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "b3369b944aab83404845227b045a0b380c7463d8af03eda27884a11ee867022c",
+        "runtime": "b12e270859cc7c5cc247c2a148ef943715d831e9c3cc3a2b62d010e77df1becf",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "early",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "before",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 1,
+        "warmup": 1,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-8t2Mwf",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 42.88386499999996
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 44.612067000000025
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 46.19236999999998
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 105.42571600000002
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 87.86934199999996
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 51.76042800000005
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 53.80920800000001
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 90.79670699999997
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 51.53595000000007
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 50.81059600000003
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 86.82537800000011
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "76bf2ff6cb26a9b3af51bd68b32bdc1af8b00d0db6665c88d132488f01aad819",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 4
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3552,
+            "waitPrefix": 4,
+            "prefix": 4
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true
+            ],
+            "response": 3616,
+            "waitPrefix": 7,
+            "prefix": 7
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true,
+              true
+            ],
+            "response": 3680,
+            "waitPrefix": 10,
+            "prefix": 10
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "ed9bc7b0938a83d173b45d129c833533f597662c0993fc7474ef3f1e3262c73e",
+        "runtime": "86ba61dfed10fc67ea2f9cef61b82fa19f5f60879aceb2bd47bfc30c12ee3e03",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "earlyFixed",
+        "config": {
+          "revision": "r2",
+          "sample": "export",
+          "born": "before",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 1,
+        "warmup": 1,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-8psQ0J",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.80511999999999
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 126.58755400000001
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 30.942471999999952
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.43100000000004
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 66.65353200000004
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.110232999999994
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 37.56192900000008
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 164.977081
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 48.80336199999999
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 35.92917299999999
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 84.43089700000007
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "aadf4a4f2b8227501aac2bc48abeb3fabfa855fb36da46e49c0611cdaf21a620",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "off",
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false
+            ],
+            "settled": [
+              false
+            ],
+            "response": 3552,
+            "waitPrefix": 5,
+            "prefix": 5
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false
+            ],
+            "response": 3616,
+            "waitPrefix": 9,
+            "prefix": 9
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              false,
+              false,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              false,
+              false,
+              false
+            ],
+            "settled": [
+              false,
+              false,
+              false
+            ],
+            "response": 3680,
+            "waitPrefix": 13,
+            "prefix": 13
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "b97f7d076c3979b0eef02510c343608591b8a77a04498088fef6dceef93784f9",
+        "runtime": "b12e270859cc7c5cc247c2a148ef943715d831e9c3cc3a2b62d010e77df1becf",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "noProbe",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": true,
+          "probe": false
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 1,
+        "warmup": 1,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-XxvqJS",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.510560999999996
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 34.270103000000006
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.52146200000004
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 50.812658
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 63.82150999999999
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 33.64964699999996
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.547131000000036
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 59.285571000000004
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 45.38107100000002
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 34.86889199999996
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 74.58810900000003
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "d8668204217661f90f004f1b86d181db9f2821da36ec54836d885b589ce52197",
+      "observed": {
+        "events": null,
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3552,
+            "waitPrefix": null,
+            "prefix": null
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true
+            ],
+            "response": 3616,
+            "waitPrefix": null,
+            "prefix": null
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true,
+              true
+            ],
+            "response": 3680,
+            "waitPrefix": null,
+            "prefix": null
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "8adbf8eb8fe686b2f2621af197ca1fe22eb59e75b80ac3d23e60778bd207f2e4",
+        "runtime": null,
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "unwarmed",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "reused",
+          "warmed": false,
+          "probe": true
+        },
+        "cycles": [
+          1,
+          2,
+          3
+        ],
+        "repeat": 1,
+        "warmup": 0,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-rbpBp6",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 41.296546999999975
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 37.40578999999997
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 42.08533399999999
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.84817599999997
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 67.59995999999995
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 50.43162799999993
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.73217699999998
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 76.94089299999996
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 30.62460800000008
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 29.321266000000037
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 61.114161999999965
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          },
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "81843a61711a806b8a193ae3e8debe541f52a43c5ed798eff559b718bff327e0",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 3
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 4
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          },
+          {
+            "op": "off",
+            "key": 3
+          },
+          {
+            "op": "off",
+            "key": 4
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3552,
+            "waitPrefix": 4,
+            "prefix": 4
+          },
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true
+            ],
+            "response": 3616,
+            "waitPrefix": 7,
+            "prefix": 7
+          },
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true,
+              true,
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true,
+              true,
+              true
+            ],
+            "settled": [
+              true,
+              true,
+              true
+            ],
+            "response": 3680,
+            "waitPrefix": 10,
+            "prefix": 10
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "90e24d308f1e4a10a8c6151693e738b882489c1651a1221b57a8ab44e4be0f5b",
+        "runtime": "86ba61dfed10fc67ea2f9cef61b82fa19f5f60879aceb2bd47bfc30c12ee3e03",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "fresh",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "fresh",
+          "warmed": false,
+          "probe": true
+        },
+        "cycles": [
+          1
+        ],
+        "repeat": 1,
+        "warmup": 0,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-Ex6SiC",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.36304200000001
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 39.00977799999998
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.83040299999999
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 36.58706100000006
+          },
+          {
+            "phase": "followup",
+            "cycle": 1,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 69.78277400000002
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 1,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "0aee6eb0d95ffb9a52ce1be891fb70e13d7798efbd8a9c25fbc647022a44403f",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 1,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 1
+          },
+          {
+            "op": "complete",
+            "scope": 1
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 1,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3552,
+            "waitPrefix": 4,
+            "prefix": 4
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "8bce1f933a94e59be2b3728fe8e883f096fdffe8f16b32f21efcaf9c0bf32596",
+        "runtime": "00e2b044876ea02a68642eca6c1924431cdaf3ea5825ca6e0a6435c8d5cc36e9",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "fresh",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "fresh",
+          "warmed": false,
+          "probe": true
+        },
+        "cycles": [
+          2
+        ],
+        "repeat": 1,
+        "warmup": 0,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-MfzfXv",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 37.86467299999998
+          },
+          {
+            "phase": "target",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.826746000000014
+          },
+          {
+            "phase": "final",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 43.65470499999998
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 39.36916000000002
+          },
+          {
+            "phase": "followup",
+            "cycle": 2,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 65.82541500000002
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 2,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "3a0298cb0c0a88e1cf446b3e5237f13d61bf6dc8687117a92cecd4401b8be817",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 2,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 2
+          },
+          {
+            "op": "complete",
+            "scope": 2
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 2,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3616,
+            "waitPrefix": 4,
+            "prefix": 4
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "f830f09427a49b84e7242ccda278c79ef2f9c37023e23924f6ac545bb79da52a",
+        "runtime": "36bef97b8f69d8de1593c19b8ad2366ea1c2aeff669a26a797425f9fa6123815",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    },
+    {
+      "job": {
+        "name": "fresh",
+        "config": {
+          "revision": "r1",
+          "sample": "export",
+          "born": "after",
+          "gate": "ready",
+          "worker": "fresh",
+          "warmed": false,
+          "probe": true
+        },
+        "cycles": [
+          3
+        ],
+        "repeat": 1,
+        "warmup": 0,
+        "capture": false
+      },
+      "report": {
+        "schemaVersion": "0.1.0",
+        "status": "completed",
+        "runId": "sample-PMi9s0",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 34.53914100000003
+          },
+          {
+            "phase": "target",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 27.464158999999995
+          },
+          {
+            "phase": "final",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 28.912788999999975
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "elapsedMs": 32.665246999999965
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "elapsedMs": 64.66804699999994
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 3,
+            "action": "open/close/await",
+            "completion": "completed"
+          }
+        ],
+        "artifacts": []
+      },
+      "reportSha256": "7df897af85c5f24a424ec3929be27601ce71df32683670fc65aed78de57be708",
+      "observed": {
+        "events": [
+          {
+            "op": "on",
+            "scope": "session",
+            "key": 1
+          },
+          {
+            "op": "on",
+            "scope": 3,
+            "key": 2
+          },
+          {
+            "op": "close",
+            "scope": 3
+          },
+          {
+            "op": "complete",
+            "scope": 3
+          },
+          {
+            "op": "off",
+            "key": 1
+          },
+          {
+            "op": "off",
+            "key": 2
+          }
+        ],
+        "rows": [
+          {
+            "cycle": 3,
+            "during": true,
+            "afterClose": true,
+            "afterDeadline": true,
+            "afterSettle": true,
+            "closed": [
+              true
+            ],
+            "status": "completed",
+            "afterWait": [
+              true
+            ],
+            "settled": [
+              true
+            ],
+            "response": 3680,
+            "waitPrefix": 4,
+            "prefix": 4
+          }
+        ],
+        "teardown": true,
+        "node": "24.22.3",
+        "v8": "13.6.233.17-node.63",
+        "flags": [
+          "--expose-gc"
+        ]
+      },
+      "binding": {
+        "raw": "1b2c408c9003dabb9c81057a23593e8e60aad50d3667c2a07f485bbdc0ecc20b",
+        "runtime": "8016c914ab7d75a5a75adf9bd93254453978a97739aed1c1311ee4a90bc87edf",
+        "manual": "fdaa0d58255523989e2a256d27c1e408cd224b3c569cad4d5794a8b19442a284",
+        "source": {
+          "workspace": "off",
+          "sourceMaps": "off"
+        }
+      }
+    }
+  ]
+}

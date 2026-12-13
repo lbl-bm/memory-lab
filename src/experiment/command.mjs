@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { realpathSync, rmSync } from 'node:fs';
+import { existsSync, realpathSync, rmSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { collect } from './capture.mjs';
 import { analyze } from './tools.mjs';
@@ -9,7 +9,8 @@ import { schedule, digest } from './protocol.mjs';
 
 const options = {
   validate: ['--manifest'], run: ['--manifest', '--output'], capture: ['--manifest', '--output'],
-  analyze: ['--run'], score: ['--run'], verify: ['--run'], static: ['--source']
+  analyze: ['--run'], score: ['--run'], verify: ['--run'], static: ['--source', '--filter'],
+  suggest: ['--source', '--mapping']
 };
 
 function render(root, result) {
@@ -20,7 +21,7 @@ function render(root, result) {
 }
 
 export async function experiment([stage, ...args]) {
-  assert.ok(Object.hasOwn(options, stage), 'Expected experiment validate|capture|analyze|score|run|verify|static');
+  assert.ok(Object.hasOwn(options, stage), 'Expected experiment validate|capture|analyze|score|run|verify|static|suggest');
   const opts = {};
   while (args.length) {
     const key = args.shift(), value = args.shift();
@@ -29,19 +30,34 @@ export async function experiment([stage, ...args]) {
     opts[key] = value;
   }
   const { '--run': existing, '--manifest': manifest, '--output': output = 'runs', '--source': source } = opts;
+  if (stage === 'suggest') {
+    assert.ok(source, 'Expected --source');
+    return (await import('./suggest.mjs')).suggest(source, opts['--mapping']);
+  }
   if (stage === 'static') {
     assert.ok(source, 'Expected --source');
+    if (statSync(source).isDirectory())
+      return (await import('./static-directory.mjs')).scanDirectory(source, opts['--filter']);
+    assert.ok(!opts['--filter'], '--filter requires a directory');
     return (await import('./static.mjs')).inspectSource(source);
   }
   if (options[stage].includes('--run')) {
     assert.ok(existing, 'Expected --run');
     const root = realpathSync(existing);
+    if (stage === 'verify' && existsSync(join(root, 'controls.json')))
+      return (await import('./controls.mjs')).verifyControls(root);
     if (stage === 'analyze') return analyze(root);
     return render(root, stage === 'score' ? score(root) : verify(root));
   }
   assert.ok(manifest, 'Expected --manifest');
+  const m = read(manifest);
+  if (m.schemaVersion === '1.1.0') {
+    const { plan } = await import('./controls-protocol.mjs');
+    if (stage === 'validate') return { status: 'completed', manifestHash: digest(m), jobs: plan(m).jobs };
+    if (stage !== 'run') return { status: 'unsupported', reason: 'Paired controls require one-shot run' };
+    return (await import('./controls.mjs')).runControls(m, output);
+  }
   if (stage === 'validate') {
-    const m = read(manifest);
     return { status: 'completed', manifestHash: digest(m), jobs: schedule(m) };
   }
   const capture = collect(manifest, output, stage === 'run');

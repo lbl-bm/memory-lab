@@ -38,6 +38,15 @@ node src/cli.mjs experiment run --manifest experiments/controlled/manifest.json
 
 The fixture invokes a local synthetic handler under a fixed workload. Meta MemLab and the existing Memory Lab triplet adapter read the same three V8 snapshots. Native `candidates` runs separately on the complete return series. [Recorded inputs, results and limits](experiments/controlled/REPORT.md) include the negative controls and a separate static source check. The SPA contract has only been exercised with a fake page.
 
+For [paired requests and lifecycle controls](experiments/controls/README.md), use the same CLI with `experiments/controls/manifest.json`. The additional tests cover a damaged sibling, delayed completion, worker reuse, logging and pre-existing objects. [Recorded measurements](experiments/controls/REPORT.md) also cover two full scans of a generated million-line TypeScript corpus and two smaller public source packages.
+
+```sh
+node src/cli.mjs experiment run --manifest experiments/controls/manifest.json
+node src/cli.mjs experiment suggest --source experiments/controls/r1.ts --mapping experiments/controls/node-map.json
+```
+
+The suggestion command only emits a proposed procedure. It requires matching metadata to describe a route or a request. The local AST checks remain separate from runtime diagnosis.
+
 ### Resume a run as an engineer or an agent
 
 To run new Meta MemLab analysis, install with

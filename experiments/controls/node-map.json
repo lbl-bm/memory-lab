@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "kind": "local-node",
+  "sourceHash": "9ca4fb8f5210c1a052506b7f37521c2d35299cd5d202acc0af7fa9026f9c4ff6",
+  "symbol": "openExport",
+  "line": 6,
+  "guard": "if (request.mode !== 'export') return () => {}",
+  "resource": "session subscription capturing a render request",
+  "owner": "individual invocation",
+  "manifestSha256": "aa3adc255464aa6a50b7b8ad2c455c48f9f3eeb25094b5d484dc17b251e142f4",
+  "input": { "mode": "export" },
+  "control": { "mode": "preview" },
+  "teardown": "Call the returned closure, drop the invocation owner and finish the pending export.",
+  "sibling": "Keep one independent session callback and check a new ping after every close and completion.",
+  "measurement": "Compare exact frame identities after completion and the response checksum with the preview and r2 controls."
+}

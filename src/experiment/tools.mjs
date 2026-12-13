@@ -87,7 +87,7 @@ function describe(name, trial, capture) {
     version: capture.sources.packages[name], settings: config[name],
     inputs: select(report, comparison, name), evidence: evidence(report, comparison) };
 }
-function reason(spec) {
+export function reason(spec) {
   if (spec.version !== spec.settings.version) return 'Tool unavailable or version differs from pin';
   if (spec.evidence.mode !== 'off') return 'Adapter cannot pass a shared sidecar to both engines';
   return tools[spec.name].unsupported?.(spec) || null;
@@ -97,7 +97,7 @@ function outcome({ count, completion }) {
   if (completion === 'limited' || completion === 'incomplete') return 'incomplete';
   return count ? 'completed' : 'abstain';
 }
-async function execute(root, trial, capture, name) {
+export async function execute(root, trial, capture, name) {
   const spec = describe(name, trial, capture);
   const unsupported = reason(spec);
   if (unsupported) return { ...spec, ...absent, status: 'unsupported', reason: unsupported };

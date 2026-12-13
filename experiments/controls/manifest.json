@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.1.0",
+  "scenario": "paired-invocations",
+  "base": "controlled/manifest.json",
+  "baseSha256": "6b62651e050005f8dca16ae7e6c37ea59e70951c6435e16392d5a542ee5a013b",
+  "reference": { "revision": "r1", "sample": "export", "born": "after", "gate": "ready", "worker": "reused", "warmed": true, "probe": true },
+  "changes": [
+    ["fixed", "reference", "revision", "r2"],
+    ["broad", "fixed", "revision", "r3"],
+    ["normal", "reference", "sample", "preview"],
+    ["late", "fixed", "gate", "timeout"],
+    ["early", "reference", "born", "before"],
+    ["earlyFixed", "early", "revision", "r2"],
+    ["noProbe", "reference", "probe", false],
+    ["unwarmed", "reference", "warmed", false],
+    ["fresh", "unwarmed", "worker", "fresh"]
+  ],
+  "captureFirstRepeat": ["reference", "fixed", "early", "earlyFixed", "noProbe"],
+  "timeoutMs": 25,
+  "source": { "workspace": "off", "sourceMaps": "off" },
+  "evidence": ["raw-actions", "runtime", "manual"]
+}

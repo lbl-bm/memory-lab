@@ -1,0 +1,1230 @@
+{
+  "status": "completed",
+  "hash": "80d491e0c6762ce8495bc5817d98e3d2231569293d12d429a4bedb2faa68a328",
+  "toolsHash": "55f0c76ce80200677dcec7ce4b21ffa77faa0cf38b2d6d5fbe39069b3306ce14",
+  "proofsHash": "b74abce427dbdfe3d97d438ecc97bb1b96c9002f6ed374655a6d2ab6d6d752c5",
+  "rows": [
+    {
+      "name": "reference",
+      "repeat": 0,
+      "runId": "sample-IDfX88",
+      "baseline": {
+        "first": 148323,
+        "atBaseline": false,
+        "atFollowup": true,
+        "sampled": true,
+        "eligibleAsNew": true
+      },
+      "heapBytes": 19239627,
+      "rawTools": {
+        "meta": "abstain",
+        "memory": "completed"
+      },
+      "evidence": {
+        "rawActions": "7aa73f0e8f5ced2326bf64d0d2f24d19d15526442219582838c8be4cff73276d",
+        "runtime": "f9e0d0352345ebde342a3f0c960b3f2d302d10eb5b2f93debb34c720c1c9e44c",
+        "manual": "7810c8ac0e5d1149ad8f98dacd975d02e5ca4a251ea3cf9e98ac46b97094085a"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 2,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 3,
+          "atWaitOverdue": 2,
+          "settledOverdue": 2
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 3,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 4,
+          "atWaitOverdue": 3,
+          "settledOverdue": 3
+        }
+      ]
+    },
+    {
+      "name": "fixed",
+      "repeat": 0,
+      "runId": "sample-GkKt7U",
+      "baseline": {
+        "first": 148141,
+        "atBaseline": false,
+        "atFollowup": false,
+        "sampled": false,
+        "eligibleAsNew": false
+      },
+      "heapBytes": 19244742,
+      "rawTools": {
+        "meta": "abstain",
+        "memory": "completed"
+      },
+      "evidence": {
+        "rawActions": "03a5a4078e5887fd3703a9106a89b6dd2f76559b9530fc681da2b38670bf4594",
+        "runtime": "d54be22545856ab7e864638058e67be3c4b076d7c52d787952e50b095dac1a57",
+        "manual": "bec245535f3a08e16225d159fdcdd77026cbc826e8d30498b3ca9f996739238e"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        }
+      ]
+    },
+    {
+      "name": "broad",
+      "repeat": 0,
+      "runId": "sample-dM7PKe",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "38e6e5752793caef7663a4040c6ba6f6a2bac529beb91c46c8b5a16a4729aaf3",
+        "runtime": "1200737c1fe251d28d2194d6de8c3a60908d94005d341fe46fb19a97211356ec",
+        "manual": "cf46ae04355e1bb394680a7b2b447c3461a560941747731387dc314dd3e47ed5"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": false,
+          "outcome": "sibling-broken",
+          "residual": 0,
+          "matched": true,
+          "atWait": "sibling-broken",
+          "waitAlive": false,
+          "runtimeActive": 0,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 2,
+          "sibling": false,
+          "outcome": "sibling-broken",
+          "residual": 0,
+          "matched": true,
+          "atWait": "sibling-broken",
+          "waitAlive": false,
+          "runtimeActive": 0,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 3,
+          "sibling": false,
+          "outcome": "sibling-broken",
+          "residual": 0,
+          "matched": true,
+          "atWait": "sibling-broken",
+          "waitAlive": false,
+          "runtimeActive": 0,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        }
+      ]
+    },
+    {
+      "name": "normal",
+      "repeat": 0,
+      "runId": "sample-cXSwsD",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "7e356dd49c7577215ae1254924540b0120f902bdb023dcf9272f2aa5c81de819",
+        "runtime": "141f855f0be1aff445d101cb39d0d9d03a9ef72f3bfd5eeaca6d1d160563f0be",
+        "manual": "0b9797619b735d7157388ae02e72932821e69d208b1bce821a39b2f753c43ab4"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        }
+      ]
+    },
+    {
+      "name": "late",
+      "repeat": 0,
+      "runId": "sample-yWnikh",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "1ad8b419836d293c1867162d4e81a8f728c0f8213d7d162f29c80bddf0fd4b57",
+        "runtime": "608c002c4fd7e4e90f5d60b968e14b2a086695d5e33dd2c08e99f9fab8d43700",
+        "manual": "394047cb137f3c0ca606c470be0c1a7a18b26a6d95617b2208f5c427ec2f46c8"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "unknown",
+          "waitAlive": true,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "unknown",
+          "waitAlive": true,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "unknown",
+          "waitAlive": true,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        }
+      ]
+    },
+    {
+      "name": "early",
+      "repeat": 0,
+      "runId": "sample-ikyrq3",
+      "baseline": {
+        "first": 63129,
+        "atBaseline": true,
+        "atFollowup": true,
+        "sampled": false,
+        "eligibleAsNew": false
+      },
+      "heapBytes": 19241621,
+      "rawTools": {
+        "meta": "abstain",
+        "memory": "completed"
+      },
+      "evidence": {
+        "rawActions": "58656531dc3ec17c11c1ac39b4212ddc91e04c7a0296d0b1ebf6add8ce6cb42b",
+        "runtime": "6d7f420ef17bbbbc885d6ca33b490e7d5038d9fc15bbd53bec95023a97823899",
+        "manual": "8042673dbc6ac53e56774f9671e76eda3359a21785668db6742f014a83818055"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 2,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 3,
+          "atWaitOverdue": 2,
+          "settledOverdue": 2
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 3,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 4,
+          "atWaitOverdue": 3,
+          "settledOverdue": 3
+        }
+      ]
+    },
+    {
+      "name": "earlyFixed",
+      "repeat": 0,
+      "runId": "sample-Iv3YeX",
+      "baseline": {
+        "first": 105267,
+        "atBaseline": true,
+        "atFollowup": false,
+        "sampled": false,
+        "eligibleAsNew": false
+      },
+      "heapBytes": 19240163,
+      "rawTools": {
+        "meta": "abstain",
+        "memory": "completed"
+      },
+      "evidence": {
+        "rawActions": "f07fe72e00efe1f7bf16c9f214524800f645e7bfe250a4ee5d088c034b0d0947",
+        "runtime": "69c26ad0c6814bd9fabba45de0acb8c78474bdb5b4fc35d80cc7669a1713955c",
+        "manual": "605bda9da69e023c57941ba13f4f21a6c4ed46b3b7ba70a4daf1e20a165db12c"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        }
+      ]
+    },
+    {
+      "name": "noProbe",
+      "repeat": 0,
+      "runId": "sample-7KnSyU",
+      "baseline": {
+        "first": 148165,
+        "atBaseline": false,
+        "atFollowup": true,
+        "sampled": true,
+        "eligibleAsNew": true
+      },
+      "heapBytes": 19234872,
+      "rawTools": {
+        "meta": "abstain",
+        "memory": "completed"
+      },
+      "evidence": {
+        "rawActions": "7a6139421ec0bcb68530f7cb6f819fe758b7273bd7b0babb5a46eafd8e007ed7",
+        "runtime": null,
+        "manual": null
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": null,
+          "atWaitOverdue": null,
+          "settledOverdue": null
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 2,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": null,
+          "atWaitOverdue": null,
+          "settledOverdue": null
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 3,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": null,
+          "atWaitOverdue": null,
+          "settledOverdue": null
+        }
+      ]
+    },
+    {
+      "name": "unwarmed",
+      "repeat": 0,
+      "runId": "sample-uNlFCD",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "e449f9d94ac8d0ba41674227b02673e60a97ef432e24be03a78e48fdba477dfd",
+        "runtime": "b123899c1ed54eadc697f54e1905e38df876af3ea53b2b9aeb641dd09b6ae442",
+        "manual": "ec4db59bf13af4aa3ea34ce67a2cfada3678ba01ba72c0894c8c411f2ac9ab47"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 2,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 3,
+          "atWaitOverdue": 2,
+          "settledOverdue": 2
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 3,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 4,
+          "atWaitOverdue": 3,
+          "settledOverdue": 3
+        }
+      ]
+    },
+    {
+      "name": "fresh",
+      "repeat": 0,
+      "runId": "sample-34mEvf",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "b7db9506af7c160c101f03ff73e1ac3ed50055f8cedae08548e687c15a181092",
+        "runtime": "b50c00688cf7426ca24ab08810868c20ee42ec5f161b845e2c704eacf4f12903",
+        "manual": "9b34252432181ba213b3915414af58c25799505f49e1e0bd398b24a3a2acfa99"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        }
+      ]
+    },
+    {
+      "name": "fresh",
+      "repeat": 0,
+      "runId": "sample-C79QBk",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "97fb07fd774437e3d931dc9200027651076f1d65e88c2e77f4cd3b230377a1d1",
+        "runtime": "0ff9a68157ab119b18e3661915b2b6004b64520d53f3f6e7986b977348e78cfa",
+        "manual": "fabcb08c6cb05b3b074f466455343adb89b0f459cef46759dd1cc2b44916d931"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        }
+      ]
+    },
+    {
+      "name": "fresh",
+      "repeat": 0,
+      "runId": "sample-iDwx8i",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "a4b897714c8444209165c8ac6b26356c2682edbfefa372d279b2dbc0573ebc0b",
+        "runtime": "cfb8e36758347d753f3b6f6dcaa7be2352d7a3d14e9d4c4e788e67cfda196d8d",
+        "manual": "1ba749aa32dd4a69661259bf34336cbac3a66ffbaaad0fcef6fbb4f9cccf2668"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        }
+      ]
+    },
+    {
+      "name": "reference",
+      "repeat": 1,
+      "runId": "sample-kicwVo",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "91ac63eaea953c44f4ca3840d4c7982eeb88c950d6851979a7ba96dfa13800c4",
+        "runtime": "0ced81f3d464f53a4ae55819ed5bc313e5af71b4adf60f73ec5020c63564a2a4",
+        "manual": "126554706ae9fe12e47e55c329e6ef1a76f56dae1796969ea8b3d1364cae7894"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 2,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 3,
+          "atWaitOverdue": 2,
+          "settledOverdue": 2
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 3,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 4,
+          "atWaitOverdue": 3,
+          "settledOverdue": 3
+        }
+      ]
+    },
+    {
+      "name": "fixed",
+      "repeat": 1,
+      "runId": "sample-WbrLHL",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "7ade0a99b553d362df98fdd1ef962340a6971ffb0754799b679cb49b61dc18f0",
+        "runtime": "d13417eae4f826f263538a0a86f74032bf2537c76d5077ac37cb1dffdc5806a8",
+        "manual": "e74de76a5b79048908f3252ed1bf652bc67b70885ffd03dfc7a29b62b17fdafb"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        }
+      ]
+    },
+    {
+      "name": "broad",
+      "repeat": 1,
+      "runId": "sample-wlNgVs",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "363c8ee01d0c6a90aa28431e3e1f5695c090a3177a3eace63f4320aca2ec4212",
+        "runtime": "a159107434f59073d960c0cf1462735a7f770e17a97a4222f1061cf891ac3b42",
+        "manual": "24786c354dd0da7311d499bb37482877c07f1c7958a9a77a54fab37c1c581a1a"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": false,
+          "outcome": "sibling-broken",
+          "residual": 0,
+          "matched": true,
+          "atWait": "sibling-broken",
+          "waitAlive": false,
+          "runtimeActive": 0,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 2,
+          "sibling": false,
+          "outcome": "sibling-broken",
+          "residual": 0,
+          "matched": true,
+          "atWait": "sibling-broken",
+          "waitAlive": false,
+          "runtimeActive": 0,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 3,
+          "sibling": false,
+          "outcome": "sibling-broken",
+          "residual": 0,
+          "matched": true,
+          "atWait": "sibling-broken",
+          "waitAlive": false,
+          "runtimeActive": 0,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        }
+      ]
+    },
+    {
+      "name": "normal",
+      "repeat": 1,
+      "runId": "sample-Oc3WrC",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "7f59fddbc7d33042df2755945a06ecca64876b16f32151e2666328b8c5b187e7",
+        "runtime": "4252cf5778c7bb44333b0d6d2bc429fe769d56363d32f32c53f4190383429ac3",
+        "manual": "b84f0a3b3ef03f798df8ab95fc0a6e03532ecb87dbbf15cdd020bfe5443e0e4b"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        }
+      ]
+    },
+    {
+      "name": "late",
+      "repeat": 1,
+      "runId": "sample-9CumGz",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "b3369b944aab83404845227b045a0b380c7463d8af03eda27884a11ee867022c",
+        "runtime": "a14201dfb6d9449c1cb6c57062ad51d812e6706c04a61500ab6a59aef26b1f0b",
+        "manual": "0b0d2fde14ba2433470cbe3067c6c1eb9725dfd70f4c1be8764266d1f959dc0e"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "unknown",
+          "waitAlive": true,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "unknown",
+          "waitAlive": true,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "unknown",
+          "waitAlive": true,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        }
+      ]
+    },
+    {
+      "name": "early",
+      "repeat": 1,
+      "runId": "sample-8t2Mwf",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "ed9bc7b0938a83d173b45d129c833533f597662c0993fc7474ef3f1e3262c73e",
+        "runtime": "783edc7c5a1c7b430512cd5b85ecbb68e5ea5b35f1018b27c261457079bd6ffe",
+        "manual": "448fe7340eb44864adc2f18f42f00dbde86738878b551bc51ab5580723c91097"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 2,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 3,
+          "atWaitOverdue": 2,
+          "settledOverdue": 2
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 3,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 4,
+          "atWaitOverdue": 3,
+          "settledOverdue": 3
+        }
+      ]
+    },
+    {
+      "name": "earlyFixed",
+      "repeat": 1,
+      "runId": "sample-8psQ0J",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "b97f7d076c3979b0eef02510c343608591b8a77a04498088fef6dceef93784f9",
+        "runtime": "17e3ac572ae196512527b6d8e3af0c5e10ce92f8ec989b63129c19c097c9402a",
+        "manual": "b4d3e17c893266e2a7d06be6233fed8186691a666afd606db58614257732fb1a"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "released",
+          "residual": 0,
+          "matched": true,
+          "atWait": "released",
+          "waitAlive": false,
+          "runtimeActive": 1,
+          "atWaitOverdue": 0,
+          "settledOverdue": 0
+        }
+      ]
+    },
+    {
+      "name": "noProbe",
+      "repeat": 1,
+      "runId": "sample-XxvqJS",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "8adbf8eb8fe686b2f2621af197ca1fe22eb59e75b80ac3d23e60778bd207f2e4",
+        "runtime": null,
+        "manual": null
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": null,
+          "atWaitOverdue": null,
+          "settledOverdue": null
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 2,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": null,
+          "atWaitOverdue": null,
+          "settledOverdue": null
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 3,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": null,
+          "atWaitOverdue": null,
+          "settledOverdue": null
+        }
+      ]
+    },
+    {
+      "name": "unwarmed",
+      "repeat": 1,
+      "runId": "sample-rbpBp6",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "90e24d308f1e4a10a8c6151693e738b882489c1651a1221b57a8ab44e4be0f5b",
+        "runtime": "5f752242e9e694f5b9309d98ff53890048234133a3de0327e3aface6bb86db7d",
+        "manual": "d1b227fa1f045dbca876df5c9da0ecb18b8160316b9f12089b932531779ebcc8"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        },
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 2,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 3,
+          "atWaitOverdue": 2,
+          "settledOverdue": 2
+        },
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 3,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 4,
+          "atWaitOverdue": 3,
+          "settledOverdue": 3
+        }
+      ]
+    },
+    {
+      "name": "fresh",
+      "repeat": 1,
+      "runId": "sample-Ex6SiC",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "8bce1f933a94e59be2b3728fe8e883f096fdffe8f16b32f21efcaf9c0bf32596",
+        "runtime": "502d6901cc1b4eec771cae62cdfb42593956a0be851d95f4e3943ef3ee0e16c4",
+        "manual": "68ecb7cdbe996d619523714756a0e973b4d0b673a5b66867aff23a6a5d8adb8d"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 1,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        }
+      ]
+    },
+    {
+      "name": "fresh",
+      "repeat": 1,
+      "runId": "sample-MfzfXv",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "f830f09427a49b84e7242ccda278c79ef2f9c37023e23924f6ac545bb79da52a",
+        "runtime": "4e7a339440d740cd8273327393348333da6eeb9bee34770e943095717980865c",
+        "manual": "c44fa1722a4182f0214545ddbbed38c5aa697fbe709608b960923d219f6612dd"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 2,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        }
+      ]
+    },
+    {
+      "name": "fresh",
+      "repeat": 1,
+      "runId": "sample-PMi9s0",
+      "baseline": null,
+      "heapBytes": null,
+      "rawTools": null,
+      "evidence": {
+        "rawActions": "1b2c408c9003dabb9c81057a23593e8e60aad50d3667c2a07f485bbdc0ecc20b",
+        "runtime": "f964359333981be58bfb9fae160292b5f4edc6d7f34940c76b9d13b099bdb479",
+        "manual": "c3e4380d59b4ccefe8bec065c7c4fb6994dfe0a223061ddd81617394cd7bb551"
+      },
+      "semanticTools": {
+        "meta": "unsupported",
+        "memory": "unsupported"
+      },
+      "result": [
+        {
+          "cycle": 3,
+          "sibling": true,
+          "outcome": "retained",
+          "residual": 1,
+          "matched": true,
+          "atWait": "retained",
+          "waitAlive": true,
+          "runtimeActive": 2,
+          "atWaitOverdue": 1,
+          "settledOverdue": 1
+        }
+      ]
+    }
+  ],
+  "comparativeVerdict": null
+}

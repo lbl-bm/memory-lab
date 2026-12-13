@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "kind": "spa-template",
+  "sourceHash": "5740ee3b2dda7ccf6b0dc34aa248d4e9959ecb72258ada49e5c354876f2a792c",
+  "symbol": "mountTimeline",
+  "line": 5,
+  "guard": "if (panel !== 'history') return",
+  "resource": "timeline redraw subscription",
+  "owner": "history panel mounted inside document A",
+  "home": "/docs/A",
+  "target": "/docs/A?panel=history",
+  "open": "[data-test=open-history]",
+  "back": "[data-test=close-history]",
+  "ready": "[data-test=history-ready]",
+  "teardown": "Close the history panel and assert the same document, content digest and selection as A.",
+  "settle": "Wait for history requests and unmount to finish. On timeout record unknown. Keep GC and settle timing identical across arms.",
+  "sibling": "Keep document B open and verify it receives an independent update.",
+  "measurement": "Before opening, while mounted and after each close, sample callback identity and the panel retaining path. Recheck after the third close.",
+  "control": "Open and close the details panel without opening history.",
+  "cycles": 3
+}
