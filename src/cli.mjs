@@ -22,6 +22,7 @@ const emit = value => process.stdout.write(JSON.stringify(value) + '\n');
 const help = { schemaVersion, commands: ['doctor --config <file>', 'run --config <file> [--snapshots]', 'analyze --run <run-directory> [--final-phase final|followup]', 'growth --run <run-directory>', 'evidence --run <run-directory> --growth <growth.json> [--identity <identity.json>]', 'lifecycle --run <run-directory> [--identity <identity.json>] [--contract <contract.json>]', 'source --run <run-directory> [--identity <identity.json>] [--scripts <scripts.json>] [--contract <contract.json>]', 'intervention --run <run-directory> [--identity <identity.json>] [--scripts <scripts.json>] [--contract <contract.json>] [--observations <observations.json>]'], note: 'JSON on stdout. Identity/source/call context gates inference. Intervention analyzes existing local evidence; it does not instrument a target. No automatic causal leak/repair verdict. Scenario and opt-in adapter code is trusted executable code. Artifacts stay local.' };
 
 help.commands = help.commands.map(command => command.startsWith('source --run') ? command + ' [--evidence <evidence.json> | --growth <growth.json> --root-ids <ids>] [--max-depth 0..64] [--max-nodes 1..50000] [--max-edges 0..200000] [--max-source-bytes <bytes>] [--source-map-context <context.json>]' : command);
+help.commands.push('experiment run --manifest <file>');
 help.commands.push('incoming --snapshot <file> --node-id <safe-integer> --output <parent-directory>');
 help.commands.push('sites --capture <capture.json> --output <parent-directory> [--node-id <safe-integer>]');
 help.commands.push('dominators --snapshot <file> --root-ids <ids> --output <parent-directory> [--edge-policy exclude-weak|all-literal] [--node-ids <ids>] [--cut-ids <ids>] [--top 1..100]');
@@ -88,7 +89,12 @@ async function analyze(runDir, finalPhase = 'final') {
 try {
   const [command = 'help', ...args] = process.argv.slice(2);
   if (command === 'help' || command === '--help') { emit(help); }
-  else {
+  else if (command === 'experiment') {
+    const { runExperiment } = await import('./experiment/command.mjs');
+    const report = await runExperiment(args);
+    emit(report);
+    if (report.status !== 'completed') process.exitCode = 2;
+  } else {
     const allowed = command === 'repair-check' ? ['--before', '--after', '--contract', '--json'] : command === 'handoff' ? ['--run', '--analysis', '--json'] : command === 'resource-regression' ? ['--before-run', '--after-run', '--rules', '--output'] : command === 'verify-project' ? ['--config', '--output'] : command === 'resource-heap' ? ['--capture', '--output'] : command === 'candidates' ? ['--series', '--resource-run', '--case', '--root-ids', '--output'] : command === 'semantics' ? ['--snapshot', '--v8-version', '--root-ids', '--output', '--node-ids', '--cut-ids'] : command === 'regression' ? ['--before', '--after', '--contract', '--before-run', '--after-run', '--rules', '--output'] : ['capture-sites', 'capture-resources'].includes(command) ? ['--config'] : command === 'dominators' ? ['--snapshot', '--root-ids', '--output', '--edge-policy', '--node-ids', '--cut-ids', '--top'] : command === 'sites' ? ['--capture', '--output', '--node-id'] : command === 'run' ? ['--config', '--snapshots'] : command === 'doctor' ? ['--config'] : command === 'analyze' ? ['--run', '--final-phase'] : command === 'growth' ? ['--run'] : command === 'paths' ? ['--snapshot', '--node-id', '--root-ids', '--output', '--edge-policy', '--max-depth', '--max-nodes', '--max-edges'] : command === 'incoming' ? ['--snapshot', '--node-id', '--output'] : command === 'evidence' ? ['--run', '--growth', '--identity'] : command === 'lifecycle' ? ['--run', '--identity', '--contract'] : command === 'source' ? ['--run', '--identity', '--scripts', '--contract', '--evidence', '--max-source-bytes', '--growth', '--root-ids', '--max-depth', '--max-nodes', '--max-edges', '--source-map-context'] : command === 'intervention' ? ['--run', '--identity', '--scripts', '--contract', '--observations'] : [];
     if (!allowed.length) throw new Error('Unknown command: ' + command);
     const options = {};

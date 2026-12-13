@@ -22,6 +22,42 @@ For the test suite and optional MemLab comparison, install development dependenc
 
 The public repository contains tool code, tests, and the self-contained RxJS example. Historical application replays, third-party checkouts, generated reports, and raw heap snapshots are not included. Heap snapshots can contain application and user data; keep them local unless you have permission to share them.
 
+### Run the controlled Node experiment
+
+With development dependencies installed, run this offline synthetic check.
+
+```sh
+node src/cli.mjs experiment run --manifest examples/controlled-node.json
+```
+
+Version 1 runs one shared queue in a fresh Node process per cleanup policy.
+Only cleanup varies. The seed, wait and GC count apply to all three runs.
+Every checkpoint repeats the wait and explicit GC before capture. Each run
+uses its own baseline, target and followup. Snapshot IDs are local to that run.
+
+| Cleanup | Request released | Peer advances | Safe repair |
+| --- | --- | --- | --- |
+| Retain the request | No | Yes | Reference only |
+| Delete only the request | Yes | Yes | Yes |
+| Clear the queue | Yes | No | No |
+
+The fixture has one uniquely named request after baseline. The Memory Lab object
+census checks its ID at followup. A safe repair requires confirmed retention in
+the reference, release in the trial, a correct response and a working peer.
+Missing or ambiguous measurements are `null`. A measured empty result can be zero.
+
+The census and Meta MemLab's offline analysis receive the same ordered files
+within a trial. The command verifies phases, sizes and SHA-256 before each
+reader and after analysis. Only `evidence: off` is supported. MemLab candidate
+counts do not determine the score. The native candidates command requires three
+completed returns and is outside this triplet check. Browser and independent
+holdout cases remain untested.
+
+The command emits JSON and cleans up its temporary snapshots on exit. Exit 0
+means all controls behaved as expected and MemLab ran. Exit 2 means incomplete
+controls or unavailable or failed MemLab analysis. Exit 1 indicates an invalid
+manifest, capture or integrity failure.
+
 ### Resume a run as an engineer or an agent
 
 To run new Meta MemLab analysis, install with
