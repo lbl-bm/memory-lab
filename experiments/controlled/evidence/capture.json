@@ -1,0 +1,1692 @@
+{
+  "schemaVersion": "1.0.0",
+  "manifest": {
+    "schemaVersion": "1.0.0",
+    "scenario": {
+      "driver": "node-invoke",
+      "id": "render",
+      "version": "1.0.0"
+    },
+    "build": {
+      "id": "local-render",
+      "version": "1.0.0",
+      "revision": "r1"
+    },
+    "runtime": {
+      "node": "24.22.3",
+      "flags": [
+        "--expose-gc"
+      ],
+      "timezone": "UTC"
+    },
+    "input": {
+      "sample": "export",
+      "seed": 217,
+      "size": 64
+    },
+    "load": {
+      "callsPerCycle": 6,
+      "concurrency": 2,
+      "warmupCycles": 1,
+      "warmupSample": "preview",
+      "cycles": 3,
+      "repetitions": 2
+    },
+    "checkpoints": {
+      "mode": "series",
+      "baseline": {
+        "settleMs": 10,
+        "gc": 2
+      },
+      "target": {
+        "settleMs": 10,
+        "gc": 2
+      },
+      "final": {
+        "settleMs": 10,
+        "gc": 2
+      },
+      "back": {
+        "settleMs": 10,
+        "gc": 2
+      },
+      "followup": {
+        "settleMs": 30,
+        "gc": 3
+      }
+    },
+    "siblings": [
+      {
+        "vary": "build.revision",
+        "value": "r2"
+      },
+      {
+        "vary": "input.sample",
+        "value": "preview"
+      }
+    ],
+    "comparison": {
+      "phases": [
+        "baseline",
+        "target",
+        "followup"
+      ],
+      "evidence": "off"
+    },
+    "tools": {
+      "meta": {
+        "version": "2.0.6",
+        "api": "findLeaksBySnapshotFilePaths",
+        "consoleMode": "SILENT"
+      },
+      "memory": {
+        "version": "0.1.0",
+        "adapter": "triplet-screen",
+        "rootIds": [
+          1
+        ]
+      },
+      "native": {
+        "version": "0.1.0",
+        "command": "candidates",
+        "rootIds": [
+          1
+        ]
+      }
+    }
+  },
+  "manifestHash": "aaa37d72471ab2ff7290cacdfca3d98a9995dc9b1063154e9d8108c1f70f7e9a",
+  "manifestFileHash": "6b62651e050005f8dca16ae7e6c37ea59e70951c6435e16392d5a542ee5a013b",
+  "sources": {
+    "files": {
+      "package.json": "af8bc2a83dce2245b8cf00aa00c7fbc193a6bf0df8795897564ba1b75964c09a",
+      "pnpm-lock.yaml": "7c293b76fa573c8bb4fb01c8e15bbe6e71aee338217ee17b10441409c98162e4",
+      "experiments/triplet/screen.mjs": "3b66796fc6a3f2b51cb0f89a8e174d02fb4b74a27dfde7ce552ee8706a657a60",
+      "experiments/controlled/render.mjs": "11c182ad34e4ca753defe84d06883c8ffc5e8abaf399eb3258e2148406cde75c",
+      "experiments/controlled/r1.mjs": "da327eb1abb212269576a8452804433c8967ba824ddecc1b524ab59e5874afeb",
+      "experiments/controlled/r2.mjs": "9e63508596a40c4ce6c012d2761b80fd6d01669d02c44cf74d52688f06832eb6",
+      "src/browser-resources-build.mjs": "409bceb929596e9b2160de6005f4ffa6938e340faca79064e6999ca719e70824",
+      "src/browser-resources-command.mjs": "b80fe2d7736bd05efce67eff1e8f93740313fff3bf09bd7d8da121e8acda6499",
+      "src/browser-resources-worker.mjs": "0dccd9256fb043664566e8504d3a9a41e58867bbabc29e05976ada19a09a316e",
+      "src/browser-sites-build.mjs": "a067e975dfa1409bbafb8f4c6f71febac0a1b34390da17753e33aa89df3982fd",
+      "src/browser-sites-command.mjs": "1e00715d96be60d86e117645b8d5afb8e8a7995a201979c27d5708f5ea0c1d86",
+      "src/browser-sites-worker.mjs": "a8632043f4cbafdf8ec3b6adaa4fafdebe1167d99421936be69feb772a246aeb",
+      "src/build-dependencies.mjs": "2c8ae9de95b152a2ba38cf4cc2f11bb44cf50fe2d689e36e6f158a45386c29e0",
+      "src/build-evidence-cli.mjs": "a347f96b0d912e55e126d03d33354d98957d9a4e486045b774afbca9912b96ef",
+      "src/build-source-capture.mjs": "dc5095187d36dc927c0a74c500f682f9b5fc1711728f17194c6abcecb1ebe16b",
+      "src/call-observer.mjs": "a5ecc00d958844a08f64840b2e6456014239a5d2ac5ffd9d5b65833734937c57",
+      "src/candidate-accounting.mjs": "64ecbfc32dc3b6e2de99bd233d67b1a3a8db42bc1c4c16e8a244d189dc3e99bc",
+      "src/candidate-families.mjs": "d5d73cf6f5c0b692d40dbba61369960aeeeb94390df918cf9504169a40ec87f3",
+      "src/candidate-input.mjs": "1bfa258386c49e0ae03951f05d129f057dd822aa51a28442e4d6bbd6eceb00a8",
+      "src/candidate-paths.mjs": "e9a912b5af3922ae24e69991b7b1c37a8cd76c75403f61052069dcf27faed388",
+      "src/candidate-report.mjs": "a5d702a2b7a6006251e1f9edc1d32ff35bd7dbf374da3e30b10428e5d4e393ea",
+      "src/candidate-source-hints.mjs": "033fa870701f114ba4910a72adc2915eb756422a4f71bcbd503e470569cf7082",
+      "src/candidates-command.mjs": "be6dfc3efa3e7869766a421f0d1d36b9de1b1dca10a76ec9a220c2f6f48a4649",
+      "src/candidates-worker.mjs": "7c6e36531aa60c6cae9159db2333ba3af190fdd98de794a20bc0dac4e72a8df4",
+      "src/candidates.mjs": "01624e71dc6c6cbcbb762a9f2c34b1d5a7c145952e6b039ae87dc455194ec646",
+      "src/capture-evidence.mjs": "e2053b9a97e87d041548be24d5874bb77a04e4b27856ff1730251a2e56bc6f9c",
+      "src/cli.mjs": "e9ffd048e6842690cbb284af9c21294c24e4ea14298bf3218a744ef2b3986fe9",
+      "src/config.mjs": "9aa6528ae14fed6225d97003edcd3edd5345786545292fc0e6ab45bb38d73754",
+      "src/deadline.mjs": "b02bca87fdf0a90d657fce64c3bda8d0a5f13fbb8c5d5fe42d27f6b2900748f0",
+      "src/dependency-source.mjs": "1560cd7d7b6d0ccdad84a5d68287c1445140e136cc7eeabb1d62b501d5e54061",
+      "src/diagnostics.mjs": "661bb01983bc1fe1ba4fda6a3f384072cc074e90277d3e1d099c4cdb98982083",
+      "src/dominator-command.mjs": "246b146f70c5d5615112527a8661a9af3d6e4336af842ebf0dd8e5956cf2927a",
+      "src/dominator-worker.mjs": "9fc364f0ada8d000d0afe7faabc190c59bdbad250c5966df52c61f209fa92272",
+      "src/dominator.mjs": "85a84cfe55651b5c7b6464a3f6a31f6ceffb998810524f622948f04d1f1fa0ce",
+      "src/evidence-command.mjs": "7f303ef8c59b49423fb69dd155f9d5404928e23f2938ee99474995d3eb7a8938",
+      "src/evidence-worker.mjs": "a5eed7b4be7d675036d1854dbec27b3c45d2a714d27b589682acdfa9b0f4750b",
+      "src/experiment/capture.mjs": "1e32b94c7cee5ed1c39f5541996147fcd8707793c99ffa511417e10f52457c27",
+      "src/experiment/command.mjs": "7d8c10c6bf483750896583c3be183f188cf047fe27b39fdca8c8344cbc541d67",
+      "src/experiment/io.mjs": "853b51c8ead692e09ab7dabb1860bb0e6fe420b271d1c8d2ba0afd1f0b023c05",
+      "src/experiment/node-capture.mjs": "60daa75ac76cf7b7d58400351b59e0ecd7ce8d60dd104b54f54d9402f9802451",
+      "src/experiment/protocol.mjs": "84b966b4d72424cac7b14c4f5b974e4dbc22e18dce342e68549b7ab4deaba90c",
+      "src/experiment/score.mjs": "0305b160b1f3157a390572f776e295c90a3a25fd4a74ff03a4e22683b35de0d8",
+      "src/experiment/spa-aba.mjs": "ed43d70bd3d5767ebb2716c5dfb5adb57dc7ecaee219392116bb38ed7fc1d100",
+      "src/experiment/static.mjs": "37bada692e56e2646a1a94777e48bd0996063b4c9c0f21bbde1cbb516300011e",
+      "src/experiment/tools.mjs": "9bccc19cd45c4c44ae618b79791a53f68eb41bef43fc36e9ea33ff406b2f7f1f",
+      "src/growth-command.mjs": "ebff916523543ed57bd0d3bdfe46c8ce2a8fbb04dd63088c35d820cdb3ea7120",
+      "src/growth-worker.mjs": "2c5e9149ebd299a3806a95ccde110d49e162fd1e911c4bfeba88151ae5a6facc",
+      "src/handoff.mjs": "8df71b0b69bfed51654fe1eb35c49561092cda3ffdd99415cb78ca83925bff00",
+      "src/heap-identity.mjs": "3de0367d1377fff5fed97d6f48e4985681643fb5b2773f40b8ee38293782321d",
+      "src/heap-semantics-command.mjs": "0a5cd8fa0a97f25d0312d4d1324d99bf6520fdfb3635e8ccd7c0dbaade0e69fd",
+      "src/heap-semantics-worker.mjs": "46524a5fd04c48df8ebc838dea6a7562556f6031dfabc9a733dadda78073b8fd",
+      "src/heap-semantics.mjs": "85522ecf5f1730925cf03abe5fb60a461e1055a93bf28777d16f72420f888991",
+      "src/incoming-command.mjs": "986a8feba982159033f174ea76b32a6d29a50325dc736fdacc7207efcbb31be8",
+      "src/incoming-index.mjs": "c4cecf05d2c8eca8986729f0da6290317d29af1209a45ec5b930144d46ea5b87",
+      "src/incoming-worker.mjs": "32eea276d83527eb3238c87139fc98107f8dd8738b7e3c1a35811cda39e8ad9a",
+      "src/intervention-command.mjs": "cd605fc0468559d65978dcfece7cc3c32a6525bbaeb25e75fe27cd740a8745e8",
+      "src/intervention-worker.mjs": "3b4aba86935825c97552ec36df5f35c2bb9180910ddb7de154aa91fec06a23ec",
+      "src/intervention.mjs": "9e0dba0c5d98cb8d518b91165daf1e7631c6875449247c10070729d76c795b11",
+      "src/lifecycle-command.mjs": "a971ba7e0878b3871951f7ce05a8afc1bcc2cce197db3bd067d4b7a1406ba525",
+      "src/lifecycle-worker.mjs": "c03538ac120bf41fdc7190011a1bf54a5318d3e3e250609c6c65364beb87977c",
+      "src/lifecycle.mjs": "112a5ad5bc9993d7b89775217b2c01b8ba345e76e132451f7f91f48ae395bb94",
+      "src/listener-lifecycle.mjs": "271195f890193d873d892c444b548660d5421b54fa21fb9dde423dc9dd96e3e2",
+      "src/memlab-worker.mjs": "f6aa11779f433efefeacf4635a96b1fa4f2bf7b5e548e0fccc2dbc52c548dff7",
+      "src/native-source-input.mjs": "3b35c60ede64bb03cd8a46efe1ede628cffa80957b2150dc0b350b1a4cc28c02",
+      "src/original-source.mjs": "c67516474b8389184656d8f31c53e5b1c1943be89914b35301244e199a9d3e87",
+      "src/ownership-cut.mjs": "08923c3bcad68bc92ea9177c40b6df09b1ef6f2f31848d7007fa9e53689ce129",
+      "src/ownership-properties.mjs": "34271687155b2ecbb9a22b111a5006aa651386ba1ba71f2e8e7f4ab26b7ff47b",
+      "src/ownership.mjs": "643feaa52503237acfa5fdee8c4ba193a146d8fc45a21950cc20c60dbab82591",
+      "src/path-semantics.mjs": "94591b6b4109fc536f4ed5316ba3bcefdffac0404144b5dcf7d14dd84d8e5f39",
+      "src/project-verification.mjs": "bc83f433ab1f9599ff93b4bbc2ed1b71f7daa2351e02280675c68fed4eb56ecc",
+      "src/receiver-subjects.mjs": "c909887e867b4640a91c26a208ef2c5d20fee830e8588c544e8137fdcbab0142",
+      "src/regression-command.mjs": "819a0293920ce5a49287940e4f6a503f31bd659d88c9b061ff5c1e951ad7a8b6",
+      "src/regression-input.mjs": "034552e2986033f42c84a5c4c13b931abc16846a7eaf5b8bef9cddce302fdc8f",
+      "src/regression-worker.mjs": "3393e40d812ddbe2102c6831cf386562c52d71fbc3f02ce126ca96167ca6978b",
+      "src/regression.mjs": "ca30314d7ee1b0f1fa71013be4f23709ad6ef20d2f4779bd0afa5c2b784c0414",
+      "src/repair-check.mjs": "e986d3465fc73917795664c3fedfd8708d5c0272f729547841055c120af26d07",
+      "src/resource-heap-capture.mjs": "04af02299e2bbd20567a1a97f73fc23b15e89d3838214b29280548661ebea039",
+      "src/resource-heap-command.mjs": "25f32d61745604985da93eae48a26de025c3841636c784c198630f2efdb18267",
+      "src/resource-heap-evidence.mjs": "b1d032cc4a556277afcf2d38e51470415f5cf6dd2e80e09a124fc3080d646f32",
+      "src/resource-heap-worker.mjs": "38458f937d10a56f4e0dd43f39d9c17f4a1ecfc41268b5f9b1fdc19a374379fb",
+      "src/resource-observer.mjs": "94efda753e9bd5c7caf47485dd2b315051e8b9fdd4d2046419837525bdc642b9",
+      "src/resource-regression-command.mjs": "9e11fbff4eb4bc235c7ac0545db1f76b11f1c288fd97ab4bc72a7ce1de111f07",
+      "src/resource-regression-worker.mjs": "e6e3fcd0a40bee1090da83ecbe1618999a7ead0f18a48c41be35c3aa9a1e4548",
+      "src/resource-regression.mjs": "c151f3d0b4b03a494df55a6f69501a945af7f2afd13b141d01226747585b2cde",
+      "src/retention-evidence.mjs": "6067e923a5fceae4ce5d44dd71e0f1c98adc820c326f97f4563b50bb1ddf146e",
+      "src/reverse-command.mjs": "081245361a1ae4b74750521700e8a048d4d01a88b264ab1d4324e75556c1b5f7",
+      "src/reverse-paths.mjs": "964df0bf9150e15abefc5cfc1a0695abe4cc1962263412ffe142196efc7bd62f",
+      "src/reverse-worker.mjs": "5a0e51f33d3c8d4f722b4e201939705b09e81fde4fdb611fa60427d63a4c5f4d",
+      "src/runner.mjs": "2c73b72b51d138966cf0ed41df866d029c96e94d7c41bdeb2f30706aebc80e96",
+      "src/rxjs-observer-core.mjs": "343936de9f1129637b5df5fd5bd8cc5e620ad714dbdbef2eaf4711ccfacdf697",
+      "src/rxjs-observer.mjs": "d4f5eea3c164d1dbf036c669a4cc9af278d3fc11ffdf78e62e291db1bff8eefc",
+      "src/site-evidence.mjs": "11fb2cdb7c8bbe0c1bef56c04767d2ee260ea8b698ceeab3799557477620b384",
+      "src/site-instrumentation.mjs": "d00555b30392bbdb50476c7dddc02650b8c1177e185351960f096806802b38e2",
+      "src/sites-command.mjs": "9235d1b429879a45ece2052676ca1c9ccb1cfff027d6504c1ace12688507d9d6",
+      "src/sites-worker.mjs": "0c89cbfbb5d42d2629277d52d659281f09d187831fab3317300ff054cc3f13ed",
+      "src/snapshot-growth.mjs": "1f00e1408b263806cc4fd356078e8cfbea347212c39832f47eda51b84b86091f",
+      "src/snapshot-id-set.mjs": "7e3d69d18105076bf97a9b78f319e79615d7e1b2ad106f0ffbcfe7b69dc23751",
+      "src/source-artifacts.mjs": "885ff57dba6443a370a64e30b92197e402d50aca4aace4677709248560b8b6de",
+      "src/source-candidates.mjs": "1368d5e1269391aabaf7e012af83178e063ed460ce03c5ad6c45d1a92146b636",
+      "src/source-command.mjs": "772a55162e010461cb84a1109b6411a2d2ac987003bab1756252af1f9d28b2a5",
+      "src/source-evidence-input.mjs": "2a522d5a51201a800060bcd0aed8a6f02de0dff4e8860f4e0e874c8b9ca43ce6",
+      "src/source-worker.mjs": "d757f20cab1de2663d8c9bae80c251301b78020f9ab1add475501c35fcdcc96b",
+      "src/subject-storage.mjs": "9473ffd9f9707f45e228224ed59c5a563824d0a1bc518948e572b9bcb074c1c8",
+      "src/subscription-sources.mjs": "8ed4a7c4cb46b3ad64a376fb472f6b85b8232f07871df6b4a30dc00e9755e5fb",
+      "src/survivor-candidates.mjs": "aa21dae2a5c91454eb8f93c8e6574a813029fd84c4d7bfbe2a13e2fa3fc0e339"
+    },
+    "packages": {
+      "memory": "0.1.0",
+      "native": "0.1.0",
+      "meta": "2.0.6",
+      "typescript": "6.0.3"
+    },
+    "node": "24.22.3",
+    "v8": "13.6.233.17-node.63",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "trials": [
+    {
+      "job": {
+        "arm": 0,
+        "repeat": 0,
+        "change": null,
+        "config": {
+          "scenario": {
+            "driver": "node-invoke",
+            "id": "render",
+            "version": "1.0.0"
+          },
+          "build": {
+            "id": "local-render",
+            "version": "1.0.0",
+            "revision": "r1"
+          },
+          "runtime": {
+            "node": "24.22.3",
+            "flags": [
+              "--expose-gc"
+            ],
+            "timezone": "UTC"
+          },
+          "input": {
+            "sample": "export",
+            "seed": 217,
+            "size": 64
+          },
+          "load": {
+            "callsPerCycle": 6,
+            "concurrency": 2,
+            "warmupCycles": 1,
+            "warmupSample": "preview",
+            "cycles": 3,
+            "repetitions": 2
+          },
+          "checkpoints": {
+            "mode": "series",
+            "baseline": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "target": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "final": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "back": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "followup": {
+              "settleMs": 30,
+              "gc": 3
+            }
+          }
+        }
+      },
+      "command": [
+        "node",
+        "--expose-gc",
+        "src/experiment/node-capture.mjs"
+      ],
+      "report": {
+        "schemaVersion": "0.1.0",
+        "runId": "sample-3O1U0Z",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "scenario": {
+          "name": "render",
+          "moduleSha256": "11c182ad34e4ca753defe84d06883c8ffc5e8abaf399eb3258e2148406cde75c",
+          "buildSha256": "da327eb1abb212269576a8452804433c8967ba824ddecc1b524ab59e5874afeb"
+        },
+        "config": {
+          "cycles": 3,
+          "warmupCycles": 1,
+          "configHash": "e631fc34a59d2d2b999b4eaf88329e7fa54a386741d57e9d6374a7b0287f3c69",
+          "roundSnapshots": true
+        },
+        "runtime": {
+          "node": "24.22.3",
+          "v8": "13.6.233.17-node.63",
+          "flags": [
+            "--expose-gc"
+          ],
+          "platform": "linux",
+          "arch": "x64",
+          "timezone": "UTC"
+        },
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 34.940642999999966,
+            "inFlight": 0
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 31.01049599999999,
+            "inFlight": 2
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 45.660537000000204,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 37.54846799999996,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 38.15355700000009,
+            "inFlight": 0
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "capture": true,
+            "elapsedMs": 71.46351100000038,
+            "inFlight": 0
+          }
+        ],
+        "artifacts": [
+          {
+            "kind": "heap-snapshot",
+            "phase": "baseline",
+            "cycle": 0,
+            "path": "baseline-0.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:52.299Z",
+            "sha256": "962b436175e58fc4899f32481d77f61602408dbe489c8f16aae10ca3adf75f62",
+            "bytes": 6226953
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "target",
+            "cycle": 1,
+            "path": "target-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:53.001Z",
+            "sha256": "2c713f61dc18f31844df134ca7e02e8007226672aa494211cf5ea4faffc582e2",
+            "bytes": 6241441
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "final",
+            "cycle": 1,
+            "path": "final-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:53.616Z",
+            "sha256": "5cba5189ace955ab75d30f056cdf15f7f15a4743571fa70dc288996bea85aabd",
+            "bytes": 6268304
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 2,
+            "path": "back-2.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:54.149Z",
+            "sha256": "34791e2b724a9cd4af5b29f349e11ec85c31b1e21b253db8609579883b1ea8e2",
+            "bytes": 6279122
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 3,
+            "path": "back-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:54.742Z",
+            "sha256": "fdf0773a45318df62b6ca8ccac10134a19ff3cb89b192be215f5f3c33b2802f5",
+            "bytes": 6282665
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "followup",
+            "cycle": 3,
+            "path": "followup-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:55.374Z",
+            "sha256": "c4500fb5def557a363e760a30a672c098e5a9062f4ae5d33845e931d35ee75d7",
+            "bytes": 6283278
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 0,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "6e76f1ff3c62ecd8b7ea120b4e2d875211b7233ac66b75e2d03ed8fee791ed32",
+            "responses": "64d435e2e8ee5f5b2b7ba7324a9f05147c643a59029ddbd6946f3b511e87725e"
+          },
+          {
+            "cycle": 1,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "5561713a06161721c78805ec6798368cd6854a4a078b3e27bcf187cd7f486f56",
+            "responses": "0314ab8c27996752ce99d10471f8f9b3374877b746ac850b8899760cfe66d2d7"
+          },
+          {
+            "cycle": 2,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "b04e25d0c3bc835b8975d571af3888a0db5a601eede0686e4ba511c67ef06a87",
+            "responses": "19ffee5c30ba9060f6199e687f337100ddfa0e2fe9c6b05307c8adf96efb14e8"
+          },
+          {
+            "cycle": 3,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "41ba852d45b62d1d53ee903af94a7dd0977817ccd7290773dc927b4527fdb5ff",
+            "responses": "0a912828f5c96e4f9aba67215bb67eff72f678491ba038c7714d96082223d39f"
+          }
+        ],
+        "teardown": true,
+        "status": "completed"
+      },
+      "reportSha256": "370e1ba27a57aa3e31c79aa64723d4791d0f1781524ead0b775a46b131ceb444"
+    },
+    {
+      "job": {
+        "arm": 1,
+        "repeat": 0,
+        "change": {
+          "vary": "build.revision",
+          "value": "r2"
+        },
+        "config": {
+          "scenario": {
+            "driver": "node-invoke",
+            "id": "render",
+            "version": "1.0.0"
+          },
+          "build": {
+            "id": "local-render",
+            "version": "1.0.0",
+            "revision": "r2"
+          },
+          "runtime": {
+            "node": "24.22.3",
+            "flags": [
+              "--expose-gc"
+            ],
+            "timezone": "UTC"
+          },
+          "input": {
+            "sample": "export",
+            "seed": 217,
+            "size": 64
+          },
+          "load": {
+            "callsPerCycle": 6,
+            "concurrency": 2,
+            "warmupCycles": 1,
+            "warmupSample": "preview",
+            "cycles": 3,
+            "repetitions": 2
+          },
+          "checkpoints": {
+            "mode": "series",
+            "baseline": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "target": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "final": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "back": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "followup": {
+              "settleMs": 30,
+              "gc": 3
+            }
+          }
+        }
+      },
+      "command": [
+        "node",
+        "--expose-gc",
+        "src/experiment/node-capture.mjs"
+      ],
+      "report": {
+        "schemaVersion": "0.1.0",
+        "runId": "sample-ZtY6zf",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "scenario": {
+          "name": "render",
+          "moduleSha256": "11c182ad34e4ca753defe84d06883c8ffc5e8abaf399eb3258e2148406cde75c",
+          "buildSha256": "9e63508596a40c4ce6c012d2761b80fd6d01669d02c44cf74d52688f06832eb6"
+        },
+        "config": {
+          "cycles": 3,
+          "warmupCycles": 1,
+          "configHash": "517a8250422769c1c2e3f7beec9ecb6d633cd390a535f5f91ec84972e49978c6",
+          "roundSnapshots": true
+        },
+        "runtime": {
+          "node": "24.22.3",
+          "v8": "13.6.233.17-node.63",
+          "flags": [
+            "--expose-gc"
+          ],
+          "platform": "linux",
+          "arch": "x64",
+          "timezone": "UTC"
+        },
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 43.029345000000006,
+            "inFlight": 0
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 33.27254100000005,
+            "inFlight": 2
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 34.430994000000055,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 50.93450299999995,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 34.98665299999993,
+            "inFlight": 0
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "capture": true,
+            "elapsedMs": 77.43099200000006,
+            "inFlight": 0
+          }
+        ],
+        "artifacts": [
+          {
+            "kind": "heap-snapshot",
+            "phase": "baseline",
+            "cycle": 0,
+            "path": "baseline-0.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:56.267Z",
+            "sha256": "33c5839fa81106b1a4909403d2fde3370e081142b9040b704e7e61024fab1e21",
+            "bytes": 6226991
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "target",
+            "cycle": 1,
+            "path": "target-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:57.170Z",
+            "sha256": "ea3e8ff2a49d8e050ae8b321ba276dfbf15f4c549d4a5883eba16e652b3d42ef",
+            "bytes": 6241494
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "final",
+            "cycle": 1,
+            "path": "final-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:57.848Z",
+            "sha256": "a23b06df6404c7bec4f84b270a241b4a3f4802c436b99d852f4a8b342c2a8eb7",
+            "bytes": 6266099
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 2,
+            "path": "back-2.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:58.555Z",
+            "sha256": "38953e66b663ee85215a4ae3ead082c807e0ea8a6219007a9f46e1d8106fb35c",
+            "bytes": 6275586
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 3,
+            "path": "back-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:59.238Z",
+            "sha256": "6df4aa99caf9059aacb72199f55eed3509d4576a5dd17a606208229f3d1d57c7",
+            "bytes": 6277401
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "followup",
+            "cycle": 3,
+            "path": "followup-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:31:59.832Z",
+            "sha256": "991162e9332432374af7915cea3b40c99326341a7b473dd5a87fe07e9a42903e",
+            "bytes": 6278014
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 0,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "6e76f1ff3c62ecd8b7ea120b4e2d875211b7233ac66b75e2d03ed8fee791ed32",
+            "responses": "64d435e2e8ee5f5b2b7ba7324a9f05147c643a59029ddbd6946f3b511e87725e"
+          },
+          {
+            "cycle": 1,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "5561713a06161721c78805ec6798368cd6854a4a078b3e27bcf187cd7f486f56",
+            "responses": "0314ab8c27996752ce99d10471f8f9b3374877b746ac850b8899760cfe66d2d7"
+          },
+          {
+            "cycle": 2,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "b04e25d0c3bc835b8975d571af3888a0db5a601eede0686e4ba511c67ef06a87",
+            "responses": "19ffee5c30ba9060f6199e687f337100ddfa0e2fe9c6b05307c8adf96efb14e8"
+          },
+          {
+            "cycle": 3,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "41ba852d45b62d1d53ee903af94a7dd0977817ccd7290773dc927b4527fdb5ff",
+            "responses": "0a912828f5c96e4f9aba67215bb67eff72f678491ba038c7714d96082223d39f"
+          }
+        ],
+        "teardown": true,
+        "status": "completed"
+      },
+      "reportSha256": "d4d9e9a8305b803601399ecac2479a334ee3584e7fd73c7fbc973fb93048a6d1"
+    },
+    {
+      "job": {
+        "arm": 2,
+        "repeat": 0,
+        "change": {
+          "vary": "input.sample",
+          "value": "preview"
+        },
+        "config": {
+          "scenario": {
+            "driver": "node-invoke",
+            "id": "render",
+            "version": "1.0.0"
+          },
+          "build": {
+            "id": "local-render",
+            "version": "1.0.0",
+            "revision": "r1"
+          },
+          "runtime": {
+            "node": "24.22.3",
+            "flags": [
+              "--expose-gc"
+            ],
+            "timezone": "UTC"
+          },
+          "input": {
+            "sample": "preview",
+            "seed": 217,
+            "size": 64
+          },
+          "load": {
+            "callsPerCycle": 6,
+            "concurrency": 2,
+            "warmupCycles": 1,
+            "warmupSample": "preview",
+            "cycles": 3,
+            "repetitions": 2
+          },
+          "checkpoints": {
+            "mode": "series",
+            "baseline": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "target": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "final": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "back": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "followup": {
+              "settleMs": 30,
+              "gc": 3
+            }
+          }
+        }
+      },
+      "command": [
+        "node",
+        "--expose-gc",
+        "src/experiment/node-capture.mjs"
+      ],
+      "report": {
+        "schemaVersion": "0.1.0",
+        "runId": "sample-vrSWWg",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "scenario": {
+          "name": "render",
+          "moduleSha256": "11c182ad34e4ca753defe84d06883c8ffc5e8abaf399eb3258e2148406cde75c",
+          "buildSha256": "da327eb1abb212269576a8452804433c8967ba824ddecc1b524ab59e5874afeb"
+        },
+        "config": {
+          "cycles": 3,
+          "warmupCycles": 1,
+          "configHash": "1997a7d8309620241b8bd73d031cb0dfdcae3eac8d1a281c2b6ace640e1c3d4b",
+          "roundSnapshots": true
+        },
+        "runtime": {
+          "node": "24.22.3",
+          "v8": "13.6.233.17-node.63",
+          "flags": [
+            "--expose-gc"
+          ],
+          "platform": "linux",
+          "arch": "x64",
+          "timezone": "UTC"
+        },
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 45.081085,
+            "inFlight": 0
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 39.90528599999993,
+            "inFlight": 2
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 39.511661000000004,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 45.65027000000009,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 46.501044999999976,
+            "inFlight": 0
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "capture": true,
+            "elapsedMs": 74.48750199999995,
+            "inFlight": 0
+          }
+        ],
+        "artifacts": [
+          {
+            "kind": "heap-snapshot",
+            "phase": "baseline",
+            "cycle": 0,
+            "path": "baseline-0.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:00.730Z",
+            "sha256": "acfc33f49aaf30ea7b0259c26c0b0342f1ddbb55a1397c711c8fbd5fbadfe7a5",
+            "bytes": 6226832
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "target",
+            "cycle": 1,
+            "path": "target-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:01.304Z",
+            "sha256": "7e4578576964871e4faa5d68d8f384e5c07d7844443c6e89a97d433d60270d34",
+            "bytes": 6241284
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "final",
+            "cycle": 1,
+            "path": "final-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:01.977Z",
+            "sha256": "f1a755fc1ba5b4be85c7c3c16ce3e809f8bda01025811daa6c2d863a88fa1456",
+            "bytes": 6266006
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 2,
+            "path": "back-2.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:02.620Z",
+            "sha256": "bb280bfb66ec48499b846f848739a30c02868f9e1a019db8f492606dd1024e7e",
+            "bytes": 6275086
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 3,
+            "path": "back-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:03.237Z",
+            "sha256": "6016d921ad356f5653a634f481cbe1ab21ce1f6a2122055bd8da1c4e2deb8b43",
+            "bytes": 6276901
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "followup",
+            "cycle": 3,
+            "path": "followup-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:03.882Z",
+            "sha256": "c9f45e5ba3192648a90581f6ab331e53489832d0efdd097098f2c34f165dffab",
+            "bytes": 6277514
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 0,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "6e76f1ff3c62ecd8b7ea120b4e2d875211b7233ac66b75e2d03ed8fee791ed32",
+            "responses": "64d435e2e8ee5f5b2b7ba7324a9f05147c643a59029ddbd6946f3b511e87725e"
+          },
+          {
+            "cycle": 1,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "49a3a964f8aec9281a4cacfc5acd608153ebca18ab4f3b3d22e5e6a08c311e40",
+            "responses": "0314ab8c27996752ce99d10471f8f9b3374877b746ac850b8899760cfe66d2d7"
+          },
+          {
+            "cycle": 2,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "8f2e5478f91a65450c1ece3bd92c8ac9e876e9a500e8ff872cb8893ab0b395d5",
+            "responses": "19ffee5c30ba9060f6199e687f337100ddfa0e2fe9c6b05307c8adf96efb14e8"
+          },
+          {
+            "cycle": 3,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "4d92e0021ed63100d05c227dcd9775049b7a0345c4e2521aab34eaa19bc9f862",
+            "responses": "0a912828f5c96e4f9aba67215bb67eff72f678491ba038c7714d96082223d39f"
+          }
+        ],
+        "teardown": true,
+        "status": "completed"
+      },
+      "reportSha256": "08fa392c3bafcc611b1a5dbd4a8de4fabf7c41d019727bc2eaa2d658b8832dc4"
+    },
+    {
+      "job": {
+        "arm": 0,
+        "repeat": 1,
+        "change": null,
+        "config": {
+          "scenario": {
+            "driver": "node-invoke",
+            "id": "render",
+            "version": "1.0.0"
+          },
+          "build": {
+            "id": "local-render",
+            "version": "1.0.0",
+            "revision": "r1"
+          },
+          "runtime": {
+            "node": "24.22.3",
+            "flags": [
+              "--expose-gc"
+            ],
+            "timezone": "UTC"
+          },
+          "input": {
+            "sample": "export",
+            "seed": 217,
+            "size": 64
+          },
+          "load": {
+            "callsPerCycle": 6,
+            "concurrency": 2,
+            "warmupCycles": 1,
+            "warmupSample": "preview",
+            "cycles": 3,
+            "repetitions": 2
+          },
+          "checkpoints": {
+            "mode": "series",
+            "baseline": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "target": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "final": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "back": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "followup": {
+              "settleMs": 30,
+              "gc": 3
+            }
+          }
+        }
+      },
+      "command": [
+        "node",
+        "--expose-gc",
+        "src/experiment/node-capture.mjs"
+      ],
+      "report": {
+        "schemaVersion": "0.1.0",
+        "runId": "sample-TwE3kW",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "scenario": {
+          "name": "render",
+          "moduleSha256": "11c182ad34e4ca753defe84d06883c8ffc5e8abaf399eb3258e2148406cde75c",
+          "buildSha256": "da327eb1abb212269576a8452804433c8967ba824ddecc1b524ab59e5874afeb"
+        },
+        "config": {
+          "cycles": 3,
+          "warmupCycles": 1,
+          "configHash": "e631fc34a59d2d2b999b4eaf88329e7fa54a386741d57e9d6374a7b0287f3c69",
+          "roundSnapshots": true
+        },
+        "runtime": {
+          "node": "24.22.3",
+          "v8": "13.6.233.17-node.63",
+          "flags": [
+            "--expose-gc"
+          ],
+          "platform": "linux",
+          "arch": "x64",
+          "timezone": "UTC"
+        },
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 43.12725499999999,
+            "inFlight": 0
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 35.26436600000011,
+            "inFlight": 2
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 43.331740999999965,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 43.97350499999993,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 50.30221500000016,
+            "inFlight": 0
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "capture": true,
+            "elapsedMs": 89.52509699999973,
+            "inFlight": 0
+          }
+        ],
+        "artifacts": [
+          {
+            "kind": "heap-snapshot",
+            "phase": "baseline",
+            "cycle": 0,
+            "path": "baseline-0.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:04.824Z",
+            "sha256": "2c0a2bd4909f7f9b045b03f9ddf5f2da83092f5ec5ffd2756650a8faaafba193",
+            "bytes": 6226995
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "target",
+            "cycle": 1,
+            "path": "target-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:05.536Z",
+            "sha256": "b1865f8fc435ad4affb7ebb8444436c5b9a122051a64636005cc45f606ae8517",
+            "bytes": 6241480
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "final",
+            "cycle": 1,
+            "path": "final-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:06.348Z",
+            "sha256": "6c15bebcf4e3a5a81c7e6c5ecacd732ae10fa38aa8d623345ff74738f1a1055c",
+            "bytes": 6268340
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 2,
+            "path": "back-2.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:07.095Z",
+            "sha256": "69f7b954a15b1bf975f79ae4c69a80ce22923051b2666acadaf740124c2c39e5",
+            "bytes": 6279155
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 3,
+            "path": "back-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:07.910Z",
+            "sha256": "9998bb34ac7d8eda72cd11e45569cf85f1a5f081fb9d988df0b5c689d5f9dabd",
+            "bytes": 6282698
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "followup",
+            "cycle": 3,
+            "path": "followup-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:08.627Z",
+            "sha256": "169d10a1152a549d1007cf7c506c929ef9ad42713baadb5813718362ca249274",
+            "bytes": 6283311
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 0,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "6e76f1ff3c62ecd8b7ea120b4e2d875211b7233ac66b75e2d03ed8fee791ed32",
+            "responses": "64d435e2e8ee5f5b2b7ba7324a9f05147c643a59029ddbd6946f3b511e87725e"
+          },
+          {
+            "cycle": 1,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "5561713a06161721c78805ec6798368cd6854a4a078b3e27bcf187cd7f486f56",
+            "responses": "0314ab8c27996752ce99d10471f8f9b3374877b746ac850b8899760cfe66d2d7"
+          },
+          {
+            "cycle": 2,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "b04e25d0c3bc835b8975d571af3888a0db5a601eede0686e4ba511c67ef06a87",
+            "responses": "19ffee5c30ba9060f6199e687f337100ddfa0e2fe9c6b05307c8adf96efb14e8"
+          },
+          {
+            "cycle": 3,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "41ba852d45b62d1d53ee903af94a7dd0977817ccd7290773dc927b4527fdb5ff",
+            "responses": "0a912828f5c96e4f9aba67215bb67eff72f678491ba038c7714d96082223d39f"
+          }
+        ],
+        "teardown": true,
+        "status": "completed"
+      },
+      "reportSha256": "97d69aa1d84f03d71dc26e0931c166fe666b7b8fdf8bc5e5e1fa9f4868d19f4f"
+    },
+    {
+      "job": {
+        "arm": 1,
+        "repeat": 1,
+        "change": {
+          "vary": "build.revision",
+          "value": "r2"
+        },
+        "config": {
+          "scenario": {
+            "driver": "node-invoke",
+            "id": "render",
+            "version": "1.0.0"
+          },
+          "build": {
+            "id": "local-render",
+            "version": "1.0.0",
+            "revision": "r2"
+          },
+          "runtime": {
+            "node": "24.22.3",
+            "flags": [
+              "--expose-gc"
+            ],
+            "timezone": "UTC"
+          },
+          "input": {
+            "sample": "export",
+            "seed": 217,
+            "size": 64
+          },
+          "load": {
+            "callsPerCycle": 6,
+            "concurrency": 2,
+            "warmupCycles": 1,
+            "warmupSample": "preview",
+            "cycles": 3,
+            "repetitions": 2
+          },
+          "checkpoints": {
+            "mode": "series",
+            "baseline": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "target": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "final": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "back": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "followup": {
+              "settleMs": 30,
+              "gc": 3
+            }
+          }
+        }
+      },
+      "command": [
+        "node",
+        "--expose-gc",
+        "src/experiment/node-capture.mjs"
+      ],
+      "report": {
+        "schemaVersion": "0.1.0",
+        "runId": "sample-r0y7Gn",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "scenario": {
+          "name": "render",
+          "moduleSha256": "11c182ad34e4ca753defe84d06883c8ffc5e8abaf399eb3258e2148406cde75c",
+          "buildSha256": "9e63508596a40c4ce6c012d2761b80fd6d01669d02c44cf74d52688f06832eb6"
+        },
+        "config": {
+          "cycles": 3,
+          "warmupCycles": 1,
+          "configHash": "517a8250422769c1c2e3f7beec9ecb6d633cd390a535f5f91ec84972e49978c6",
+          "roundSnapshots": true
+        },
+        "runtime": {
+          "node": "24.22.3",
+          "v8": "13.6.233.17-node.63",
+          "flags": [
+            "--expose-gc"
+          ],
+          "platform": "linux",
+          "arch": "x64",
+          "timezone": "UTC"
+        },
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 42.974856999999986,
+            "inFlight": 0
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 36.52096100000006,
+            "inFlight": 2
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 47.94202900000005,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 37.91019200000028,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 35.53374100000019,
+            "inFlight": 0
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "capture": true,
+            "elapsedMs": 68.68352300000015,
+            "inFlight": 0
+          }
+        ],
+        "artifacts": [
+          {
+            "kind": "heap-snapshot",
+            "phase": "baseline",
+            "cycle": 0,
+            "path": "baseline-0.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:09.566Z",
+            "sha256": "4e381b78f46cd35c575f8291254701e68347cbc993945970d266700de484e7e9",
+            "bytes": 6225748
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "target",
+            "cycle": 1,
+            "path": "target-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:10.183Z",
+            "sha256": "5e6d3dd790fddaca390455c447103105b797bb0a5b4427c1f27c89534ea4238d",
+            "bytes": 6240263
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "final",
+            "cycle": 1,
+            "path": "final-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:10.951Z",
+            "sha256": "9a1256f875b4b233d511da0762960ec111e9382eff6998370e2612e6bc67089c",
+            "bytes": 6264884
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 2,
+            "path": "back-2.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:11.565Z",
+            "sha256": "09fc953c69437ac4e1f6bba2976e4162e0d405b8c3a6bc5a9f3ab30601548468",
+            "bytes": 6274272
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 3,
+            "path": "back-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:12.227Z",
+            "sha256": "6a572ab42762c7c66737282421fb6d5c93ed9e9434dc3994ffda8f4118ffd4e4",
+            "bytes": 6276057
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "followup",
+            "cycle": 3,
+            "path": "followup-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:12.791Z",
+            "sha256": "9489daee38733fd93ff43f0768d4023865b2cf13a2de82eb93fd622b41f697a0",
+            "bytes": 6276670
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 0,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "6e76f1ff3c62ecd8b7ea120b4e2d875211b7233ac66b75e2d03ed8fee791ed32",
+            "responses": "64d435e2e8ee5f5b2b7ba7324a9f05147c643a59029ddbd6946f3b511e87725e"
+          },
+          {
+            "cycle": 1,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "5561713a06161721c78805ec6798368cd6854a4a078b3e27bcf187cd7f486f56",
+            "responses": "0314ab8c27996752ce99d10471f8f9b3374877b746ac850b8899760cfe66d2d7"
+          },
+          {
+            "cycle": 2,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "b04e25d0c3bc835b8975d571af3888a0db5a601eede0686e4ba511c67ef06a87",
+            "responses": "19ffee5c30ba9060f6199e687f337100ddfa0e2fe9c6b05307c8adf96efb14e8"
+          },
+          {
+            "cycle": 3,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "41ba852d45b62d1d53ee903af94a7dd0977817ccd7290773dc927b4527fdb5ff",
+            "responses": "0a912828f5c96e4f9aba67215bb67eff72f678491ba038c7714d96082223d39f"
+          }
+        ],
+        "teardown": true,
+        "status": "completed"
+      },
+      "reportSha256": "7721040da0c00796a7d7d683b69077be330ac0ed5f3a6e6418babbfbba0197e8"
+    },
+    {
+      "job": {
+        "arm": 2,
+        "repeat": 1,
+        "change": {
+          "vary": "input.sample",
+          "value": "preview"
+        },
+        "config": {
+          "scenario": {
+            "driver": "node-invoke",
+            "id": "render",
+            "version": "1.0.0"
+          },
+          "build": {
+            "id": "local-render",
+            "version": "1.0.0",
+            "revision": "r1"
+          },
+          "runtime": {
+            "node": "24.22.3",
+            "flags": [
+              "--expose-gc"
+            ],
+            "timezone": "UTC"
+          },
+          "input": {
+            "sample": "preview",
+            "seed": 217,
+            "size": 64
+          },
+          "load": {
+            "callsPerCycle": 6,
+            "concurrency": 2,
+            "warmupCycles": 1,
+            "warmupSample": "preview",
+            "cycles": 3,
+            "repetitions": 2
+          },
+          "checkpoints": {
+            "mode": "series",
+            "baseline": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "target": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "final": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "back": {
+              "settleMs": 10,
+              "gc": 2
+            },
+            "followup": {
+              "settleMs": 30,
+              "gc": 3
+            }
+          }
+        }
+      },
+      "command": [
+        "node",
+        "--expose-gc",
+        "src/experiment/node-capture.mjs"
+      ],
+      "report": {
+        "schemaVersion": "0.1.0",
+        "runId": "sample-m7qxyw",
+        "captureKind": "node-v8-invocations",
+        "snapshotIntegrity": "sha256-v1",
+        "scenario": {
+          "name": "render",
+          "moduleSha256": "11c182ad34e4ca753defe84d06883c8ffc5e8abaf399eb3258e2148406cde75c",
+          "buildSha256": "da327eb1abb212269576a8452804433c8967ba824ddecc1b524ab59e5874afeb"
+        },
+        "config": {
+          "cycles": 3,
+          "warmupCycles": 1,
+          "configHash": "1997a7d8309620241b8bd73d031cb0dfdcae3eac8d1a281c2b6ace640e1c3d4b",
+          "roundSnapshots": true
+        },
+        "runtime": {
+          "node": "24.22.3",
+          "v8": "13.6.233.17-node.63",
+          "flags": [
+            "--expose-gc"
+          ],
+          "platform": "linux",
+          "arch": "x64",
+          "timezone": "UTC"
+        },
+        "samples": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 44.24630400000001,
+            "inFlight": 0
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 31.56839500000001,
+            "inFlight": 2
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 35.44956500000012,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 52.33876599999985,
+            "inFlight": 0
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "settleMs": 10,
+            "gc": 2,
+            "capture": true,
+            "elapsedMs": 52.93185300000005,
+            "inFlight": 0
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "settleMs": 30,
+            "gc": 3,
+            "capture": true,
+            "elapsedMs": 95.15401900000006,
+            "inFlight": 0
+          }
+        ],
+        "artifacts": [
+          {
+            "kind": "heap-snapshot",
+            "phase": "baseline",
+            "cycle": 0,
+            "path": "baseline-0.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:13.721Z",
+            "sha256": "573c82a2f2dbbc87cba56083ca1d58d300d56a69d60fa83e2127a284bfade8cc",
+            "bytes": 6226993
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "target",
+            "cycle": 1,
+            "path": "target-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:14.341Z",
+            "sha256": "a12bc7669b509059a1562c2f2aab097370553f672e6cd075e5c88087b8bea65d",
+            "bytes": 6241437
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "final",
+            "cycle": 1,
+            "path": "final-1.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:14.927Z",
+            "sha256": "f7547991a12375ff164e1467ea89a871f7d7ae5148d82b06e71d2e699e50e47e",
+            "bytes": 6265924
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 2,
+            "path": "back-2.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:15.590Z",
+            "sha256": "24b3b5ee5903f790195617a33bdc3f4ec3402da183a0102a259de21d63994c1a",
+            "bytes": 6275247
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "back",
+            "cycle": 3,
+            "path": "back-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:16.465Z",
+            "sha256": "6d1be1ef5eaf6bf3eb7bbd630967076b7c5cd3323208d3e67d0b644904ae9faf",
+            "bytes": 6277062
+          },
+          {
+            "kind": "heap-snapshot",
+            "phase": "followup",
+            "cycle": 3,
+            "path": "followup-3.heapsnapshot",
+            "capturedAt": "2026-12-13T07:32:17.365Z",
+            "sha256": "b5f8e60ea015c08f323ad4ec0a7e7b8004080a872f93ac53f4118443e998931c",
+            "bytes": 6277675
+          }
+        ],
+        "observations": [
+          {
+            "cycle": 0,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "6e76f1ff3c62ecd8b7ea120b4e2d875211b7233ac66b75e2d03ed8fee791ed32",
+            "responses": "64d435e2e8ee5f5b2b7ba7324a9f05147c643a59029ddbd6946f3b511e87725e"
+          },
+          {
+            "cycle": 1,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "49a3a964f8aec9281a4cacfc5acd608153ebca18ab4f3b3d22e5e6a08c311e40",
+            "responses": "0314ab8c27996752ce99d10471f8f9b3374877b746ac850b8899760cfe66d2d7"
+          },
+          {
+            "cycle": 2,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "8f2e5478f91a65450c1ece3bd92c8ac9e876e9a500e8ff872cb8893ab0b395d5",
+            "responses": "19ffee5c30ba9060f6199e687f337100ddfa0e2fe9c6b05307c8adf96efb14e8"
+          },
+          {
+            "cycle": 3,
+            "count": 6,
+            "peak": 2,
+            "inFlight": 0,
+            "requests": "4d92e0021ed63100d05c227dcd9775049b7a0345c4e2521aab34eaa19bc9f862",
+            "responses": "0a912828f5c96e4f9aba67215bb67eff72f678491ba038c7714d96082223d39f"
+          }
+        ],
+        "teardown": true,
+        "status": "completed"
+      },
+      "reportSha256": "ee8520c924cc8924793850ba2f3a48d860dd89a446a8a37e221f9bd183de4f51"
+    }
+  ],
+  "oracleHash": "6aa90b0c2c49b8739ed9cdcb7d106cabe7a610d64632a22fcab27b59b5b346b8"
+}

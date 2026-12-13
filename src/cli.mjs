@@ -38,6 +38,9 @@ help.commands.push('semantics --snapshot <file> --v8-version <version> --root-id
 help.note += ' sites analyzes hash-bound source-site/heap evidence without running the application. Registration/release positions and closed state do not establish a leak or successful resource release.';
 help.commands.push('repair-check --before <run-directory> --after <run-directory> --contract <rule.json> [--json]');
 help.commands.push('handoff --run <run-directory> [--analysis <analysis.json>] [--json]');
+help.commands.push('experiment validate|capture|run --manifest <file> [--output <parent-directory>]');
+help.commands.push('experiment analyze|score|verify --run <experiment-directory>');
+help.commands.push('experiment static --source <file>');
 help.commands.push('paths --snapshot <file> --node-id <safe-integer> --root-ids <comma-separated-ids> --output <parent-directory> [--edge-policy exclude-weak|all-literal] [--max-depth 0..64] [--max-nodes 1..50000] [--max-edges 0..200000]');
 
 async function analyze(runDir, finalPhase = 'final') {
@@ -88,6 +91,11 @@ async function analyze(runDir, finalPhase = 'final') {
 try {
   const [command = 'help', ...args] = process.argv.slice(2);
   if (command === 'help' || command === '--help') { emit(help); }
+  else if (command === 'experiment') {
+    const result = await (await import('./experiment/command.mjs')).experiment(args);
+    emit(result);
+    process.exitCode = result.status === 'failed' ? 1 : result.status === 'unsupported' ? 2 : 0;
+  }
   else {
     const allowed = command === 'repair-check' ? ['--before', '--after', '--contract', '--json'] : command === 'handoff' ? ['--run', '--analysis', '--json'] : command === 'resource-regression' ? ['--before-run', '--after-run', '--rules', '--output'] : command === 'verify-project' ? ['--config', '--output'] : command === 'resource-heap' ? ['--capture', '--output'] : command === 'candidates' ? ['--series', '--resource-run', '--case', '--root-ids', '--output'] : command === 'semantics' ? ['--snapshot', '--v8-version', '--root-ids', '--output', '--node-ids', '--cut-ids'] : command === 'regression' ? ['--before', '--after', '--contract', '--before-run', '--after-run', '--rules', '--output'] : ['capture-sites', 'capture-resources'].includes(command) ? ['--config'] : command === 'dominators' ? ['--snapshot', '--root-ids', '--output', '--edge-policy', '--node-ids', '--cut-ids', '--top'] : command === 'sites' ? ['--capture', '--output', '--node-id'] : command === 'run' ? ['--config', '--snapshots'] : command === 'doctor' ? ['--config'] : command === 'analyze' ? ['--run', '--final-phase'] : command === 'growth' ? ['--run'] : command === 'paths' ? ['--snapshot', '--node-id', '--root-ids', '--output', '--edge-policy', '--max-depth', '--max-nodes', '--max-edges'] : command === 'incoming' ? ['--snapshot', '--node-id', '--output'] : command === 'evidence' ? ['--run', '--growth', '--identity'] : command === 'lifecycle' ? ['--run', '--identity', '--contract'] : command === 'source' ? ['--run', '--identity', '--scripts', '--contract', '--evidence', '--max-source-bytes', '--growth', '--root-ids', '--max-depth', '--max-nodes', '--max-edges', '--source-map-context'] : command === 'intervention' ? ['--run', '--identity', '--scripts', '--contract', '--observations'] : [];
     if (command === 'candidates') allowed.push('--listener-evidence', '--ownership');

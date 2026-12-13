@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "scenario": { "driver": "node-invoke", "id": "render", "version": "1.0.0" },
+  "build": { "id": "local-render", "version": "1.0.0", "revision": "r1" },
+  "runtime": { "node": "24.22.3", "flags": ["--expose-gc"], "timezone": "UTC" },
+  "input": { "sample": "export", "seed": 217, "size": 64 },
+  "load": { "callsPerCycle": 6, "concurrency": 2, "warmupCycles": 1, "warmupSample": "preview", "cycles": 3, "repetitions": 2 },
+  "checkpoints": {
+    "mode": "series",
+    "baseline": { "settleMs": 10, "gc": 2 },
+    "target":   { "settleMs": 10, "gc": 2 },
+    "final":    { "settleMs": 10, "gc": 2 },
+    "back":     { "settleMs": 10, "gc": 2 },
+    "followup": { "settleMs": 30, "gc": 3 }
+  },
+  "siblings": [
+    { "vary": "build.revision", "value": "r2" },
+    { "vary": "input.sample", "value": "preview" }
+  ],
+  "comparison": { "phases": ["baseline", "target", "followup"], "evidence": "off" },
+  "tools": {
+    "meta": { "version": "2.0.6", "api": "findLeaksBySnapshotFilePaths", "consoleMode": "SILENT" },
+    "memory": { "version": "0.1.0", "adapter": "triplet-screen", "rootIds": [1] },
+    "native": { "version": "0.1.0", "command": "candidates", "rootIds": [1] }
+  }
+}

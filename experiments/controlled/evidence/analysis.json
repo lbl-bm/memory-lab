@@ -1,0 +1,990 @@
+{
+  "captureHash": "cc2a78925d9384ed62efcf739a3a44f7830d82541371aaa7e5322e41d433996b",
+  "machineHash": "f883779ccd775dd6064cec19d08be589d006cf6fbc328698d3d710abf2fe3b3c",
+  "analyses": [
+    {
+      "meta": {
+        "name": "meta",
+        "runId": "sample-3O1U0Z",
+        "profile": "triplet",
+        "version": "2.0.6",
+        "settings": {
+          "version": "2.0.6",
+          "api": "findLeaksBySnapshotFilePaths",
+          "consoleMode": "SILENT"
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "962b436175e58fc4899f32481d77f61602408dbe489c8f16aae10ca3adf75f62",
+            "bytes": 6226953
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "2c713f61dc18f31844df134ca7e02e8007226672aa494211cf5ea4faffc582e2",
+            "bytes": 6241441
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "c4500fb5def557a363e760a30a672c098e5a9062f4ae5d33845e931d35ee75d7",
+            "bytes": 6283278
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 0,
+        "completion": "completed",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "analyze",
+          "--run",
+          "$RUN/sample-3O1U0Z",
+          "--final-phase",
+          "followup"
+        ],
+        "elapsedMs": 8949,
+        "exit": 0,
+        "machineSha256": "861b6e7130fcb087d89256d0de0179e84b901396bd30dc011ea767738d47ba5a",
+        "status": "abstain"
+      },
+      "memory": {
+        "name": "memory",
+        "runId": "sample-3O1U0Z",
+        "profile": "triplet",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "adapter": "triplet-screen",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "962b436175e58fc4899f32481d77f61602408dbe489c8f16aae10ca3adf75f62",
+            "bytes": 6226953
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "2c713f61dc18f31844df134ca7e02e8007226672aa494211cf5ea4faffc582e2",
+            "bytes": 6241441
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "c4500fb5def557a363e760a30a672c098e5a9062f4ae5d33845e931d35ee75d7",
+            "bytes": 6283278
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 3,
+        "completion": "completed",
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "$REPO/experiments/triplet/screen.mjs",
+          "$RUN/sample-3O1U0Z/triplet.json",
+          "$RUN/sample-3O1U0Z/screen.json"
+        ],
+        "elapsedMs": 2701,
+        "exit": 0,
+        "machineSha256": "34d50ef601e23d7194c27d24a16fa8d6b64fd31be1073beeb46ef5ed304c8824",
+        "status": "completed"
+      },
+      "native": {
+        "name": "native",
+        "runId": "sample-3O1U0Z",
+        "profile": "returns",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "command": "candidates",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "962b436175e58fc4899f32481d77f61602408dbe489c8f16aae10ca3adf75f62",
+            "bytes": 6226953
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "sha256": "5cba5189ace955ab75d30f056cdf15f7f15a4743571fa70dc288996bea85aabd",
+            "bytes": 6268304
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "sha256": "34791e2b724a9cd4af5b29f349e11ec85c31b1e21b253db8609579883b1ea8e2",
+            "bytes": 6279122
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "sha256": "fdf0773a45318df62b6ca8ccac10134a19ff3cb89b192be215f5f3c33b2802f5",
+            "bytes": 6282665
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "c4500fb5def557a363e760a30a672c098e5a9062f4ae5d33845e931d35ee75d7",
+            "bytes": 6283278
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 3,
+        "completion": "incomplete",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "candidates",
+          "--series",
+          "$RUN/sample-3O1U0Z/series.json",
+          "--output",
+          "$RUN/sample-3O1U0Z"
+        ],
+        "elapsedMs": 7909,
+        "exit": 2,
+        "machineSha256": "696938cd5ee554fecd15adc1efeb0cb5bee795fd54a16fe7a3ac694cb89156ca",
+        "status": "incomplete"
+      }
+    },
+    {
+      "meta": {
+        "name": "meta",
+        "runId": "sample-ZtY6zf",
+        "profile": "triplet",
+        "version": "2.0.6",
+        "settings": {
+          "version": "2.0.6",
+          "api": "findLeaksBySnapshotFilePaths",
+          "consoleMode": "SILENT"
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "33c5839fa81106b1a4909403d2fde3370e081142b9040b704e7e61024fab1e21",
+            "bytes": 6226991
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "ea3e8ff2a49d8e050ae8b321ba276dfbf15f4c549d4a5883eba16e652b3d42ef",
+            "bytes": 6241494
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "991162e9332432374af7915cea3b40c99326341a7b473dd5a87fe07e9a42903e",
+            "bytes": 6278014
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 0,
+        "completion": "completed",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "analyze",
+          "--run",
+          "$RUN/sample-ZtY6zf",
+          "--final-phase",
+          "followup"
+        ],
+        "elapsedMs": 8917,
+        "exit": 0,
+        "machineSha256": "24cc1d14fcf183a886097de156a315dd1366f50ccaa0eec7ffb0fc4a7a9faef0",
+        "status": "abstain"
+      },
+      "memory": {
+        "name": "memory",
+        "runId": "sample-ZtY6zf",
+        "profile": "triplet",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "adapter": "triplet-screen",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "33c5839fa81106b1a4909403d2fde3370e081142b9040b704e7e61024fab1e21",
+            "bytes": 6226991
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "ea3e8ff2a49d8e050ae8b321ba276dfbf15f4c549d4a5883eba16e652b3d42ef",
+            "bytes": 6241494
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "991162e9332432374af7915cea3b40c99326341a7b473dd5a87fe07e9a42903e",
+            "bytes": 6278014
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 1,
+        "completion": "completed",
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "$REPO/experiments/triplet/screen.mjs",
+          "$RUN/sample-ZtY6zf/triplet.json",
+          "$RUN/sample-ZtY6zf/screen.json"
+        ],
+        "elapsedMs": 2741,
+        "exit": 0,
+        "machineSha256": "45846b89e3196d9fa4d79ccca82f21b9cabdf103ddddbd0e4cb7a325a03a8a57",
+        "status": "completed"
+      },
+      "native": {
+        "name": "native",
+        "runId": "sample-ZtY6zf",
+        "profile": "returns",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "command": "candidates",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "33c5839fa81106b1a4909403d2fde3370e081142b9040b704e7e61024fab1e21",
+            "bytes": 6226991
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "sha256": "a23b06df6404c7bec4f84b270a241b4a3f4802c436b99d852f4a8b342c2a8eb7",
+            "bytes": 6266099
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "sha256": "38953e66b663ee85215a4ae3ead082c807e0ea8a6219007a9f46e1d8106fb35c",
+            "bytes": 6275586
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "sha256": "6df4aa99caf9059aacb72199f55eed3509d4576a5dd17a606208229f3d1d57c7",
+            "bytes": 6277401
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "991162e9332432374af7915cea3b40c99326341a7b473dd5a87fe07e9a42903e",
+            "bytes": 6278014
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 2,
+        "completion": "incomplete",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "candidates",
+          "--series",
+          "$RUN/sample-ZtY6zf/series.json",
+          "--output",
+          "$RUN/sample-ZtY6zf"
+        ],
+        "elapsedMs": 5991,
+        "exit": 2,
+        "machineSha256": "0815155831e57c429df03e2b62a3091250f118d8472dbfb17262da5a73cf3b49",
+        "status": "incomplete"
+      }
+    },
+    {
+      "meta": {
+        "name": "meta",
+        "runId": "sample-vrSWWg",
+        "profile": "triplet",
+        "version": "2.0.6",
+        "settings": {
+          "version": "2.0.6",
+          "api": "findLeaksBySnapshotFilePaths",
+          "consoleMode": "SILENT"
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "acfc33f49aaf30ea7b0259c26c0b0342f1ddbb55a1397c711c8fbd5fbadfe7a5",
+            "bytes": 6226832
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "7e4578576964871e4faa5d68d8f384e5c07d7844443c6e89a97d433d60270d34",
+            "bytes": 6241284
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "c9f45e5ba3192648a90581f6ab331e53489832d0efdd097098f2c34f165dffab",
+            "bytes": 6277514
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 0,
+        "completion": "completed",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "analyze",
+          "--run",
+          "$RUN/sample-vrSWWg",
+          "--final-phase",
+          "followup"
+        ],
+        "elapsedMs": 7561,
+        "exit": 0,
+        "machineSha256": "74c067d9badf706289502e2882ea351ab4f37897af259cfe2a3986fbe970306f",
+        "status": "abstain"
+      },
+      "memory": {
+        "name": "memory",
+        "runId": "sample-vrSWWg",
+        "profile": "triplet",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "adapter": "triplet-screen",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "acfc33f49aaf30ea7b0259c26c0b0342f1ddbb55a1397c711c8fbd5fbadfe7a5",
+            "bytes": 6226832
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "7e4578576964871e4faa5d68d8f384e5c07d7844443c6e89a97d433d60270d34",
+            "bytes": 6241284
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "c9f45e5ba3192648a90581f6ab331e53489832d0efdd097098f2c34f165dffab",
+            "bytes": 6277514
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 1,
+        "completion": "completed",
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "$REPO/experiments/triplet/screen.mjs",
+          "$RUN/sample-vrSWWg/triplet.json",
+          "$RUN/sample-vrSWWg/screen.json"
+        ],
+        "elapsedMs": 1429,
+        "exit": 0,
+        "machineSha256": "3c10181e4b8e54647242e81a351a20bf421284b607cf6cedcf4ee1a5ab51f9c9",
+        "status": "completed"
+      },
+      "native": {
+        "name": "native",
+        "runId": "sample-vrSWWg",
+        "profile": "returns",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "command": "candidates",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "acfc33f49aaf30ea7b0259c26c0b0342f1ddbb55a1397c711c8fbd5fbadfe7a5",
+            "bytes": 6226832
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "sha256": "f1a755fc1ba5b4be85c7c3c16ce3e809f8bda01025811daa6c2d863a88fa1456",
+            "bytes": 6266006
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "sha256": "bb280bfb66ec48499b846f848739a30c02868f9e1a019db8f492606dd1024e7e",
+            "bytes": 6275086
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "sha256": "6016d921ad356f5653a634f481cbe1ab21ce1f6a2122055bd8da1c4e2deb8b43",
+            "bytes": 6276901
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "c9f45e5ba3192648a90581f6ab331e53489832d0efdd097098f2c34f165dffab",
+            "bytes": 6277514
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 2,
+        "completion": "incomplete",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "candidates",
+          "--series",
+          "$RUN/sample-vrSWWg/series.json",
+          "--output",
+          "$RUN/sample-vrSWWg"
+        ],
+        "elapsedMs": 8404,
+        "exit": 2,
+        "machineSha256": "80a4cfd940628e15decd8f396d962fb203e01fb3b5f0d10bdadad15081c30777",
+        "status": "incomplete"
+      }
+    },
+    {
+      "meta": {
+        "name": "meta",
+        "runId": "sample-TwE3kW",
+        "profile": "triplet",
+        "version": "2.0.6",
+        "settings": {
+          "version": "2.0.6",
+          "api": "findLeaksBySnapshotFilePaths",
+          "consoleMode": "SILENT"
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "2c0a2bd4909f7f9b045b03f9ddf5f2da83092f5ec5ffd2756650a8faaafba193",
+            "bytes": 6226995
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "b1865f8fc435ad4affb7ebb8444436c5b9a122051a64636005cc45f606ae8517",
+            "bytes": 6241480
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "169d10a1152a549d1007cf7c506c929ef9ad42713baadb5813718362ca249274",
+            "bytes": 6283311
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 0,
+        "completion": "completed",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "analyze",
+          "--run",
+          "$RUN/sample-TwE3kW",
+          "--final-phase",
+          "followup"
+        ],
+        "elapsedMs": 6657,
+        "exit": 0,
+        "machineSha256": "2f961109b080e543f83414df5872975d7dfffc21dbbc7756bdfb64ec7a417516",
+        "status": "abstain"
+      },
+      "memory": {
+        "name": "memory",
+        "runId": "sample-TwE3kW",
+        "profile": "triplet",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "adapter": "triplet-screen",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "2c0a2bd4909f7f9b045b03f9ddf5f2da83092f5ec5ffd2756650a8faaafba193",
+            "bytes": 6226995
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "b1865f8fc435ad4affb7ebb8444436c5b9a122051a64636005cc45f606ae8517",
+            "bytes": 6241480
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "169d10a1152a549d1007cf7c506c929ef9ad42713baadb5813718362ca249274",
+            "bytes": 6283311
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 3,
+        "completion": "completed",
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "$REPO/experiments/triplet/screen.mjs",
+          "$RUN/sample-TwE3kW/triplet.json",
+          "$RUN/sample-TwE3kW/screen.json"
+        ],
+        "elapsedMs": 1744,
+        "exit": 0,
+        "machineSha256": "f1c183dbfc8657d5d08947cc0d5e7ce48df713855e550e32a808e19d2063659b",
+        "status": "completed"
+      },
+      "native": {
+        "name": "native",
+        "runId": "sample-TwE3kW",
+        "profile": "returns",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "command": "candidates",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "2c0a2bd4909f7f9b045b03f9ddf5f2da83092f5ec5ffd2756650a8faaafba193",
+            "bytes": 6226995
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "sha256": "6c15bebcf4e3a5a81c7e6c5ecacd732ae10fa38aa8d623345ff74738f1a1055c",
+            "bytes": 6268340
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "sha256": "69f7b954a15b1bf975f79ae4c69a80ce22923051b2666acadaf740124c2c39e5",
+            "bytes": 6279155
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "sha256": "9998bb34ac7d8eda72cd11e45569cf85f1a5f081fb9d988df0b5c689d5f9dabd",
+            "bytes": 6282698
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "169d10a1152a549d1007cf7c506c929ef9ad42713baadb5813718362ca249274",
+            "bytes": 6283311
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 3,
+        "completion": "incomplete",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "candidates",
+          "--series",
+          "$RUN/sample-TwE3kW/series.json",
+          "--output",
+          "$RUN/sample-TwE3kW"
+        ],
+        "elapsedMs": 5140,
+        "exit": 2,
+        "machineSha256": "0add6d9aae0dc0a457b2e3aa06c689f9935061e2b0514de009373dbd489f6be3",
+        "status": "incomplete"
+      }
+    },
+    {
+      "meta": {
+        "name": "meta",
+        "runId": "sample-r0y7Gn",
+        "profile": "triplet",
+        "version": "2.0.6",
+        "settings": {
+          "version": "2.0.6",
+          "api": "findLeaksBySnapshotFilePaths",
+          "consoleMode": "SILENT"
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "4e381b78f46cd35c575f8291254701e68347cbc993945970d266700de484e7e9",
+            "bytes": 6225748
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "5e6d3dd790fddaca390455c447103105b797bb0a5b4427c1f27c89534ea4238d",
+            "bytes": 6240263
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "9489daee38733fd93ff43f0768d4023865b2cf13a2de82eb93fd622b41f697a0",
+            "bytes": 6276670
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 0,
+        "completion": "completed",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "analyze",
+          "--run",
+          "$RUN/sample-r0y7Gn",
+          "--final-phase",
+          "followup"
+        ],
+        "elapsedMs": 6367,
+        "exit": 0,
+        "machineSha256": "0e9a9c44aa2024fe74bf31de66d93c1970ef5b51dbe5b123a0ba881bc6d6e569",
+        "status": "abstain"
+      },
+      "memory": {
+        "name": "memory",
+        "runId": "sample-r0y7Gn",
+        "profile": "triplet",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "adapter": "triplet-screen",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "4e381b78f46cd35c575f8291254701e68347cbc993945970d266700de484e7e9",
+            "bytes": 6225748
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "5e6d3dd790fddaca390455c447103105b797bb0a5b4427c1f27c89534ea4238d",
+            "bytes": 6240263
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "9489daee38733fd93ff43f0768d4023865b2cf13a2de82eb93fd622b41f697a0",
+            "bytes": 6276670
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 1,
+        "completion": "completed",
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "$REPO/experiments/triplet/screen.mjs",
+          "$RUN/sample-r0y7Gn/triplet.json",
+          "$RUN/sample-r0y7Gn/screen.json"
+        ],
+        "elapsedMs": 1808,
+        "exit": 0,
+        "machineSha256": "41c2a7d563263fb1b040b1873d611e73d7f382a931e38df5c43f89f55c7f5daa",
+        "status": "completed"
+      },
+      "native": {
+        "name": "native",
+        "runId": "sample-r0y7Gn",
+        "profile": "returns",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "command": "candidates",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "4e381b78f46cd35c575f8291254701e68347cbc993945970d266700de484e7e9",
+            "bytes": 6225748
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "sha256": "9a1256f875b4b233d511da0762960ec111e9382eff6998370e2612e6bc67089c",
+            "bytes": 6264884
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "sha256": "09fc953c69437ac4e1f6bba2976e4162e0d405b8c3a6bc5a9f3ab30601548468",
+            "bytes": 6274272
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "sha256": "6a572ab42762c7c66737282421fb6d5c93ed9e9434dc3994ffda8f4118ffd4e4",
+            "bytes": 6276057
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "9489daee38733fd93ff43f0768d4023865b2cf13a2de82eb93fd622b41f697a0",
+            "bytes": 6276670
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 2,
+        "completion": "incomplete",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "candidates",
+          "--series",
+          "$RUN/sample-r0y7Gn/series.json",
+          "--output",
+          "$RUN/sample-r0y7Gn"
+        ],
+        "elapsedMs": 6128,
+        "exit": 2,
+        "machineSha256": "fbf4ae6238c679695bac216eb9e75f1858113e0cf7c8de733e439243d18d8a82",
+        "status": "incomplete"
+      }
+    },
+    {
+      "meta": {
+        "name": "meta",
+        "runId": "sample-m7qxyw",
+        "profile": "triplet",
+        "version": "2.0.6",
+        "settings": {
+          "version": "2.0.6",
+          "api": "findLeaksBySnapshotFilePaths",
+          "consoleMode": "SILENT"
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "573c82a2f2dbbc87cba56083ca1d58d300d56a69d60fa83e2127a284bfade8cc",
+            "bytes": 6226993
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "a12bc7669b509059a1562c2f2aab097370553f672e6cd075e5c88087b8bea65d",
+            "bytes": 6241437
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "b5f8e60ea015c08f323ad4ec0a7e7b8004080a872f93ac53f4118443e998931c",
+            "bytes": 6277675
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 0,
+        "completion": "completed",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "analyze",
+          "--run",
+          "$RUN/sample-m7qxyw",
+          "--final-phase",
+          "followup"
+        ],
+        "elapsedMs": 6979,
+        "exit": 0,
+        "machineSha256": "8a1ac7191e6b17fe6c4c45e47ccf1ffb6819b91a78be31d9d36a0f96696302b8",
+        "status": "abstain"
+      },
+      "memory": {
+        "name": "memory",
+        "runId": "sample-m7qxyw",
+        "profile": "triplet",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "adapter": "triplet-screen",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "573c82a2f2dbbc87cba56083ca1d58d300d56a69d60fa83e2127a284bfade8cc",
+            "bytes": 6226993
+          },
+          {
+            "phase": "target",
+            "cycle": 1,
+            "sha256": "a12bc7669b509059a1562c2f2aab097370553f672e6cd075e5c88087b8bea65d",
+            "bytes": 6241437
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "b5f8e60ea015c08f323ad4ec0a7e7b8004080a872f93ac53f4118443e998931c",
+            "bytes": 6277675
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 1,
+        "completion": "completed",
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "$REPO/experiments/triplet/screen.mjs",
+          "$RUN/sample-m7qxyw/triplet.json",
+          "$RUN/sample-m7qxyw/screen.json"
+        ],
+        "elapsedMs": 1762,
+        "exit": 0,
+        "machineSha256": "8202061e319b0fe680e83dd1b9107abca85aa323eb5a7509d4212e3b580c6663",
+        "status": "completed"
+      },
+      "native": {
+        "name": "native",
+        "runId": "sample-m7qxyw",
+        "profile": "returns",
+        "version": "0.1.0",
+        "settings": {
+          "version": "0.1.0",
+          "command": "candidates",
+          "rootIds": [
+            1
+          ]
+        },
+        "inputs": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "sha256": "573c82a2f2dbbc87cba56083ca1d58d300d56a69d60fa83e2127a284bfade8cc",
+            "bytes": 6226993
+          },
+          {
+            "phase": "final",
+            "cycle": 1,
+            "sha256": "f7547991a12375ff164e1467ea89a871f7d7ae5148d82b06e71d2e699e50e47e",
+            "bytes": 6265924
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "sha256": "24b3b5ee5903f790195617a33bdc3f4ec3402da183a0102a259de21d63994c1a",
+            "bytes": 6275247
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "sha256": "6d1be1ef5eaf6bf3eb7bbd630967076b7c5cd3323208d3e67d0b644904ae9faf",
+            "bytes": 6277062
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "sha256": "b5f8e60ea015c08f323ad4ec0a7e7b8004080a872f93ac53f4118443e998931c",
+            "bytes": 6277675
+          }
+        ],
+        "evidence": {
+          "mode": "off"
+        },
+        "count": 2,
+        "completion": "incomplete",
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "candidates",
+          "--series",
+          "$RUN/sample-m7qxyw/series.json",
+          "--output",
+          "$RUN/sample-m7qxyw"
+        ],
+        "elapsedMs": 6036,
+        "exit": 2,
+        "machineSha256": "7c21a09bf160a564f4900cdd4f2a8817658b5aca82503c7b64a9263b9eb19983",
+        "status": "incomplete"
+      }
+    }
+  ]
+}

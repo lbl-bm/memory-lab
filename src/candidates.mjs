@@ -28,6 +28,9 @@ export function validateCandidateSeries(series) {
   if (series?.schemaVersion !== '0.1.0') throw Error('Expected candidate series schemaVersion 0.1.0');
   if (series.identity?.kind !== 'same-isolate' || series.identity?.asserted !== true || typeof series.identity.statement !== 'string' || !series.identity.statement.trim()) throw Error('Cross-snapshot IDs require an explicit same-isolate collection statement');
   validatePoints(series.points);
+  if (series.points.some(point => point.sha256 !== undefined) &&
+      series.points.some(point => typeof point.sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(point.sha256)))
+    throw Error('Pinned candidate series require a SHA-256 for every point');
   if (series.points.length > candidateLimits.maxPoints || series.points.some(point => typeof point.path !== 'string' || !point.path)) throw Error('Expected at most 12 snapshot paths');
   if (series.points.some(point => point.probeAccountingPath !== undefined) && series.points.some(point => typeof point.probeAccountingPath !== 'string' || !point.probeAccountingPath)) throw Error('Probe accounting must cover every point or none');
   if (!Array.isArray(series.rootIds) || !series.rootIds.length || series.rootIds.length > 128 || series.rootIds.some(id => !Number.isSafeInteger(id) || id < 0) || new Set(series.rootIds).size !== series.rootIds.length) throw Error('Expected 1..128 unique declared root IDs');
@@ -86,16 +89,18 @@ export async function analyzeCandidateSeries(seriesPath, listenerEvidence, owner
   const started = performance.now(), absolute = resolve(seriesPath);
   if ((await stat(absolute)).size > 1024 ** 2) throw Error('Candidate series exceeds 1 MiB');
   const series = JSON.parse(await readFile(absolute, 'utf8')), options = validateCandidateSeries(series);
-  const points = series.points.map(point => ({ phase: point.phase, cycle: point.cycle, path: resolve(dirname(absolute), point.path), ...(point.probeAccountingPath ? { probeAccountingPath: resolve(dirname(absolute), point.probeAccountingPath) } : {}) }));
+  const points = series.points.map(point => ({ phase: point.phase, cycle: point.cycle, path: resolve(dirname(absolute), point.path),
+    ...(point.sha256 ? { sha256: point.sha256 } : {}),
+    ...(point.probeAccountingPath ? { probeAccountingPath: resolve(dirname(absolute), point.probeAccountingPath) } : {}) }));
   const accounting = new Map(), accountingSummaries = [], rawCensuses = [], nameCensuses = [], familyMetadata = [];
   const ownership = ownershipPath ? await (await import('./ownership.mjs')).openOwnership(ownershipPath, series.identity.epochId, points) : null;
   const readHeap = async (point, bindAccounting = false) => {
     const info = await stat(point.path);
     if (info.size > candidateLimits.maxInputBytes) throw Error('Candidate snapshot exceeds 256 MiB');
-    if (listenerEvidence || ownership || (bindAccounting && point.probeAccountingPath)) {
+    if (point.sha256 || listenerEvidence || ownership || (bindAccounting && point.probeAccountingPath)) {
       const bytes = await readFile(point.path);
       if (bytes.length > candidateLimits.maxInputBytes) throw Error('Candidate snapshot exceeds 256 MiB');
-      if (listenerEvidence || ownership) {
+      if (point.sha256 || listenerEvidence || ownership) {
         const digest = sha256(bytes);
         if (point.sha256 && point.sha256 !== digest) throw Error('Candidate snapshot changed during analysis');
         point.sha256 = digest;

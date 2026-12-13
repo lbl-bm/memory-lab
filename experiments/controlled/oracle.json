@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "scenario": "render",
+  "version": "1.0.0",
+  "family": "RenderFrame",
+  "owner": "Dispatcher",
+  "property": "pending",
+  "expectation": {
+    "r1/export": "per-invocation",
+    "r2/export": "none",
+    "r1/preview": "none",
+    "r2/preview": "none"
+  }
+}

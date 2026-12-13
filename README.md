@@ -28,6 +28,16 @@ The [same-input comparison](experiments/triplet/REPORT.md) runs Meta MemLab with
 
 The [paired-view experiment](experiments/ablation/REPORT.md) hides ownership labels and tests one predicted removal at a time. Two of six closing actions produced a precise suggestion. Only one also cleared the same target on the upstream release. [Replay the experiment](experiments/ablation/README.md) or verify the compact records with `node experiments/ablation/verify.mjs`.
 
+### Run a controlled experiment without a browser
+
+With Node.js 24.22.3 and all dependencies installed, run the [versioned experiment](experiments/controlled/README.md) from the repository root.
+
+```sh
+node src/cli.mjs experiment run --manifest experiments/controlled/manifest.json
+```
+
+The fixture invokes a local synthetic handler under a fixed workload. Meta MemLab and the existing Memory Lab triplet adapter read the same three V8 snapshots. Native `candidates` runs separately on the complete return series. [Recorded inputs, results and limits](experiments/controlled/REPORT.md) include the negative controls and a separate static source check. The SPA contract has only been exercised with a fake page.
+
 ### Resume a run as an engineer or an agent
 
 To run new Meta MemLab analysis, install with

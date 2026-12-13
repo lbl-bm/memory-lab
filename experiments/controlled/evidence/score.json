@@ -1,0 +1,962 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "completed",
+  "analysisHash": "c03711b13eed2a54a9c8b63317e64559166b64e6afe7a3ecf1a3527eef95561b",
+  "oracleHash": "6aa90b0c2c49b8739ed9cdcb7d106cabe7a610d64632a22fcab27b59b5b346b8",
+  "trials": [
+    {
+      "runId": "sample-3O1U0Z",
+      "arm": 0,
+      "repeat": 0,
+      "rule": "per-invocation",
+      "points": [
+        {
+          "phase": "baseline",
+          "cycle": 0,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "target",
+          "cycle": 1,
+          "expected": 2,
+          "observed": 2,
+          "matches": true
+        },
+        {
+          "phase": "final",
+          "cycle": 1,
+          "expected": 6,
+          "observed": 6,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 2,
+          "expected": 12,
+          "observed": 12,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 3,
+          "expected": 18,
+          "observed": 18,
+          "matches": true
+        },
+        {
+          "phase": "followup",
+          "cycle": 3,
+          "expected": 18,
+          "observed": 18,
+          "matches": true
+        }
+      ],
+      "matched": true,
+      "findings": {
+        "meta": {
+          "status": "abstain",
+          "completion": "completed",
+          "outputCount": 0,
+          "units": "clusters",
+          "sampledIdentityOverlap": null,
+          "at": "followup",
+          "cause": null
+        },
+        "memory": {
+          "status": "completed",
+          "completion": "completed",
+          "outputCount": 3,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": 2,
+          "at": "followup",
+          "cause": null
+        },
+        "native": {
+          "status": "incomplete",
+          "completion": "incomplete",
+          "outputCount": 3,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": 8,
+          "at": "back",
+          "cause": null
+        }
+      },
+      "triplet": "verified-same-input"
+    },
+    {
+      "runId": "sample-ZtY6zf",
+      "arm": 1,
+      "repeat": 0,
+      "rule": "none",
+      "points": [
+        {
+          "phase": "baseline",
+          "cycle": 0,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "target",
+          "cycle": 1,
+          "expected": 2,
+          "observed": 2,
+          "matches": true
+        },
+        {
+          "phase": "final",
+          "cycle": 1,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 2,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 3,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "followup",
+          "cycle": 3,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        }
+      ],
+      "matched": true,
+      "findings": {
+        "meta": {
+          "status": "abstain",
+          "completion": "completed",
+          "outputCount": 0,
+          "units": "clusters",
+          "sampledIdentityOverlap": null,
+          "at": "followup",
+          "cause": null
+        },
+        "memory": {
+          "status": "completed",
+          "completion": "completed",
+          "outputCount": 1,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": null,
+          "at": "followup",
+          "cause": null
+        },
+        "native": {
+          "status": "incomplete",
+          "completion": "incomplete",
+          "outputCount": 2,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": null,
+          "at": "back",
+          "cause": null
+        }
+      },
+      "triplet": "verified-same-input"
+    },
+    {
+      "runId": "sample-vrSWWg",
+      "arm": 2,
+      "repeat": 0,
+      "rule": "none",
+      "points": [
+        {
+          "phase": "baseline",
+          "cycle": 0,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "target",
+          "cycle": 1,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "final",
+          "cycle": 1,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 2,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 3,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "followup",
+          "cycle": 3,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        }
+      ],
+      "matched": true,
+      "findings": {
+        "meta": {
+          "status": "abstain",
+          "completion": "completed",
+          "outputCount": 0,
+          "units": "clusters",
+          "sampledIdentityOverlap": null,
+          "at": "followup",
+          "cause": null
+        },
+        "memory": {
+          "status": "completed",
+          "completion": "completed",
+          "outputCount": 1,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": null,
+          "at": "followup",
+          "cause": null
+        },
+        "native": {
+          "status": "incomplete",
+          "completion": "incomplete",
+          "outputCount": 2,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": null,
+          "at": "back",
+          "cause": null
+        }
+      },
+      "triplet": "verified-same-input"
+    },
+    {
+      "runId": "sample-TwE3kW",
+      "arm": 0,
+      "repeat": 1,
+      "rule": "per-invocation",
+      "points": [
+        {
+          "phase": "baseline",
+          "cycle": 0,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "target",
+          "cycle": 1,
+          "expected": 2,
+          "observed": 2,
+          "matches": true
+        },
+        {
+          "phase": "final",
+          "cycle": 1,
+          "expected": 6,
+          "observed": 6,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 2,
+          "expected": 12,
+          "observed": 12,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 3,
+          "expected": 18,
+          "observed": 18,
+          "matches": true
+        },
+        {
+          "phase": "followup",
+          "cycle": 3,
+          "expected": 18,
+          "observed": 18,
+          "matches": true
+        }
+      ],
+      "matched": true,
+      "findings": {
+        "meta": {
+          "status": "abstain",
+          "completion": "completed",
+          "outputCount": 0,
+          "units": "clusters",
+          "sampledIdentityOverlap": null,
+          "at": "followup",
+          "cause": null
+        },
+        "memory": {
+          "status": "completed",
+          "completion": "completed",
+          "outputCount": 3,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": 2,
+          "at": "followup",
+          "cause": null
+        },
+        "native": {
+          "status": "incomplete",
+          "completion": "incomplete",
+          "outputCount": 3,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": 8,
+          "at": "back",
+          "cause": null
+        }
+      },
+      "triplet": "verified-same-input"
+    },
+    {
+      "runId": "sample-r0y7Gn",
+      "arm": 1,
+      "repeat": 1,
+      "rule": "none",
+      "points": [
+        {
+          "phase": "baseline",
+          "cycle": 0,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "target",
+          "cycle": 1,
+          "expected": 2,
+          "observed": 2,
+          "matches": true
+        },
+        {
+          "phase": "final",
+          "cycle": 1,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 2,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 3,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "followup",
+          "cycle": 3,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        }
+      ],
+      "matched": true,
+      "findings": {
+        "meta": {
+          "status": "abstain",
+          "completion": "completed",
+          "outputCount": 0,
+          "units": "clusters",
+          "sampledIdentityOverlap": null,
+          "at": "followup",
+          "cause": null
+        },
+        "memory": {
+          "status": "completed",
+          "completion": "completed",
+          "outputCount": 1,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": null,
+          "at": "followup",
+          "cause": null
+        },
+        "native": {
+          "status": "incomplete",
+          "completion": "incomplete",
+          "outputCount": 2,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": null,
+          "at": "back",
+          "cause": null
+        }
+      },
+      "triplet": "verified-same-input"
+    },
+    {
+      "runId": "sample-m7qxyw",
+      "arm": 2,
+      "repeat": 1,
+      "rule": "none",
+      "points": [
+        {
+          "phase": "baseline",
+          "cycle": 0,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "target",
+          "cycle": 1,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "final",
+          "cycle": 1,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 2,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "back",
+          "cycle": 3,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        },
+        {
+          "phase": "followup",
+          "cycle": 3,
+          "expected": 0,
+          "observed": 0,
+          "matches": true
+        }
+      ],
+      "matched": true,
+      "findings": {
+        "meta": {
+          "status": "abstain",
+          "completion": "completed",
+          "outputCount": 0,
+          "units": "clusters",
+          "sampledIdentityOverlap": null,
+          "at": "followup",
+          "cause": null
+        },
+        "memory": {
+          "status": "completed",
+          "completion": "completed",
+          "outputCount": 1,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": null,
+          "at": "followup",
+          "cause": null
+        },
+        "native": {
+          "status": "incomplete",
+          "completion": "incomplete",
+          "outputCount": 2,
+          "units": "displayed-groups",
+          "sampledIdentityOverlap": null,
+          "at": "back",
+          "cause": null
+        }
+      },
+      "triplet": "verified-same-input"
+    }
+  ],
+  "scope": "synthetic-node-only",
+  "comparativeVerdict": null,
+  "measurements": [
+    [
+      {
+        "sha256": "962b436175e58fc4899f32481d77f61602408dbe489c8f16aae10ca3adf75f62",
+        "status": "measured",
+        "owner": 63695,
+        "set": 63697,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "2c713f61dc18f31844df134ca7e02e8007226672aa494211cf5ea4faffc582e2",
+        "status": "measured",
+        "owner": 63695,
+        "set": 63697,
+        "ids": [
+          143187,
+          143189
+        ],
+        "count": 2,
+        "familyCount": 2
+      },
+      {
+        "sha256": "5cba5189ace955ab75d30f056cdf15f7f15a4743571fa70dc288996bea85aabd",
+        "status": "measured",
+        "owner": 63695,
+        "set": 63697,
+        "ids": [
+          143187,
+          143189,
+          143921,
+          143923,
+          143925,
+          143927
+        ],
+        "count": 6,
+        "familyCount": 6
+      },
+      {
+        "sha256": "34791e2b724a9cd4af5b29f349e11ec85c31b1e21b253db8609579883b1ea8e2",
+        "status": "measured",
+        "owner": 63695,
+        "set": 63697,
+        "ids": [
+          143187,
+          143189,
+          143921,
+          143923,
+          143925,
+          143927,
+          144369,
+          144371,
+          144373,
+          144375,
+          144377,
+          144379
+        ],
+        "count": 12,
+        "familyCount": 12
+      },
+      {
+        "sha256": "fdf0773a45318df62b6ca8ccac10134a19ff3cb89b192be215f5f3c33b2802f5",
+        "status": "measured",
+        "owner": 63695,
+        "set": 63697,
+        "ids": [
+          143187,
+          143189,
+          143921,
+          143923,
+          143925,
+          143927,
+          144369,
+          144371,
+          144373,
+          144375,
+          144377,
+          144379,
+          144695,
+          144697,
+          144699,
+          144701,
+          144703,
+          144705
+        ],
+        "count": 18,
+        "familyCount": 18
+      },
+      {
+        "sha256": "c4500fb5def557a363e760a30a672c098e5a9062f4ae5d33845e931d35ee75d7",
+        "status": "measured",
+        "owner": 63695,
+        "set": 63697,
+        "ids": [
+          143187,
+          143189,
+          143921,
+          143923,
+          143925,
+          143927,
+          144369,
+          144371,
+          144373,
+          144375,
+          144377,
+          144379,
+          144695,
+          144697,
+          144699,
+          144701,
+          144703,
+          144705
+        ],
+        "count": 18,
+        "familyCount": 18
+      }
+    ],
+    [
+      {
+        "sha256": "33c5839fa81106b1a4909403d2fde3370e081142b9040b704e7e61024fab1e21",
+        "status": "measured",
+        "owner": 88189,
+        "set": 104265,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "ea3e8ff2a49d8e050ae8b321ba276dfbf15f4c549d4a5883eba16e652b3d42ef",
+        "status": "measured",
+        "owner": 88189,
+        "set": 104265,
+        "ids": [
+          143223,
+          143225
+        ],
+        "count": 2,
+        "familyCount": 2
+      },
+      {
+        "sha256": "a23b06df6404c7bec4f84b270a241b4a3f4802c436b99d852f4a8b342c2a8eb7",
+        "status": "measured",
+        "owner": 88189,
+        "set": 104265,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "38953e66b663ee85215a4ae3ead082c807e0ea8a6219007a9f46e1d8106fb35c",
+        "status": "measured",
+        "owner": 88189,
+        "set": 104265,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "6df4aa99caf9059aacb72199f55eed3509d4576a5dd17a606208229f3d1d57c7",
+        "status": "measured",
+        "owner": 88189,
+        "set": 104265,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "991162e9332432374af7915cea3b40c99326341a7b473dd5a87fe07e9a42903e",
+        "status": "measured",
+        "owner": 88189,
+        "set": 104265,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      }
+    ],
+    [
+      {
+        "sha256": "acfc33f49aaf30ea7b0259c26c0b0342f1ddbb55a1397c711c8fbd5fbadfe7a5",
+        "status": "measured",
+        "owner": 87439,
+        "set": 87441,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "7e4578576964871e4faa5d68d8f384e5c07d7844443c6e89a97d433d60270d34",
+        "status": "measured",
+        "owner": 87439,
+        "set": 87441,
+        "ids": [],
+        "count": 0,
+        "familyCount": 2
+      },
+      {
+        "sha256": "f1a755fc1ba5b4be85c7c3c16ce3e809f8bda01025811daa6c2d863a88fa1456",
+        "status": "measured",
+        "owner": 87439,
+        "set": 87441,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "bb280bfb66ec48499b846f848739a30c02868f9e1a019db8f492606dd1024e7e",
+        "status": "measured",
+        "owner": 87439,
+        "set": 87441,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "6016d921ad356f5653a634f481cbe1ab21ce1f6a2122055bd8da1c4e2deb8b43",
+        "status": "measured",
+        "owner": 87439,
+        "set": 87441,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "c9f45e5ba3192648a90581f6ab331e53489832d0efdd097098f2c34f165dffab",
+        "status": "measured",
+        "owner": 87439,
+        "set": 87441,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      }
+    ],
+    [
+      {
+        "sha256": "2c0a2bd4909f7f9b045b03f9ddf5f2da83092f5ec5ffd2756650a8faaafba193",
+        "status": "measured",
+        "owner": 121679,
+        "set": 121681,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "b1865f8fc435ad4affb7ebb8444436c5b9a122051a64636005cc45f606ae8517",
+        "status": "measured",
+        "owner": 121679,
+        "set": 121681,
+        "ids": [
+          143285,
+          143287
+        ],
+        "count": 2,
+        "familyCount": 2
+      },
+      {
+        "sha256": "6c15bebcf4e3a5a81c7e6c5ecacd732ae10fa38aa8d623345ff74738f1a1055c",
+        "status": "measured",
+        "owner": 121679,
+        "set": 121681,
+        "ids": [
+          143285,
+          143287,
+          143797,
+          143799,
+          143801,
+          143803
+        ],
+        "count": 6,
+        "familyCount": 6
+      },
+      {
+        "sha256": "69f7b954a15b1bf975f79ae4c69a80ce22923051b2666acadaf740124c2c39e5",
+        "status": "measured",
+        "owner": 121679,
+        "set": 121681,
+        "ids": [
+          143285,
+          143287,
+          143797,
+          143799,
+          143801,
+          143803,
+          144305,
+          144307,
+          144309,
+          144311,
+          144313,
+          144315
+        ],
+        "count": 12,
+        "familyCount": 12
+      },
+      {
+        "sha256": "9998bb34ac7d8eda72cd11e45569cf85f1a5f081fb9d988df0b5c689d5f9dabd",
+        "status": "measured",
+        "owner": 121679,
+        "set": 121681,
+        "ids": [
+          143285,
+          143287,
+          143797,
+          143799,
+          143801,
+          143803,
+          144305,
+          144307,
+          144309,
+          144311,
+          144313,
+          144315,
+          144663,
+          144665,
+          144667,
+          144669,
+          144671,
+          144673
+        ],
+        "count": 18,
+        "familyCount": 18
+      },
+      {
+        "sha256": "169d10a1152a549d1007cf7c506c929ef9ad42713baadb5813718362ca249274",
+        "status": "measured",
+        "owner": 121679,
+        "set": 121681,
+        "ids": [
+          143285,
+          143287,
+          143797,
+          143799,
+          143801,
+          143803,
+          144305,
+          144307,
+          144309,
+          144311,
+          144313,
+          144315,
+          144663,
+          144665,
+          144667,
+          144669,
+          144671,
+          144673
+        ],
+        "count": 18,
+        "familyCount": 18
+      }
+    ],
+    [
+      {
+        "sha256": "4e381b78f46cd35c575f8291254701e68347cbc993945970d266700de484e7e9",
+        "status": "measured",
+        "owner": 84327,
+        "set": 84329,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "5e6d3dd790fddaca390455c447103105b797bb0a5b4427c1f27c89534ea4238d",
+        "status": "measured",
+        "owner": 84327,
+        "set": 84329,
+        "ids": [
+          143257,
+          143259
+        ],
+        "count": 2,
+        "familyCount": 2
+      },
+      {
+        "sha256": "9a1256f875b4b233d511da0762960ec111e9382eff6998370e2612e6bc67089c",
+        "status": "measured",
+        "owner": 84327,
+        "set": 84329,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "09fc953c69437ac4e1f6bba2976e4162e0d405b8c3a6bc5a9f3ab30601548468",
+        "status": "measured",
+        "owner": 84327,
+        "set": 84329,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "6a572ab42762c7c66737282421fb6d5c93ed9e9434dc3994ffda8f4118ffd4e4",
+        "status": "measured",
+        "owner": 84327,
+        "set": 84329,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "9489daee38733fd93ff43f0768d4023865b2cf13a2de82eb93fd622b41f697a0",
+        "status": "measured",
+        "owner": 84327,
+        "set": 84329,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      }
+    ],
+    [
+      {
+        "sha256": "573c82a2f2dbbc87cba56083ca1d58d300d56a69d60fa83e2127a284bfade8cc",
+        "status": "measured",
+        "owner": 88195,
+        "set": 87091,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "a12bc7669b509059a1562c2f2aab097370553f672e6cd075e5c88087b8bea65d",
+        "status": "measured",
+        "owner": 88195,
+        "set": 87091,
+        "ids": [],
+        "count": 0,
+        "familyCount": 2
+      },
+      {
+        "sha256": "f7547991a12375ff164e1467ea89a871f7d7ae5148d82b06e71d2e699e50e47e",
+        "status": "measured",
+        "owner": 88195,
+        "set": 87091,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "24b3b5ee5903f790195617a33bdc3f4ec3402da183a0102a259de21d63994c1a",
+        "status": "measured",
+        "owner": 88195,
+        "set": 87091,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "6d1be1ef5eaf6bf3eb7bbd630967076b7c5cd3323208d3e67d0b644904ae9faf",
+        "status": "measured",
+        "owner": 88195,
+        "set": 87091,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      },
+      {
+        "sha256": "b5f8e60ea015c08f323ad4ec0a7e7b8004080a872f93ac53f4118443e998931c",
+        "status": "measured",
+        "owner": 88195,
+        "set": 87091,
+        "ids": [],
+        "count": 0,
+        "familyCount": 0
+      }
+    ]
+  ]
+}
