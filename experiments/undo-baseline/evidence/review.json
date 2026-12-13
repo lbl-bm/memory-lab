@@ -1,0 +1,282 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "completed",
+  "scope": "P06 public component calibration only",
+  "rows": [
+    {
+      "build": "before",
+      "control": {
+        "trajectory": [
+          1,
+          2,
+          3
+        ],
+        "phases": true,
+        "local": true,
+        "unchanged": true,
+        "changes": [
+          true,
+          true
+        ],
+        "intervention": true,
+        "healthy": true,
+        "matched": true
+      },
+      "sameFive": true,
+      "results": [
+        {
+          "arm": "A",
+          "mode": "find-leaks",
+          "track": "mounted",
+          "status": "abstain",
+          "allTouched": true,
+          "fullRead": false,
+          "completion": "completed",
+          "sampled": false,
+          "wallMs": 9580,
+          "fileBytes": 70483288,
+          "observedReadBytes": 123253121,
+          "reportBytes": 94,
+          "reported": 0,
+          "reviewed": 0,
+          "targets": [
+            {
+              "direct": null,
+              "intermediate": null,
+              "view": null
+            },
+            {
+              "direct": null,
+              "intermediate": null,
+              "view": null
+            },
+            {
+              "direct": null,
+              "intermediate": null,
+              "view": null
+            }
+          ],
+          "peerEndpoint": null,
+          "source": null,
+          "repair": null
+        },
+        {
+          "arm": "A",
+          "mode": "find-leaks-selected-js-objects",
+          "track": "mounted",
+          "status": "reported",
+          "allTouched": true,
+          "fullRead": false,
+          "completion": "completed",
+          "sampled": false,
+          "wallMs": 9887,
+          "fileBytes": 70483288,
+          "observedReadBytes": 123253121,
+          "reportBytes": 9216,
+          "reported": 11,
+          "reviewed": 11,
+          "targets": [
+            {
+              "direct": null,
+              "intermediate": null,
+              "view": null
+            },
+            {
+              "direct": null,
+              "intermediate": null,
+              "view": null
+            },
+            {
+              "direct": null,
+              "intermediate": 3,
+              "view": null
+            }
+          ],
+          "peerEndpoint": null,
+          "source": null,
+          "repair": null
+        },
+        {
+          "arm": "B",
+          "mode": "candidates",
+          "track": "series",
+          "status": "reported",
+          "allTouched": true,
+          "fullRead": true,
+          "completion": "incomplete",
+          "sampled": false,
+          "wallMs": 13167,
+          "fileBytes": 117504708,
+          "observedReadBytes": 141111402,
+          "reportBytes": 1100160,
+          "reported": 64,
+          "reviewed": 20,
+          "targets": [
+            {
+              "direct": null,
+              "intermediate": 1,
+              "view": null
+            },
+            {
+              "direct": null,
+              "intermediate": 6,
+              "view": null
+            },
+            {
+              "direct": null,
+              "intermediate": 7,
+              "view": null
+            }
+          ],
+          "peerEndpoint": null,
+          "source": null,
+          "repair": null
+        },
+        {
+          "arm": "supplement",
+          "mode": "unbound-object",
+          "track": "series",
+          "status": "reported",
+          "allTouched": true,
+          "fullRead": true,
+          "completion": "completed",
+          "sampled": false,
+          "wallMs": 21889,
+          "fileBytes": 117504708,
+          "observedReadBytes": 436400204,
+          "reportBytes": 1169,
+          "reported": 20,
+          "reviewed": 20,
+          "targets": [
+            {
+              "direct": 13,
+              "intermediate": null,
+              "view": 15
+            },
+            {
+              "direct": 11,
+              "intermediate": null,
+              "view": 14
+            },
+            {
+              "direct": 12,
+              "intermediate": null,
+              "view": 16
+            }
+          ],
+          "peerEndpoint": null,
+          "source": null,
+          "repair": null
+        }
+      ]
+    },
+    {
+      "build": "fixed",
+      "control": {
+        "trajectory": [
+          0,
+          0,
+          0
+        ],
+        "phases": true,
+        "local": true,
+        "unchanged": true,
+        "changes": [
+          false,
+          false
+        ],
+        "intervention": true,
+        "healthy": true,
+        "matched": true
+      },
+      "sameFive": true,
+      "results": [
+        {
+          "arm": "A",
+          "mode": "find-leaks",
+          "track": "mounted",
+          "status": "abstain",
+          "allTouched": true,
+          "fullRead": false,
+          "completion": "completed",
+          "sampled": false,
+          "wallMs": 8822,
+          "fileBytes": 69561405,
+          "observedReadBytes": 120975365,
+          "reportBytes": 94,
+          "reported": 0,
+          "reviewed": 0,
+          "targets": null,
+          "peerEndpoint": null,
+          "source": null,
+          "repair": null
+        },
+        {
+          "arm": "A",
+          "mode": "find-leaks-selected-js-objects",
+          "track": "mounted",
+          "status": "reported",
+          "allTouched": true,
+          "fullRead": false,
+          "completion": "completed",
+          "sampled": false,
+          "wallMs": 8371,
+          "fileBytes": 69561405,
+          "observedReadBytes": 120975365,
+          "reportBytes": 6104,
+          "reported": 8,
+          "reviewed": 8,
+          "targets": null,
+          "peerEndpoint": null,
+          "source": null,
+          "repair": null
+        },
+        {
+          "arm": "B",
+          "mode": "candidates",
+          "track": "series",
+          "status": "reported",
+          "allTouched": true,
+          "fullRead": true,
+          "completion": "incomplete",
+          "sampled": false,
+          "wallMs": 11994,
+          "fileBytes": 116316175,
+          "observedReadBytes": 139729333,
+          "reportBytes": 1066352,
+          "reported": 64,
+          "reviewed": 20,
+          "targets": null,
+          "peerEndpoint": null,
+          "source": null,
+          "repair": null
+        },
+        {
+          "arm": "supplement",
+          "mode": "unbound-object",
+          "track": "series",
+          "status": "reported",
+          "allTouched": true,
+          "fullRead": true,
+          "completion": "completed",
+          "sampled": false,
+          "wallMs": 21418,
+          "fileBytes": 116316175,
+          "observedReadBytes": 432834605,
+          "reportBytes": 1152,
+          "reported": 20,
+          "reviewed": 20,
+          "targets": null,
+          "peerEndpoint": null,
+          "source": null,
+          "repair": null
+        }
+      ]
+    }
+  ],
+  "C": "unsupported",
+  "D": "unsupported",
+  "comparable": false,
+  "strictWinner": null,
+  "eligible": false
+}

@@ -51,6 +51,8 @@ The [second-owner control](experiments/second-owner/README.md) tests an export r
 
 The [engine investment pilot](experiments/decision/README.md) separates public calibration from independent browser cases. [Recorded results](experiments/decision/REPORT.md) distinguish candidate endpoints, ownership edges, verified source responsibility and safe repairs. Verify the saved run with `node src/cli.mjs experiment verify --run experiments/decision/evidence`.
 
+The [JupyterLab undo calibration](experiments/undo-baseline/README.md) follows views already present at baseline through disposal and selective release from two history stacks. It audits five identical snapshot inputs in Node/jsdom. Run `pnpm --dir experiments/undo-baseline verify` to check the saved evidence.
+
 ### Resume a run as an engineer or an agent
 
 To run new Meta MemLab analysis, install with

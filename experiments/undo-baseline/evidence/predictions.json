@@ -1,0 +1,2128 @@
+[
+  {
+    "context": {
+      "epoch": "4e5f0149-a60f-4ee5-9041-a9d81d261d3f",
+      "bundle": "dbd0a0eafe5615bca87448730159a8b6431a3c3c0d0748108be92a122999ee13",
+      "actions": "78a76be4ad3633eede9fc9db7cd7a18c29f9f4a5a6efead28414f4084260791c",
+      "runtime": {
+        "node": "24.22.3",
+        "timezone": "UTC",
+        "dependencies": {
+          "@codemirror/view": "6.39.14",
+          "@codemirror/state": "6.5.4",
+          "yjs": "13.5.49",
+          "jsdom": "26.1.0",
+          "esbuild": "0.24.0"
+        }
+      },
+      "v8": "13.6.233.17-node.63",
+      "common": {
+        "source": null,
+        "sourceMaps": null,
+        "runtimeCue": null,
+        "static": null,
+        "contract": null
+      },
+      "budget": {
+        "wallMs": 120000,
+        "maxBuffer": 8388608,
+        "oldSpaceMiB": 512,
+        "reportEndpoints": 20,
+        "top": 3
+      },
+      "heaps": [
+        {
+          "phase": "baseline",
+          "cycle": 0,
+          "bytes": 23347451,
+          "sha256": "57aa2a6919d587532297336063b0f306c7bf8cfe843ba92a3125893f33b32198"
+        },
+        {
+          "phase": "back",
+          "cycle": 1,
+          "bytes": 23426095,
+          "sha256": "220e572776b6c5651b305bc46f60bfbb21c0ff5bc1b6fb85aa1209ba14531122"
+        },
+        {
+          "phase": "back",
+          "cycle": 2,
+          "bytes": 23516361,
+          "sha256": "73cea1a867b50806b34baf55dddfa51a290b44247ec161d4b5b5eed44cf2f279"
+        },
+        {
+          "phase": "target",
+          "cycle": 3,
+          "bytes": 23527730,
+          "sha256": "e0290cab81044df32a4e9224f9b092578997c400da0fb58758304406ffc1adc8"
+        },
+        {
+          "phase": "back",
+          "cycle": 3,
+          "bytes": 23606694,
+          "sha256": "7c925fddcaec7c38c14d4e6d66209ff9ba95b5937e272b4103629cf0beb0ad66"
+        },
+        {
+          "phase": "followup",
+          "cycle": 3,
+          "bytes": 23608107,
+          "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+        }
+      ]
+    },
+    "seal": [
+      "32b2305dcb3cf34cd13a99aa96801dd0240b1f9adf036ab2f9f9db9078f8d16b",
+      "732abeed56f00fe38e740b34128989b3ba297abc5e4f8df7810ae02d0f523a85"
+    ],
+    "runs": [
+      {
+        "arm": "A",
+        "mode": "find-leaks",
+        "track": "mounted",
+        "input": "f3c8d44be332873770a3d5f5d8806e30944d6852f5607fa6883a97925a7d35ae",
+        "consumed": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "bytes": 23347451,
+            "sha256": "57aa2a6919d587532297336063b0f306c7bf8cfe843ba92a3125893f33b32198"
+          },
+          {
+            "phase": "target",
+            "cycle": 3,
+            "bytes": 23527730,
+            "sha256": "e0290cab81044df32a4e9224f9b092578997c400da0fb58758304406ffc1adc8"
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          }
+        ],
+        "passes": [
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          }
+        ],
+        "prefixes": [
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 1048576,
+            "sha256": "4a2ee47e2fbf4b92e3d488ff82ab6335db6f4269f8b0de6de9dee36bed123bac"
+          },
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "80a92c8c40898ea99ba9508bf8cecda76443d7e931e264fd13b723df3610dfce"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 1048576,
+            "sha256": "f45a68773c6f70b02406a485f797116d8f3c08264855018318c61fc08e644f4b"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "e30c4bfeb35f0311cc26ece7477e1a9732aa3daecc384b5e3108b965046f6a50"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "8cadf5268bd42e5563d37ec8f8ed6a7794d58592d09849f337cf67a3a2698c84"
+          }
+        ],
+        "verified": false,
+        "allTouched": true,
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "--import",
+          "$REPO/experiments/triplet/terminal.mjs",
+          "$REPO/node_modules/memlab/bin/memlab",
+          "find-leaks",
+          "--baseline",
+          "$DIR/input/s1.heapsnapshot",
+          "--target",
+          "$DIR/input/s2.heapsnapshot",
+          "--final",
+          "$DIR/input/s3.heapsnapshot",
+          "--work-dir",
+          "$DIR"
+        ],
+        "exit": 0,
+        "wallMs": 9580,
+        "signal": null,
+        "stdoutBytes": 2766,
+        "stderrBytes": 977,
+        "status": "abstain",
+        "data": {
+          "reported": 0,
+          "completion": "completed",
+          "sampled": false,
+          "endpoints": [],
+          "reportBytes": 94,
+          "reportHash": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e"
+        }
+      },
+      {
+        "arm": "A",
+        "mode": "find-leaks-selected-js-objects",
+        "track": "mounted",
+        "input": "f3c8d44be332873770a3d5f5d8806e30944d6852f5607fa6883a97925a7d35ae",
+        "consumed": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "bytes": 23347451,
+            "sha256": "57aa2a6919d587532297336063b0f306c7bf8cfe843ba92a3125893f33b32198"
+          },
+          {
+            "phase": "target",
+            "cycle": 3,
+            "bytes": 23527730,
+            "sha256": "e0290cab81044df32a4e9224f9b092578997c400da0fb58758304406ffc1adc8"
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          }
+        ],
+        "passes": [
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          }
+        ],
+        "prefixes": [
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 1048576,
+            "sha256": "4a2ee47e2fbf4b92e3d488ff82ab6335db6f4269f8b0de6de9dee36bed123bac"
+          },
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "80a92c8c40898ea99ba9508bf8cecda76443d7e931e264fd13b723df3610dfce"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 1048576,
+            "sha256": "f45a68773c6f70b02406a485f797116d8f3c08264855018318c61fc08e644f4b"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "e30c4bfeb35f0311cc26ece7477e1a9732aa3daecc384b5e3108b965046f6a50"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "8cadf5268bd42e5563d37ec8f8ed6a7794d58592d09849f337cf67a3a2698c84"
+          }
+        ],
+        "verified": false,
+        "allTouched": true,
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "--import",
+          "$REPO/experiments/triplet/terminal.mjs",
+          "$REPO/node_modules/memlab/bin/memlab",
+          "find-leaks",
+          "--baseline",
+          "$DIR/input/s1.heapsnapshot",
+          "--target",
+          "$DIR/input/s2.heapsnapshot",
+          "--final",
+          "$DIR/input/s3.heapsnapshot",
+          "--work-dir",
+          "$DIR",
+          "--trace-all-objects=selected-js-objects"
+        ],
+        "exit": 0,
+        "wallMs": 9887,
+        "signal": null,
+        "stdoutBytes": 2766,
+        "stderrBytes": 11768,
+        "status": "reported",
+        "data": {
+          "reported": 11,
+          "completion": "completed",
+          "sampled": false,
+          "endpoints": [
+            {
+              "id": 546599,
+              "via": [
+                3,
+                47,
+                550357,
+                550369,
+                550365,
+                7207,
+                390113,
+                546437,
+                546565,
+                546577
+              ]
+            },
+            {
+              "id": 546033,
+              "via": [
+                3,
+                47,
+                550357,
+                550369,
+                550365,
+                7207,
+                391891,
+                542889,
+                543969,
+                543147,
+                544335,
+                543125
+              ]
+            },
+            {
+              "id": 546637,
+              "via": [
+                3,
+                47,
+                550357,
+                550369,
+                550365,
+                7207,
+                294387,
+                387385,
+                307803,
+                308387,
+                310547,
+                300643,
+                546557
+              ]
+            },
+            {
+              "id": 539039,
+              "via": [
+                1,
+                7069,
+                264159,
+                313799,
+                315795,
+                321849,
+                538265
+              ]
+            },
+            {
+              "id": 538933,
+              "via": [
+                3,
+                47,
+                550357,
+                550369,
+                550365,
+                7207,
+                538707,
+                538929
+              ]
+            },
+            {
+              "id": 539077,
+              "via": [
+                1,
+                7069,
+                286881,
+                293463,
+                293607,
+                293997,
+                294799,
+                295547,
+                538129
+              ]
+            },
+            {
+              "id": 539073,
+              "via": [
+                1,
+                7069,
+                286881,
+                293463,
+                293607,
+                293997,
+                294801,
+                293755,
+                294059,
+                295095,
+                538121
+              ]
+            },
+            {
+              "id": 539067,
+              "via": [
+                1,
+                7069,
+                286881,
+                293463,
+                293605,
+                294203,
+                538119
+              ]
+            },
+            {
+              "id": 540883,
+              "via": [
+                3,
+                47,
+                550357,
+                550369,
+                550365,
+                7207,
+                391891,
+                538525,
+                539951,
+                539985,
+                540077,
+                540307,
+                540413
+              ]
+            },
+            {
+              "id": 538905,
+              "via": [
+                1,
+                1888,
+                1930,
+                7177,
+                231513,
+                229731,
+                228975,
+                145085
+              ]
+            },
+            {
+              "id": 541469,
+              "via": [
+                3,
+                47,
+                550357,
+                550369,
+                550365,
+                7207,
+                391891,
+                538525,
+                539929,
+                539969,
+                539165,
+                539495,
+                539501
+              ]
+            }
+          ],
+          "reportBytes": 9216,
+          "reportHash": "c40f8ee1a2f7d024165eb37547e9c2c6530d29f82720bbaf45a1708ce08e8c4a"
+        }
+      },
+      {
+        "arm": "B",
+        "mode": "candidates",
+        "track": "series",
+        "input": "e2206cb4f7232b860aebee0f7b3ebdbd758612426f1c49ed7f97efed44729c8c",
+        "consumed": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "bytes": 23347451,
+            "sha256": "57aa2a6919d587532297336063b0f306c7bf8cfe843ba92a3125893f33b32198"
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "bytes": 23426095,
+            "sha256": "220e572776b6c5651b305bc46f60bfbb21c0ff5bc1b6fb85aa1209ba14531122"
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "bytes": 23516361,
+            "sha256": "73cea1a867b50806b34baf55dddfa51a290b44247ec161d4b5b5eed44cf2f279"
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "bytes": 23606694,
+            "sha256": "7c925fddcaec7c38c14d4e6d66209ff9ba95b5937e272b4103629cf0beb0ad66"
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          }
+        ],
+        "passes": [
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 23347451,
+            "sha256": "57aa2a6919d587532297336063b0f306c7bf8cfe843ba92a3125893f33b32198"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 23426095,
+            "sha256": "220e572776b6c5651b305bc46f60bfbb21c0ff5bc1b6fb85aa1209ba14531122"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23516361,
+            "sha256": "73cea1a867b50806b34baf55dddfa51a290b44247ec161d4b5b5eed44cf2f279"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 23606694,
+            "sha256": "7c925fddcaec7c38c14d4e6d66209ff9ba95b5937e272b4103629cf0beb0ad66"
+          },
+          {
+            "file": "s5.heapsnapshot",
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 23606694,
+            "sha256": "7c925fddcaec7c38c14d4e6d66209ff9ba95b5937e272b4103629cf0beb0ad66"
+          }
+        ],
+        "prefixes": [],
+        "verified": true,
+        "allTouched": true,
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "candidates",
+          "--series",
+          "$DIR/series.json",
+          "--output",
+          "$DIR"
+        ],
+        "exit": 2,
+        "wallMs": 13167,
+        "signal": null,
+        "stdoutBytes": 1824,
+        "stderrBytes": 0,
+        "status": "reported",
+        "data": {
+          "reported": 64,
+          "completion": "incomplete",
+          "sampled": false,
+          "endpoints": [
+            {
+              "id": 538127,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                302939,
+                297837,
+                296805,
+                296539
+              ]
+            },
+            {
+              "id": 542609,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                231239,
+                231135,
+                542605,
+                542607
+              ]
+            },
+            {
+              "id": 546331,
+              "via": [
+                1,
+                7069,
+                86381,
+                86383,
+                139975,
+                140723,
+                330909,
+                366447,
+                542839,
+                546335
+              ]
+            },
+            {
+              "id": 538133,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                302939,
+                297837,
+                298159,
+                298977,
+                298705
+              ]
+            },
+            {
+              "id": 537401,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                231249,
+                231149,
+                537373,
+                537381
+              ]
+            },
+            {
+              "id": 542769,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                293557,
+                292739
+              ]
+            },
+            {
+              "id": 546371,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                300643,
+                297995
+              ]
+            },
+            {
+              "id": 537411,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                231249,
+                231149,
+                537373,
+                537383
+              ]
+            },
+            {
+              "id": 539013,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                302939,
+                538147,
+                539015
+              ]
+            },
+            {
+              "id": 543523,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                391891,
+                542889,
+                544045,
+                544039,
+                544043,
+                543531,
+                543525
+              ]
+            },
+            {
+              "id": 546631,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                300643,
+                546557,
+                546633
+              ]
+            },
+            {
+              "id": 539017,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                302939,
+                538147,
+                539019
+              ]
+            },
+            {
+              "id": 539015,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                302939,
+                538147
+              ]
+            },
+            {
+              "id": 543525,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                391891,
+                542889,
+                544045,
+                544039,
+                544043,
+                543531
+              ]
+            },
+            {
+              "id": 546633,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                300643,
+                546557
+              ]
+            },
+            {
+              "id": 539019,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                302939,
+                538147
+              ]
+            },
+            {
+              "id": 538147,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                302939
+              ]
+            },
+            {
+              "id": 542797,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                293557
+              ]
+            },
+            {
+              "id": 546557,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                294387,
+                387387,
+                307799,
+                308397,
+                310541,
+                300643
+              ]
+            },
+            {
+              "id": 539495,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                391891,
+                538525,
+                539929,
+                539969,
+                539165
+              ]
+            }
+          ],
+          "reportBytes": 1100160,
+          "reportHash": "6c62203c70becd500094b7c6e369a454a5eb77e0c70fc48c678afccf963f3045"
+        }
+      },
+      {
+        "arm": "supplement",
+        "mode": "unbound-object",
+        "track": "series",
+        "input": "e2206cb4f7232b860aebee0f7b3ebdbd758612426f1c49ed7f97efed44729c8c",
+        "consumed": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "bytes": 23347451,
+            "sha256": "57aa2a6919d587532297336063b0f306c7bf8cfe843ba92a3125893f33b32198"
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "bytes": 23426095,
+            "sha256": "220e572776b6c5651b305bc46f60bfbb21c0ff5bc1b6fb85aa1209ba14531122"
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "bytes": 23516361,
+            "sha256": "73cea1a867b50806b34baf55dddfa51a290b44247ec161d4b5b5eed44cf2f279"
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "bytes": 23606694,
+            "sha256": "7c925fddcaec7c38c14d4e6d66209ff9ba95b5937e272b4103629cf0beb0ad66"
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          }
+        ],
+        "passes": [
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 23347451,
+            "sha256": "57aa2a6919d587532297336063b0f306c7bf8cfe843ba92a3125893f33b32198"
+          },
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 23347451,
+            "sha256": "57aa2a6919d587532297336063b0f306c7bf8cfe843ba92a3125893f33b32198"
+          },
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 23347451,
+            "sha256": "57aa2a6919d587532297336063b0f306c7bf8cfe843ba92a3125893f33b32198"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 23426095,
+            "sha256": "220e572776b6c5651b305bc46f60bfbb21c0ff5bc1b6fb85aa1209ba14531122"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 23426095,
+            "sha256": "220e572776b6c5651b305bc46f60bfbb21c0ff5bc1b6fb85aa1209ba14531122"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 23426095,
+            "sha256": "220e572776b6c5651b305bc46f60bfbb21c0ff5bc1b6fb85aa1209ba14531122"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23516361,
+            "sha256": "73cea1a867b50806b34baf55dddfa51a290b44247ec161d4b5b5eed44cf2f279"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23516361,
+            "sha256": "73cea1a867b50806b34baf55dddfa51a290b44247ec161d4b5b5eed44cf2f279"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23516361,
+            "sha256": "73cea1a867b50806b34baf55dddfa51a290b44247ec161d4b5b5eed44cf2f279"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 23606694,
+            "sha256": "7c925fddcaec7c38c14d4e6d66209ff9ba95b5937e272b4103629cf0beb0ad66"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 23606694,
+            "sha256": "7c925fddcaec7c38c14d4e6d66209ff9ba95b5937e272b4103629cf0beb0ad66"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 23606694,
+            "sha256": "7c925fddcaec7c38c14d4e6d66209ff9ba95b5937e272b4103629cf0beb0ad66"
+          },
+          {
+            "file": "s5.heapsnapshot",
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          },
+          {
+            "file": "s5.heapsnapshot",
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          },
+          {
+            "file": "s5.heapsnapshot",
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          }
+        ],
+        "prefixes": [
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "80a92c8c40898ea99ba9508bf8cecda76443d7e931e264fd13b723df3610dfce"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "db754016fd470adb7fd4eb912c7736610afdb7a91b9dc4589337627eef2a0530"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "59e96365966ef056f312d2830011272ba3a9a7704a368599a9ee411ff810cca2"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "f5301006e534ca3a29a34daae52c56ae51766afded259c17bbf3cd78f062ac20"
+          },
+          {
+            "file": "s5.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "8cadf5268bd42e5563d37ec8f8ed6a7794d58592d09849f337cf67a3a2698c84"
+          }
+        ],
+        "verified": true,
+        "allTouched": true,
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "--import",
+          "$REPO/experiments/triplet/terminal.mjs",
+          "$REPO/node_modules/memlab/bin/memlab",
+          "analyze",
+          "unbound-object",
+          "--snapshot-dir",
+          "$DIR/input",
+          "--work-dir",
+          "$DIR"
+        ],
+        "exit": 0,
+        "wallMs": 21889,
+        "signal": null,
+        "stdoutBytes": 0,
+        "stderrBytes": 4184,
+        "status": "reported",
+        "data": {
+          "reported": 20,
+          "completion": "completed",
+          "sampled": false,
+          "endpoints": [
+            {
+              "id": 293463,
+              "via": null
+            },
+            {
+              "id": 196011,
+              "via": null
+            },
+            {
+              "id": 264159,
+              "via": null
+            },
+            {
+              "id": 195915,
+              "via": null
+            },
+            {
+              "id": 294387,
+              "via": null
+            },
+            {
+              "id": 467407,
+              "via": null
+            },
+            {
+              "id": 468179,
+              "via": null
+            },
+            {
+              "id": 268581,
+              "via": null
+            },
+            {
+              "id": 279241,
+              "via": null
+            },
+            {
+              "id": 278425,
+              "via": null
+            },
+            {
+              "id": 293557,
+              "via": null
+            },
+            {
+              "id": 300643,
+              "via": null
+            },
+            {
+              "id": 302939,
+              "via": null
+            },
+            {
+              "id": 292739,
+              "via": null
+            },
+            {
+              "id": 297837,
+              "via": null
+            },
+            {
+              "id": 297995,
+              "via": null
+            },
+            {
+              "id": 145085,
+              "via": null
+            },
+            {
+              "id": 260467,
+              "via": null
+            },
+            {
+              "id": 273925,
+              "via": null
+            },
+            {
+              "id": 199955,
+              "via": null
+            }
+          ],
+          "reportBytes": 1169,
+          "reportHash": "631e5a513f5c01269be97675a118733947fe9a5a6888d8ccc07352db5db4cd2d"
+        }
+      }
+    ]
+  },
+  {
+    "context": {
+      "epoch": "666f8058-e391-4005-9b60-ef7dc8f12128",
+      "bundle": "ef1f8aa8d1cc31e023ade921b130ebffd66e9911d01b9d51969c51169d079c7e",
+      "actions": "78a76be4ad3633eede9fc9db7cd7a18c29f9f4a5a6efead28414f4084260791c",
+      "runtime": {
+        "node": "24.22.3",
+        "timezone": "UTC",
+        "dependencies": {
+          "@codemirror/view": "6.39.14",
+          "@codemirror/state": "6.5.4",
+          "yjs": "13.5.49",
+          "jsdom": "26.1.0",
+          "esbuild": "0.24.0"
+        }
+      },
+      "v8": "13.6.233.17-node.63",
+      "common": {
+        "source": null,
+        "sourceMaps": null,
+        "runtimeCue": null,
+        "static": null,
+        "contract": null
+      },
+      "budget": {
+        "wallMs": 120000,
+        "maxBuffer": 8388608,
+        "oldSpaceMiB": 512,
+        "reportEndpoints": 20,
+        "top": 3
+      },
+      "heaps": [
+        {
+          "phase": "baseline",
+          "cycle": 0,
+          "bytes": 23323617,
+          "sha256": "bc5dcd4fd283b58aad757caaed666b7362fe30fe46e9fb7587f0042811b3467d"
+        },
+        {
+          "phase": "back",
+          "cycle": 1,
+          "bytes": 23352758,
+          "sha256": "5c844701cdd28191a9459bd8c4d84ddbeb6192056a32e96b3f2e156c422501c2"
+        },
+        {
+          "phase": "back",
+          "cycle": 2,
+          "bytes": 23377787,
+          "sha256": "e3e7c079cbb951f08f09329537db0afd8acd7d5bd8c0e17af0ece6701a59f317"
+        },
+        {
+          "phase": "target",
+          "cycle": 3,
+          "bytes": 23388933,
+          "sha256": "a60f95dafaa0fe4f779f7abdd09d919160e4b1281f1ce25f12eea5f5d79dc6ec"
+        },
+        {
+          "phase": "back",
+          "cycle": 3,
+          "bytes": 23413158,
+          "sha256": "9e312eb2a5bf9b299e25a9230238be4eb2dc1e1e9fcd02b99d7ee46d4ee21e99"
+        },
+        {
+          "phase": "followup",
+          "cycle": 3,
+          "bytes": 22848855,
+          "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+        }
+      ]
+    },
+    "seal": [
+      "57a395a0087fbee8b5ebc9095417e0dd187b521e35e181963dc18f35dcb439f4",
+      "23922bc3bd9eddddf80957401b8317e640ba4398ba97985e20e14a01282dfdb4"
+    ],
+    "runs": [
+      {
+        "arm": "A",
+        "mode": "find-leaks",
+        "track": "mounted",
+        "input": "f0b450c557e3c9dda86d3f1069fa39aa3a3e85867fec4db3c0f68c4beae078b8",
+        "consumed": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "bytes": 23323617,
+            "sha256": "bc5dcd4fd283b58aad757caaed666b7362fe30fe46e9fb7587f0042811b3467d"
+          },
+          {
+            "phase": "target",
+            "cycle": 3,
+            "bytes": 23388933,
+            "sha256": "a60f95dafaa0fe4f779f7abdd09d919160e4b1281f1ce25f12eea5f5d79dc6ec"
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          }
+        ],
+        "passes": [
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          }
+        ],
+        "prefixes": [
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 1048576,
+            "sha256": "1b215c930e3a6838112159e525f43008f10f3ddf0b55f35ffcd3197cc79170cb"
+          },
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "604f16f601657379bee7e170251ebcb9ae7ef49d47b0c25b9837af5c9f1b54d0"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 1048576,
+            "sha256": "8372e0abd1eb82701d94fd3addbb7ab7d7f4cc883c95ca27a892057045e6b23c"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "436f69a5392c6cafc23d9d1ec4fd753ac719ff150f9e157177f5ecbd304f862c"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "5f75270b1946f69cf57fdc2c17e8ce6d2f2e911368ae3128d150e3202f11ac23"
+          }
+        ],
+        "verified": false,
+        "allTouched": true,
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "--import",
+          "$REPO/experiments/triplet/terminal.mjs",
+          "$REPO/node_modules/memlab/bin/memlab",
+          "find-leaks",
+          "--baseline",
+          "$DIR/input/s1.heapsnapshot",
+          "--target",
+          "$DIR/input/s2.heapsnapshot",
+          "--final",
+          "$DIR/input/s3.heapsnapshot",
+          "--work-dir",
+          "$DIR"
+        ],
+        "exit": 0,
+        "wallMs": 8822,
+        "signal": null,
+        "stdoutBytes": 2766,
+        "stderrBytes": 977,
+        "status": "abstain",
+        "data": {
+          "reported": 0,
+          "completion": "completed",
+          "sampled": false,
+          "endpoints": [],
+          "reportBytes": 94,
+          "reportHash": "1467ee53049ec52a2d08feeb6a0ca823c14f98dd1419510cac64ae33647cd45e"
+        }
+      },
+      {
+        "arm": "A",
+        "mode": "find-leaks-selected-js-objects",
+        "track": "mounted",
+        "input": "f0b450c557e3c9dda86d3f1069fa39aa3a3e85867fec4db3c0f68c4beae078b8",
+        "consumed": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "bytes": 23323617,
+            "sha256": "bc5dcd4fd283b58aad757caaed666b7362fe30fe46e9fb7587f0042811b3467d"
+          },
+          {
+            "phase": "target",
+            "cycle": 3,
+            "bytes": 23388933,
+            "sha256": "a60f95dafaa0fe4f779f7abdd09d919160e4b1281f1ce25f12eea5f5d79dc6ec"
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          }
+        ],
+        "passes": [
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          }
+        ],
+        "prefixes": [
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 1048576,
+            "sha256": "1b215c930e3a6838112159e525f43008f10f3ddf0b55f35ffcd3197cc79170cb"
+          },
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "604f16f601657379bee7e170251ebcb9ae7ef49d47b0c25b9837af5c9f1b54d0"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 1048576,
+            "sha256": "8372e0abd1eb82701d94fd3addbb7ab7d7f4cc883c95ca27a892057045e6b23c"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "436f69a5392c6cafc23d9d1ec4fd753ac719ff150f9e157177f5ecbd304f862c"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "5f75270b1946f69cf57fdc2c17e8ce6d2f2e911368ae3128d150e3202f11ac23"
+          }
+        ],
+        "verified": false,
+        "allTouched": true,
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "--import",
+          "$REPO/experiments/triplet/terminal.mjs",
+          "$REPO/node_modules/memlab/bin/memlab",
+          "find-leaks",
+          "--baseline",
+          "$DIR/input/s1.heapsnapshot",
+          "--target",
+          "$DIR/input/s2.heapsnapshot",
+          "--final",
+          "$DIR/input/s3.heapsnapshot",
+          "--work-dir",
+          "$DIR",
+          "--trace-all-objects=selected-js-objects"
+        ],
+        "exit": 0,
+        "wallMs": 8371,
+        "signal": null,
+        "stdoutBytes": 2766,
+        "stderrBytes": 8540,
+        "status": "reported",
+        "data": {
+          "reported": 8,
+          "completion": "completed",
+          "sampled": false,
+          "endpoints": [
+            {
+              "id": 544545,
+              "via": [
+                3,
+                47,
+                550275,
+                550287,
+                550283,
+                7207,
+                181319,
+                542501,
+                545277,
+                544539
+              ]
+            },
+            {
+              "id": 543409,
+              "via": [
+                3,
+                47,
+                550275,
+                550287,
+                550283,
+                7207,
+                181319,
+                542501,
+                544113,
+                543287,
+                545291,
+                543239,
+                544119,
+                543397
+              ]
+            },
+            {
+              "id": 545867,
+              "via": [
+                1,
+                7069,
+                97605,
+                402279,
+                494713,
+                494885,
+                542959
+              ]
+            },
+            {
+              "id": 538909,
+              "via": [
+                3,
+                47,
+                550275,
+                550287,
+                550283,
+                7207,
+                537609,
+                538905
+              ]
+            },
+            {
+              "id": 542585,
+              "via": [
+                1,
+                7069,
+                192815,
+                192133,
+                192771,
+                193517,
+                283355,
+                283357
+              ]
+            },
+            {
+              "id": 543545,
+              "via": [
+                1,
+                7069,
+                192815,
+                192133,
+                192771,
+                193517,
+                283361,
+                192921,
+                193591,
+                330165
+              ]
+            },
+            {
+              "id": 542581,
+              "via": [
+                1,
+                7069,
+                192815,
+                192133,
+                192769,
+                283341
+              ]
+            },
+            {
+              "id": 537633,
+              "via": [
+                1,
+                1888,
+                1930,
+                7177,
+                278853,
+                103965,
+                211915,
+                203739
+              ]
+            }
+          ],
+          "reportBytes": 6104,
+          "reportHash": "c226ff192103bd3b159c67771009bbcb49fdaac2a8c2d222e9fabf3fa312a050"
+        }
+      },
+      {
+        "arm": "B",
+        "mode": "candidates",
+        "track": "series",
+        "input": "a5939b5d07903a6fe49be22df08d6037972be1935c6746d2126fe48a62c8dced",
+        "consumed": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "bytes": 23323617,
+            "sha256": "bc5dcd4fd283b58aad757caaed666b7362fe30fe46e9fb7587f0042811b3467d"
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "bytes": 23352758,
+            "sha256": "5c844701cdd28191a9459bd8c4d84ddbeb6192056a32e96b3f2e156c422501c2"
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "bytes": 23377787,
+            "sha256": "e3e7c079cbb951f08f09329537db0afd8acd7d5bd8c0e17af0ece6701a59f317"
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "bytes": 23413158,
+            "sha256": "9e312eb2a5bf9b299e25a9230238be4eb2dc1e1e9fcd02b99d7ee46d4ee21e99"
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          }
+        ],
+        "passes": [
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 23323617,
+            "sha256": "bc5dcd4fd283b58aad757caaed666b7362fe30fe46e9fb7587f0042811b3467d"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 23352758,
+            "sha256": "5c844701cdd28191a9459bd8c4d84ddbeb6192056a32e96b3f2e156c422501c2"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23377787,
+            "sha256": "e3e7c079cbb951f08f09329537db0afd8acd7d5bd8c0e17af0ece6701a59f317"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 23413158,
+            "sha256": "9e312eb2a5bf9b299e25a9230238be4eb2dc1e1e9fcd02b99d7ee46d4ee21e99"
+          },
+          {
+            "file": "s5.heapsnapshot",
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 23413158,
+            "sha256": "9e312eb2a5bf9b299e25a9230238be4eb2dc1e1e9fcd02b99d7ee46d4ee21e99"
+          }
+        ],
+        "prefixes": [],
+        "verified": true,
+        "allTouched": true,
+        "command": [
+          "node",
+          "$REPO/src/cli.mjs",
+          "candidates",
+          "--series",
+          "$DIR/series.json",
+          "--output",
+          "$DIR"
+        ],
+        "exit": 2,
+        "wallMs": 11994,
+        "signal": null,
+        "stdoutBytes": 1818,
+        "stderrBytes": 0,
+        "status": "reported",
+        "data": {
+          "reported": 64,
+          "completion": "incomplete",
+          "sampled": false,
+          "endpoints": [
+            {
+              "id": 538879,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                537609
+              ]
+            },
+            {
+              "id": 543253,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                181319,
+                542501,
+                544113,
+                543287,
+                545291,
+                543239,
+                544127,
+                543245
+              ]
+            },
+            {
+              "id": 538905,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                537609
+              ]
+            },
+            {
+              "id": 543281,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                181319,
+                542501,
+                544113,
+                543287,
+                545297,
+                543227
+              ]
+            },
+            {
+              "id": 537609,
+              "via": [
+                1,
+                3,
+                41,
+                7207
+              ]
+            },
+            {
+              "id": 542581,
+              "via": [
+                1,
+                7069,
+                192815,
+                192133,
+                192769,
+                283341
+              ]
+            },
+            {
+              "id": 537759,
+              "via": [
+                1,
+                7069,
+                192815,
+                192133,
+                192769,
+                283341
+              ]
+            },
+            {
+              "id": 542585,
+              "via": [
+                1,
+                7069,
+                192815,
+                192133,
+                192771,
+                193517,
+                283355,
+                283357
+              ]
+            },
+            {
+              "id": 538949,
+              "via": [
+                1,
+                7069,
+                97605,
+                402279,
+                494713,
+                494885,
+                538509,
+                538945
+              ]
+            },
+            {
+              "id": 542991,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                181315,
+                191501,
+                546771,
+                542989
+              ]
+            },
+            {
+              "id": 538973,
+              "via": [
+                1,
+                7069,
+                97605,
+                402279,
+                494713,
+                496417,
+                538513,
+                538969
+              ]
+            },
+            {
+              "id": 542997,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                181319,
+                542501,
+                545279,
+                545817,
+                544599,
+                545831
+              ]
+            },
+            {
+              "id": 537633,
+              "via": [
+                1,
+                3,
+                23,
+                7177,
+                278853,
+                103965,
+                211685,
+                203739
+              ]
+            },
+            {
+              "id": 543233,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                181319,
+                542501,
+                544113,
+                543287,
+                545291,
+                543239,
+                543575
+              ]
+            },
+            {
+              "id": 539125,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                181319,
+                537613,
+                539147,
+                537817
+              ]
+            },
+            {
+              "id": 543247,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                181319,
+                542501,
+                544113,
+                543287,
+                545291,
+                543239,
+                544127,
+                543245
+              ]
+            },
+            {
+              "id": 539133,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                181319,
+                537613,
+                539147,
+                537817
+              ]
+            },
+            {
+              "id": 543255,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                181319,
+                542501,
+                544113,
+                543287,
+                545291,
+                543239,
+                544127,
+                543245
+              ]
+            },
+            {
+              "id": 539143,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                181319,
+                537613,
+                539147,
+                537817
+              ]
+            },
+            {
+              "id": 543283,
+              "via": [
+                1,
+                3,
+                41,
+                7207,
+                181319,
+                542501,
+                544113,
+                543287,
+                545297,
+                543227
+              ]
+            }
+          ],
+          "reportBytes": 1066352,
+          "reportHash": "e0f56ce44bd1bf53732d54a7b68a0cd025034ed4a4686fc4587ad1a7dfab1a6e"
+        }
+      },
+      {
+        "arm": "supplement",
+        "mode": "unbound-object",
+        "track": "series",
+        "input": "a5939b5d07903a6fe49be22df08d6037972be1935c6746d2126fe48a62c8dced",
+        "consumed": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "bytes": 23323617,
+            "sha256": "bc5dcd4fd283b58aad757caaed666b7362fe30fe46e9fb7587f0042811b3467d"
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "bytes": 23352758,
+            "sha256": "5c844701cdd28191a9459bd8c4d84ddbeb6192056a32e96b3f2e156c422501c2"
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "bytes": 23377787,
+            "sha256": "e3e7c079cbb951f08f09329537db0afd8acd7d5bd8c0e17af0ece6701a59f317"
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "bytes": 23413158,
+            "sha256": "9e312eb2a5bf9b299e25a9230238be4eb2dc1e1e9fcd02b99d7ee46d4ee21e99"
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          }
+        ],
+        "passes": [
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 23323617,
+            "sha256": "bc5dcd4fd283b58aad757caaed666b7362fe30fe46e9fb7587f0042811b3467d"
+          },
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 23323617,
+            "sha256": "bc5dcd4fd283b58aad757caaed666b7362fe30fe46e9fb7587f0042811b3467d"
+          },
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 23323617,
+            "sha256": "bc5dcd4fd283b58aad757caaed666b7362fe30fe46e9fb7587f0042811b3467d"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 23352758,
+            "sha256": "5c844701cdd28191a9459bd8c4d84ddbeb6192056a32e96b3f2e156c422501c2"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 23352758,
+            "sha256": "5c844701cdd28191a9459bd8c4d84ddbeb6192056a32e96b3f2e156c422501c2"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 23352758,
+            "sha256": "5c844701cdd28191a9459bd8c4d84ddbeb6192056a32e96b3f2e156c422501c2"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23377787,
+            "sha256": "e3e7c079cbb951f08f09329537db0afd8acd7d5bd8c0e17af0ece6701a59f317"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23377787,
+            "sha256": "e3e7c079cbb951f08f09329537db0afd8acd7d5bd8c0e17af0ece6701a59f317"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 23377787,
+            "sha256": "e3e7c079cbb951f08f09329537db0afd8acd7d5bd8c0e17af0ece6701a59f317"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 23413158,
+            "sha256": "9e312eb2a5bf9b299e25a9230238be4eb2dc1e1e9fcd02b99d7ee46d4ee21e99"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 23413158,
+            "sha256": "9e312eb2a5bf9b299e25a9230238be4eb2dc1e1e9fcd02b99d7ee46d4ee21e99"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 23413158,
+            "sha256": "9e312eb2a5bf9b299e25a9230238be4eb2dc1e1e9fcd02b99d7ee46d4ee21e99"
+          },
+          {
+            "file": "s5.heapsnapshot",
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          },
+          {
+            "file": "s5.heapsnapshot",
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          },
+          {
+            "file": "s5.heapsnapshot",
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          }
+        ],
+        "prefixes": [
+          {
+            "file": "s1.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "604f16f601657379bee7e170251ebcb9ae7ef49d47b0c25b9837af5c9f1b54d0"
+          },
+          {
+            "file": "s2.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "c2b36c256ba14ca5fab59a1c77fa85ea755fca11465ea8c7a922462170685c48"
+          },
+          {
+            "file": "s3.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "cde02f247a66dba8eb82c6e7f84a79bc1853e4adeaad1f8068f4638e4927e6d0"
+          },
+          {
+            "file": "s4.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "190b0c5815a794595475e55eb1294163154ce72115e0d346283685ae7a1c6378"
+          },
+          {
+            "file": "s5.heapsnapshot",
+            "bytes": 16777216,
+            "sha256": "5f75270b1946f69cf57fdc2c17e8ce6d2f2e911368ae3128d150e3202f11ac23"
+          }
+        ],
+        "verified": true,
+        "allTouched": true,
+        "command": [
+          "node",
+          "--expose-gc",
+          "--max-old-space-size=512",
+          "--import",
+          "$REPO/experiments/triplet/terminal.mjs",
+          "$REPO/node_modules/memlab/bin/memlab",
+          "analyze",
+          "unbound-object",
+          "--snapshot-dir",
+          "$DIR/input",
+          "--work-dir",
+          "$DIR"
+        ],
+        "exit": 0,
+        "wallMs": 21418,
+        "signal": null,
+        "stdoutBytes": 0,
+        "stderrBytes": 4267,
+        "status": "reported",
+        "data": {
+          "reported": 20,
+          "completion": "completed",
+          "sampled": false,
+          "endpoints": [
+            {
+              "id": 192133,
+              "via": null
+            },
+            {
+              "id": 325735,
+              "via": null
+            },
+            {
+              "id": 325871,
+              "via": null
+            },
+            {
+              "id": 181957,
+              "via": null
+            },
+            {
+              "id": 97605,
+              "via": null
+            },
+            {
+              "id": 98751,
+              "via": null
+            },
+            {
+              "id": 195827,
+              "via": null
+            },
+            {
+              "id": 195849,
+              "via": null
+            },
+            {
+              "id": 146429,
+              "via": null
+            },
+            {
+              "id": 401963,
+              "via": null
+            },
+            {
+              "id": 136129,
+              "via": null
+            },
+            {
+              "id": 336371,
+              "via": null
+            },
+            {
+              "id": 136849,
+              "via": null
+            },
+            {
+              "id": 203739,
+              "via": null
+            },
+            {
+              "id": 7103,
+              "via": null
+            },
+            {
+              "id": 144913,
+              "via": null
+            },
+            {
+              "id": 170301,
+              "via": null
+            },
+            {
+              "id": 325701,
+              "via": null
+            },
+            {
+              "id": 326863,
+              "via": null
+            },
+            {
+              "id": 122415,
+              "via": null
+            }
+          ],
+          "reportBytes": 1152,
+          "reportHash": "9f4ce04c83d5a708821e542938c974858353cf7c29ce9100ec2b815da39e7c5d"
+        }
+      }
+    ]
+  }
+]
