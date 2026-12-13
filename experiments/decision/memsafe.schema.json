@@ -1,0 +1,23 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Optional independent memsafe projection v1, no producer yet",
+  "type":"object","additionalProperties":false,
+  "required":["version","inputSha256","indexSha256","producerSha256","limits","hints"],
+  "properties":{
+    "version":{"const":"memsafe-v1"},
+    "inputSha256":{"$ref":"#/$defs/hash"},"indexSha256":{"$ref":"#/$defs/hash"},"producerSha256":{"$ref":"#/$defs/hash"},
+    "limits":{"type":"object","additionalProperties":false,"required":["hops","files","ms"],"properties":{"hops":{"$ref":"#/$defs/n"},"files":{"$ref":"#/$defs/n"},"ms":{"$ref":"#/$defs/n"}}},
+    "hints":{"type":"array","maxItems":64,"items":{"type":"object","additionalProperties":false,
+      "required":["flow","constraint","evidenceSha256","status"],
+      "properties":{
+        "flow":{"type":"array","maxItems":32,"minItems":1,"items":{"type":"object","additionalProperties":false,"required":["fileSha256","symbolId","line","op"],"properties":{
+          "fileSha256":{"$ref":"#/$defs/hash"},"symbolId":{"$ref":"#/$defs/hash"},"line":{"$ref":"#/$defs/n"},"op":{"enum":["alias","capture","field-write","call","return","unknown"]}}}},
+        "constraint":{"enum":["observed-boundary","explicit-protocol","unknown"]},
+        "evidenceSha256":{"anyOf":[{"$ref":"#/$defs/hash"},{"type":"null"}]},
+        "status":{"enum":["possible-escape","unknown"]}
+      },
+      "allOf":[{"if":{"properties":{"status":{"const":"possible-escape"}}},"then":{"properties":{"constraint":{"enum":["observed-boundary","explicit-protocol"]},"evidenceSha256":{"$ref":"#/$defs/hash"}}}}]
+    }}
+  },
+  "$defs":{"hash":{"type":"string","pattern":"^[0-9a-f]{64}$"},"n":{"type":"integer","minimum":1}}
+}
