@@ -1,0 +1,10 @@
+{
+  "name": "memory-lab-memsafe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scan": "node cli.mjs scan",
+    "benchmark": "node benchmark.mjs",
+    "verify": "node verify.mjs"
+  }
+}
