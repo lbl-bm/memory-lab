@@ -1,0 +1,212 @@
+{
+  "version": "memsafe-handoff-1",
+  "projection": {
+    "version": "memsafe-v1",
+    "inputSha256": "dcd439968261df29118ee17ff634f905e3a5b622340a38cd0810ef9ebe1e6723",
+    "indexSha256": "1b9614d166fd431b9ec2a35822797f69d3d5f0169fe5031d1d37afc6d667867d",
+    "producerSha256": "a8d3824ef1ec14e390961f7268416d0e188ed0746194319a8d8dc031d6797349",
+    "limits": {
+      "hops": 6,
+      "files": 12,
+      "ms": 15000
+    },
+    "hints": [
+      {
+        "flow": [
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "990aa418a4ad42f332261f21d886382a0947292a731a62195866a3000ba2d597",
+            "line": 55,
+            "op": "call"
+          },
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "2e3c53bdd34cc3f5c2485896aa5a0048abe3d59aa7feb1451a3b907a9723b421",
+            "line": 66,
+            "op": "unknown"
+          }
+        ],
+        "status": "unknown",
+        "constraint": "unknown",
+        "evidenceSha256": null
+      },
+      {
+        "flow": [
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "990aa418a4ad42f332261f21d886382a0947292a731a62195866a3000ba2d597",
+            "line": 55,
+            "op": "call"
+          },
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "d81787c75dc68ee0bd05682e52d8e030fb73faaa65d918013bcfc4bbedad1031",
+            "line": 69,
+            "op": "unknown"
+          }
+        ],
+        "status": "unknown",
+        "constraint": "unknown",
+        "evidenceSha256": null
+      },
+      {
+        "flow": [
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "fbb02ac1288b22ea9676549cee03cedcd7f1ceb8b101382569f4e2bfe24c36e1",
+            "line": 72,
+            "op": "call"
+          },
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "1b5fcb6be2ef4f64d37a62542492e91f69ffb0c7802e4798e5e24b47cb5e4b49",
+            "line": 73,
+            "op": "unknown"
+          }
+        ],
+        "status": "unknown",
+        "constraint": "unknown",
+        "evidenceSha256": null
+      }
+    ]
+  },
+  "index": {
+    "files": [
+      {
+        "path": "yundomanager.ts",
+        "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8"
+      },
+      {
+        "path": "ybinding.ts",
+        "fileSha256": "3b6e29084b977fb824982aad8b650f7890fb4171e9afc90f501929888b3871ce"
+      }
+    ],
+    "stage": {
+      "kind": "observed-boundary",
+      "scope": "ended",
+      "task": "settled",
+      "durationMs": null,
+      "settleMs": 105
+    },
+    "typescript": "6.0.3",
+    "node": "24.22.3",
+    "opaqueImports": 3,
+    "typeErrors": 17,
+    "records": [
+      {
+        "entry": {
+          "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+          "symbolId": "990aa418a4ad42f332261f21d886382a0947292a731a62195866a3000ba2d597",
+          "line": 55,
+          "column": 3,
+          "op": "call"
+        },
+        "site": {
+          "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+          "symbolId": "2e3c53bdd34cc3f5c2485896aa5a0048abe3d59aa7feb1451a3b907a9723b421",
+          "line": 66,
+          "column": 8,
+          "op": "unknown"
+        },
+        "flow": [
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "990aa418a4ad42f332261f21d886382a0947292a731a62195866a3000ba2d597",
+            "line": 55,
+            "column": 3,
+            "op": "call"
+          },
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "2e3c53bdd34cc3f5c2485896aa5a0048abe3d59aa7feb1451a3b907a9723b421",
+            "line": 66,
+            "column": 8,
+            "op": "unknown"
+          }
+        ],
+        "root": null,
+        "storage": null,
+        "slot": null,
+        "reason": "unresolved-call",
+        "release": null,
+        "status": "unknown"
+      },
+      {
+        "entry": {
+          "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+          "symbolId": "990aa418a4ad42f332261f21d886382a0947292a731a62195866a3000ba2d597",
+          "line": 55,
+          "column": 3,
+          "op": "call"
+        },
+        "site": {
+          "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+          "symbolId": "d81787c75dc68ee0bd05682e52d8e030fb73faaa65d918013bcfc4bbedad1031",
+          "line": 69,
+          "column": 7,
+          "op": "unknown"
+        },
+        "flow": [
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "990aa418a4ad42f332261f21d886382a0947292a731a62195866a3000ba2d597",
+            "line": 55,
+            "column": 3,
+            "op": "call"
+          },
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "d81787c75dc68ee0bd05682e52d8e030fb73faaa65d918013bcfc4bbedad1031",
+            "line": 69,
+            "column": 7,
+            "op": "unknown"
+          }
+        ],
+        "root": null,
+        "storage": null,
+        "slot": null,
+        "reason": "unresolved-owner",
+        "release": null,
+        "status": "unknown"
+      },
+      {
+        "entry": {
+          "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+          "symbolId": "fbb02ac1288b22ea9676549cee03cedcd7f1ceb8b101382569f4e2bfe24c36e1",
+          "line": 72,
+          "column": 3,
+          "op": "call"
+        },
+        "site": {
+          "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+          "symbolId": "1b5fcb6be2ef4f64d37a62542492e91f69ffb0c7802e4798e5e24b47cb5e4b49",
+          "line": 73,
+          "column": 17,
+          "op": "unknown"
+        },
+        "flow": [
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "fbb02ac1288b22ea9676549cee03cedcd7f1ceb8b101382569f4e2bfe24c36e1",
+            "line": 72,
+            "column": 3,
+            "op": "call"
+          },
+          {
+            "fileSha256": "ba236c69170b425a8b76933019b37d6f823a0b296ba8c802834bdf7b4dd387e8",
+            "symbolId": "1b5fcb6be2ef4f64d37a62542492e91f69ffb0c7802e4798e5e24b47cb5e4b49",
+            "line": 73,
+            "column": 17,
+            "op": "unknown"
+          }
+        ],
+        "root": null,
+        "storage": null,
+        "slot": null,
+        "reason": "unresolved-call",
+        "release": null,
+        "status": "unknown"
+      }
+    ]
+  }
+}

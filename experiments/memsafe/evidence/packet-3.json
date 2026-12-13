@@ -1,0 +1,182 @@
+{
+  "version": "memsafe-handoff-1",
+  "projection": {
+    "version": "memsafe-v1",
+    "inputSha256": "51b41568c4f218cfc0f392de05b87556056b3e913bbadc481557d2f696293854",
+    "indexSha256": "e64ee81fd4dbac68c87734635f9537f8e48fdec6d7a72adc4f0337accdcd3645",
+    "producerSha256": "a8d3824ef1ec14e390961f7268416d0e188ed0746194319a8d8dc031d6797349",
+    "limits": {
+      "hops": 6,
+      "files": 12,
+      "ms": 15000
+    },
+    "hints": [
+      {
+        "flow": [
+          {
+            "fileSha256": "4249e741db9f0b8c6c2370121a5d47c4a36f1b78b2dbd43d76f243a97da52b42",
+            "symbolId": "1ddf68bdfc58795fc1c228af7cbc2f7b639a0ebe5c8edde939843fd264ca7dfd",
+            "line": 4,
+            "op": "call"
+          },
+          {
+            "fileSha256": "4249e741db9f0b8c6c2370121a5d47c4a36f1b78b2dbd43d76f243a97da52b42",
+            "symbolId": "9770d5b3cf1214174831185ac5253e197d7b26dbf90f65f50f1fffc5799b0611",
+            "line": 5,
+            "op": "alias"
+          },
+          {
+            "fileSha256": "4249e741db9f0b8c6c2370121a5d47c4a36f1b78b2dbd43d76f243a97da52b42",
+            "symbolId": "9591d202252934276a4211be39f60debf23fadd21568134f338fe064871c0f24",
+            "line": 6,
+            "op": "call"
+          },
+          {
+            "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+            "symbolId": "cebd78f184643599003d19d0fb323ce7cabb38d76b49d836e8bc443f0e3379a2",
+            "line": 4,
+            "op": "alias"
+          },
+          {
+            "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+            "symbolId": "a8a36e03e21055f0e2ed4a8711198645c66d06085f646ad915befd609bb03419",
+            "line": 5,
+            "op": "capture"
+          },
+          {
+            "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+            "symbolId": "9f2e017e49315ccf6fc4628142d11efa77e3c632e86c1c7289882914d76f49ce",
+            "line": 5,
+            "op": "alias"
+          },
+          {
+            "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+            "symbolId": "77a7a18ab37e46d356aabfc8b645e89b53f892395e55a190db6dda4dd5fe0ae0",
+            "line": 6,
+            "op": "alias"
+          },
+          {
+            "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+            "symbolId": "a4dc00ae5eac305058c6b47c5c4afe6ae9a2ac5c04cf1da33086341bb65aecaa",
+            "line": 7,
+            "op": "field-write"
+          }
+        ],
+        "status": "possible-escape",
+        "constraint": "explicit-protocol",
+        "evidenceSha256": "6680556ca301879a270cba63fde3680764289744fc831e9cbeff393b017058d7"
+      }
+    ]
+  },
+  "index": {
+    "files": [
+      {
+        "path": "view.ts",
+        "fileSha256": "4249e741db9f0b8c6c2370121a5d47c4a36f1b78b2dbd43d76f243a97da52b42"
+      },
+      {
+        "path": "store.ts",
+        "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2"
+      }
+    ],
+    "stage": {
+      "kind": "explicit-protocol",
+      "scope": "ended",
+      "task": "settled",
+      "durationMs": null,
+      "settleMs": null
+    },
+    "typescript": "6.0.3",
+    "node": "24.22.3",
+    "opaqueImports": 0,
+    "typeErrors": 0,
+    "records": [
+      {
+        "entry": {
+          "fileSha256": "4249e741db9f0b8c6c2370121a5d47c4a36f1b78b2dbd43d76f243a97da52b42",
+          "symbolId": "1ddf68bdfc58795fc1c228af7cbc2f7b639a0ebe5c8edde939843fd264ca7dfd",
+          "line": 4,
+          "column": 3,
+          "op": "call"
+        },
+        "site": {
+          "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+          "symbolId": "a4dc00ae5eac305058c6b47c5c4afe6ae9a2ac5c04cf1da33086341bb65aecaa",
+          "line": 7,
+          "column": 3,
+          "op": "field-write"
+        },
+        "flow": [
+          {
+            "fileSha256": "4249e741db9f0b8c6c2370121a5d47c4a36f1b78b2dbd43d76f243a97da52b42",
+            "symbolId": "1ddf68bdfc58795fc1c228af7cbc2f7b639a0ebe5c8edde939843fd264ca7dfd",
+            "line": 4,
+            "column": 3,
+            "op": "call"
+          },
+          {
+            "fileSha256": "4249e741db9f0b8c6c2370121a5d47c4a36f1b78b2dbd43d76f243a97da52b42",
+            "symbolId": "9770d5b3cf1214174831185ac5253e197d7b26dbf90f65f50f1fffc5799b0611",
+            "line": 5,
+            "column": 11,
+            "op": "alias"
+          },
+          {
+            "fileSha256": "4249e741db9f0b8c6c2370121a5d47c4a36f1b78b2dbd43d76f243a97da52b42",
+            "symbolId": "9591d202252934276a4211be39f60debf23fadd21568134f338fe064871c0f24",
+            "line": 6,
+            "column": 5,
+            "op": "call"
+          },
+          {
+            "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+            "symbolId": "cebd78f184643599003d19d0fb323ce7cabb38d76b49d836e8bc443f0e3379a2",
+            "line": 4,
+            "column": 9,
+            "op": "alias"
+          },
+          {
+            "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+            "symbolId": "a8a36e03e21055f0e2ed4a8711198645c66d06085f646ad915befd609bb03419",
+            "line": 5,
+            "column": 20,
+            "op": "capture"
+          },
+          {
+            "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+            "symbolId": "9f2e017e49315ccf6fc4628142d11efa77e3c632e86c1c7289882914d76f49ce",
+            "line": 5,
+            "column": 9,
+            "op": "alias"
+          },
+          {
+            "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+            "symbolId": "77a7a18ab37e46d356aabfc8b645e89b53f892395e55a190db6dda4dd5fe0ae0",
+            "line": 6,
+            "column": 9,
+            "op": "alias"
+          },
+          {
+            "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+            "symbolId": "a4dc00ae5eac305058c6b47c5c4afe6ae9a2ac5c04cf1da33086341bb65aecaa",
+            "line": 7,
+            "column": 3,
+            "op": "field-write"
+          }
+        ],
+        "root": {
+          "fileSha256": "03fdd4bb0f29405fd5577329dfb133c1626a21a74875b680f7d0cd34eb77e2f2",
+          "symbolId": "ed7e1da81a3d67243bc21c36e621ac05e2d12a6cf43168937a28e11d850dff40",
+          "line": 1,
+          "column": 14,
+          "op": "alias"
+        },
+        "storage": "native-map",
+        "slot": "current",
+        "reason": "module-slot-without-local-release",
+        "release": null,
+        "status": "possible-escape"
+      }
+    ]
+  }
+}

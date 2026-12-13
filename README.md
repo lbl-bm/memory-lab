@@ -53,6 +53,8 @@ The [engine investment pilot](experiments/decision/README.md) separates public c
 
 The [JupyterLab undo calibration](experiments/undo-baseline/README.md) follows views already present at baseline through disposal and selective release from two history stacks. It audits five identical snapshot inputs in Node/jsdom. Run `pnpm --dir experiments/undo-baseline verify` to check the saved evidence.
 
+The standalone [memsafe source experiment](experiments/memsafe/README.md) follows a receiver through a TypeScript import and closure into module storage. It abstains on the public JupyterLab transfer. Reproduce the optional evidence handoff with `node experiments/memsafe/benchmark.mjs`.
+
 ### Resume a run as an engineer or an agent
 
 To run new Meta MemLab analysis, install with

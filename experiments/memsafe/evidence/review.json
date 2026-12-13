@@ -1,0 +1,498 @@
+{
+  "version": "source-transfer-1",
+  "producerSha256": "a8d3824ef1ec14e390961f7268416d0e188ed0746194319a8d8dc031d6797349",
+  "rows": [
+    {
+      "id": "local-0",
+      "file": "packet-0.json",
+      "common": "afc5aedb790c3a4614e12cb293ba638db0301f4efff9d8eb2a7ca5a13428e3b7",
+      "sha256": "5ec33d59d50395b2d6aca9c6fc70690cca6f258d6497c294ca466bf469d08739",
+      "bytes": 5836,
+      "stage": {
+        "kind": "observed-boundary",
+        "scope": "ended",
+        "task": "settled",
+        "durationMs": null,
+        "settleMs": null
+      },
+      "typeErrors": 0,
+      "opaqueImports": 0,
+      "promoted": 1,
+      "released": 0,
+      "unknown": 1,
+      "sites": [
+        [
+          "component.ts",
+          14,
+          19,
+          "unresolved-call"
+        ],
+        [
+          "component.ts",
+          17,
+          7,
+          "module-slot-without-local-release"
+        ]
+      ],
+      "timeline": null,
+      "profiles": [],
+      "receipt": []
+    },
+    {
+      "id": "local-1",
+      "file": "packet-1.json",
+      "common": "afc5aedb790c3a4614e12cb293ba638db0301f4efff9d8eb2a7ca5a13428e3b7",
+      "sha256": "5ec33d59d50395b2d6aca9c6fc70690cca6f258d6497c294ca466bf469d08739",
+      "bytes": 5836,
+      "stage": {
+        "kind": "observed-boundary",
+        "scope": "ended",
+        "task": "settled",
+        "durationMs": null,
+        "settleMs": null
+      },
+      "typeErrors": 0,
+      "opaqueImports": 0,
+      "promoted": 1,
+      "released": 0,
+      "unknown": 1,
+      "sites": [
+        [
+          "component.ts",
+          14,
+          19,
+          "unresolved-call"
+        ],
+        [
+          "component.ts",
+          17,
+          7,
+          "module-slot-without-local-release"
+        ]
+      ],
+      "timeline": null,
+      "profiles": [],
+      "receipt": []
+    },
+    {
+      "id": "local-2",
+      "file": "packet-2.json",
+      "common": "a15364f6f8c16a71ff3d06cbedab9f40456a13f06762eb42d48d00e7b26ad3fa",
+      "sha256": "13ac01c669a644159dd05e1af813048f4e40a4a791d5d4b99ce6adc449473d60",
+      "bytes": 5733,
+      "stage": {
+        "kind": "observed-boundary",
+        "scope": "ended",
+        "task": "pending",
+        "durationMs": null,
+        "settleMs": null
+      },
+      "typeErrors": 0,
+      "opaqueImports": 0,
+      "promoted": 0,
+      "released": 0,
+      "unknown": 2,
+      "sites": [
+        [
+          "component.ts",
+          14,
+          19,
+          "unresolved-call"
+        ],
+        [
+          "component.ts",
+          17,
+          7,
+          "legitimate-pending"
+        ]
+      ],
+      "timeline": null,
+      "profiles": [],
+      "receipt": []
+    },
+    {
+      "id": "extracted",
+      "file": "packet-3.json",
+      "common": "51b41568c4f218cfc0f392de05b87556056b3e913bbadc481557d2f696293854",
+      "sha256": "059c086b37590888db390854e2eefc514a578a382e5098495badd91187eb5eb2",
+      "bytes": 6685,
+      "stage": {
+        "kind": "explicit-protocol",
+        "scope": "ended",
+        "task": "settled",
+        "durationMs": null,
+        "settleMs": null
+      },
+      "typeErrors": 0,
+      "opaqueImports": 0,
+      "promoted": 1,
+      "released": 0,
+      "unknown": 0,
+      "sites": [
+        [
+          "store.ts",
+          7,
+          3,
+          "module-slot-without-local-release"
+        ]
+      ],
+      "timeline": null,
+      "profiles": [],
+      "receipt": []
+    },
+    {
+      "id": "released",
+      "file": "packet-4.json",
+      "common": "490fdc40c1202b70270ab3bfc690a5758d5a47e85e353e3ac390883c1e5e9238",
+      "sha256": "279eb8b20e8d932f82648f9ed1f86df8de0d19311e13907a3dacfb8aeeb1cf05",
+      "bytes": 4609,
+      "stage": {
+        "kind": "explicit-protocol",
+        "scope": "ended",
+        "task": "settled",
+        "durationMs": null,
+        "settleMs": null
+      },
+      "typeErrors": 0,
+      "opaqueImports": 0,
+      "promoted": 0,
+      "released": 1,
+      "unknown": 0,
+      "sites": [
+        [
+          "store.ts",
+          7,
+          3,
+          "same-slot-release"
+        ]
+      ],
+      "timeline": null,
+      "profiles": [],
+      "receipt": []
+    },
+    {
+      "id": "public-0",
+      "file": "packet-5.json",
+      "common": "dcd439968261df29118ee17ff634f905e3a5b622340a38cd0810ef9ebe1e6723",
+      "sha256": "032ecc2ac30ac5281e83c6b69938fc040f97604e83a45f0ebb304c6410e1ed20",
+      "bytes": 7042,
+      "stage": {
+        "kind": "observed-boundary",
+        "scope": "ended",
+        "task": "settled",
+        "durationMs": null,
+        "settleMs": 105
+      },
+      "typeErrors": 17,
+      "opaqueImports": 3,
+      "promoted": 0,
+      "released": 0,
+      "unknown": 3,
+      "sites": [
+        [
+          "yundomanager.ts",
+          66,
+          8,
+          "unresolved-call"
+        ],
+        [
+          "yundomanager.ts",
+          69,
+          7,
+          "unresolved-owner"
+        ],
+        [
+          "yundomanager.ts",
+          73,
+          17,
+          "unresolved-call"
+        ]
+      ],
+      "timeline": {
+        "input": "e2206cb4f7232b860aebee0f7b3ebdbd758612426f1c49ed7f97efed44729c8c",
+        "heaps": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "bytes": 23347451,
+            "sha256": "57aa2a6919d587532297336063b0f306c7bf8cfe843ba92a3125893f33b32198"
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "bytes": 23426095,
+            "sha256": "220e572776b6c5651b305bc46f60bfbb21c0ff5bc1b6fb85aa1209ba14531122"
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "bytes": 23516361,
+            "sha256": "73cea1a867b50806b34baf55dddfa51a290b44247ec161d4b5b5eed44cf2f279"
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "bytes": 23606694,
+            "sha256": "7c925fddcaec7c38c14d4e6d66209ff9ba95b5937e272b4103629cf0beb0ad66"
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "bytes": 23608107,
+            "sha256": "7d1d90b86e39ce350de8948d9f4421a8e702d1e5a92e74dbfc67411c56eff1c0"
+          }
+        ],
+        "actions": "78a76be4ad3633eede9fc9db7cd7a18c29f9f4a5a6efead28414f4084260791c",
+        "bundle": "dbd0a0eafe5615bca87448730159a8b6431a3c3c0d0748108be92a122999ee13",
+        "epoch": "4e5f0149-a60f-4ee5-9041-a9d81d261d3f",
+        "budget": {
+          "wallMs": 120000,
+          "maxBuffer": 8388608,
+          "oldSpaceMiB": 512,
+          "reportEndpoints": 20,
+          "top": 3
+        }
+      },
+      "profiles": [
+        [
+          "candidates",
+          "incomplete"
+        ],
+        [
+          "unbound-object",
+          "completed"
+        ]
+      ],
+      "receipt": [
+        {
+          "base": {
+            "common": "d75ea4e9497db79007ecbc86089eb2c32028f8b1983be93b8344b946072a904f",
+            "profile": "61a8913a874afeb703589cf21dc087eacc6e78cb3ce1136df9df169fe3069f7c",
+            "bytes": null,
+            "sha256": null,
+            "possible": null,
+            "status": "handoff-read",
+            "sourceSelection": "abstain",
+            "reason": "no-identity-to-write-binding",
+            "engineRerun": false,
+            "diagnosis": null,
+            "safeRepair": null,
+            "score": null
+          },
+          "plus": {
+            "common": "d75ea4e9497db79007ecbc86089eb2c32028f8b1983be93b8344b946072a904f",
+            "profile": "61a8913a874afeb703589cf21dc087eacc6e78cb3ce1136df9df169fe3069f7c",
+            "bytes": 7042,
+            "sha256": "032ecc2ac30ac5281e83c6b69938fc040f97604e83a45f0ebb304c6410e1ed20",
+            "possible": 0,
+            "status": "handoff-read",
+            "sourceSelection": "abstain",
+            "reason": "no-promoted-flow",
+            "engineRerun": false,
+            "diagnosis": null,
+            "safeRepair": null,
+            "score": null
+          }
+        },
+        {
+          "base": {
+            "common": "d75ea4e9497db79007ecbc86089eb2c32028f8b1983be93b8344b946072a904f",
+            "profile": "cdbcc93d41ab4cafbcce746d8f7788b9501bc5356edbfe228af5c63ec351516d",
+            "bytes": null,
+            "sha256": null,
+            "possible": null,
+            "status": "handoff-read",
+            "sourceSelection": "abstain",
+            "reason": "no-identity-to-write-binding",
+            "engineRerun": false,
+            "diagnosis": null,
+            "safeRepair": null,
+            "score": null
+          },
+          "plus": {
+            "common": "d75ea4e9497db79007ecbc86089eb2c32028f8b1983be93b8344b946072a904f",
+            "profile": "cdbcc93d41ab4cafbcce746d8f7788b9501bc5356edbfe228af5c63ec351516d",
+            "bytes": 7042,
+            "sha256": "032ecc2ac30ac5281e83c6b69938fc040f97604e83a45f0ebb304c6410e1ed20",
+            "possible": 0,
+            "status": "handoff-read",
+            "sourceSelection": "abstain",
+            "reason": "no-promoted-flow",
+            "engineRerun": false,
+            "diagnosis": null,
+            "safeRepair": null,
+            "score": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "public-1",
+      "file": "packet-6.json",
+      "common": "ba652d10ae3fac5388685cf16744fd9861226eaa0a75c3d1070e36760727c92c",
+      "sha256": "55354253b9c15ae9491cf2362d5baaef8b8c7170eb9b3d9225fc43f7c4cc9a34",
+      "bytes": 9050,
+      "stage": {
+        "kind": "observed-boundary",
+        "scope": "ended",
+        "task": "settled",
+        "durationMs": null,
+        "settleMs": 105
+      },
+      "typeErrors": 17,
+      "opaqueImports": 3,
+      "promoted": 0,
+      "released": 0,
+      "unknown": 4,
+      "sites": [
+        [
+          "yundomanager.ts",
+          67,
+          8,
+          "unresolved-call"
+        ],
+        [
+          "yundomanager.ts",
+          70,
+          7,
+          "unresolved-owner"
+        ],
+        [
+          "yundomanager.ts",
+          75,
+          17,
+          "unresolved-call"
+        ],
+        [
+          "yundomanager.ts",
+          120,
+          11,
+          "unresolved-call"
+        ]
+      ],
+      "timeline": {
+        "input": "a5939b5d07903a6fe49be22df08d6037972be1935c6746d2126fe48a62c8dced",
+        "heaps": [
+          {
+            "phase": "baseline",
+            "cycle": 0,
+            "bytes": 23323617,
+            "sha256": "bc5dcd4fd283b58aad757caaed666b7362fe30fe46e9fb7587f0042811b3467d"
+          },
+          {
+            "phase": "back",
+            "cycle": 1,
+            "bytes": 23352758,
+            "sha256": "5c844701cdd28191a9459bd8c4d84ddbeb6192056a32e96b3f2e156c422501c2"
+          },
+          {
+            "phase": "back",
+            "cycle": 2,
+            "bytes": 23377787,
+            "sha256": "e3e7c079cbb951f08f09329537db0afd8acd7d5bd8c0e17af0ece6701a59f317"
+          },
+          {
+            "phase": "back",
+            "cycle": 3,
+            "bytes": 23413158,
+            "sha256": "9e312eb2a5bf9b299e25a9230238be4eb2dc1e1e9fcd02b99d7ee46d4ee21e99"
+          },
+          {
+            "phase": "followup",
+            "cycle": 3,
+            "bytes": 22848855,
+            "sha256": "56a00628e0e37ea7fa99d97de8422682f63f57d1f108ed419640774e86b7780f"
+          }
+        ],
+        "actions": "78a76be4ad3633eede9fc9db7cd7a18c29f9f4a5a6efead28414f4084260791c",
+        "bundle": "ef1f8aa8d1cc31e023ade921b130ebffd66e9911d01b9d51969c51169d079c7e",
+        "epoch": "666f8058-e391-4005-9b60-ef7dc8f12128",
+        "budget": {
+          "wallMs": 120000,
+          "maxBuffer": 8388608,
+          "oldSpaceMiB": 512,
+          "reportEndpoints": 20,
+          "top": 3
+        }
+      },
+      "profiles": [
+        [
+          "candidates",
+          "incomplete"
+        ],
+        [
+          "unbound-object",
+          "completed"
+        ]
+      ],
+      "receipt": [
+        {
+          "base": {
+            "common": "79e58a2dc1310a764002cdf2e501e5a4360a192bc3f3c3a735831f1e31bdee75",
+            "profile": "8f742ec5a62c896d8ad4ffd0a75c2845a7fde73e7e36b187d005606f840a27ad",
+            "bytes": null,
+            "sha256": null,
+            "possible": null,
+            "status": "handoff-read",
+            "sourceSelection": "abstain",
+            "reason": "no-identity-to-write-binding",
+            "engineRerun": false,
+            "diagnosis": null,
+            "safeRepair": null,
+            "score": null
+          },
+          "plus": {
+            "common": "79e58a2dc1310a764002cdf2e501e5a4360a192bc3f3c3a735831f1e31bdee75",
+            "profile": "8f742ec5a62c896d8ad4ffd0a75c2845a7fde73e7e36b187d005606f840a27ad",
+            "bytes": 9050,
+            "sha256": "55354253b9c15ae9491cf2362d5baaef8b8c7170eb9b3d9225fc43f7c4cc9a34",
+            "possible": 0,
+            "status": "handoff-read",
+            "sourceSelection": "abstain",
+            "reason": "no-promoted-flow",
+            "engineRerun": false,
+            "diagnosis": null,
+            "safeRepair": null,
+            "score": null
+          }
+        },
+        {
+          "base": {
+            "common": "79e58a2dc1310a764002cdf2e501e5a4360a192bc3f3c3a735831f1e31bdee75",
+            "profile": "046e24b1a534aecc6806e0f368c8922978c561b1fa9490417fcf55c3d0d8a0c1",
+            "bytes": null,
+            "sha256": null,
+            "possible": null,
+            "status": "handoff-read",
+            "sourceSelection": "abstain",
+            "reason": "no-identity-to-write-binding",
+            "engineRerun": false,
+            "diagnosis": null,
+            "safeRepair": null,
+            "score": null
+          },
+          "plus": {
+            "common": "79e58a2dc1310a764002cdf2e501e5a4360a192bc3f3c3a735831f1e31bdee75",
+            "profile": "046e24b1a534aecc6806e0f368c8922978c561b1fa9490417fcf55c3d0d8a0c1",
+            "bytes": 9050,
+            "sha256": "55354253b9c15ae9491cf2362d5baaef8b8c7170eb9b3d9225fc43f7c4cc9a34",
+            "possible": 0,
+            "status": "handoff-read",
+            "sourceSelection": "abstain",
+            "reason": "no-promoted-flow",
+            "engineRerun": false,
+            "diagnosis": null,
+            "safeRepair": null,
+            "score": null
+          }
+        }
+      ]
+    }
+  ],
+  "status": "handoff-only",
+  "engineReruns": 0,
+  "selectionScore": null,
+  "repairScore": null,
+  "comparable": false,
+  "investment": null
+}
