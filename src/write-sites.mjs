@@ -30,11 +30,60 @@ function safeArrow(arrow, args, index) {
     !args.slice(0, index).some(ts.isSpreadElement);
 }
 
+function timerCall(node) {
+  if (!ts.isCallExpression(node) || ts.isOptionalChain(node)) return;
+  const ref = node.expression;
+  const op = ts.isPropertyAccessExpression(ref) ? ref.name.text : ts.isIdentifier(ref) && ref.text;
+  if (op !== 'setInterval' && op !== 'setTimeout') return;
+  if (ts.isIdentifier(ref)) return { op };
+  if (ts.isIdentifier(ref.expression) && ['window','globalThis','self'].includes(ref.expression.text))
+    return { op, host:ref.expression.text };
+}
+
+// Only expose references already used by this closure, never free globals,
+// callback parameters, dynamic this, locals, or values in nested functions.
+function captures(fn) {
+  if (!fn?.body || !(ts.isArrowFunction(fn) || ts.isFunctionExpression(fn) || ts.isFunctionDeclaration(fn)) ||
+      !safeArrow(fn, [], 0) || fn.asteriskToken) return [];
+  const first = ts.isBlock(fn.body) && fn.body.statements[0];
+  if (first && ts.isExpressionStatement(first) && ts.isStringLiteral(first.expression)) return [];
+  const outer = new Set(), own = new Set(fn.parameters.map(p => p.name.text)), used = new Set();
+  for (let p = fn.parent; p; p = p.parent) {
+    if (ts.isFunctionLike(p)) for (const a of p.parameters) if (ts.isIdentifier(a.name)) outer.add(a.name.text);
+    if (ts.isBlock(p) || ts.isSourceFile(p)) {
+      for (const s of p.statements) if (ts.isVariableStatement(s)) {
+        for (const d of s.declarationList.declarations) if (ts.isIdentifier(d.name)) outer.add(d.name.text);
+      }
+    }
+  }
+  function collect(n) {
+    if (ts.isFunctionLike(n) || ts.isClassLike(n) || ts.isTypeNode(n)) return;
+    if (ts.isVariableDeclaration(n) || ts.isBindingElement(n)) own.add(n.name.text);
+    if (n.kind === ts.SyntaxKind.ThisKeyword && ts.isArrowFunction(fn)) used.add('this');
+    if (ts.isIdentifier(n) && outer.has(n.text) && n.parent.name !== n) used.add(n.text);
+    ts.forEachChild(n, collect);
+  }
+  collect(fn.body);
+  if (own.has('globalThis') || outer.has('globalThis')) return [];
+  return [...used].filter(k => !own.has(k) && k !== 'arguments').slice(0, 4);
+}
+
 export function markWrites(source, file) {
   const tree = ts.createSourceFile(file, source, ts.ScriptTarget.Latest, true);
   if (tree.parseDiagnostics.length) throw Error('Cannot instrument ' + file);
   const edits = [], sites = [];
   const sourceHash = digest(source);
+  const handlers = new Set();
+  const timerFile = /\bset(?:Timeout|Interval)\b/.test(source);
+  function collectTimers(node) {
+    if (timerCall(node)) {
+      const fn = node.arguments[0];
+      if (fn && ts.isIdentifier(fn)) handlers.add(fn.text);
+      if (fn && ts.isPropertyAccessExpression(fn)) handlers.add(fn.name.text);
+    }
+    ts.forEachChild(node, collectTimers);
+  }
+  if (timerFile) collectTimers(tree);
   function site(node, op, binding = false) {
     const start = node.getStart(tree), end = node.end;
     const { line, character } = tree.getLineAndCharacterOfPosition(start);
@@ -48,7 +97,37 @@ export function markWrites(source, file) {
       ...(binding && { binding: 'lexical-this' }) });
     return id;
   }
+  function guard(fn, id, expression) {
+    const pos = fn.body.getStart(tree);
+    const first = 'if(globalThis.__mlPrepare.check("' + id + '"))return ' + expression + ';';
+    if (ts.isBlock(fn.body)) edits.push([pos + 1, pos + 1, first]);
+    else {
+      edits.push([pos, pos, '{' + first + 'return (']);
+      edits.push([fn.body.end, fn.body.end, ');}']);
+    }
+  }
+  function markCapture(fn, id) {
+    const names = captures(fn);
+    if (!names.length) return;
+    id ??= site(fn,'capture');
+    sites.at(-1).captures = names;
+    guard(fn,id,'[' + names.join(',') + ']');
+  }
   function visit(node) {
+    const timer = timerFile && timerCall(node);
+    if (timer) {
+      const {op,host} = timer, expr = node.expression, id = site(node,op);
+      markCapture(node.arguments[0],id);
+      edits.push([expr.getStart(tree),expr.end,'globalThis.__mlPrepare.timer(' +
+        (host || 'void 0') + ',' + (host ? 'null' : op) + ',"' + op + '","' + id + '")']);
+    }
+    if (timerFile && (ts.isArrowFunction(node) || ts.isFunctionExpression(node) || ts.isFunctionDeclaration(node))) {
+      const parent = node.parent;
+      const name = ts.isFunctionDeclaration(node) ? node.name?.text :
+        ts.isVariableDeclaration(parent) || ts.isPropertyDeclaration(parent) ? parent.name.text :
+        ts.isBinaryExpression(parent) && parent.right === node ? parent.left.name?.text : null;
+      if (ts.isReturnStatement(parent) || handlers.has(name)) markCapture(node);
+    }
     if (ts.isMethodDeclaration(node) && node.body && ts.isIdentifier(node.name) && closing.test(node.name.text)) {
       const pos = node.body.getStart(tree) + 1;
       edits.push([pos, pos, 'globalThis.__mlWrites?.closing(this,"' + site(node.name, node.name.text) + '");']);
@@ -69,13 +148,7 @@ export function markWrites(source, file) {
         if (listen) {
           // The original arrow is the only function passed to the app. A
           // synchronous identity read returns before any application statement.
-          const pos = cb.body.getStart(tree);
-          const guard = 'if(globalThis.__mlPrepare.check("' + id + '"))return this;';
-          if (ts.isBlock(cb.body)) edits.push([pos + 1, pos + 1, guard]);
-          else {
-            edits.push([pos, pos, '{' + guard + 'return (']);
-            edits.push([cb.body.end, cb.body.end, ');}']);
-          }
+          guard(cb,id,'this');
           extra = ',true';
         } else if (self && ts.isPrivateIdentifier(receiver.name)) {
           // Re-read the actual field, including after a collection swap.
@@ -92,6 +165,7 @@ export function markWrites(source, file) {
             extra = ',false,this.' + reader + ',"' + name + '"';
           }
         }
+        if (op === 'set') markCapture(node.arguments[1],id);
         edits.push([start, start, 'globalThis.__mlPrepare(']);
         edits.push([receiver.end, access.end, ',"' + op + '","' + id + '",' + (self ? 'this' : 'null') + ',' + index + extra + ')']);
       }
@@ -146,6 +220,22 @@ function makePrepare() {
     if (request && request.site === site) return request.checked = true;
     return false;
   };
+  function readCapture(fn) {
+    if (globalThis.__mlPrepare !== prepare) return;
+    // Only a generated guard immediately after a simple argument list can
+    // run. In particular a guard inside a nested callback is not enough.
+    const match = /^(?:function\s*[\w$]*\s*\([\w\s$,]*\)|(?:\([\w\s$,]*\)|[\w$]+)\s*=>)\s*\{\s*if\s*\(\s*globalThis\.__mlPrepare\.check\("([a-f0-9]{24})"\)\s*\)\s*return\s*\[/.exec(Function.prototype.toString.call(fn));
+    if (!match) return;
+    const values = read(fn, match[1]);
+    if (Array.isArray(values)) return { site: match[1], values };
+  }
+  prepare.timer = (host, fn, op, site) => {
+    if (host !== undefined) fn = host[op];
+    return function (...args) {
+      const timers = globalThis.__mlWrites?.timers;
+      return timers ? timers.schedule(host,fn,op,site,args,readCapture) : Reflect.apply(fn,host,args);
+    };
+  };
   return prepare;
 }
 
@@ -156,7 +246,7 @@ export function writePlugin(root, registry) {
       const file = relative(resolve(root), path).replaceAll('\\', '/');
       if (file.startsWith('../') || file.endsWith('.d.ts')) return;
       const source = readFileSync(path, 'utf8');
-      if (!/\.(?:set|add|on\w*|subscribe|addListener|addEventListener)\b|\b(?:dispose|destroy|unsubscribe|disconnect)\s*\(/.test(source)) return;
+      if (!/\.(?:set|add|on\w*|subscribe|addListener|addEventListener)\b|\b(?:setInterval|setTimeout|dispose|destroy|unsubscribe|disconnect)\s*\(/.test(source)) return;
       const { code, sites } = markWrites(source, file);
       if (!sites.length) return;
       registry.push(...sites);
@@ -169,6 +259,10 @@ export function writePlugin(root, registry) {
 // number guessed from a stack is insufficient to establish provenance.
 export function verifyWrites(journal, sites, bundle, readSource) {
   const wanted = new Set(), sources = {}, checked = new Map();
+  for (const timer of journal.timers?.rows ?? []) {
+    wanted.add(timer.site);
+    for (const step of timer.registered?.path ?? []) if (step.capture) wanted.add(step.capture);
+  }
   for (const row of journal.rows) {
     for (const item of [row, ...row.links]) {
       if (item.site) wanted.add(item.site);

@@ -2,10 +2,10 @@
 // protected pool. It never copies the contents of the global stream.
 const limits = Object.freeze({ map: 112, set: 32, subscription: 80, paired: 80, protected: 64, watches: 64 });
 export const nativeBudget = Object.freeze({
-  maxResources: 144, maxEvents: 1024, maxObjects: 2048,
+  maxResources: 80, maxEvents: 768, maxObjects: 1536,
   // Cumulative ceilings. Unused early slots are available to later phases.
-  eventQuota: phase => ({ setup: 32, warmup: 224, 'return-1': 448, 'return-2': 672,
-    'return-3': 896, followup: 960 })[phase] ?? 1024,
+  eventQuota: phase => ({ setup: 24, warmup: 168, 'return-1': 336, 'return-2': 504,
+    'return-3': 672, followup: 720 })[phase] ?? 768,
 });
 const object = x => x !== null && (typeof x === 'object' || typeof x === 'function');
 const weak = x => object(x) ? new WeakRef(x) : null;
@@ -89,6 +89,8 @@ export function ownershipObserver(meter) {
   const recent = { map: [], set: [], subscription: [], paired: [] }, watches = [];
   const subscribers = new WeakMap();
   const roles = new WeakMap(), ids = new WeakMap();
+  const watched = new WeakMap();
+  const timers = meter.timers = timerObserver(meter, watched);
   let seq = 0, next = 0, pinned = 0, errors = 0, ends = 0, relations = 0;
   const count = (stage, op, kept, phase) => meter.record(stage, op, kept ? 'kept' : 'dropped', phase);
   function identify(obj) {
@@ -221,6 +223,8 @@ export function ownershipObserver(meter) {
     const row = { objectId, label, identity: identify(target), type: type(target), ref: weak(target), enrolledAt: seq,
       phase: meter.current, links: [], ends: {} };
     watches.push(row);
+    watched.set(target,row);
+    timers.enroll(target);
     count('links', 'watch', true);
     role(target, row, 'target');
     for (const queue of Object.values(recent)) {
@@ -305,11 +309,207 @@ export function ownershipObserver(meter) {
     });
     const pending = Object.values(recent).reduce((sum, list) => sum + list.length, 0);
     const resources = pending + pinned;
-    // Bound five weak identities per write even when slots share objects.
-    return structuredClone({ rows, errors, limits, at: meter.current,
-      slots: { resources, events: resources + ends + relations + 2 * (watches.length + pinned),
-        identitiesUpperBound: resources * 5 + watches.length },
+    const timerLog = timers.snapshot(), n = timerLog.rows.length;
+    // Each retained timer reserves registration, delivery, termination and
+    // final-check slots, plus the wrapper, member and up to six path identities.
+    return structuredClone({ rows, errors, limits, at: meter.current, timers: timerLog,
+      slots: { resources: resources + n, events: resources + ends + relations + 2 * (watches.length + pinned) + 4*n,
+        identitiesUpperBound: resources * 5 + watches.length + 8*n },
       protected: pinned, pending, ends, relations });
   }
-  return { write, watch, closing, snapshot };
+  return { write, watch, closing, snapshot, timers };
+}
+
+// Only the host receives the forwarding function. The observer keeps weak
+// references to both functions and reads the listener back from the live one.
+const inspection = Symbol();
+function forwardTimer(deliver, slot, listener) {
+  return function (...args) {
+    if (args[0] === inspection) return listener;
+    return deliver(slot,listener,this,args);
+  };
+}
+
+// At most two closure captures separated by two direct data fields each.
+// No getters, prototypes, container contents or global graph search.
+function traceTimer(fn, first, read, watched, realm) {
+  const queue = [], seen = new Set([fn]);
+  function enqueue(value, path, step, fields, captures) {
+    if (!object(value) || value === realm || seen.has(value) || queue.length >= 96) return;
+    seen.add(value);
+    queue.push({value,path:[...path,{...step,value}],fields,captures});
+  }
+  function capture(info, path, depth) {
+    if (info) info.values.forEach((value, index) =>
+      enqueue(value,path,{capture:info.site,index},0,depth));
+  }
+  capture(first,[],1);
+  let match;
+  for (const item of queue) {
+    const {value,path,fields:distance,captures} = item;
+    if (match && path.length > match.path.length) break;
+    const row = watched.get(value);
+    if (row) {
+      if (match) return;
+      match = {row,path};
+    } else if (typeof value === 'function') {
+      if (captures < 2) capture(read(value),path,captures+1);
+    } else if (distance < 2) {
+      for (const key of fields(value)) enqueue(field(value,key),path,{key},distance+1,captures);
+    }
+  }
+  return match;
+}
+
+function timerObserver(meter, watched) {
+  const active = new Map(), ended = [], limit = 32;
+  const identities = new WeakMap();
+  let next = 0, current, bridge, pending = 0, serial = 0, event = 0;
+  const record = (stage,op,kept) => meter.record(stage,op,kept?'kept':'dropped');
+  // Index only the in-flight slots. Even if the app caches every closure
+  // forever, retired slots leave no entries in the timer identity index.
+  function retainId(value) {
+    if (!identities.has(value)) identities.set(value,{ id:'p'+ ++serial, uses:0 });
+    const entry = identities.get(value);
+    entry.uses++;
+    return entry.id;
+  }
+  function prove(slot, initial, enroll) {
+    try {
+      const wrapper = slot.wrapper.deref();
+      if (!wrapper) return;
+      const listener = wrapper(inspection);
+      if (!listener || listener !== slot.member.deref()) return;
+      const first = initial ?? slot.read(listener);
+      if (!first) return;
+      const match = traceTimer(listener,first,slot.read,watched,bridge.realm);
+      if (!match) return;
+      const {path,row} = match, info = slot.info;
+      if (enroll && (path.length !== 1 || path[0].value !== enroll ||
+          slot.initial[path[0].index]?.deref() !== enroll)) return;
+      if (initial || enroll) {
+        slot.refs = [slot.wrapper,slot.member,...path.slice(0,-1).map(p=>weak(p.value))];
+        for (const ref of slot.refs) retainId(ref.deref());
+      } else if (!info.registered || info.registered.path.length !== path.length ||
+          path.slice(0,-1).some((step,i) => slot.refs[i+2].deref() !== step.value)) return;
+      const proof = {site:info.site,ticket:info.ticket,parent:info.parent,
+        wrapper:identities.get(wrapper).id,member:identities.get(listener).id,
+        target:row.identity,objectId:row.objectId,generation:row.phase,
+        path:path.map(({value,...step},i) => ({...step,id:i === path.length-1 ? row.identity : identities.get(value).id}))};
+      if (!info.registered || JSON.stringify(proof) === JSON.stringify(info.registered)) return proof;
+    } catch { return; }
+  }
+  function finish(slot, state) {
+    const info = slot.info;
+    info.state = state;
+    info.endedAt = ++event;
+    info.endedIn = meter.current;
+    for (const ref of slot.refs ?? []) {
+      const obj=ref.deref();
+      if (obj && --identities.get(obj).uses === 0) identities.delete(obj);
+    }
+    // Evict whole historical receipts. A missing predecessor can never
+    // establish a requeue, even if the same handle is later reused.
+    if (ended.length === limit) {
+      const lost = ended.shift();
+      meter.record('timerRecords',lost.op,'rejected',lost.phase);
+      meter.record('timerGaps','history-evicted','dropped',lost.phase);
+    }
+    ended.push(info);
+  }
+  function deliver(slot, fn, receiver, args) {
+    const {info} = slot, once = info.op === 'setTimeout';
+    if (active.get(info.handle) !== slot || slot.member.deref() !== fn)
+      return Reflect.apply(fn, receiver, args);
+    if (once) { active.delete(info.handle); pending++; }
+    const previous = current;
+    info.fires++;
+    info.firedAt = ++event;
+    info.firedIn = meter.current;
+    info.delivered = prove(slot);
+    if (!info.delivered) info.gap = 'unverified-delivery';
+    record('timerFires',info.op,!!info.delivered);
+    current = info;
+    try { return Reflect.apply(fn,receiver,args); }
+    finally {
+      current = previous;
+      if (once) { pending--; finish(slot,'completed'); }
+    }
+  }
+  function schedule(host, method, op, site, args, read) {
+    const fallback = () => Reflect.apply(method,host,args);
+    if (!bridge || method !== bridge.replacements[op] || (host && host !== bridge.realm) ||
+        typeof args[0] !== 'function') return fallback();
+    if (active.size + pending >= limit) {
+      record('timerRecords',op,false);
+      record('timerGaps','capacity',false);
+      return fallback();
+    }
+    let first;
+    try { first = read(args[0]); } catch { /* uninitialized lexical binding */ }
+    if (!first) {
+      record('timerRecords',op,false);
+      record('timerGaps','unreadable-callback',false);
+      return fallback();
+    }
+    const info = { ticket:++next, site, op, phase:meter.current, state:'active', fires:0, queuedAt:++event,
+      parent:current?.op === 'setTimeout' && op === 'setTimeout' ? current.ticket : null };
+    const slot = {info,read,member:weak(args[0])};
+    const wrapper = forwardTimer(deliver,slot,args[0]);
+    slot.wrapper = weak(wrapper);
+    pending++;
+    try { info.handle = bridge.start(op,[wrapper,...args.slice(1)]); }
+    finally { pending--; }
+    if (!Number.isSafeInteger(info.handle)) {
+      // Browser handles are numeric. Never put e.g. a Node Timeout in the journal.
+      const result = info.handle;
+      delete info.handle;
+      record('timerRecords',op,false);
+      record('timerGaps','unsupported-handle',false);
+      return result;
+    }
+    info.registered = prove(slot,first);
+    if (!info.registered) slot.initial = first.values.map(weak);
+    active.set(info.handle,slot);
+    record('timerRecords',op,true);
+    record('timerBindings',op,!!info.registered);
+    return info.handle;
+  }
+  return {
+    install(realm,replacements,start) { bridge = {realm,replacements,start}; },
+    get active() { return active.size; },
+    schedule,
+    enroll(target) {
+      for (const slot of active.values()) {
+        if (!slot.initial?.some(ref=>ref?.deref() === target)) continue;
+        const proof = prove(slot,null,target);
+        if (proof) {
+          slot.info.registered = proof;
+          slot.initial = null;
+          record('timerEnrollments',slot.info.op,true);
+        }
+      }
+    },
+    cancel(handle, operation) {
+      if (typeof handle === 'string' && /^\d+$/.test(handle)) handle = Number(handle);
+      const slot = active.get(handle);
+      if (!slot) return false;
+      active.delete(handle);
+      slot.info.clear = operation;
+      finish(slot,'cancelled');
+      return true;
+    },
+    snapshot() {
+      const rows = [...ended];
+      for (const slot of active.values()) {
+        const info = slot.info;
+        const final = info.registered && prove(slot);
+        const gap = info.gap ?? (!info.registered ? 'no-declared-path' : !final ? 'changed-or-unavailable' :
+          info.parent && !ended.some(r=>r.ticket===info.parent) ? 'missing-predecessor' : null);
+        if (gap) record('timerGaps',gap,false);
+        rows.push({...info,final,...(gap && {gap})});
+      }
+      return {limit,rows:rows.sort((a,b)=>a.ticket-b.ticket)};
+    },
+  };
 }

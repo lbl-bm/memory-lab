@@ -140,12 +140,19 @@ export function installResourceObserver({ realm = globalThis, registry, epochId,
   }
   function clear(operation, receiver, args) {
     locate(operation); const result = Reflect.apply(native[operation], receiver, args), handle = args[0];
+    if (meter?.timers?.cancel(handle, operation)) return result;
     if (typeof handle !== 'number' || !Number.isInteger(handle) || handle < 0) { unknown(operation, 'unsupported-timer-handle'); return result; }
     const record = handles.get(handle);
     if (record) end(record, 'released', operation, operation); else note(operation, null, { outcome: 'no-active-handle', handle });
     return result;
   }
   const replacements = { addEventListener, removeEventListener, setTimeout: function (...args) { return schedule('setTimeout', this ?? realm, args); }, setInterval: function (...args) { return schedule('setInterval', this ?? realm, args); }, clearTimeout: function (...args) { return clear('clearTimeout', this ?? realm, args); }, clearInterval: function (...args) { return clear('clearInterval', this ?? realm, args); } };
+  // The bounded ownership lane handles source-tagged timers once. Never
+  // wrap such a callback again or charge both pools for the same registration.
+  meter?.timers?.install(realm, replacements, (operation, args) => {
+    meter.record('calls', operation, 'kept');
+    return Reflect.apply(native[operation], realm, args);
+  });
   for (const name of resourceOperations) {
     const receiver = name.includes('EventListener') ? proto : realm, descriptor = Object.getOwnPropertyDescriptor(receiver, name);
     originals.push({ receiver, name, descriptor }); Object.defineProperty(receiver, name, { configurable: true, enumerable: descriptor?.enumerable ?? false, writable: true, value: replacements[name] });
@@ -221,7 +228,7 @@ export function installResourceObserver({ realm = globalThis, registry, epochId,
         interpretation: 'Native registration semantics observed through a development adapter. Active/released/completed describe registration or timer execution, not object GC or certified retaining paths. Source unknown remains visible. Exotic options, nonfunction timers, pre-existing registrations and modified intrinsics are outside scope.' };
     },
     restore() {
-      reconcileSignals(); if (records.some(record => ['active', 'running'].includes(record.state))) throw Error('active-resource-restore-refused');
+      reconcileSignals(); if (meter?.timers?.active || records.some(record => ['active', 'running'].includes(record.state))) throw Error('active-resource-restore-refused');
       for (const { receiver, name, descriptor } of originals) if (descriptor) Object.defineProperty(receiver, name, descriptor); else delete receiver[name];
     },
   };

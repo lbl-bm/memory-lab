@@ -1,7 +1,7 @@
 // Report projection is a separate layer. Native details are intentionally
 // omitted; the identity declarations and promoted records survive projection.
 export function projection(counts, report, journal) {
-  const stages = ['resources', 'events', 'objects', 'writes', 'links', 'ends', 'checks', 'relations'];
+  const stages = ['resources', 'events', 'objects', 'writes', 'links', 'ends', 'checks', 'relations','timerRecords'];
   const output = {}, totals = {};
   for (const [phase, layers] of Object.entries(counts)) {
     const table = output[phase] = {};
@@ -11,7 +11,7 @@ export function projection(counts, report, journal) {
       for (const [op, { received, kept, dropped }] of Object.entries(layers[stage])) {
         if (kept < 0 || received !== kept + dropped) throw Error('counter-mismatch');
         const exported = stage === 'objects' && op.startsWith('declared-') ||
-          ['links', 'ends', 'checks', 'relations'].includes(stage) ? kept : 0;
+          ['links', 'ends', 'checks', 'relations','timerRecords'].includes(stage) ? kept : 0;
         table[stage][op] = { received: kept, kept: exported, dropped: kept - exported };
         const total = totals[stage] ??= { received: 0, kept: 0, dropped: 0 };
         total.received += kept;
@@ -30,8 +30,9 @@ export function projection(counts, report, journal) {
     if (counter.dropped < 0) throw Error('unaccounted-write');
   }
   const n = journal.rows.length + links.length;
-  const expected = { resources: report.resources, events: report.events, objects: report.objects,
-    writes: journal.slots.resources, links: n, checks: n, ends: journal.ends, relations: journal.relations ?? 0 };
+  const timerRecords = journal.timers?.rows.length ?? 0;
+  const expected = { resources: report.resources, events: report.events, objects: report.objects, timerRecords,
+    writes: journal.slots.resources - timerRecords, links: n, checks: n, ends: journal.ends, relations: journal.relations ?? 0 };
   for (const [name, value] of Object.entries(expected)) {
     if ((totals[name]?.received ?? 0) !== value) throw Error('report-mismatch:' + name);
   }
@@ -69,6 +70,55 @@ function sameCallback(link, row, sources, rows, facts) {
     check.container === (storage?.ids.owner ?? ids.owner) &&
     check.member === ids.value && check.receiver === row.identity;
   return matches(proof.watch) && (link.after === 'present' ? row.alive && matches(proof.final) : !proof.final);
+}
+
+// Validate both the registration and the evidence obtained independently
+// from the live host wrapper. A public timer number has no identity semantics.
+function timerSources(info, proof, row, sources) {
+  const p = info.registered;
+  const located = id => sources[id]?.id === id && sources[id]?.file &&
+    Number.isSafeInteger(sources[id].line) && sources[id].line > 0 && !!sources[id].sourceHash;
+  if (!p || !proof || info.gap || p.ticket !== info.ticket || p.parent !== info.parent ||
+      p.target !== row.identity || p.objectId !== row.objectId || p.generation !== row.phase ||
+      !p.member || !p.wrapper || p.member === p.wrapper || info.site !== p.site ||
+      !['setTimeout','setInterval'].includes(info.op) || sources[info.site]?.op !== info.op ||
+      !Number.isSafeInteger(info.queuedAt) || !info.phase || !Number.isSafeInteger(info.fires) ||
+      info.fires < 0 || !located(info.site) || !Array.isArray(p.path) || !p.path[0]?.capture ||
+      p.path.at(-1)?.id !== row.identity ||
+      JSON.stringify(p) !== JSON.stringify(proof)) return;
+  let site, captures = 0, depth = 0;
+  for (const step of p.path) {
+    if (!step?.id) return;
+    if (step.capture) {
+      site = step.capture;
+      if (++captures > 2 || !located(site) || !Number.isSafeInteger(step.index) || step.index < 0 ||
+          !sources[site]?.captures?.[step.index]) return;
+      depth = 0;
+    } else if (!step.key || ++depth > 2) return;
+  }
+  return site;
+}
+
+function timerEdges(journal,row,sources) {
+  const timers = journal.timers?.rows ?? [], edges = [];
+  if (new Set(timers.map(t=>t.ticket)).size !== timers.length) return edges;
+  for (const t of timers) {
+    if (t.state !== 'active' || t.clear || t.endedIn || t.endedAt || !Number.isSafeInteger(t.ticket)) continue;
+    const site = timerSources(t,t.final,row,sources);
+    if (!site || (!t.fires && (t.delivered || t.firedIn || t.firedAt)) ||
+        (t.fires && (t.op !== 'setInterval' || !t.firedIn || !(t.queuedAt < t.firedAt) ||
+        !timerSources(t,t.delivered,row,sources)))) continue;
+    if (t.parent !== null) {
+      const previous = timers.find(r=>r.ticket === t.parent);
+      if (!previous || t.op !== 'setTimeout' || previous.op !== 'setTimeout' || previous.ticket >= t.ticket ||
+          previous.state !== 'completed' || previous.clear || previous.endedIn !== t.phase ||
+          previous.fires !== 1 || previous.firedIn !== t.phase ||
+          !(previous.queuedAt < previous.firedAt && previous.firedAt < t.queuedAt && t.queuedAt < previous.endedAt) ||
+          !timerSources(previous,previous.delivered,row,sources)) continue;
+    }
+    edges.push({site, t});
+  }
+  return edges;
 }
 
 // The scenario supplies lifecycle facts. Source files, class names, expected
@@ -115,15 +165,26 @@ export function assessOwnership(journal, sources, facts) {
       endVerified(l.ends.parent, phase));
     const subscriptions = links.filter(l => l.kind === 'subscription');
     const active = links.filter(l => l.after === 'present');
+    const timers = timerEdges(journal,row,sources);
     const targetEnd = endVerified(row.ends.target, phase);
     const cleanup = subscriptions.some(l => endVerified(l.ends.token, phase) && l.ends.token.slot === 'changed');
-    if (!links.length) reasons.push('missing-verified-write');
-    if (row.alive && !active.length) reasons.push('missing-post-close-member');
-    if (!row.alive && (active.length || links.some(l => l.after === 'unknown'))) reasons.push('inconsistent-release');
+    if (!links.length && !timers.length) reasons.push('missing-verified-write');
+    if (row.alive && !active.length && !timers.length) reasons.push('missing-post-close-member');
+    if (!row.alive && (active.length || timers.length || links.some(l => l.after === 'unknown'))) reasons.push('inconsistent-release');
     const status = reasons.length ? 'insufficient-evidence' : row.alive ? 'retained' : 'released';
     outcomes.push({ label, status, reasons, active: active.map(l => l.seq),
+      ...(timers.length && { timers: timers.map(e=>e.t.ticket) }),
       ownerEnds: endedOwners.map(l => l.seq), targetEnd, cleanup });
     if (status !== 'retained') continue;
+    for (const {site,t} of timers) {
+      const key = 'timer/' + site + '/' + t.site;
+      if (!candidates.has(key)) candidates.set(key,{site,holdingSite:t.site,instances:[]});
+      const group = candidates.get(key);
+      if (!group.instances.some(i=>i.label === label)) group.instances.push({
+        label, identity:row.identity, timer:t.ticket, previous:t.parent, owner:t.final.wrapper,
+        member:t.final.member, path:t.final.path,
+      });
+    }
     for (const holder of active) {
       // A still-present membership is direct evidence. A disappearing
       // container only explains ownership when its cleanup entry was seen
