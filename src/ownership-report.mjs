@@ -20,7 +20,7 @@ export function projection(counts, report, journal) {
       }
     }
   }
-  const links = journal.rows.flatMap(row => row.links);
+  const links = journal.rows.flatMap(row => row.links.flatMap(link => link.storage ? [link, link.storage] : [link]));
   for (const { phase, kind } of links) {
     const counter = output[phase].writes[kind];
     counter.kept++;
@@ -42,6 +42,23 @@ export function projection(counts, report, journal) {
   return { totals, byPhase: output, used };
 }
 
+function sameCallback(link, row, sources) {
+  const { ids, proof, storage, site, path } = link;
+  if (sources[site]?.binding !== 'lexical-this' || ids.parent !== row.identity || !path?.length || !proof?.watch) return false;
+  if (proof.stored !== (storage?.seq ?? null)) return false;
+  if (storage) {
+    if (storage.phase !== link.phase || !Number.isSafeInteger(storage.seq) || storage.seq >= link.seq ||
+        !storage.ids?.owner || storage.ids.parent !== ids.owner || storage.ids.value !== ids.value ||
+        storage.field !== path[0] || storage.kind !== path[1] || path.length !== 2) return false;
+    const expected = storage.kind === 'set' ? 'add' : storage.kind === 'map' ? 'set' : null;
+    const write = sources[storage.site];
+    if (!expected || write?.op !== expected || write.access !== 'this.' + storage.field + '.' + expected) return false;
+  }
+  const matches = check => check?.container === (storage?.ids.owner ?? ids.owner) &&
+    check.member === ids.value && check.receiver === row.identity;
+  return matches(proof.watch) && (link.after === 'present' ? row.alive && matches(proof.final) : !proof.final);
+}
+
 // The scenario supplies lifecycle facts. Source files, class names, expected
 // findings and patch status are not part of the ordering or the decision.
 export function assessOwnership(journal, sources, facts) {
@@ -56,7 +73,8 @@ export function assessOwnership(journal, sources, facts) {
     const { label, phase, role } = fact;
     const row = journal.rows.find(r => r.label === label);
     const reasons = [];
-    if (!row || ambiguous || !row.identity || !row.objectId || row.phase !== phase || row.alive !== fact.alive) {
+    if (!row || ambiguous || !row.identity || !row.objectId || row.phase !== phase || row.alive !== fact.alive ||
+        (fact.objectId !== undefined && fact.objectId !== row.objectId)) {
       reasons.push('unverified-identity');
     }
     if (role === 'retired' && fact.ended !== true) reasons.push('unverified-end');
@@ -69,7 +87,14 @@ export function assessOwnership(journal, sources, facts) {
       if (seen.has(link.seq) || link.phase !== phase || link.atWatch !== 'present' ||
           !link.ids.owner || !link.ids.value || !sources[link.site]) return false;
       seen.add(link.seq);
-      if (link.kind === 'subscription') return link.ids.parent === row.identity && link.path.length > 0;
+      if (link.kind === 'subscription') {
+        if (!sameCallback(link, row, sources)) return false;
+        if (link.storage) {
+          if (seen.has(link.storage.seq)) return false;
+          seen.add(link.storage.seq);
+        }
+        return true;
+      }
       return link.path.length === 1 || (link.path.length === 0 && link.ids.value === row.identity);
     });
     const containers = links.filter(l => l.kind !== 'subscription');
@@ -92,13 +117,15 @@ export function assessOwnership(journal, sources, facts) {
       // with that same member and a separate live edge is verified.
       const origins = holder.kind === 'subscription' ? endedOwners : [];
       for (const write of [...origins, holder]) {
-        const key = write.site + '/' + holder.site;
-        if (!candidates.has(key)) candidates.set(key, { site: write.site, holdingSite: holder.site,
+        const holdingSite = holder.storage?.site ?? holder.site;
+        const key = write.site + '/' + holdingSite;
+        if (!candidates.has(key)) candidates.set(key, { site: write.site, holdingSite,
           ownerEnd: write.ends.parent?.site, instances: [] });
         const group = candidates.get(key);
         if (!group.instances.some(i => i.label === label)) group.instances.push({
           label, identity: row.identity, write: write.seq, holder: holder.seq,
-          owner: holder.ids.owner, member: holder.ids.value, path: holder.path,
+          owner: holder.storage?.ids.owner ?? holder.ids.owner, member: holder.ids.value, path: holder.path,
+          ...(holder.storage && { registrationOwner: holder.ids.owner, storageWrite: holder.storage.seq }),
         });
       }
     }

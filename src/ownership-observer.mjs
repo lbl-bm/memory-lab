@@ -37,15 +37,35 @@ function findCallback(receiver, callback) {
 
 // Recheck the original slot and the exact identity at each boundary. A
 // collected container and an unlinked member are different observations.
-function inspect(entry, target) {
+function inspect(entry, target, prove) {
   const owner = entry.owner.deref(), value = entry.value.deref();
   if (!owner) return 'owner-collected';
-  if (!target || !value) return 'member-collected';
   if (entry.kind === 'subscription') {
-    let current = owner;
-    for (const key of entry.path) current = object(current) && field(current, key);
-    return current === value && entry.parent.deref() === target ? 'present' : 'changed';
+    const store = entry.storage;
+    let current = owner, container = owner;
+    if (store) {
+      if (store.parent?.deref() !== owner) return 'unknown';
+      const reader = store.reader?.deref();
+      if (store.reader && !reader) return 'unknown';
+      container = reader ? Reflect.apply(reader, owner, []) : field(owner, store.field);
+      if (!container || container !== store.owner.deref()) return 'changed';
+      if (!value) return 'member-collected';
+      if (store.value.deref() !== value) return 'unknown';
+      if (inspect(store, value) !== 'present') return 'changed';
+      current = store.value.deref();
+    } else {
+      for (const key of entry.path) current = object(current) && field(current, key);
+    }
+    if (!target || !value) return 'member-collected';
+    if (current !== value || entry.parent.deref() !== target) return 'changed';
+    if (prove && entry.read) {
+      const captured = entry.read(current, entry.site);
+      if (captured !== target) return 'unknown';
+      prove(container, current, captured);
+    }
+    return 'present';
   }
+  if (!target || !value) return 'member-collected';
   if ((entry.path.length ? field(value, entry.path[0]) : value) !== target) return 'changed';
   if (entry.kind === 'set') return inSet(owner, value) ? 'present' : 'changed';
   const key = entry.weakKey ? entry.weakKey.deref() : entry.key;
@@ -115,7 +135,7 @@ export function ownershipObserver(meter) {
     }
     return true;
   }
-  function write(receiver, op, site, self, args, index, result) {
+  function write(receiver, op, site, self, args, index, result, info) {
     const kind = op === 'set' ? 'map' : op === 'add' ? 'set' : 'subscription';
     try {
       let owner = receiver;
@@ -131,6 +151,10 @@ export function ownershipObserver(meter) {
       if (kind === 'set' && !inSet(owner, value)) return count('writeCalls', kind, false);
       if (kind === 'subscription' && (!object(self) || typeof value !== 'function')) return count('writeCalls', kind, false);
       const entry = { seq: ++seq, phase: meter.current, kind, site, owner: weak(owner), value: weak(value), parent: weak(self) };
+      if (info?.reader) {
+        entry.reader = weak(info.reader);
+        entry.field = info.field;
+      }
       let paired = false;
       if (kind === 'map') {
         if (object(key)) entry.weakKey = weak(key);
@@ -141,16 +165,38 @@ export function ownershipObserver(meter) {
         }
       }
       if (kind === 'subscription') {
+        entry.read = info?.read;
+        entry.stored = info?.stored;
         entry.token = weak(result);
         subscribers.set(self, entry);
       }
       push(paired ? 'paired' : kind, entry);
       count('writeCalls', kind, true);
       count('writes', kind, true);
+      return entry.seq;
     } catch {
       errors++;
       count('writeCalls', kind, false);
     }
+  }
+  function findStorage(registration) {
+    const holder = registration.owner.deref(), callback = registration.value.deref();
+    if (!holder || !callback) return;
+    for (const queue of Object.values(recent)) {
+      const storage = queue.find(s => s.seq === registration.stored);
+      if (!storage || storage.phase !== registration.phase || storage.parent?.deref() !== holder ||
+          storage.value.deref() !== callback || !['set','map'].includes(storage.kind)) continue;
+      const container = storage.owner.deref();
+      if (!container) return;
+      const name = storage.field ?? fields(holder).find(k => field(holder, k) === container);
+      if (!name) return;
+      return { queue, storage, name };
+    }
+  }
+  function sample(link, target, when) {
+    return inspect(link, target, (container, member, receiver) => {
+      link.proof[when] = { container: identify(container), member: identify(member), receiver: identify(receiver) };
+    });
   }
   function watch(target, objectId, label) {
     if (!object(target) || watches.length === limits.watches || watches.some(w => w.label === label)) {
@@ -166,17 +212,28 @@ export function ownershipObserver(meter) {
       for (let i = queue.length - 1; i >= 0; i--) {
         const entry = queue[i];
         try {
-          const path = match(entry, target);
+          const nested = entry.stored && entry.parent?.deref() === target ? findStorage(entry) : undefined;
+          const path = entry.stored ? nested && [nested.name, nested.storage.kind] : match(entry, target);
           if (!path) {
             if (entry.kind === 'subscription' && entry.parent.deref() === target) count('unverified', 'subscription', false);
             continue;
           }
-          if (pinned === limits.protected || row.links.length >= 8) {
+          const cost = nested ? 2 : 1;
+          if (pinned + cost > limits.protected || row.links.length >= 8) {
             count('links', entry.kind, false);
             continue;
           }
           const link = { ...entry, path, ends: {}, ids: {}, types: {}, target: row.ref };
-          if (inspect(link, target) !== 'present') continue;
+          if (entry.kind === 'subscription') link.proof = { stored: entry.stored ?? null };
+          if (nested) {
+            const s = nested.storage;
+            link.storage = { ...s, field: nested.name, path: [],
+              ids: { owner: identify(s.owner.deref()), value: identify(s.value.deref()), parent: identify(s.parent.deref()) } };
+          }
+          if (sample(link, target, 'watch') !== 'present') {
+            count('unverified', entry.kind, false);
+            continue;
+          }
           for (const name of ['parent', 'owner', 'value', 'token']) {
             const obj = entry[name]?.deref();
             if (!obj) continue;
@@ -186,8 +243,12 @@ export function ownershipObserver(meter) {
           }
           row.links.push(link);
           queue.splice(i, 1);
+          if (nested) {
+            nested.queue.splice(nested.queue.indexOf(nested.storage), 1);
+            count('links', nested.storage.kind, true);
+          }
           if (subscribers.get(target) === entry) subscribers.delete(target);
-          pinned++;
+          pinned += cost;
           count('links', entry.kind, true);
         } catch { errors++; }
       }
@@ -215,9 +276,16 @@ export function ownershipObserver(meter) {
       return { ...target, alive: !!value, links: links.map(entry => {
         const { seq, kind, phase, site, ids, types, path, ends } = entry;
         let after = 'unknown';
-        try { after = inspect(entry, value); } catch { errors++; }
+        try { after = sample(entry, value, 'final'); } catch { errors++; }
         count('checks', kind, true);
-        return { seq, kind, phase, site, ids, types, path, ends, atWatch: 'present', after };
+        const result = { seq, kind, phase, site, ids, types, path, ends, atWatch: 'present', after };
+        if (entry.proof) result.proof = entry.proof;
+        if (entry.storage) {
+          const { seq, phase, kind, field, ids, site } = entry.storage;
+          result.storage = { seq, phase, kind, field, ids, site };
+          count('checks', kind, true);
+        }
+        return result;
       }) };
     });
     const pending = Object.values(recent).reduce((sum, list) => sum + list.length, 0);
