@@ -1,0 +1,914 @@
+{
+  "scope": "Known VS02 calibration. No blind score. Ranges span six probe-on sessions.",
+  "runtime": {
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "chrome": "158.0.8127.109",
+    "platform": "win32"
+  },
+  "versions": {
+    "before": "2294cd06ff23310d8ac282c40654a0f0f7e700d4",
+    "fixed": "0a29012f26a80170293ed80cf39977b188dda4f1"
+  },
+  "before": {
+    "receipt": "vscode-addon-20ovVM",
+    "sha256": "0c459d3ae12050579f40045fa7fffefe5273c630da2947ab149663de06dbe615",
+    "head": "2f17990cb902a1464cc801e1f96a3cd1b8233797",
+    "startedUTC": "2026-12-16T09:31:37.812Z",
+    "finishedUTC": "2026-12-16T09:33:27.065Z",
+    "buildMs": {
+      "before": 13593,
+      "fixed": 8034
+    },
+    "probeBuildMs": {},
+    "ms": {
+      "before-off": {
+        "values": [
+          7503,
+          7356,
+          7146
+        ],
+        "median": 7356
+      },
+      "before-on": {
+        "values": [
+          7400,
+          7201,
+          7212
+        ],
+        "median": 7212
+      },
+      "fixed-off": {
+        "values": [
+          7426,
+          7192,
+          7207
+        ],
+        "median": 7207
+      },
+      "fixed-on": {
+        "values": [
+          7334,
+          7192,
+          7230
+        ],
+        "median": 7230
+      }
+    },
+    "nativeEventDrops": [
+      13664,
+      13960
+    ]
+  },
+  "meter": {
+    "receipt": "vscode-addon-rchl1l",
+    "sha256": "c81cfa99f52c6acfef775a0003010aa697bd46e5fbf1ce0b6ab168384d612759",
+    "head": "0c751c47f8caa9c468ec5d187b3a9374e78571d3",
+    "startedUTC": "2026-12-16T09:34:26.754Z",
+    "finishedUTC": "2026-12-16T09:36:11.560Z",
+    "buildMs": {
+      "before": 7757,
+      "fixed": 7709
+    },
+    "probeBuildMs": {},
+    "ms": {
+      "before-off": {
+        "values": [
+          7212,
+          7110,
+          7241
+        ],
+        "median": 7212
+      },
+      "before-on": {
+        "values": [
+          8946,
+          7307,
+          7545
+        ],
+        "median": 7545
+      },
+      "fixed-off": {
+        "values": [
+          7374,
+          7314,
+          7379
+        ],
+        "median": 7374
+      },
+      "fixed-on": {
+        "values": [
+          7302,
+          7204,
+          7218
+        ],
+        "median": 7218
+      }
+    },
+    "nativeEventDrops": [
+      13491,
+      13947
+    ],
+    "native": {
+      "throughWarmup": {
+        "calls": {
+          "received": [
+            4245,
+            4474
+          ],
+          "kept": [
+            2124,
+            2247
+          ],
+          "dropped": [
+            2081,
+            2227
+          ]
+        },
+        "resources": {
+          "received": [
+            2593,
+            2739
+          ],
+          "kept": [
+            512,
+            512
+          ],
+          "dropped": [
+            2081,
+            2227
+          ]
+        },
+        "events": {
+          "received": [
+            4315,
+            4544
+          ],
+          "kept": [
+            2048,
+            2048
+          ],
+          "dropped": [
+            2267,
+            2496
+          ]
+        },
+        "objects": {
+          "received": [
+            1112,
+            1113
+          ],
+          "kept": [
+            1112,
+            1113
+          ],
+          "dropped": [
+            0,
+            0
+          ]
+        }
+      },
+      "measured": {
+        "calls": {
+          "received": [
+            9824,
+            10109
+          ],
+          "kept": [
+            4684,
+            4814
+          ],
+          "dropped": [
+            5140,
+            5295
+          ]
+        },
+        "resources": {
+          "received": [
+            5140,
+            5295
+          ],
+          "kept": [
+            0,
+            0
+          ],
+          "dropped": [
+            5140,
+            5295
+          ]
+        },
+        "events": {
+          "received": [
+            9965,
+            10274
+          ],
+          "kept": [
+            0,
+            0
+          ],
+          "dropped": [
+            9965,
+            10274
+          ]
+        },
+        "objects": {
+          "received": [
+            3,
+            3
+          ],
+          "kept": [
+            3,
+            3
+          ],
+          "dropped": [
+            0,
+            0
+          ]
+        }
+      },
+      "wholeSession": {
+        "calls": {
+          "received": [
+            15303,
+            15723
+          ],
+          "kept": [
+            7281,
+            7458
+          ],
+          "dropped": [
+            8022,
+            8265
+          ]
+        },
+        "resources": {
+          "received": [
+            8534,
+            8777
+          ],
+          "kept": [
+            512,
+            512
+          ],
+          "dropped": [
+            8022,
+            8265
+          ]
+        },
+        "events": {
+          "received": [
+            15539,
+            15995
+          ],
+          "kept": [
+            2048,
+            2048
+          ],
+          "dropped": [
+            13491,
+            13947
+          ]
+        },
+        "objects": {
+          "received": [
+            1115,
+            1116
+          ],
+          "kept": [
+            1115,
+            1116
+          ],
+          "dropped": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "final": {
+    "receipt": "vscode-addon-hkNyGd",
+    "sha256": "3ae7b38f93cbafb4d1faf017323bf6b97e504c905d84e4eff84b8ebcaaa11ac8",
+    "head": "b4b0585b6af60d92b6d2ff16ce51be23504f7f10",
+    "startedUTC": "2026-12-16T10:03:16.883Z",
+    "finishedUTC": "2026-12-16T10:05:29.051Z",
+    "buildMs": {
+      "before": 7879,
+      "fixed": 7831
+    },
+    "probeBuildMs": {
+      "before": 13843,
+      "fixed": 13464
+    },
+    "ms": {
+      "before-off": {
+        "values": [
+          7601,
+          7298,
+          7290
+        ],
+        "median": 7298
+      },
+      "before-on": {
+        "values": [
+          7738,
+          7339,
+          7362
+        ],
+        "median": 7362
+      },
+      "fixed-off": {
+        "values": [
+          7403,
+          7354,
+          7412
+        ],
+        "median": 7403
+      },
+      "fixed-on": {
+        "values": [
+          7339,
+          7442,
+          7382
+        ],
+        "median": 7382
+      }
+    },
+    "nativeEventDrops": [
+      14796,
+      15062
+    ],
+    "native": {
+      "throughWarmup": {
+        "calls": {
+          "received": [
+            4393,
+            4499
+          ],
+          "kept": [
+            1831,
+            1881
+          ],
+          "dropped": [
+            2562,
+            2618
+          ]
+        },
+        "resources": {
+          "received": [
+            2706,
+            2762
+          ],
+          "kept": [
+            144,
+            144
+          ],
+          "dropped": [
+            2562,
+            2618
+          ]
+        },
+        "events": {
+          "received": [
+            4453,
+            4533
+          ],
+          "kept": [
+            224,
+            224
+          ],
+          "dropped": [
+            4229,
+            4309
+          ]
+        },
+        "objects": {
+          "received": [
+            315,
+            316
+          ],
+          "kept": [
+            315,
+            316
+          ],
+          "dropped": [
+            0,
+            0
+          ]
+        }
+      },
+      "measured": {
+        "calls": {
+          "received": [
+            9958,
+            10176
+          ],
+          "kept": [
+            4733,
+            4845
+          ],
+          "dropped": [
+            5210,
+            5331
+          ]
+        },
+        "resources": {
+          "received": [
+            5210,
+            5331
+          ],
+          "kept": [
+            0,
+            0
+          ],
+          "dropped": [
+            5210,
+            5331
+          ]
+        },
+        "events": {
+          "received": [
+            10099,
+            10338
+          ],
+          "kept": [
+            672,
+            672
+          ],
+          "dropped": [
+            9427,
+            9666
+          ]
+        },
+        "objects": {
+          "received": [
+            3,
+            3
+          ],
+          "kept": [
+            3,
+            3
+          ],
+          "dropped": [
+            0,
+            0
+          ]
+        }
+      },
+      "wholeSession": {
+        "calls": {
+          "received": [
+            15557,
+            15823
+          ],
+          "kept": [
+            7003,
+            7136
+          ],
+          "dropped": [
+            8542,
+            8687
+          ]
+        },
+        "resources": {
+          "received": [
+            8686,
+            8831
+          ],
+          "kept": [
+            144,
+            144
+          ],
+          "dropped": [
+            8542,
+            8687
+          ]
+        },
+        "events": {
+          "received": [
+            15820,
+            16086
+          ],
+          "kept": [
+            1024,
+            1024
+          ],
+          "dropped": [
+            14796,
+            15062
+          ]
+        },
+        "objects": {
+          "received": [
+            318,
+            319
+          ],
+          "kept": [
+            318,
+            319
+          ],
+          "dropped": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "sessions": [
+      {
+        "side": "before",
+        "repeat": 1,
+        "live": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reopened": 1,
+        "budget": {
+          "resources": 456,
+          "events": 1366,
+          "identitiesUpperBound": 1883
+        },
+        "writeTraffic": {
+          "received": 69049,
+          "evicted": 68737,
+          "kept": 312,
+          "exported": 8
+        },
+        "details": [
+          {
+            "label": 3,
+            "write": 32877,
+            "callback": 32874,
+            "after": [
+              "owner-collected",
+              "present"
+            ],
+            "cleanupSlot": null
+          },
+          {
+            "label": 4,
+            "write": 45261,
+            "callback": 45258,
+            "after": [
+              "owner-collected",
+              "present"
+            ],
+            "cleanupSlot": null
+          },
+          {
+            "label": 5,
+            "write": 64968,
+            "callback": 64965,
+            "after": [
+              "owner-collected",
+              "present"
+            ],
+            "cleanupSlot": null
+          }
+        ]
+      },
+      {
+        "side": "fixed",
+        "repeat": 1,
+        "live": [
+          1
+        ],
+        "reopened": 1,
+        "budget": {
+          "resources": 456,
+          "events": 1382,
+          "identitiesUpperBound": 1883
+        },
+        "writeTraffic": {
+          "received": 69131,
+          "evicted": 68819,
+          "kept": 312,
+          "exported": 8
+        },
+        "details": [
+          {
+            "label": 3,
+            "write": 32934,
+            "callback": 32930,
+            "after": [
+              "owner-collected",
+              "owner-collected"
+            ],
+            "cleanupSlot": "changed"
+          },
+          {
+            "label": 4,
+            "write": 45322,
+            "callback": 45318,
+            "after": [
+              "owner-collected",
+              "owner-collected"
+            ],
+            "cleanupSlot": "changed"
+          },
+          {
+            "label": 5,
+            "write": 65031,
+            "callback": 65027,
+            "after": [
+              "owner-collected",
+              "owner-collected"
+            ],
+            "cleanupSlot": "changed"
+          }
+        ]
+      },
+      {
+        "side": "before",
+        "repeat": 2,
+        "live": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reopened": 1,
+        "budget": {
+          "resources": 456,
+          "events": 1366,
+          "identitiesUpperBound": 1883
+        },
+        "writeTraffic": {
+          "received": 68810,
+          "evicted": 68498,
+          "kept": 312,
+          "exported": 8
+        },
+        "details": [
+          {
+            "label": 3,
+            "write": 33099,
+            "callback": 33096,
+            "after": [
+              "owner-collected",
+              "present"
+            ],
+            "cleanupSlot": null
+          },
+          {
+            "label": 4,
+            "write": 45485,
+            "callback": 45482,
+            "after": [
+              "owner-collected",
+              "present"
+            ],
+            "cleanupSlot": null
+          },
+          {
+            "label": 5,
+            "write": 65176,
+            "callback": 65173,
+            "after": [
+              "owner-collected",
+              "present"
+            ],
+            "cleanupSlot": null
+          }
+        ]
+      },
+      {
+        "side": "fixed",
+        "repeat": 2,
+        "live": [
+          1
+        ],
+        "reopened": 1,
+        "budget": {
+          "resources": 456,
+          "events": 1382,
+          "identitiesUpperBound": 1883
+        },
+        "writeTraffic": {
+          "received": 68671,
+          "evicted": 68359,
+          "kept": 312,
+          "exported": 8
+        },
+        "details": [
+          {
+            "label": 3,
+            "write": 33050,
+            "callback": 33046,
+            "after": [
+              "owner-collected",
+              "owner-collected"
+            ],
+            "cleanupSlot": "changed"
+          },
+          {
+            "label": 4,
+            "write": 45438,
+            "callback": 45434,
+            "after": [
+              "owner-collected",
+              "owner-collected"
+            ],
+            "cleanupSlot": "changed"
+          },
+          {
+            "label": 5,
+            "write": 64571,
+            "callback": 64567,
+            "after": [
+              "owner-collected",
+              "owner-collected"
+            ],
+            "cleanupSlot": "changed"
+          }
+        ]
+      },
+      {
+        "side": "before",
+        "repeat": 3,
+        "live": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reopened": 1,
+        "budget": {
+          "resources": 456,
+          "events": 1366,
+          "identitiesUpperBound": 1884
+        },
+        "writeTraffic": {
+          "received": 68794,
+          "evicted": 68482,
+          "kept": 312,
+          "exported": 8
+        },
+        "details": [
+          {
+            "label": 3,
+            "write": 33167,
+            "callback": 33164,
+            "after": [
+              "owner-collected",
+              "present"
+            ],
+            "cleanupSlot": null
+          },
+          {
+            "label": 4,
+            "write": 45551,
+            "callback": 45548,
+            "after": [
+              "owner-collected",
+              "present"
+            ],
+            "cleanupSlot": null
+          },
+          {
+            "label": 5,
+            "write": 65160,
+            "callback": 65157,
+            "after": [
+              "owner-collected",
+              "present"
+            ],
+            "cleanupSlot": null
+          }
+        ]
+      },
+      {
+        "side": "fixed",
+        "repeat": 3,
+        "live": [
+          1
+        ],
+        "reopened": 1,
+        "budget": {
+          "resources": 456,
+          "events": 1382,
+          "identitiesUpperBound": 1883
+        },
+        "writeTraffic": {
+          "received": 68711,
+          "evicted": 68399,
+          "kept": 312,
+          "exported": 8
+        },
+        "details": [
+          {
+            "label": 3,
+            "write": 32980,
+            "callback": 32976,
+            "after": [
+              "owner-collected",
+              "owner-collected"
+            ],
+            "cleanupSlot": "changed"
+          },
+          {
+            "label": 4,
+            "write": 45368,
+            "callback": 45364,
+            "after": [
+              "owner-collected",
+              "owner-collected"
+            ],
+            "cleanupSlot": "changed"
+          },
+          {
+            "label": 5,
+            "write": 65077,
+            "callback": 65073,
+            "after": [
+              "owner-collected",
+              "owner-collected"
+            ],
+            "cleanupSlot": "changed"
+          }
+        ]
+      }
+    ],
+    "sites": {
+      "before": [
+        {
+          "file": "src/vs/editor/browser/widget/diffEditor/utils/editorGutter.ts",
+          "line": 119,
+          "column": 8,
+          "symbol": "EditorGutter.render",
+          "access": "this.views.set"
+        },
+        {
+          "file": "src/vs/editor/browser/widget/diffEditor/utils/editorGutter.ts",
+          "line": 64,
+          "column": 11,
+          "symbol": "EditorGutter.dispose",
+          "access": "dispose"
+        },
+        {
+          "file": "src/vs/editor/browser/widget/diffEditor/features/gutterFeature.ts",
+          "line": 276,
+          "column": 14,
+          "symbol": "DiffToolBar.constructor",
+          "access": "i.onDidChangeMenuItems"
+        }
+      ],
+      "fixed": [
+        {
+          "file": "src/vs/base/common/lifecycle.ts",
+          "line": 542,
+          "column": 9,
+          "symbol": "Disposable.dispose",
+          "access": "dispose"
+        },
+        {
+          "file": "src/vs/editor/browser/widget/diffEditor/utils/editorGutter.ts",
+          "line": 119,
+          "column": 8,
+          "symbol": "EditorGutter.render",
+          "access": "this.views.set"
+        },
+        {
+          "file": "src/vs/editor/browser/widget/diffEditor/utils/editorGutter.ts",
+          "line": 64,
+          "column": 11,
+          "symbol": "EditorGutter.dispose",
+          "access": "dispose"
+        },
+        {
+          "file": "src/vs/editor/browser/widget/diffEditor/utils/editorGutter.ts",
+          "line": 158,
+          "column": 2,
+          "symbol": "ManagedGutterItemView.dispose",
+          "access": "dispose"
+        },
+        {
+          "file": "src/vs/editor/browser/widget/diffEditor/features/gutterFeature.ts",
+          "line": 276,
+          "column": 14,
+          "symbol": "DiffToolBar.constructor",
+          "access": "i.onDidChangeMenuItems"
+        },
+        {
+          "file": "src/vs/base/browser/ui/toolbar/toolbar.ts",
+          "line": 379,
+          "column": 11,
+          "symbol": "ToolBar.dispose",
+          "access": "dispose"
+        },
+        {
+          "file": "src/vs/base/common/lifecycle.ts",
+          "line": 387,
+          "column": 2,
+          "symbol": "FunctionDisposable.dispose",
+          "access": "dispose"
+        }
+      ]
+    }
+  }
+}
