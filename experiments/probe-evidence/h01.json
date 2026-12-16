@@ -1,0 +1,336 @@
+{
+  "case": "H01",
+  "scriptSha": "679ac40bb5218b9f7c67e9c469c6cba4ae20bd94c2402745579fa1d319a9c629",
+  "probe": "b4b0585b6af60d92b6d2ff16ce51be23504f7f10",
+  "runtime": {
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "chrome": "158.0.8127.109",
+    "mode": "Standard",
+    "memsafe": false
+  },
+  "reproduced": true,
+  "release": true,
+  "status": "miss",
+  "policy": {
+    "sessionsPerMode": 3,
+    "phases": [
+      "warmup",
+      "return-1",
+      "return-2",
+      "return-3"
+    ],
+    "sample": "two 250 ms waits, each followed by GC",
+    "followupMs": 1000,
+    "uiTimeoutMs": 10000,
+    "sessionTimeoutMs": 120000,
+    "maxResources": 512,
+    "maxEvents": 2048,
+    "maxIdentities": 4096
+  },
+  "hits": 0,
+  "required": "2/3",
+  "subscriptionColumns": [
+    "received",
+    "retained",
+    "unverified"
+  ],
+  "before": {
+    "revision": "86f60d244f735b218cfaeb4345ea7512edac8db3",
+    "version": "17.0.1",
+    "startedUTC": "2026-12-16T10:20:05.513Z",
+    "manifestSha256": "dead451ac01dab76b708a82e5016319c310d19a89d45e348c1dd9f7ea7ec3892",
+    "sessions": [
+      {
+        "name": "off-1",
+        "ms": 5640,
+        "retired": 21,
+        "remaining": 18,
+        "gridAlive": 3,
+        "managerAlive": 3,
+        "live": 7
+      },
+      {
+        "name": "off-2",
+        "ms": 5742,
+        "retired": 21,
+        "remaining": 18,
+        "gridAlive": 3,
+        "managerAlive": 3,
+        "live": 7
+      },
+      {
+        "name": "off-3",
+        "ms": 5775,
+        "retired": 21,
+        "remaining": 18,
+        "gridAlive": 3,
+        "managerAlive": 3,
+        "live": 7
+      },
+      {
+        "name": "on-1",
+        "ms": 5594,
+        "retired": 21,
+        "remaining": 18,
+        "gridAlive": 3,
+        "managerAlive": 3,
+        "live": 7,
+        "probe": {
+          "budget": {
+            "resources": 333,
+            "events": 1291,
+            "identitiesUpperBound": 1344
+          },
+          "top": [],
+          "prediction": "c23699aa299c2bf4ec302159f8b9ce2d6ebe4287222385672f8ed8cea63fe04d",
+          "insufficient": 21,
+          "nativeDrops": 1673,
+          "unsupported": 630,
+          "subscription": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "name": "on-2",
+        "ms": 5470,
+        "retired": 21,
+        "remaining": 18,
+        "gridAlive": 3,
+        "managerAlive": 3,
+        "live": 7,
+        "probe": {
+          "budget": {
+            "resources": 333,
+            "events": 1291,
+            "identitiesUpperBound": 1344
+          },
+          "top": [],
+          "prediction": "c23699aa299c2bf4ec302159f8b9ce2d6ebe4287222385672f8ed8cea63fe04d",
+          "insufficient": 21,
+          "nativeDrops": 1673,
+          "unsupported": 630,
+          "subscription": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "name": "on-3",
+        "ms": 5541,
+        "retired": 21,
+        "remaining": 18,
+        "gridAlive": 3,
+        "managerAlive": 3,
+        "live": 7,
+        "probe": {
+          "budget": {
+            "resources": 333,
+            "events": 1291,
+            "identitiesUpperBound": 1344
+          },
+          "top": [],
+          "prediction": "c23699aa299c2bf4ec302159f8b9ce2d6ebe4287222385672f8ed8cea63fe04d",
+          "insufficient": 21,
+          "nativeDrops": 1673,
+          "unsupported": 630,
+          "subscription": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "fixed": {
+    "revision": "afa0265bc0b9c074747e833e42c133b9d1c5b1c6",
+    "version": "17.0.1",
+    "startedUTC": "2026-12-16T10:21:33.371Z",
+    "manifestSha256": "12a772aa046127d86b9eef281be07141d8a8c09c668aee76d5b786d92b9ae3d1",
+    "sessions": [
+      {
+        "name": "off-1",
+        "ms": 5529,
+        "retired": 21,
+        "remaining": 0,
+        "gridAlive": 0,
+        "managerAlive": 0,
+        "live": 7
+      },
+      {
+        "name": "off-2",
+        "ms": 5656,
+        "retired": 21,
+        "remaining": 0,
+        "gridAlive": 0,
+        "managerAlive": 0,
+        "live": 7
+      },
+      {
+        "name": "off-3",
+        "ms": 5595,
+        "retired": 21,
+        "remaining": 0,
+        "gridAlive": 0,
+        "managerAlive": 0,
+        "live": 7
+      },
+      {
+        "name": "on-1",
+        "ms": 5582,
+        "retired": 21,
+        "remaining": 0,
+        "gridAlive": 0,
+        "managerAlive": 0,
+        "live": 7,
+        "probe": {
+          "budget": {
+            "resources": 333,
+            "events": 1291,
+            "identitiesUpperBound": 1344
+          },
+          "top": [],
+          "prediction": "8b47190d0f615a6b8ab16f8c9df9db7ebfcf10876022885e925e28752c8b18aa",
+          "insufficient": 18,
+          "nativeDrops": 1673,
+          "unsupported": 630,
+          "subscription": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "name": "on-2",
+        "ms": 5595,
+        "retired": 21,
+        "remaining": 0,
+        "gridAlive": 0,
+        "managerAlive": 0,
+        "live": 7,
+        "probe": {
+          "budget": {
+            "resources": 333,
+            "events": 1291,
+            "identitiesUpperBound": 1344
+          },
+          "top": [],
+          "prediction": "8b47190d0f615a6b8ab16f8c9df9db7ebfcf10876022885e925e28752c8b18aa",
+          "insufficient": 18,
+          "nativeDrops": 1673,
+          "unsupported": 630,
+          "subscription": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "name": "on-3",
+        "ms": 5482,
+        "retired": 21,
+        "remaining": 0,
+        "gridAlive": 0,
+        "managerAlive": 0,
+        "live": 7,
+        "probe": {
+          "budget": {
+            "resources": 333,
+            "events": 1291,
+            "identitiesUpperBound": 1344
+          },
+          "top": [],
+          "prediction": "8b47190d0f615a6b8ab16f8c9df9db7ebfcf10876022885e925e28752c8b18aa",
+          "insufficient": 18,
+          "nativeDrops": 1675,
+          "unsupported": 630,
+          "subscription": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

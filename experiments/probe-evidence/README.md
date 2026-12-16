@@ -48,3 +48,42 @@
 ```powershell
 node experiments/probe-evidence/compare.mjs runs/vscode-addon-20ovVM/result.json runs/vscode-addon-rchl1l/result.json runs/vscode-addon-hkNyGd/result.json
 ```
+
+## H01 独立留出
+
+**定位未通过，前三名命中 0/3。** 2026-12-16 在 b4b0585 冻结探针后选择 [Handsontable #12570](https://github.com/handsontable/handsontable/pull/12570)。旧版是修复的第一父提交 86f60d2，修复版是 afa0265。完整版本见 [评分材料](evaluator/key.json)。本题已公开答案，后续重放均为已知校准。
+
+独立会话拿到不带历史的旧版运行源码、问题现象、中立操作和冻结工具，自行选择观察对象。评分方持有两版源码和答案。隔离使用独立目录和不继承对话的上下文，没有做操作系统级访问控制。动作在第一次正式会话前冻结，脚本 SHA-256 以 679ac40b 开头。旧版三份预测封存后，评分方使用相同脚本运行修复版。没有根据成绩更换案例、重选对象或修改探针。
+
+每版关闭和开启探针各 3 次。Chrome 双击并编辑临时表，关闭后检查销毁、DOM 脱离、同伴编辑和还原，再检查复开。每个会话暖机一次，三轮正式操作，每轮声明 7 个对象。12 次业务检查都通过，同版开关的 35 个弱身份结果逐项一致。
+
+| 每会话收尾 GC 后 | 旧版 | 修复版 |
+| --- | ---: | ---: |
+| 已关闭的表格仍存活 | 3/3 | 0/3 |
+| 已关闭表格的主题管理器仍存活 | 3/3 | 0/3 |
+| 全部正式观察对象仍存活，含上述两类 | 18/21 | 0/21 |
+| 常驻同伴的对象仍存活 | 7/7 | 7/7 |
+
+独立会话仅凭旧源码推断出了正确的订阅和清理位置。但三次旧版探针排名均为空，正式对象均标为证据不足。每个正式轮次有 1 条订阅进入且留在窗口，1 次回调成员核验失败。源码显示 `themes/engine/manager.js:142` 登记箭头回调，`builder.js:190` 把回调放在私有 `#listeners` 集合中。冻结工具沿普通自有字段检查订阅，不能核实该私有集合里的回调身份。这是源码能解释的观测缺口，不能将其补进实测排名。两关合看，尚无初步迁移通过证据。未比较 Meta MemLab。
+
+### 本机复核与重放
+
+在仓库根目录执行以下命令，重算两关的冻结成绩并校验测试日志。它只读本地文件。新跑 VS02 后可传 `-After runs/.../result.json`。
+
+```powershell
+.\experiments\probe-evidence\verify.ps1
+```
+
+H01 的原始回执在 `runs/holdout-0f8a0e02-3b67-4be5-85f9-37dc9e3d065f/driver/{before,fixed}`。每侧有 SHA256SUMS、冻结清单、6 份会话、3 份证据核验和 3 份独立排名。脱敏摘要见 [h01.json](h01.json)。两版使用上游 .nvmrc 指定的 Node 22 主版本和独立的 22.21.1 编译 Sass。锁文件中的 10 个包按 SHA-512 核验。仅排除指向说明文档的一个符号链接。每版核验 2200 个 Git blob，另生成默认导出 CSS 字符串的样式模块。浏览器端由 Memory Lab 锁定的 esbuild 和 Chrome 执行。没有启动上游在线服务。
+
+保留本机缓存时，下列命令会在新的 runs 子目录重放 H01，不更改冻结回执。可附加 `-CheckOnly` 只检查环境、动作和材料。
+
+```powershell
+.\experiments\probe-evidence\replay-h01.ps1
+```
+
+换机时需要提前准备 Git 对象、锁定的 npm 压缩包和工具。缓存根目录的 `tree.git` 应包含两版提交和上游运行文件。使用 Node 22.21.1 执行 `evaluator/materialize.mjs <缓存目录> <完整提交> <新导出目录>`，分别生成缓存下的 `sealed-old`、`sealed-fixed`。压缩包缺失时仅显式追加 `--fetch-deps` 才从 npm 获取。将缓存目录传给 `replay-h01.ps1 -Cache`。上游构建和浏览器运行都不进入公开 CI。
+
+### 工程测试
+
+[测试记录](checks.json) 来自 792c3bc 的干净 Git 导出目录。pnpm 离线冻结安装、语法检查和 21 项相关测试通过。全套 275/277 通过，未跳过。两项 handoff 测试在 Windows 创建文件符号链接时收到 EPERM。原始 0df24a7 的同一测试文件单跑也在第 61、159 行报相同错误。没有修改系统设置。

@@ -1,0 +1,39 @@
+{
+  "snapshot": "792c3bc",
+  "folder": "runs/owned-tests-9513a8f5-a536-4d81-a9b7-4566bac36cf7/",
+  "logs": {
+    "install.log": {
+      "endedUTC": "2026-12-16T10:17:19.598Z",
+      "sha256": "14cece1a90d2413bc69acdd5a9389f36dc27d57c6df33d07d99f2b35d0a8eaf2"
+    },
+    "check.log": {
+      "endedUTC": "2026-12-16T10:17:20.020Z",
+      "sha256": "d7642b9d1e1d1172c398f938167c48833c3f09b5b173158ef6ebf5a64cd70118"
+    },
+    "probe-test.log": {
+      "endedUTC": "2026-12-16T10:18:09.597Z",
+      "sha256": "abb2c9f0fe252d1d8644d608e8d62c29ab56bc45c7761e3b17510521b9e783ed",
+      "tests": 21,
+      "pass": 21,
+      "fail": 0,
+      "skipped": 0
+    },
+    "test.log": {
+      "endedUTC": "2026-12-16T10:17:42.923Z",
+      "sha256": "0276499f743fdc6e8cfc9bfb19379a352c7942d9b6ae8382574f5e675ec7dda0",
+      "tests": 277,
+      "pass": 275,
+      "fail": 2,
+      "skipped": 0
+    },
+    "handoff-baseline.log": {
+      "endedUTC": "2026-12-16T10:18:31.891Z",
+      "sha256": "fe81caee24067a5e5ee6e8b966070c93c26f3ee438981a7df52858f1d286c67a",
+      "tests": 8,
+      "pass": 6,
+      "fail": 2,
+      "skipped": 0
+    }
+  },
+  "knownIssue": "Windows EPERM when handoff.test.mjs attempts file symlinks at lines 61 and 159, also reproduced at 0df24a7. No system changes, no skipped tests."
+}
