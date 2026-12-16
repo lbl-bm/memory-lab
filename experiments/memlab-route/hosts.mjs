@@ -33,6 +33,12 @@ const edits={
     ['row.cycles.push({ cycle, ids, live: await snapshot() });',`row.cycles.push({ cycle, ids, live: await snapshot() });
     if (!cycle) await capture(cdp,'A',row.side+'-'+(row.probe?'on-':'off-')+row.repeat);`],
     ['row.live = await snapshot();',"await capture(cdp,'F');\n  row.live = await snapshot();"],
+    // Capture journal and counters in one JS task. Reopening the editor
+    // can evict an earlier timer receipt even after __mlWrites is unset.
+    ['row.journal = await page.evaluate(() => {','row.boundary = await page.evaluate(() => {'],
+    ['return journal;',`const { coverage, resources, events, objects } = lab.observer.report();
+    return { journal, coverage, counts: lab.meter.report(),
+      report: { resources: resources.length, events: events.length, objects: objects.length } };`],
     ['row.extra = row.live.filter','await finishCapture(cdp);\n  row.extra = row.live.filter'],
   ],
   H01:[
@@ -83,6 +89,10 @@ export function stage(dir,id) {
     changes.push(change(dir,vs+'web.mjs',[
       ['chromiumSandbox: true, headless: true','chromiumSandbox: true, headless: true, args: ["--enable-automation","--disable-background-networking","--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1"]'],
       ['maxRetries: 3','maxRetries: 8'],
+      ['row.projection = projection(row.counts, row.report, row.journal);',`row.afterReopen = { coverage: row.coverage, counts: row.counts, report: row.report };
+      Object.assign(row,row.boundary);
+      delete row.boundary;
+      row.projection = projection(row.counts, row.report, row.journal);`],
     ],false));
     changes.push(change(dir,vs+'actions.mjs',edits[id]));
   } else if (id==='H01') {
