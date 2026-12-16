@@ -11,16 +11,22 @@ try {
     $run = New-Item -ItemType Directory -Path ('runs/callback-' + [guid]::NewGuid().ToString('N'))
     Write-Host "Receipt $run revision $revision"
     $archive = Join-Path $run.FullName 'source.tar'
-    git archive --format=tar -o $archive $revision -- src package.json pnpm-lock.yaml experiments/decision/vscode-addon experiments/decision/cases.json experiments/probe-evidence/editor-trial.mjs
+    git archive --format=tar -o $archive $revision -- src package.json pnpm-lock.yaml
     if ($LASTEXITCODE) { throw 'Cannot export pinned inputs' }
     tar.exe -xf $archive -C $run.FullName
     if ($LASTEXITCODE) { throw 'Cannot extract inputs' }
+    # Use one host for both probes. Its browser imports resolve inside the selected archive.
+    $hostRevision = git rev-parse HEAD
+    git archive --format=tar -o "$run/actions.tar" $hostRevision -- experiments/decision/vscode-addon experiments/decision/cases.json experiments/probe-evidence/editor-trial.mjs
+    if ($LASTEXITCODE) { throw 'Cannot export actions' }
+    tar.exe -xf "$run/actions.tar" -C $run.FullName
+    if ($LASTEXITCODE) { throw 'Cannot extract actions' }
     $windows = New-Item -ItemType Directory -Path "$run/windows"
     Copy-Item -LiteralPath $manifest -Destination "$windows/standard.json"
     Copy-Item -LiteralPath "$run/experiments/probe-evidence/editor-trial.mjs" -Destination $run.FullName
     if ((Get-FileHash "$run/editor-trial.mjs").Hash -ne '679ac40bb5218b9f7c67e9c469c6cba4ae20bd94c2402745579fa1d319a9c629') { throw 'Changed action' }
     $cacheRoot = (Resolve-Path -LiteralPath $Cache).Path
-    $result = [ordered]@{revision=$revision; started=[DateTime]::UtcNow.ToString('o'); baseline=[bool]$Baseline; runtime=(Get-Content -LiteralPath $manifest -Raw | ConvertFrom-Json)}
+    $result = [ordered]@{revision=$revision; host=$hostRevision; started=[DateTime]::UtcNow.ToString('o'); baseline=[bool]$Baseline; runtime=(Get-Content -LiteralPath $manifest -Raw | ConvertFrom-Json)}
     if ($CaseId -ne 'VS02') {
         node.exe "$PSScriptRoot/check-inputs.mjs" $cacheRoot
         if ($LASTEXITCODE) { throw 'H01 sources do not match the pinned trees' }

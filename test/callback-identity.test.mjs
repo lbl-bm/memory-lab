@@ -24,7 +24,7 @@ class Panel {
   destroy() {}
 }`;
 const phase = 'return-1';
-function fixture(text = source) {
+function fixture(text = source, model) {
   const meter = observationMeter(), observer = ownershipObserver(meter);
   meter.phase(phase);
   const build = { initialOptions: {}, onLoad() {} };
@@ -34,10 +34,15 @@ function fixture(text = source) {
   const realm = { __mlWrites: observer };
   const [Channel, Panel] = new Function('globalThis', bundle + ';return [Channel, Panel]')(realm);
   const bus = new Channel(), panel = new Panel();
+  if (model) {
+    panel.model = model;
+    observer.watch(model, 'o2', 'model');
+  }
   panel.connect(bus);
   const original = bus.first();
   observer.watch(panel, 'o1', 'a');
   const facts = [{ label: 'a', objectId: 'o1', role: 'retired', phase, ended: true, alive: true }];
+  if (model) facts.push({ ...facts[0], label: 'model', objectId: 'o2' });
   function finish() {
     panel.destroy();
     meter.phase('followup');
@@ -96,6 +101,10 @@ test('no credit on a mismatched link, lifecycle generation, callback, container,
     l => { l.proof.watch.receiver = 'different'; },
     l => { l.proof.final.receiver = 'different'; },
     l => { l.proof.final.container = 'different'; },
+    l => { l.proof.final.path = ['other']; },
+    l => { l.proof.watch.site = 'different'; },
+    l => { delete l.proof.final; },
+    l => { delete l.ids; },
     l => { delete l.proof; },
     l => { delete l.storage; },
     (l, r, f, s) => { delete s[l.storage.site]; },
@@ -109,6 +118,31 @@ test('no credit on a mismatched link, lifecycle generation, callback, container,
     assert.equal(response.outcomes[0].status, 'insufficient-evidence', alter.toString());
     assert.equal(response.top.length, 0, alter.toString());
   }
+});
+
+test('a receiver must still point to the same declared object across a close', () => {
+  const r = fixture(source, {}).finish();
+  const [model, panel] = r.journal.rows;
+  const { watch, final } = panel.links[0].proof;
+  assert.deepEqual(final.related, { field: 'model', identity: model.identity, objectId: 'o2' });
+  assert.deepEqual(final.related, watch.related);
+  assert.equal(r.journal.relations, 2);
+  assert.equal(r.top.length, 1);
+  for (const alter of [
+    (p, f) => { f[1].objectId = 'different'; },
+    p => { p.final.related.identity = 'different'; },
+    p => { delete p.watch.related; },
+    p => { delete p.final.related; },
+  ]) {
+    const { journal, facts } = structuredClone(r);
+    alter(journal.rows[1].links[0].proof, facts);
+    const result = assessOwnership(journal, r.sources, facts);
+    assert.equal(result.top.length, 0);
+    assert.equal(result.outcomes[0].status, 'insufficient-evidence');
+  }
+  const changed = fixture(source, {});
+  changed.panel.model = {};
+  assert.deepEqual(changed.finish().top, []);
 });
 
 test('unsafe callback parameters and async functions never enter a synthetic call', () => {
@@ -139,6 +173,21 @@ test('a second matching store in the same registration makes the evidence ambigu
   const r = fixture(text).finish();
   assert.equal(r.top.length, 0);
   assert.equal(r.outcomes[0].status, 'insufficient-evidence');
+});
+
+test('an evicted storage write cannot be replaced by the registration or a public alias', () => {
+  const text = source.replace('return () => this.#items.delete(handler);', `
+    this.alias = handler;
+    const other = new Set();
+    for (let i = 0; i < 50; i++) other.add({});
+    return () => this.#items.delete(handler);
+  `);
+  const { meter, finish } = fixture(text);
+  const result = finish();
+  assert.ok(meter.report()[phase].writes.set.dropped > 0);
+  assert.equal(meter.report()[phase].unverified.subscription.dropped, 1);
+  assert.equal(result.outcomes[0].status, 'insufficient-evidence');
+  assert.deepEqual(result.top, []);
 });
 
 test('a live private store does not let the probe keep an unregistered function or target alive', () => {

@@ -89,7 +89,7 @@ export function ownershipObserver(meter) {
   const recent = { map: [], set: [], subscription: [], paired: [] }, watches = [];
   const subscribers = new WeakMap();
   const roles = new WeakMap(), ids = new WeakMap();
-  let seq = 0, next = 0, pinned = 0, errors = 0, ends = 0;
+  let seq = 0, next = 0, pinned = 0, errors = 0, ends = 0, relations = 0;
   const count = (stage, op, kept, phase) => meter.record(stage, op, kept ? 'kept' : 'dropped', phase);
   function identify(obj) {
     if (!object(obj)) return null;
@@ -195,7 +195,22 @@ export function ownershipObserver(meter) {
   }
   function sample(link, target, when) {
     return inspect(link, target, (container, member, receiver) => {
-      link.proof[when] = { container: identify(container), member: identify(member), receiver: identify(receiver) };
+      const proof = link.proof[when] = { container: identify(container), member: identify(member),
+        receiver: identify(receiver), site: link.site, path: [...link.path] };
+      // At most one direct data edge to a separately declared peer from the
+      // same generation. Recheck that exact field. Never follow an accessor.
+      const first = link.proof.watch?.related;
+      const names = when === 'watch' ? fields(receiver) : first ? [first.field] : [];
+      for (const name of names) {
+        const obj = field(receiver, name);
+        if (!object(obj) || obj === receiver) continue;
+        const other = watches.find(w => w.phase === link.phase && w.ref.deref() === obj);
+        if (!other) continue;
+        proof.related = { field: name, identity: other.identity, objectId: other.objectId };
+        relations++;
+        count('relations', when, true);
+        break;
+      }
     });
   }
   function watch(target, objectId, label) {
@@ -292,9 +307,9 @@ export function ownershipObserver(meter) {
     const resources = pending + pinned;
     // Bound five weak identities per write even when slots share objects.
     return structuredClone({ rows, errors, limits, at: meter.current,
-      slots: { resources, events: resources + ends + 2 * (watches.length + pinned),
+      slots: { resources, events: resources + ends + relations + 2 * (watches.length + pinned),
         identitiesUpperBound: resources * 5 + watches.length },
-      protected: pinned, pending, ends });
+      protected: pinned, pending, ends, relations });
   }
   return { write, watch, closing, snapshot };
 }

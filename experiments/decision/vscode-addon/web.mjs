@@ -39,9 +39,9 @@ export async function session(app, row, runtime, budget, fn) {
   row.pageErrors = 0;
   const server = createServer((req, res) => {
     const path = req.url.split('?')[0];
-    if (path === '/observer.mjs') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(readFileSync('src/resource-observer.mjs'));
-    if (path === '/ownership.mjs') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(readFileSync('src/ownership-observer.mjs'));
-    if (path === '/meter.mjs') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(readFileSync('src/observation-meter.mjs'));
+    if (path === '/observer.mjs') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(readFileSync(new URL('../../../src/resource-observer.mjs', import.meta.url)));
+    if (path === '/ownership.mjs') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(readFileSync(new URL('../../../src/ownership-observer.mjs', import.meta.url)));
+    if (path === '/meter.mjs') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(readFileSync(new URL('../../../src/observation-meter.mjs', import.meta.url)));
     if (path === '/') return res.writeHead(200, { 'Content-Type': 'text/html' }).end(
       '<!doctype html><html style="height:100%"><link rel="icon" href="data:,"><link rel="stylesheet" href="/app.css"><body style="margin:0;height:100%"><script>globalThis.labCase="' + id + '";globalThis._VSCODE_FILE_ROOT=location.origin+"/"</script><script type="module" src="/app.js"></script></body></html>');
     if (path === '/' + app.layout + '.js') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(app.keyboard);

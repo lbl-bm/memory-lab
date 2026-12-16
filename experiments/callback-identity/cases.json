@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "baseline": "db0d2f2e9384889958f4dc5e28278d70026d839f",
+  "cases": [
+    {
+      "id": "H01",
+      "project": "Handsontable",
+      "status": "known-regression",
+      "history": "../probe-evidence/h01.json",
+      "action": "../probe-evidence/editor-trial.mjs",
+      "key": "../probe-evidence/evaluator/key.json"
+    },
+    {
+      "id": "VS02",
+      "project": "Code - OSS",
+      "status": "known-regression",
+      "history": "../decision/vscode-addon/cases.json",
+      "action": "../decision/vscode-addon/actions.mjs",
+      "key": "../decision/vscode-addon/evaluator/key.json"
+    }
+  ]
+}
