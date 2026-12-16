@@ -51,7 +51,7 @@ test('lookup and argument order, original callback, return, exceptions and lexic
   assert.equal(recorded.length, 2);
 });
 
-function setup() {
+function setup(burst = false) {
   const meter = observationMeter();
   const observer = ownershipObserver(meter);
   const { code, sites } = instrument(fixture);
@@ -60,6 +60,15 @@ function setup() {
   const target = new Owner(), bus = { subscribe(fn) { this.channel = { fn }; } };
   target.table = new Map();
   target.publish(bus);
+  if (burst) {
+    const cache = new Map();
+    for (let n = 0; n < 500; n++) {
+      const item = {}, fn = () => item, value = { item };
+      observer.write({ fn }, 'subscribe', 'busy-listener', item, [fn], 0);
+      cache.set(n, value);
+      observer.write(cache, 'set', 'busy-map', { cache }, [n, value], 0);
+    }
+  }
   for (let i = 0; i < 300; i++) observer.write({}, 'subscribe', 'unrelated', {}, [() => {}], 0);
   assert.ok(observer.watch(target, 'o1', 7));
   target.dispose();
@@ -71,6 +80,13 @@ function setup() {
   };
   return { meter, observer, code, sites, bus, target, inspect };
 }
+
+test('a burst of paired writes from a hot site cannot evict both ends of an unrelated pair', () => {
+  const { inspect } = setup(true);
+  const { journal, top } = inspect();
+  assert.equal(journal.protected, 2);
+  assert.equal(top[0].instances.length, 1);
+});
 
 test('pair survives noisy registrations and links the same object through teardown', () => {
   const { inspect, meter } = setup();

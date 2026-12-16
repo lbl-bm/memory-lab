@@ -1,6 +1,6 @@
 // Bounded, same-realm write history. A watch transfers matching rows to the
 // protected pool. It never copies the contents of the global stream.
-const limits = Object.freeze({ map: 152, set: 40, subscription: 88, paired: 24, protected: 64, watches: 64 });
+const limits = Object.freeze({ map: 112, set: 32, subscription: 80, paired: 80, protected: 64, watches: 64 });
 export const nativeBudget = Object.freeze({
   maxResources: 144, maxEvents: 1024, maxObjects: 2048,
   // Cumulative ceilings. Unused early slots are available to later phases.
@@ -84,23 +84,36 @@ export function ownershipObserver(meter) {
   function push(pool, entry) {
     const queue = recent[pool];
     if (queue.length === limits[pool]) {
-      const evicted = queue.shift();
+      let index = 0;
+      if (pool === 'paired') {
+        // Prefer the most recent member per site before repeated writes from
+        // a single loop. All competing sites share the same bounded pool.
+        const seen = new Set([entry.site]);
+        for (let i = queue.length - 1; i >= 0; i--) {
+          if (seen.has(queue[i].site)) index = i;
+          seen.add(queue[i].site);
+        }
+      }
+      const [evicted] = queue.splice(index, 1);
       meter.record('writes', evicted.kind, 'rejected', evicted.phase);
+      if (pool === 'paired') meter.record('paired', evicted.kind, 'rejected', evicted.phase);
       const parent = evicted.parent?.deref();
       if (parent && subscribers.get(parent) === evicted) subscribers.delete(parent);
     }
     queue.push(entry);
+    if (pool === 'paired') count('paired', entry.kind, true, entry.phase);
   }
   // A container write following a callback that captures the same object
   // is a possible ownership chain. Reserve both events without duplicating them.
   function pair(obj) {
     const previous = subscribers.get(obj);
-    if (!previous) return;
+    if (!previous) return false;
     const index = recent.subscription.indexOf(previous);
-    if (index < 0) return;
-    recent.subscription.splice(index, 1);
-    subscribers.delete(obj);
-    push('paired', previous);
+    if (index >= 0) {
+      recent.subscription.splice(index, 1);
+      push('paired', previous);
+    }
+    return true;
   }
   function write(receiver, op, site, self, args, index, result) {
     const kind = op === 'set' ? 'map' : op === 'add' ? 'set' : 'subscription';
@@ -118,19 +131,20 @@ export function ownershipObserver(meter) {
       if (kind === 'set' && !inSet(owner, value)) return count('writeCalls', kind, false);
       if (kind === 'subscription' && (!object(self) || typeof value !== 'function')) return count('writeCalls', kind, false);
       const entry = { seq: ++seq, phase: meter.current, kind, site, owner: weak(owner), value: weak(value), parent: weak(self) };
+      let paired = false;
       if (kind === 'map') {
         if (object(key)) entry.weakKey = weak(key);
         else entry.key = key;
         if (entry.parent) {
-          pair(value);
-          for (const k of fields(value)) pair(field(value, k));
+          paired = pair(value);
+          for (const k of fields(value)) if (pair(field(value, k))) paired = true;
         }
       }
       if (kind === 'subscription') {
         entry.token = weak(result);
         subscribers.set(self, entry);
       }
-      push(kind, entry);
+      push(paired ? 'paired' : kind, entry);
       count('writeCalls', kind, true);
       count('writes', kind, true);
     } catch {
@@ -143,7 +157,7 @@ export function ownershipObserver(meter) {
       count('links', 'watch', false);
       return false;
     }
-    const row = { objectId, label, identity: identify(target), type: type(target), ref: weak(target),
+    const row = { objectId, label, identity: identify(target), type: type(target), ref: weak(target), enrolledAt: seq,
       phase: meter.current, links: [], ends: {} };
     watches.push(row);
     count('links', 'watch', true);
