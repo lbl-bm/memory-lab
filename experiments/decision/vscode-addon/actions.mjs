@@ -56,10 +56,11 @@ export async function actions(page, cdp, row, policy) {
   const { cycles, settle } = policy;
   const sample = async cycle => collectSample(cdp, 'back', cycle, settle.afterCompletionMs);
   await cdp.send('HeapProfiler.enable');
-  if (row.probe) await page.evaluate(async () => {
+  if (row.probe) await page.evaluate(async measure => {
     const { installResourceObserver } = await import('/observer.mjs');
-    lab.observer = installResourceObserver({ registry: { sites: [] }, epochId: crypto.randomUUID() });
-  });
+    if (measure) lab.meter = (await import('/meter.mjs')).observationMeter();
+    lab.observer = installResourceObserver({ registry: { sites: [] }, epochId: crypto.randomUUID(), meter: lab.meter });
+  }, !!row.measure);
   await page.evaluate(() => {
     let next = 0;
     lab.watch = obj => {
@@ -106,6 +107,7 @@ export async function actions(page, cdp, row, policy) {
 }
 
 async function diff(page, row, { cycles, settle }, sample) {
+  const phase = name => row.measure && row.probe && page.evaluate(n => lab.meter.phase(n), name);
   await page.evaluate(() => {
     lab.entries = [];
     lab.ids = new WeakMap();
@@ -118,6 +120,7 @@ async function diff(page, row, { cycles, settle }, sample) {
   const snapshot = () => page.evaluate(() => lab.entries.filter(x => x.ref.deref()).map(x => x.id));
   row.cycles = [];
   for (let cycle = 0; cycle <= cycles; cycle++) {
+    await phase(cycle ? 'return-' + cycle : 'warmup');
     await open();
     await keys(page, 'Control+Backslash');
     await page.waitForFunction(() => lab.state().groups === 2 && lab.state().open === 2 && lab.state().texts.every(Boolean) && lab.gutters().every(a => a.length));
@@ -137,11 +140,13 @@ async function diff(page, row, { cycles, settle }, sample) {
     await sample(cycle);
     row.cycles.push({ cycle, ids, live: await snapshot() });
   }
+  await phase('followup');
   await page.waitForTimeout(settle.followupMs);
   await sample(cycles);
   row.live = await snapshot();
   row.extra = row.live.filter(id => !row.cycles[0].ids.includes(id));
   row.actions = true;
+  await phase('reopen');
   await open();
   row.sibling = true;
   const [warm, ...measured] = row.cycles;

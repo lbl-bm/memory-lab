@@ -3,7 +3,7 @@ const object = value => value !== null && ['object', 'function'].includes(typeof
 
 // Development-only same-realm adapter. Native callback identity changes while installed.
 // Metadata contains weak object identities; only native registrations retain callback wrappers.
-export function installResourceObserver({ realm = globalThis, registry, epochId, maxEvents = 2048, maxResources = 512 }) {
+export function installResourceObserver({ realm = globalThis, registry, epochId, maxEvents = 2048, maxResources = 512, meter }) {
   if (!epochId || !Array.isArray(registry?.sites) || !Number.isInteger(maxEvents) || maxEvents < 1 || maxEvents > 2048 || !Number.isInteger(maxResources) || maxResources < 1 || maxResources > 512) throw Error('invalid-resource-observer-options');
   const proto = realm.EventTarget.prototype, native = { addEventListener: proto.addEventListener, removeEventListener: proto.removeEventListener };
   for (const name of resourceOperations.slice(2)) native[name] = realm[name];
@@ -13,15 +13,28 @@ export function installResourceObserver({ realm = globalThis, registry, epochId,
   function id(value, role) {
     if (!object(value)) return null;
     let key = objectIds.get(value);
-    if (!key) { if (objects.size >= 4096) { dropped++; return null; } key = 'o' + nextObject++; objectIds.set(value, key); objects.set(key, { ref: new WeakRef(value), roles: new Set() }); }
+    if (!key) {
+      meter?.record('objects', role, objects.size >= 4096 ? 'dropped' : 'kept');
+      if (objects.size >= 4096) { dropped++; return null; }
+      key = 'o' + nextObject++; objectIds.set(value, key); objects.set(key, { ref: new WeakRef(value), roles: new Set() });
+    }
     objects.get(key).roles.add(role); return key;
   }
   function note(operation, resource, detail = {}) {
+    meter?.record('events', operation, events.length >= maxEvents ? 'dropped' : 'kept');
+    if (detail.outcome === 'registered') meter?.record('resources', operation, 'kept');
+    if (detail.reason === 'resource-budget') meter?.record('resources', operation, 'dropped');
     if (events.length >= maxEvents) { dropped++; return; }
     events.push({ sequence: events.length + 1, operation, siteId: currentSite, resourceId: resource?.id ?? null, ...detail });
   }
-  function unknown(operation, reason) { unsupported++; if (operation.includes('EventListener')) uncertainListeners = true; else uncertainTimers = true; note(operation, null, { coverage: 'unsupported', reason }); }
-  function locate(operation) { if (currentSite === null) unknownSourceCalls++; else if (sites.get(currentSite) !== operation) throw Error('resource-site-operation-mismatch'); }
+  function unknown(operation, reason) {
+    if (reason !== 'overridden-or-unrecognized-method') meter?.record('calls', operation, 'rejected');
+    unsupported++; if (operation.includes('EventListener')) uncertainListeners = true; else uncertainTimers = true; note(operation, null, { coverage: 'unsupported', reason });
+  }
+  function locate(operation) {
+    meter?.record('calls', operation, 'kept');
+    if (currentSite === null) unknownSourceCalls++; else if (sites.get(currentSite) !== operation) throw Error('resource-site-operation-mismatch');
+  }
   function options(value, add) {
     if (!object(value)) return { capture: Boolean(value), once: false, signal: null, native: value };
     // Web IDL dictionary order. Read each getter once, then pass the normalized dictionary

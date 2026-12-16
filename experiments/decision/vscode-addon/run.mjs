@@ -35,7 +35,7 @@ const save = () => writeFileSync(output, JSON.stringify(result, null, 2) + '\n')
 const errorText = e => String(e.stderr?.toString().trim() || e.message).slice(0, 800);
 
 async function trial(id, app, side, probe, repeat, record) {
-  const row = { id, side, probe, repeat, actions: null, retained: null, released: null, sibling: null };
+  const row = { id, side, probe, repeat, measure: id === 'VS02', actions: null, retained: null, released: null, sibling: null };
   record.trials.push(row);
   const start = performance.now();
   try {

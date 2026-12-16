@@ -34,6 +34,7 @@ export async function session(app, row, runtime, budget, fn) {
   const server = createServer((req, res) => {
     const path = req.url.split('?')[0];
     if (path === '/observer.mjs') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(readFileSync('src/resource-observer.mjs'));
+    if (path === '/meter.mjs') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(readFileSync('src/observation-meter.mjs'));
     if (path === '/') return res.writeHead(200, { 'Content-Type': 'text/html' }).end(
       '<!doctype html><html style="height:100%"><link rel="icon" href="data:,"><link rel="stylesheet" href="/app.css"><body style="margin:0;height:100%"><script>globalThis.labCase="' + id + '";globalThis._VSCODE_FILE_ROOT=location.origin+"/"</script><script type="module" src="/app.js"></script></body></html>');
     if (path === '/' + app.layout + '.js') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(app.keyboard);
@@ -78,7 +79,13 @@ export async function session(app, row, runtime, budget, fn) {
     row.isolate = await isolate();
     await withDeadline(fn(page, cdp), budget, 'actions');
     assert.equal(await isolate(), row.isolate);
-    if (row.probe) row.coverage = await page.evaluate(() => lab.observer.report().coverage);
+    if (row.probe) Object.assign(row, await page.evaluate(() => {
+      const { coverage, resources, events, objects } = lab.observer.report();
+      if (!lab.meter) return { coverage };
+      return { coverage, counts: lab.meter.report(),
+        report: { resources: resources.length, events: events.length, objects: objects.length },
+        exported: { resources: 0, events: 0, objects: 0 } };
+    }));
     assert.deepEqual(row.missing, [], 'Missing local asset');
     assert.equal(row.pageErrors, 0, 'Uncaught error in workbench');
 
