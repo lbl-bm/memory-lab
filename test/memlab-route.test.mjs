@@ -62,3 +62,13 @@ test('wall components are added within session before median and repeats are pai
   assert.equal(result.summary.D.throughQuery,61);
   assert.deepEqual(result.pairedMs.DminusB,[51,31,2]);
 });
+test('a failed projection cannot silently lower a reported cost or supply a matched repeat',()=>{
+  const rows=['baseline','B','C','D'].flatMap(arm=>[1,2,3].map(rep=>({
+    arm,rep,ms:[30,70,2][rep-1],error:arm==='D' && rep===3?'incomplete':undefined,
+    meta:{shots:[],bridgeMs:0}
+  })));
+  const result=costs(rows);
+  assert.equal(result.summary.D.n,2);
+  assert.equal(result.summary.D.throughQuery,50);
+  assert.deepEqual(result.pairedMs.DminusB,[0,0,null]);
+});

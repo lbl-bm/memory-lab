@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "inputs": [
+    {
+      "home": "runs/route-k6Lavi",
+      "ids": [
+        "H01",
+        "H02",
+        "H03"
+      ],
+      "launch": "4516cafe19031336239a708e2b99c846c5dab01f",
+      "files": 506,
+      "sha256": "1ccb0b30cb49b599a296b7f837ac7120cbd5c1b719a64433bb133db2fd65aaee"
+    },
+    {
+      "home": "runs/route-PcENhE",
+      "ids": [
+        "VS02"
+      ],
+      "launch": "f1cd394a93e2a9f818c23df0f1a8db1c3589b80f",
+      "files": 92,
+      "sha256": "8e52594f03e2c77ba50223c3ff714f272104218334146ac5674fa81bcf4a3afb"
+    }
+  ],
+  "excluded": [
+    {
+      "file": "runs/vscode-addon-esc9gX/result.json",
+      "sha256": "f85b711f2e1eb84bec56b297fc9b3240954b08fcef1368a623db8c433712e2e4",
+      "starts": 2,
+      "error": "cdp is not defined"
+    },
+    {
+      "file": "runs/vscode-addon-bG2bV8/result.json",
+      "sha256": "2eb3ecf7d5500fdd47b35086e1ef1c159a5727618263b3d717829dc0287ff495",
+      "starts": 2,
+      "error": "cdp is not defined"
+    }
+  ],
+  "base": "f395eac7dbdd8ea92989334b9eae9be5f0274362",
+  "started": "2026-12-16T15:43:07.949Z",
+  "finished": "2026-12-16T16:07:09.853Z",
+  "applications": {
+    "H01": {
+      "root": "holdout-0f8a0e02-3b67-4be5-85f9-37dc9e3d065f",
+      "old": "86f60d244f735b218cfaeb4345ea7512edac8db3",
+      "fixed": "afa0265bc0b9c074747e833e42c133b9d1c5b1c6"
+    },
+    "H02": {
+      "root": "setter-9d2d6efd2e8a44f19a2819921e8bb478",
+      "old": "147a2f916c9c40902ab126fff284e0f87f4258e1",
+      "fixed": "2250b4a848974c3b2b0a9b1aec1ed8dea83d6d9d"
+    },
+    "H03": {
+      "root": "setter-1fa4e3c7a3bd410ab3052aa02f30c463",
+      "old": "a4fc91ab9e19a6d3466acc29a6ede95add786fc2",
+      "fixed": "5b4b69fd01677e8a750ffe2fd0f464ee063a6011"
+    },
+    "VS02": {
+      "root": "code-pairs",
+      "old": "2294cd06ff23310d8ac282c40654a0f0f7e700d4",
+      "fixed": "0a29012f26a80170293ed80cf39977b188dda4f1"
+    }
+  },
+  "runtime": {
+    "mode": "Standard",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "chrome": "159.0.8154.59",
+    "memsafe": false
+  },
+  "memlab": "2.0.6",
+  "sessions": 96,
+  "partial": [
+    {
+      "file": "runs/vscode-addon-uqTVsO/result.json",
+      "name": "fixed-on-3",
+      "error": "report-mismatch:timerRecords"
+    }
+  ],
+  "shots": 144,
+  "bytes": 7035018096,
+  "batches": [
+    {
+      "label": "H03-old-plain",
+      "ms": 56675,
+      "exportMs": 2176,
+      "installMs": 6872,
+      "measureMs": 44869,
+      "nonSessionInMeasureMs": 1442
+    },
+    {
+      "label": "H03-fixed-plain",
+      "ms": 53972,
+      "exportMs": 2149,
+      "installMs": 4585,
+      "measureMs": 44622,
+      "nonSessionInMeasureMs": 1359
+    },
+    {
+      "label": "H03-old-heap",
+      "ms": 75322,
+      "exportMs": 2123,
+      "installMs": 4623,
+      "measureMs": 48156,
+      "nonSessionInMeasureMs": 1417
+    },
+    {
+      "label": "H03-fixed-heap",
+      "ms": 74738,
+      "exportMs": 2182,
+      "installMs": 4558,
+      "measureMs": 47723,
+      "nonSessionInMeasureMs": 1399
+    },
+    {
+      "label": "H02-old-plain",
+      "ms": 41826,
+      "exportMs": 3031,
+      "installMs": 4839,
+      "measureMs": 31338,
+      "nonSessionInMeasureMs": 1429
+    },
+    {
+      "label": "H02-fixed-plain",
+      "ms": 41592,
+      "exportMs": 2939,
+      "installMs": 4900,
+      "measureMs": 31049,
+      "nonSessionInMeasureMs": 1452
+    },
+    {
+      "label": "H02-old-heap",
+      "ms": 63317,
+      "exportMs": 3021,
+      "installMs": 4507,
+      "measureMs": 34409,
+      "nonSessionInMeasureMs": 1444
+    },
+    {
+      "label": "H02-fixed-heap",
+      "ms": 62685,
+      "exportMs": 2941,
+      "installMs": 4443,
+      "measureMs": 34316,
+      "nonSessionInMeasureMs": 1407
+    },
+    {
+      "label": "H01-old-plain",
+      "ms": 36077,
+      "exportMs": 1929,
+      "installMs": 0,
+      "measureMs": 34146,
+      "nonSessionInMeasureMs": 1991
+    },
+    {
+      "label": "H01-fixed-plain",
+      "ms": 35375,
+      "exportMs": 1908,
+      "installMs": 0,
+      "measureMs": 33464,
+      "nonSessionInMeasureMs": 1310
+    },
+    {
+      "label": "H01-old-heap",
+      "ms": 70179,
+      "exportMs": 1910,
+      "installMs": 0,
+      "measureMs": 44381,
+      "nonSessionInMeasureMs": 1394
+    },
+    {
+      "label": "H01-fixed-heap",
+      "ms": 68392,
+      "exportMs": 1946,
+      "installMs": 0,
+      "measureMs": 43627,
+      "nonSessionInMeasureMs": 1371
+    },
+    {
+      "label": "VS02-pair-plain",
+      "ms": 124186,
+      "exportMs": 2676,
+      "installMs": 0,
+      "measureMs": 121505,
+      "nonSessionInMeasureMs": 38430,
+      "buildMs": [
+        10009,
+        7022
+      ],
+      "instrumentedBuildMs": [
+        10311,
+        10521
+      ],
+      "file": "runs/vscode-addon-rrN79O/result.json"
+    },
+    {
+      "label": "VS02-pair-heap",
+      "ms": 511778,
+      "exportMs": 2645,
+      "installMs": 0,
+      "measureMs": 318191,
+      "nonSessionInMeasureMs": 42258,
+      "buildMs": [
+        11038,
+        7221
+      ],
+      "instrumentedBuildMs": [
+        12225,
+        11203
+      ],
+      "file": "runs/vscode-addon-uqTVsO/result.json"
+    }
+  ],
+  "results": {
+    "VS02": {
+      "old": {
+        "baseline": {
+          "retained": 9,
+          "peerAlive": 3,
+          "peerTotal": 3
+        },
+        "B": {
+          "retained": 9,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "groups": [
+            9,
+            10,
+            10
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 9,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0
+        },
+        "C": {
+          "retained": 9,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "top": [
+            2,
+            2,
+            2
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0
+        },
+        "D": {
+          "retained": 9,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "groups": [
+            9,
+            11,
+            10
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 9,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0,
+          "top": [
+            2,
+            2,
+            2
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0,
+          "registeredOnMainPath": 0
+        },
+        "summary": {
+          "baseline": {
+            "n": 3,
+            "browser": 6865,
+            "capture": 0,
+            "bridge": 1,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 6865,
+            "throughQuery": 6865,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "B": {
+            "n": 3,
+            "browser": 22900,
+            "capture": 14289,
+            "bridge": 1216,
+            "defaultMs": 6999,
+            "queryMs": 5580,
+            "throughDefault": 29897,
+            "throughQuery": 35553,
+            "bytes": 485378490,
+            "workerPeakKiB": 987204
+          },
+          "C": {
+            "n": 3,
+            "browser": 7036,
+            "capture": 0,
+            "bridge": 8,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 7036,
+            "throughQuery": 7036,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "D": {
+            "n": 3,
+            "browser": 23723,
+            "capture": 14589,
+            "bridge": 1310,
+            "defaultMs": 7071,
+            "queryMs": 5691,
+            "throughDefault": 30794,
+            "throughQuery": 36406,
+            "bytes": 495142012,
+            "workerPeakKiB": 910864
+          }
+        },
+        "pairedMs": {
+          "CminusBaseline": [
+            218,
+            73,
+            236
+          ],
+          "BminusBaseline": [
+            26242,
+            28688,
+            30184
+          ],
+          "DminusBbrowser": [
+            947,
+            1059,
+            -679
+          ],
+          "DminusB": [
+            1115,
+            1262,
+            -578
+          ],
+          "DminusC": [
+            27139,
+            29877,
+            29370
+          ]
+        }
+      },
+      "fixed": {
+        "baseline": {
+          "retained": 0,
+          "peerAlive": 3,
+          "peerTotal": 3
+        },
+        "B": {
+          "retained": 0,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "groups": [
+            7,
+            9,
+            8
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 0,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0
+        },
+        "C": {
+          "retained": 0,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "top": [
+            0,
+            0,
+            0
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0
+        },
+        "D": {
+          "retained": 0,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "groups": [
+            7,
+            8,
+            7
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 0,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0,
+          "top": [
+            0,
+            0,
+            null
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0,
+          "registeredOnMainPath": 0
+        },
+        "summary": {
+          "baseline": {
+            "n": 3,
+            "browser": 6728,
+            "capture": 0,
+            "bridge": 1,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 6728,
+            "throughQuery": 6728,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "B": {
+            "n": 3,
+            "browser": 22652,
+            "capture": 14012,
+            "bridge": 1276,
+            "defaultMs": 7009,
+            "queryMs": 5561,
+            "throughDefault": 29661,
+            "throughQuery": 35257,
+            "bytes": 481769805,
+            "workerPeakKiB": 1053352
+          },
+          "C": {
+            "n": 3,
+            "browser": 6975,
+            "capture": 0,
+            "bridge": 7,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 6975,
+            "throughQuery": 6975,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "D": {
+            "n": 2,
+            "browser": 23686.5,
+            "capture": 14574.5,
+            "bridge": 1359,
+            "defaultMs": 6917,
+            "queryMs": 5717,
+            "throughDefault": 30603.5,
+            "throughQuery": 36320.5,
+            "bytes": 490833203,
+            "workerPeakKiB": 890524
+          }
+        },
+        "pairedMs": {
+          "CminusBaseline": [
+            237,
+            353,
+            232
+          ],
+          "BminusBaseline": [
+            28821,
+            28371,
+            28514
+          ],
+          "DminusBbrowser": [
+            949,
+            1054,
+            null
+          ],
+          "DminusB": [
+            762,
+            1253,
+            null
+          ],
+          "DminusC": [
+            29346,
+            29271,
+            null
+          ]
+        }
+      }
+    },
+    "H01": {
+      "old": {
+        "baseline": {
+          "retained": 9,
+          "peerAlive": 21,
+          "peerTotal": 21
+        },
+        "B": {
+          "retained": 9,
+          "peerAlive": 21,
+          "peerTotal": 21,
+          "groups": [
+            2,
+            2,
+            2
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 0,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0
+        },
+        "C": {
+          "retained": 9,
+          "peerAlive": 21,
+          "peerTotal": 21,
+          "top": [
+            1,
+            1,
+            1
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0
+        },
+        "D": {
+          "retained": 9,
+          "peerAlive": 21,
+          "peerTotal": 21,
+          "groups": [
+            2,
+            2,
+            2
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 0,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0,
+          "top": [
+            1,
+            1,
+            1
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0,
+          "registeredOnMainPath": 0
+        },
+        "summary": {
+          "baseline": {
+            "n": 3,
+            "browser": 5343,
+            "capture": 0,
+            "bridge": 0,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 5343,
+            "throughQuery": 5343,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "B": {
+            "n": 3,
+            "browser": 7089,
+            "capture": 1607,
+            "bridge": 161,
+            "defaultMs": 1804,
+            "queryMs": 1696,
+            "throughDefault": 8918,
+            "throughQuery": 10684,
+            "bytes": 61003846,
+            "workerPeakKiB": 467948
+          },
+          "C": {
+            "n": 3,
+            "browser": 5407,
+            "capture": 0,
+            "bridge": 6,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 5407,
+            "throughQuery": 5407,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "D": {
+            "n": 3,
+            "browser": 7216,
+            "capture": 1559,
+            "bridge": 203,
+            "defaultMs": 1886,
+            "queryMs": 1707,
+            "throughDefault": 9101,
+            "throughQuery": 10801,
+            "bytes": 63773206,
+            "workerPeakKiB": 470756
+          }
+        },
+        "pairedMs": {
+          "CminusBaseline": [
+            -52,
+            64,
+            137
+          ],
+          "BminusBaseline": [
+            5351,
+            5341,
+            5235
+          ],
+          "DminusBbrowser": [
+            -34,
+            137,
+            194
+          ],
+          "DminusB": [
+            61,
+            75,
+            302
+          ],
+          "DminusC": [
+            5464,
+            5352,
+            5400
+          ]
+        }
+      },
+      "fixed": {
+        "baseline": {
+          "retained": 0,
+          "peerAlive": 21,
+          "peerTotal": 21
+        },
+        "B": {
+          "retained": 0,
+          "peerAlive": 21,
+          "peerTotal": 21,
+          "groups": [
+            0,
+            0,
+            0
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 0,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0
+        },
+        "C": {
+          "retained": 0,
+          "peerAlive": 21,
+          "peerTotal": 21,
+          "top": [
+            0,
+            0,
+            0
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0
+        },
+        "D": {
+          "retained": 0,
+          "peerAlive": 21,
+          "peerTotal": 21,
+          "groups": [
+            0,
+            1,
+            0
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 0,
+          "controlOnPath": 2,
+          "controlMarked": 0,
+          "controlEndpoint": 0,
+          "top": [
+            0,
+            0,
+            0
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0,
+          "registeredOnMainPath": 0
+        },
+        "summary": {
+          "baseline": {
+            "n": 3,
+            "browser": 5314,
+            "capture": 0,
+            "bridge": 0,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 5314,
+            "throughQuery": 5314,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "B": {
+            "n": 3,
+            "browser": 6931,
+            "capture": 1447,
+            "bridge": 154,
+            "defaultMs": 1713,
+            "queryMs": 1648,
+            "throughDefault": 8638,
+            "throughQuery": 10302,
+            "bytes": 57992504,
+            "workerPeakKiB": 460604
+          },
+          "C": {
+            "n": 3,
+            "browser": 5422,
+            "capture": 0,
+            "bridge": 7,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 5422,
+            "throughQuery": 5422,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "D": {
+            "n": 3,
+            "browser": 7136,
+            "capture": 1528,
+            "bridge": 205,
+            "defaultMs": 1763,
+            "queryMs": 1670,
+            "throughDefault": 8899,
+            "throughQuery": 10576,
+            "bytes": 60729747,
+            "workerPeakKiB": 463788
+          }
+        },
+        "pairedMs": {
+          "CminusBaseline": [
+            99,
+            36,
+            147
+          ],
+          "BminusBaseline": [
+            5073,
+            4988,
+            4966
+          ],
+          "DminusBbrowser": [
+            133,
+            278,
+            205
+          ],
+          "DminusB": [
+            180,
+            258,
+            324
+          ],
+          "DminusC": [
+            5154,
+            5210,
+            5143
+          ]
+        }
+      }
+    },
+    "H02": {
+      "old": {
+        "baseline": {
+          "retained": 9,
+          "peerAlive": 6,
+          "peerTotal": 6
+        },
+        "B": {
+          "retained": 9,
+          "peerAlive": 6,
+          "peerTotal": 6,
+          "groups": [
+            1,
+            1,
+            1
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 9,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0
+        },
+        "C": {
+          "retained": 9,
+          "peerAlive": 6,
+          "peerTotal": 6,
+          "top": [
+            2,
+            2,
+            2
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0
+        },
+        "D": {
+          "retained": 9,
+          "peerAlive": 6,
+          "peerTotal": 6,
+          "groups": [
+            1,
+            1,
+            1
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 9,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0,
+          "top": [
+            2,
+            2,
+            2
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0,
+          "registeredOnMainPath": 0
+        },
+        "summary": {
+          "baseline": {
+            "n": 3,
+            "browser": 4948,
+            "capture": 0,
+            "bridge": 1,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 4948,
+            "throughQuery": 4948,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "B": {
+            "n": 3,
+            "browser": 5396,
+            "capture": 507,
+            "bridge": 21,
+            "defaultMs": 1503,
+            "queryMs": 1480,
+            "throughDefault": 6911,
+            "throughQuery": 8398,
+            "bytes": 18945850,
+            "workerPeakKiB": 341968
+          },
+          "C": {
+            "n": 3,
+            "browser": 5016,
+            "capture": 0,
+            "bridge": 4,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 5016,
+            "throughQuery": 5016,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "D": {
+            "n": 3,
+            "browser": 5555,
+            "capture": 569,
+            "bridge": 70,
+            "defaultMs": 1491,
+            "queryMs": 1405,
+            "throughDefault": 7043,
+            "throughQuery": 8482,
+            "bytes": 20847846,
+            "workerPeakKiB": 357184
+          }
+        },
+        "pairedMs": {
+          "CminusBaseline": [
+            68,
+            101,
+            24
+          ],
+          "BminusBaseline": [
+            3421,
+            3465,
+            3434
+          ],
+          "DminusBbrowser": [
+            169,
+            129,
+            225
+          ],
+          "DminusB": [
+            78,
+            84,
+            149
+          ],
+          "DminusC": [
+            3431,
+            3448,
+            3559
+          ]
+        }
+      },
+      "fixed": {
+        "baseline": {
+          "retained": 0,
+          "peerAlive": 6,
+          "peerTotal": 6
+        },
+        "B": {
+          "retained": 0,
+          "peerAlive": 6,
+          "peerTotal": 6,
+          "groups": [
+            0,
+            0,
+            0
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 0,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0
+        },
+        "C": {
+          "retained": 0,
+          "peerAlive": 6,
+          "peerTotal": 6,
+          "top": [
+            0,
+            0,
+            0
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0
+        },
+        "D": {
+          "retained": 0,
+          "peerAlive": 6,
+          "peerTotal": 6,
+          "groups": [
+            0,
+            0,
+            0
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 0,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0,
+          "top": [
+            0,
+            0,
+            0
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0,
+          "registeredOnMainPath": 0
+        },
+        "summary": {
+          "baseline": {
+            "n": 3,
+            "browser": 4924,
+            "capture": 0,
+            "bridge": 1,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 4924,
+            "throughQuery": 4924,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "B": {
+            "n": 3,
+            "browser": 5451,
+            "capture": 513,
+            "bridge": 20,
+            "defaultMs": 1493,
+            "queryMs": 1441,
+            "throughDefault": 6951,
+            "throughQuery": 8399,
+            "bytes": 18636914,
+            "workerPeakKiB": 332140
+          },
+          "C": {
+            "n": 3,
+            "browser": 4958,
+            "capture": 0,
+            "bridge": 4,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 4958,
+            "throughQuery": 4958,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "D": {
+            "n": 3,
+            "browser": 5469,
+            "capture": 565,
+            "bridge": 47,
+            "defaultMs": 1445,
+            "queryMs": 1433,
+            "throughDefault": 6914,
+            "throughQuery": 8359,
+            "bytes": 20175319,
+            "workerPeakKiB": 341580
+          }
+        },
+        "pairedMs": {
+          "CminusBaseline": [
+            34,
+            -24,
+            -3
+          ],
+          "BminusBaseline": [
+            3532,
+            3416,
+            3426
+          ],
+          "DminusBbrowser": [
+            -79,
+            89,
+            151
+          ],
+          "DminusB": [
+            -97,
+            26,
+            58
+          ],
+          "DminusC": [
+            3401,
+            3466,
+            3487
+          ]
+        }
+      }
+    },
+    "H03": {
+      "old": {
+        "baseline": {
+          "retained": 9,
+          "peerAlive": 3,
+          "peerTotal": 3
+        },
+        "B": {
+          "retained": 9,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "groups": [
+            1,
+            1,
+            1
+          ],
+          "mainOnPath": 3,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 9,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0
+        },
+        "C": {
+          "retained": 9,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "top": [
+            0,
+            0,
+            0
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0
+        },
+        "D": {
+          "retained": 9,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "groups": [
+            1,
+            1,
+            1
+          ],
+          "mainOnPath": 3,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 9,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0,
+          "top": [
+            0,
+            0,
+            0
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0,
+          "registeredOnMainPath": 9
+        },
+        "summary": {
+          "baseline": {
+            "n": 3,
+            "browser": 7264,
+            "capture": 0,
+            "bridge": 0,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 7264,
+            "throughQuery": 7264,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "B": {
+            "n": 3,
+            "browser": 7762,
+            "capture": 463,
+            "bridge": 16,
+            "defaultMs": 1406,
+            "queryMs": 1388,
+            "throughDefault": 9179,
+            "throughQuery": 10562,
+            "bytes": 16928314,
+            "workerPeakKiB": 258900
+          },
+          "C": {
+            "n": 3,
+            "browser": 7224,
+            "capture": 0,
+            "bridge": 5,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 7224,
+            "throughQuery": 7224,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "D": {
+            "n": 3,
+            "browser": 7760,
+            "capture": 491,
+            "bridge": 54,
+            "defaultMs": 1432,
+            "queryMs": 1388,
+            "throughDefault": 9192,
+            "throughQuery": 10583,
+            "bytes": 18234243,
+            "workerPeakKiB": 331688
+          }
+        },
+        "pairedMs": {
+          "CminusBaseline": [
+            -35,
+            -99,
+            33
+          ],
+          "BminusBaseline": [
+            3234,
+            3483,
+            3371
+          ],
+          "DminusBbrowser": [
+            44,
+            -240,
+            13
+          ],
+          "DminusB": [
+            128,
+            -212,
+            21
+          ],
+          "DminusC": [
+            3397,
+            3370,
+            3359
+          ]
+        }
+      },
+      "fixed": {
+        "baseline": {
+          "retained": 0,
+          "peerAlive": 3,
+          "peerTotal": 3
+        },
+        "B": {
+          "retained": 0,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "groups": [
+            0,
+            0,
+            0
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 0,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0
+        },
+        "C": {
+          "retained": 0,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "top": [
+            0,
+            0,
+            0
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0
+        },
+        "D": {
+          "retained": 0,
+          "peerAlive": 3,
+          "peerTotal": 3,
+          "groups": [
+            0,
+            0,
+            0
+          ],
+          "mainOnPath": 0,
+          "mainEndpoint": 0,
+          "mainMarked": 0,
+          "mainDirectTrace": 0,
+          "controlOnPath": 0,
+          "controlMarked": 0,
+          "controlEndpoint": 0,
+          "top": [
+            0,
+            0,
+            0
+          ],
+          "blamedControls": 0,
+          "blamedReleased": 0,
+          "registeredOnMainPath": 0
+        },
+        "summary": {
+          "baseline": {
+            "n": 3,
+            "browser": 7151,
+            "capture": 0,
+            "bridge": 0,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 7151,
+            "throughQuery": 7151,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "B": {
+            "n": 3,
+            "browser": 7624,
+            "capture": 439,
+            "bridge": 18,
+            "defaultMs": 1411,
+            "queryMs": 1382,
+            "throughDefault": 9035,
+            "throughQuery": 10406,
+            "bytes": 16627384,
+            "workerPeakKiB": 256596
+          },
+          "C": {
+            "n": 3,
+            "browser": 7181,
+            "capture": 0,
+            "bridge": 4,
+            "defaultMs": 0,
+            "queryMs": 0,
+            "throughDefault": 7181,
+            "throughQuery": 7181,
+            "bytes": 0,
+            "workerPeakKiB": null
+          },
+          "D": {
+            "n": 3,
+            "browser": 7829,
+            "capture": 479,
+            "bridge": 32,
+            "defaultMs": 1436,
+            "queryMs": 1394,
+            "throughDefault": 9239,
+            "throughQuery": 10633,
+            "bytes": 17844517,
+            "workerPeakKiB": 296992
+          }
+        },
+        "pairedMs": {
+          "CminusBaseline": [
+            -130,
+            33,
+            184
+          ],
+          "BminusBaseline": [
+            3185,
+            3258,
+            3254
+          ],
+          "DminusBbrowser": [
+            133,
+            224,
+            215
+          ],
+          "DminusB": [
+            130,
+            227,
+            287
+          ],
+          "DminusC": [
+            3445,
+            3452,
+            3357
+          ]
+        }
+      }
+    }
+  }
+}

@@ -54,7 +54,7 @@ function totals(group) {
     result.controlEndpoint=count(active,'endpoint');
   }
   if (group[0].probe) {
-    result.top=records.map(x=>x.top.length);
+    result.top=records.map((x,i)=>group[i].error?null:x.top.length);
     result.blamedControls=count(slots.filter(s=>s.role!=='retired'),'blamed');
     result.blamedReleased=count(slots.filter(s=>!s.alive),'blamed');
     if (group[0].q) result.registeredOnMainPath=main.filter(s=>s.joins.length).length;
@@ -132,7 +132,7 @@ export function compile(sets) {
   }
   const sessionsTsv=[['case','version','mode','repeat','targetLive','peerLive','defaultClusters','targetDisplayed',
     'traceToTarget','nativeJoin','probeTop','browserMs','snapshotMs','bridgeMs','bytes','defaultMs','queryMs',
-    'throughDefaultMs','throughQueryMs','peakKiB','receipt','sidecar']];
+    'throughDefaultMs','throughQueryMs','peakKiB','receipt','sidecar','status']];
   const results={};
   for (const id of cases) {
     const rows=sessions.filter(r=>r.id===id).sort((a,b)=>a.rep-b.rep);
@@ -147,14 +147,15 @@ export function compile(sets) {
         const t=timing(r),e=totals([r]);
         sessionsTsv.push([id,side,r.arm,r.rep,e.retained,e.peerAlive,e.groups?.[0],e.mainOnPath,e.mainDirectTrace,
           e.registeredOnMainPath,e.top?.[0],t.browser,t.capture,t.bridge,t.bytes,t.defaultMs,t.queryMs,t.throughDefault,
-          t.throughQuery,t.workerPeakKiB,r.file,short(r.folder)]);
+          t.throughQuery,t.workerPeakKiB,r.file,short(r.folder),r.error??'complete']);
       }
     }
   }
   const bytes=sum(sessions,r=>timing(r).bytes);
   const current={version:1,inputs,excluded,base,started:start.start,
     finished:read(join(sets.at(-1)[0],'end.json')).finished,applications:start.inputs,runtime:start.runtime,memlab:start.memlab,
-    sessions:sessions.length,shots:sum(sessions,r=>r.meta.shots.length),bytes,batches,results};
+    sessions:sessions.length,partial:sessions.filter(r=>r.error).map(({file,name,error})=>({file,name,error})),
+    shots:sum(sessions,r=>r.meta.shots.length),bytes,batches,results};
   const traces=[['case','mode','repeat','subject','type','detail'],...sessions
     .filter(s=>s.side==='old').flatMap(excerpts)];
   return {'results.json':JSON.stringify(current,null,2)+'\n',

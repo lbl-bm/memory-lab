@@ -52,16 +52,22 @@ export function timing(r) {
     throughDefault:browser+(a?.ms??0),throughQuery:browser+(a?.ms??0)+(b?.ms??0),
     workerPeakKiB:Math.max(a?.maxRssKiB??0,b?.maxRssKiB??0)||null};
 }
-export const median=values=>[...values].sort((a,b)=>a-b)[Math.floor(values.length/2)];
+export function median(values) {
+  const sorted=values.filter(v=>v!==null).sort((a,b)=>a-b);
+  const i=Math.floor(sorted.length/2);
+  if (!sorted.length) return null;
+  return sorted.length%2?sorted[i]:(sorted[i-1]+sorted[i])/2;
+}
 export function costs(group) {
   const all=Object.fromEntries(['baseline','B','C','D'].map(arm=>[arm,group.filter(r=>r.arm===arm)
-    .sort((a,b)=>a.rep-b.rep).map(timing)]));
-  const paired=(a,b,key)=>all[a].map((v,i)=>v[key]-all[b][i][key]);
+    .sort((a,b)=>a.rep-b.rep).map(r=>r.error?null:timing(r))]));
+  const paired=(a,b,key)=>all[a].map((v,i)=>v && all[b][i]?v[key]-all[b][i][key]:null);
   const summary=Object.fromEntries(Object.entries(all).map(([arm,list])=>{
-    const med=key=>median(list.map(x=>x[key]));
-    return [arm,{browser:med('browser'),capture:med('capture'),bridge:med('bridge'),defaultMs:med('defaultMs'),
+    const complete=list.filter(Boolean);
+    const med=key=>median(complete.map(x=>x[key]));
+    return [arm,{n:complete.length,browser:med('browser'),capture:med('capture'),bridge:med('bridge'),defaultMs:med('defaultMs'),
       queryMs:med('queryMs'),throughDefault:med('throughDefault'),throughQuery:med('throughQuery'),
-      bytes:med('bytes'),workerPeakKiB:Math.max(...list.map(x=>x.workerPeakKiB))||null}];
+      bytes:med('bytes'),workerPeakKiB:Math.max(0,...list.map(x=>x?.workerPeakKiB??0))||null}];
   }));
   return {summary,pairedMs:{CminusBaseline:paired('C','baseline','browser'),
     BminusBaseline:paired('B','baseline','throughQuery'),DminusBbrowser:paired('D','B','browser'),
