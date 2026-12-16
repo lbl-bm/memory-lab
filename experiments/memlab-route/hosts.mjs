@@ -26,6 +26,8 @@ function change(dir,file,changes,imports=true) {
 const remember = '(globalThis.__mlRouteRefs ??= []).push(';
 const edits={
   VS02:[
+    ['return diff(page, row, policy, sample);','return diff(page, row, policy, sample, cdp);'],
+    ['function diff(page, row, { cycles, settle }, sample) {','function diff(page, row, { cycles, settle }, sample, cdp) {'],
     ['const ref = new WeakRef(obj);','const ref = new WeakRef(obj); '+remember+'ref);'],
     ["await keys(page, 'Control+k', 'Control+w');","if (cycle===cycles) await capture(cdp,'B');\n    await keys(page, 'Control+k', 'Control+w');"],
     ['row.cycles.push({ cycle, ids, live: await snapshot() });',`row.cycles.push({ cycle, ids, live: await snapshot() });
