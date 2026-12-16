@@ -1,5 +1,7 @@
 # Windows 探针证据校准
 
+本页保留原测量和 H01 的首次留出成绩。当前的 VS02、Handsontable 已知回归和复跑命令见[回调身份与持有关系](../callback-identity/README.md)。
+
 在仓库根目录运行以下 PowerShell 命令。沿用 [Code - OSS 本地材料和工具链](../decision/vscode-addon/README.md)，只跑 VS02。预检不下载源码、安装包或修改全局配置。缺少对应 Node、npm 锁或 Chrome 就停止。MemSafe 关闭。
 
 ```powershell

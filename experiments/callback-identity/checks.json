@@ -1,0 +1,75 @@
+{
+  "revision": "8646bcfda2a9bb8ed393fb8996f2f453ed3f94d1",
+  "baseline": "db0d2f2e9384889958f4dc5e28278d70026d839f",
+  "folder": "runs/test-b515f6ce51e14727b3ed567154a30bfc",
+  "method": "Clean Git archive. Local pnpm frozen offline install with scripts disabled. Replayed baseline suites in a separate export with the same lock and Node.",
+  "runtime": {
+    "mode": "Standard",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "chrome": "159.0.8154.59",
+    "memsafe": false
+  },
+  "logs": {
+    "install.log": {
+      "endedUTC": "2026-12-16T13:06:56.440Z",
+      "sha256": "b01cf181c853ecf7f8a5ed17e0c5edf722af0d579406c985e79421d68ae0f9d2"
+    },
+    "check.log": {
+      "endedUTC": "2026-12-16T13:06:56.847Z",
+      "sha256": "cddff8e0a5cc5e8e34372654338cc149a4e4188b95df72c7f55eed7f943a63ec"
+    },
+    "targeted.log": {
+      "endedUTC": "2026-12-16T13:06:58.217Z",
+      "sha256": "949c60d38f9f00a427d45844780cb2c8659671d0fa8ff03c1aff487010d82865",
+      "tests": 30,
+      "pass": 30,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 1087.6557
+    },
+    "all.log": {
+      "endedUTC": "2026-12-16T13:07:20.352Z",
+      "sha256": "900e7f8b1f7d880fb695fb205cb4128a5718723ad0cba4139137ab7ba53926c6",
+      "tests": 286,
+      "pass": 284,
+      "fail": 2,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 21597.874
+    },
+    "base-handoff.log": {
+      "endedUTC": "2026-12-16T13:07:53.088Z",
+      "sha256": "dd76d5c5a4a0be5c07e96d6ad02dfc181134248405d49c07e63a34090fed0033",
+      "tests": 8,
+      "pass": 6,
+      "fail": 2,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 9295.3537
+    },
+    "base-callback.log": {
+      "endedUTC": "2026-12-16T13:07:53.804Z",
+      "sha256": "dc411d43205a0745d6402152f30320720e1a9344ed27313c380bbb3352758640",
+      "tests": 9,
+      "pass": 3,
+      "fail": 6,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 621.6874
+    }
+  },
+  "blocked": {
+    "file": "test/handoff.test.mjs",
+    "lines": [
+      61,
+      159
+    ],
+    "cause": "Creating file symlinks fails with EPERM on this Windows host. Reproduced on the baseline."
+  }
+}
