@@ -1,0 +1,82 @@
+{
+  "revision": "482b49884f77ad0bf1ac0a8a077dc6a6df1fb9fc",
+  "baseline": "4d8771158e103511488d7410d80a1bb883e0c34e",
+  "method": "Clean Git archives, pnpm install --frozen-lockfile --offline --ignore-scripts. No changes to system settings.",
+  "commands": {
+    "targeted.log": "node --test test/timer-identity.test.mjs test/ownership.test.mjs test/callback-identity.test.mjs test/resource-observer.test.mjs test/vscode-addon.test.mjs",
+    "all.log": "pnpm test",
+    "base-handoff.log": "node --test test/handoff.test.mjs",
+    "check.log": "pnpm run check",
+    "before.log": "first five timer checks on the unchanged probe",
+    "verified.log": "experiments/timer-identity/verify.ps1",
+    "history.log": "experiments/callback-identity/verify.ps1"
+  },
+  "logs": {
+    "runs/test-timers-dd39d7edc6974cfe95efa0185a8ad216/install.log": {
+      "sha256": "a81096ef04040bd29689dca685da0c0175db413b97eea91df2ca515f1f43714d",
+      "endedUTC": "2026-12-16T14:19:29.188Z"
+    },
+    "runs/test-timers-dd39d7edc6974cfe95efa0185a8ad216/check.log": {
+      "sha256": "a05699e28ed4710106e78e2fb4603b752246460d41f594e4de44538a9323d98a",
+      "endedUTC": "2026-12-16T14:19:29.557Z"
+    },
+    "runs/test-timers-dd39d7edc6974cfe95efa0185a8ad216/targeted.log": {
+      "sha256": "89ac6f049e7276bffb89ed531670ca204a282ea1e156add4192a7103cc669a70",
+      "endedUTC": "2026-12-16T14:19:30.994Z",
+      "tests": 41,
+      "pass": 41,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 1170.6723
+    },
+    "runs/test-timers-dd39d7edc6974cfe95efa0185a8ad216/all.log": {
+      "sha256": "577e52b49139a6851180fe92af7347334f984bf66594ffbca32cb21a24929293",
+      "endedUTC": "2026-12-16T14:19:50.156Z",
+      "tests": 297,
+      "pass": 295,
+      "fail": 2,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 18669.1834,
+      "failure": "EPERM file symlink test/handoff.test.mjs lines 61 and 159"
+    },
+    "runs/test-timers-dd39d7edc6974cfe95efa0185a8ad216/base-install.log": {
+      "sha256": "af6242cdbd974b3ef01356122d72b6c07f9874f609de87ef593a7f2fa72aca6a",
+      "endedUTC": "2026-12-16T14:20:11.284Z"
+    },
+    "runs/test-timers-dd39d7edc6974cfe95efa0185a8ad216/base-handoff.log": {
+      "sha256": "e365c8d8404efcbe024397b13d2747a9877c8653c0247ff047397e0a0435964a",
+      "endedUTC": "2026-12-16T14:20:20.870Z",
+      "tests": 8,
+      "pass": 6,
+      "fail": 2,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 9493.9146,
+      "failure": "EPERM file symlink test/handoff.test.mjs lines 61 and 159"
+    },
+    "runs/timer-test-5ee8e737c01343ad9f759bd3ee79d7b6/before.log": {
+      "sha256": "f6f65d1eca0a823018dbb6bf12457720f6a263a28a5672346f1e6abe30da8fea",
+      "endedUTC": "2026-12-16T13:50:59.702Z",
+      "tests": 5,
+      "pass": 1,
+      "fail": 4,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 418.58
+    },
+    "runs/timer-test-5ee8e737c01343ad9f759bd3ee79d7b6/history.log": {
+      "sha256": "2082084055e7af64d325de2a4ba899b682c09213d006aef837a8a39f28e1c646",
+      "endedUTC": "2026-12-16T14:06:45.016Z"
+    },
+    "runs/timer-test-5ee8e737c01343ad9f759bd3ee79d7b6/verified.log": {
+      "sha256": "3d373fa7fb90c124aa2b94bb666bebfe72edc4420a60e197c107872fe23144ac",
+      "endedUTC": "2026-12-16T14:19:16.871Z"
+    }
+  }
+}

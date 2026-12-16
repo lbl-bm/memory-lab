@@ -1,5 +1,7 @@
 # Windows 本地校准
 
+复跑 Code - OSS、Handsontable 和 CodeMirror 5 的[定时器与回调身份回归](../experiments/timer-identity/README.md)，在仓库根目录运行 `.\experiments\timer-identity\run.ps1`。该入口单独锁定 Chrome 159.0.8154.59，需要本机上游缓存。下方命令仍使用自有校准原来的配置。
+
 在仓库根目录用 PowerShell 运行。标准配置锁定 Node 24.13.0、pnpm 10.15.0 和 Google Chrome 158.0.8127.109。Chrome 不在常规位置时，在当前会话设置 `$env:MEMORY_LAB_CHROME`。版本升级后复制 standard.json 并调整版本，用 `-Manifest` 传入副本，两组必须共用同一份配置。
 
 ```powershell
