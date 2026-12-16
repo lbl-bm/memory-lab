@@ -1,7 +1,7 @@
 # Preserve the byte digests observed in the independent sessions.
 PROCEDURE.md -text
-reproduce.md -text
+reproduce.md -text whitespace=cr-at-eol
 # The sealed script ends with a separate CRLF after the final LF.
 run.mjs -text whitespace=cr-at-eol,-blank-at-eof
-key.json -text
+key.json -text whitespace=cr-at-eol
 tools.json -text whitespace=cr-at-eol

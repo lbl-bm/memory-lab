@@ -22,5 +22,13 @@ try {
         $newDir = Join-Path 'runs' $data.current.inputs.run
         node.exe "$PSScriptRoot/review.mjs" $baseDir $newDir $Cache
         if ($LASTEXITCODE) { throw 'Regression receipts differ' }
+        node.exe "$PSScriptRoot/transfer/review.mjs"
+        if ($LASTEXITCODE) { throw 'Independent transfer receipts differ' }
+        $checks = Get-Content -LiteralPath "$PSScriptRoot/checks.json" -Raw | ConvertFrom-Json
+        foreach ($log in $checks.logs.PSObject.Properties) {
+            $file = Join-Path $checks.folder $log.Name
+            if ((Get-FileHash -LiteralPath $file).Hash -ne $log.Value.sha256) { throw "Changed log $file" }
+            if ($log.Value.tests) { Write-Host "$file $($log.Value.pass)/$($log.Value.tests)" }
+        }
     }
 } finally { Pop-Location }

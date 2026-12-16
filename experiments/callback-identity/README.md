@@ -2,6 +2,8 @@
 
 Handsontable（H01）和 Code - OSS（VS02）均为[已知回归](cases.json)。两题各 3 次旧版 Chrome 会话都在第一名给出已核实的责任引用。修复版均未指认合法同伴。H01 [原留出成绩](../probe-evidence/h01.json)仍为 0/3。本轮结果不能计入迁移成绩。
 
+[新留出题 H02](transfer/README.md) 在 CodeMirror 5 上复现，修复版释放，定位 0/3。未达到 2/3 的迁移门槛。没有与 Meta MemLab 比较。
+
 ## 在 Windows 复跑
 
 在仓库根目录使用 PowerShell。保留本机的 `runs` 输入缓存。以下入口先使用 `db0d2f2`，再使用[冻结探针](freeze.json) `454142f`。它创建新目录并打印 `comparison.json` 的位置。
@@ -10,7 +12,7 @@ Handsontable（H01）和 Code - OSS（VS02）均为[已知回归](cases.json)。
 .\experiments\callback-identity\verify.ps1 -Run
 ```
 
-去掉 `-Run` 可直接复核[这次的两组回执](regressions.json)。只跑单题可用 `.\experiments\callback-identity\run.ps1 -CaseId H01` 或 `-CaseId VS02`，单题采集不代替两题配对核验。历史回执另用 `.\experiments\probe-evidence\verify.ps1`，它从旧提交加载当初的评分器。
+去掉 `-Run` 可在原机复核[这次的两组回执](regressions.json)、独立留出题回执及测试日志。这个复核入口退出码为 0 表示记录一致，H02 的成绩仍是未命中。只跑单题可用 `.\experiments\callback-identity\run.ps1 -CaseId H01` 或 `-CaseId VS02`，单题采集不代替两题配对核验。历史回执另用 `.\experiments\probe-evidence\verify.ps1`，它从旧提交加载当初的评分器。
 
 - [运行环境](runtime.json)固定于 Windows、Node 24.13.0、pnpm 10.15.0、Chrome 159.0.8154.59。已安装的 Chrome 从历史测量的 158 更新到 159，两组都用 159 实测。全程 Standard，MemSafe 关闭。独立临时浏览器配置、启用沙箱、回环服务。预检失败就停止，不切换全局版本。
 - 干净检出需先运行 `pnpm.cmd install --frozen-lockfile --ignore-scripts`。准备 [VS02 缓存](../decision/vscode-addon/README.md) 时只需 `runs/code-pairs`、对应两版源码与锁定依赖、独立 Node 22.21.1 和 npm 10.9.4。准备 [H01 材料](../probe-evidence/README.md) 时用已锁定的两个 Git 树，各核对 2200 个文件。可以用 `-Cache` 指定含 `tree.git`、`sealed-old` 和 `sealed-fixed` 的目录。入口不下载应用源码，不自动启动 CI。

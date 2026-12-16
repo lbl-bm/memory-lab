@@ -1,0 +1,411 @@
+{
+  "case": "H02",
+  "probe": "454142fe610b31f678eef8c2c4237c20754f802f",
+  "cache": "setter-9d2d6efd2e8a44f19a2819921e8bb478",
+  "version": {
+    "mode": "Standard",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "chrome": "159.0.8154.59",
+    "memsafe": false
+  },
+  "script": "aa846a0588844c52bcbd5bd90dadf17e63e3c04273b2512a9c054755391d9d9f",
+  "reproduced": true,
+  "released": true,
+  "parity": true,
+  "controls": true,
+  "profiles": 12,
+  "required": 2,
+  "status": "miss",
+  "hits": 0,
+  "grades": {
+    "residualEditor": 3,
+    "first": 0,
+    "topThree": 0,
+    "primary": 0,
+    "second": 0,
+    "cause": 0,
+    "blamedControl": 0
+  },
+  "resourceSlots": [
+    "setup",
+    "warmup",
+    "return-1",
+    "return-2",
+    "return-3",
+    "followup"
+  ],
+  "intervals": [
+    "received",
+    "retained",
+    "exported"
+  ],
+  "old": {
+    "dir": "before",
+    "sha": "147a2f916c9c40902ab126fff284e0f87f4258e1",
+    "tree": "ad7db83f908e7d80423510e958851eed0b0368c7",
+    "files": 69,
+    "manifest": "0962d6b634706c90c8f5785cce738b1b81ba0c0d8f78c6b848310a0f49d2bf93",
+    "plan": "5ce178503c82b45d0d40c0acf979ae8c29fc0d5ca1795ffdaceb3899cbc99aa9",
+    "frozenAt": "2026-12-16T13:17:15.819Z",
+    "started": "2026-12-16T13:17:27.544Z",
+    "checkedAt": "2026-12-16T13:17:57.854Z",
+    "off": 5003,
+    "on": 5035,
+    "deltaMs": 32,
+    "sessions": [
+      {
+        "name": "off-1",
+        "ms": 5060,
+        "editor": 3,
+        "document": 3,
+        "facts": "7efa13f8924decaec507a6e66eafa7f0743f75c93a1e008f4ad6e1f567a14db1",
+        "checks": 13,
+        "active": 2
+      },
+      {
+        "name": "off-2",
+        "ms": 5003,
+        "editor": 3,
+        "document": 3,
+        "facts": "7efa13f8924decaec507a6e66eafa7f0743f75c93a1e008f4ad6e1f567a14db1",
+        "checks": 13,
+        "active": 2
+      },
+      {
+        "name": "off-3",
+        "ms": 4955,
+        "editor": 3,
+        "document": 3,
+        "facts": "7efa13f8924decaec507a6e66eafa7f0743f75c93a1e008f4ad6e1f567a14db1",
+        "checks": 13,
+        "active": 2
+      },
+      {
+        "name": "on-1",
+        "ms": 5035,
+        "editor": 3,
+        "document": 3,
+        "facts": "7efa13f8924decaec507a6e66eafa7f0743f75c93a1e008f4ad6e1f567a14db1",
+        "checks": 13,
+        "active": 2,
+        "probe": {
+          "top": [],
+          "prediction": "2ef54cb04dd3150ad8560e6ca9805f2448926ecce6a2773550dbbf5a49711b26",
+          "verifiedSites": 0,
+          "insufficient": 6,
+          "protectedWrites": 0,
+          "used": {
+            "resources": 144,
+            "events": 496,
+            "identitiesUpperBound": 312
+          },
+          "resourceSlots": [
+            53,
+            47,
+            44,
+            0,
+            0,
+            0
+          ],
+          "intervals": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "nativeDrops": 72
+        }
+      },
+      {
+        "name": "on-2",
+        "ms": 5006,
+        "editor": 3,
+        "document": 3,
+        "facts": "7efa13f8924decaec507a6e66eafa7f0743f75c93a1e008f4ad6e1f567a14db1",
+        "checks": 13,
+        "active": 2,
+        "probe": {
+          "top": [],
+          "prediction": "2ef54cb04dd3150ad8560e6ca9805f2448926ecce6a2773550dbbf5a49711b26",
+          "verifiedSites": 0,
+          "insufficient": 6,
+          "protectedWrites": 0,
+          "used": {
+            "resources": 144,
+            "events": 498,
+            "identitiesUpperBound": 312
+          },
+          "resourceSlots": [
+            53,
+            47,
+            44,
+            0,
+            0,
+            0
+          ],
+          "intervals": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "nativeDrops": 72
+        }
+      },
+      {
+        "name": "on-3",
+        "ms": 5042,
+        "editor": 3,
+        "document": 3,
+        "facts": "7efa13f8924decaec507a6e66eafa7f0743f75c93a1e008f4ad6e1f567a14db1",
+        "checks": 13,
+        "active": 2,
+        "probe": {
+          "top": [],
+          "prediction": "2ef54cb04dd3150ad8560e6ca9805f2448926ecce6a2773550dbbf5a49711b26",
+          "verifiedSites": 0,
+          "insufficient": 6,
+          "protectedWrites": 0,
+          "used": {
+            "resources": 144,
+            "events": 496,
+            "identitiesUpperBound": 312
+          },
+          "resourceSlots": [
+            53,
+            47,
+            44,
+            0,
+            0,
+            0
+          ],
+          "intervals": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "nativeDrops": 72
+        }
+      }
+    ]
+  },
+  "fixed": {
+    "dir": "driver",
+    "sha": "2250b4a848974c3b2b0a9b1aec1ed8dea83d6d9d",
+    "tree": "c984e3ffcd08f14df9910e9ce799c6a6d11f2ca8",
+    "files": 69,
+    "manifest": "adf5605a98b1b739eda06e14c40f65910a64f783be35094f85ec560ac5daae89",
+    "plan": "b962c78dd9a75a9f97fc5751c5c7204cc15f1c2c2c299866c3211e692435f17d",
+    "frozenAt": "2026-12-16T13:18:47.059Z",
+    "started": "2026-12-16T13:18:47.636Z",
+    "checkedAt": "2026-12-16T13:19:18.363Z",
+    "off": 4978,
+    "on": 5054,
+    "deltaMs": 76,
+    "sessions": [
+      {
+        "name": "off-1",
+        "ms": 4978,
+        "editor": 0,
+        "document": 0,
+        "facts": "b9a8daf712ce86b710e701e6a3a20230d570f1ab3526c55b9a2b61b114f203b3",
+        "checks": 13,
+        "active": 2
+      },
+      {
+        "name": "off-2",
+        "ms": 4925,
+        "editor": 0,
+        "document": 0,
+        "facts": "b9a8daf712ce86b710e701e6a3a20230d570f1ab3526c55b9a2b61b114f203b3",
+        "checks": 13,
+        "active": 2
+      },
+      {
+        "name": "off-3",
+        "ms": 4993,
+        "editor": 0,
+        "document": 0,
+        "facts": "b9a8daf712ce86b710e701e6a3a20230d570f1ab3526c55b9a2b61b114f203b3",
+        "checks": 13,
+        "active": 2
+      },
+      {
+        "name": "on-1",
+        "ms": 5054,
+        "editor": 0,
+        "document": 0,
+        "facts": "b9a8daf712ce86b710e701e6a3a20230d570f1ab3526c55b9a2b61b114f203b3",
+        "checks": 13,
+        "active": 2,
+        "probe": {
+          "top": [],
+          "prediction": "30bb0b5495e596fcfeaf72ddf76138eb0c3560ebd5bb833749732b83b44c4d03",
+          "verifiedSites": 0,
+          "insufficient": 6,
+          "protectedWrites": 0,
+          "used": {
+            "resources": 144,
+            "events": 227,
+            "identitiesUpperBound": 326
+          },
+          "resourceSlots": [
+            53,
+            39,
+            36,
+            16,
+            0,
+            0
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "nativeDrops": 76
+        }
+      },
+      {
+        "name": "on-2",
+        "ms": 4964,
+        "editor": 0,
+        "document": 0,
+        "facts": "b9a8daf712ce86b710e701e6a3a20230d570f1ab3526c55b9a2b61b114f203b3",
+        "checks": 13,
+        "active": 2,
+        "probe": {
+          "top": [],
+          "prediction": "30bb0b5495e596fcfeaf72ddf76138eb0c3560ebd5bb833749732b83b44c4d03",
+          "verifiedSites": 0,
+          "insufficient": 6,
+          "protectedWrites": 0,
+          "used": {
+            "resources": 144,
+            "events": 235,
+            "identitiesUpperBound": 325
+          },
+          "resourceSlots": [
+            53,
+            40,
+            36,
+            15,
+            0,
+            0
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "nativeDrops": 72
+        }
+      },
+      {
+        "name": "on-3",
+        "ms": 5074,
+        "editor": 0,
+        "document": 0,
+        "facts": "b9a8daf712ce86b710e701e6a3a20230d570f1ab3526c55b9a2b61b114f203b3",
+        "checks": 13,
+        "active": 2,
+        "probe": {
+          "top": [],
+          "prediction": "30bb0b5495e596fcfeaf72ddf76138eb0c3560ebd5bb833749732b83b44c4d03",
+          "verifiedSites": 0,
+          "insufficient": 6,
+          "protectedWrites": 0,
+          "used": {
+            "resources": 144,
+            "events": 227,
+            "identitiesUpperBound": 324
+          },
+          "resourceSlots": [
+            55,
+            39,
+            36,
+            14,
+            0,
+            0
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "nativeDrops": 82
+        }
+      }
+    ]
+  }
+}

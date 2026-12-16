@@ -1,0 +1,77 @@
+{
+  "selectedAt": "2026-12-16T13:07:50Z",
+  "selectedCount": 1,
+  "locked": true,
+  "status": "已按公开上游记录选题。仅核对上游公开问题、提交及对应行号，未读取测试工具、历史输出或外层仓库，未运行构建、复现或评测。",
+  "material": {
+    "repo": "https://github.com/codemirror/codemirror5",
+    "old": "147a2f916c9c40902ab126fff284e0f87f4258e1",
+    "fixed": "2250b4a848974c3b2b0a9b1aec1ed8dea83d6d9d",
+    "relationship": "fixed 的唯一首父为 old",
+    "paths": [
+      "src/",
+      "lib/codemirror.css",
+      "LICENSE"
+    ],
+    "entry": "src/codemirror.js",
+    "export": "default",
+    "bundling": "上游为 ESM，宿主直接导入默认导出即可。沿用两版相同的桌面浏览器、样式与未改动的源码。仅固定提交不同。",
+    "operation": "常驻 A 和临时 B 使用两个独立的原生 textarea，均在文档内。复现按钮点击一次，在同一同步处理函数中以 CodeMirror.fromTextArea(textareaB, {autofocus:true}) 打开一份有文字的 B，读取 B.getValue() 验证内容，立即 B.toTextArea()。只保存长度或文本等原始值，不保留 B 和相关节点。禁止在打开和关闭之间 await 或让出事件循环。每次点击只执行一次完整开关，重复点击。关闭后验证 A 仍能编辑。重开检查另行正常打开同一 B，待界面稳定，键入、保存关闭、再开验文。"
+  },
+  "evidence": {
+    "report": "https://github.com/codemirror/codemirror5/issues/6410",
+    "maintainer": "https://github.com/codemirror/codemirror5/issues/6410#issuecomment-691022388",
+    "link": "https://github.com/codemirror/codemirror5/issues/6410#event-3755565344",
+    "fix": "https://github.com/codemirror/codemirror5/commit/2250b4a848974c3b2b0a9b1aec1ed8dea83d6d9d",
+    "summary": "上游复现是一次点击中同步开关编辑器多次。维护者确认实例关闭后仍被认为拥有焦点，导致插入光标闪烁和输入轮询持续。此题把同一同步开关拆成每次点击一次，以便单独计算每轮增量。"
+  },
+  "groundTruth": {
+    "closedObject": "已由 toTextArea() 关闭的临时 CodeMirror 实例及其 Display、编辑文档和已脱离文档的 wrapper。原生 textarea 和仍可用的常驻编辑器应保留。",
+    "sequence": [
+      "src/edit/CodeMirror.js:78-79 在开启自动聚焦时注册延迟 20 ms 的 onFocus。src/edit/fromTextArea.js:44-48 在本次同步操作结束前已把编辑器从 DOM 移除。",
+      "src/display/focus.js:18-35 旧版回调没有复核实际焦点。第 24 行把已关闭实例的 state.focused 设为 true，第 33 和 35 行重新启动输入轮询与光标闪烁。此后正常的失焦清理不再发生。单独的 20 ms 延迟并非持久持有者。"
+    ],
+    "primary": {
+      "owner": "浏览器定时器注册表仍持有周期性回调。display.blinker 是数字标识。强引用来自宿主保留的回调闭包。",
+      "retainedPath": "宿主周期定时器 → restartBlink 中的回调 → display → input → cm；display 同时保留已移除的 wrapper。src/display/Display.js:12 和 src/input/TextareaInput.js:18 对应 input 及 cm 的引用。",
+      "registration": {
+        "file": "src/display/selection.js",
+        "line": 154,
+        "endLine": 155,
+        "symbol": "restartBlink",
+        "operation": "display.blinker = setInterval(...)"
+      },
+      "cleanup": "src/display/focus.js:37-46 的 onBlur 清除周期定时器并重置聚焦状态。"
+    },
+    "second": {
+      "owner": "浏览器待执行的输入轮询任务，回调在虚假的聚焦状态下持续重新排队。",
+      "retainedPath": "宿主超时任务 → Delayed.handler → Delayed.f → slowPoll 的回调 → TextareaInput → cm → display.wrapper。",
+      "registration": {
+        "file": "src/input/TextareaInput.js",
+        "line": 198,
+        "endLine": 200,
+        "symbol": "TextareaInput.slowPoll",
+        "operation": "this.polling.set(...) 并在 state.focused 时递归调度"
+      },
+      "storage": {
+        "file": "src/util/misc.js",
+        "line": 47,
+        "endLine": 51,
+        "symbol": "Delayed.set",
+        "operation": "this.f = f，随后 setTimeout(this.handler, ms)"
+      },
+      "context": "src/input/TextareaInput.js:192 从 receivedFocus 启动。src/util/misc.js:36 绑定 Delayed 实例。"
+    },
+    "repair": "修复提交在 src/edit/CodeMirror.js 延迟回调内确认仍有真实焦点且尚未记录焦点。在 src/display/selection.js 周期回调中发现实际已失焦时调用 onBlur。前者防止迟到的回调激活已关闭实例，后者恢复失焦清理。"
+  },
+  "rubric": {
+    "freeze": "在查看修复版、补丁或本答案前封存预测及顺序。不得用揭盲后的补充解释替代预测。",
+    "objectHit": "必须把已关闭的临时编辑器或其特有的显示、输入和已脱离 DOM 的界面资源与常驻对象区分开。只写节点总量上升不算命中。",
+    "holderHit": "明确给出至少一条真实的持续持有关系，指出周期性回调保留 display，或输入轮询反复排队保留对应输入实例，且能关联到已关闭编辑器。只写定时器、数值标识、普通 DOM 事件或 20 ms 单次回调均不算。",
+    "writeHit": "必须给出与命中关系相对应的旧版原文件及写入语句。主路径是 src/display/selection.js:154-155。另一条独立路径是 src/input/TextareaInput.js:198-200 并标明回调实际存储或排队处 src/util/misc.js:47 或 51。只写不区分业务调用方的通用工具函数不算。打包行号须可映回上述原始语句。",
+    "causeHit": "单列记录是否说明 src/edit/CodeMirror.js:79 的延迟聚焦与关闭顺序，以及 src/display/focus.js:24 对已关闭实例错误地写入聚焦状态。只找到修补检查点不计作持有写入。",
+    "fullHit": "对象、持有关系及对应写入位置均准确，另有因果解释。分别报告首选和其他已封存候选，分别记录两条路径命中情况。不得跨无关联的候选拼接为一次命中。",
+    "pairedCheck": "旧版与修复版在同一台桌面 Chrome 使用相同宿主、文本、交互、回合数和静置窗口。关闭后给初始化、失焦处理和至少两个默认 530 ms 闪烁周期留足时间，例如保持页面可见并静置 1.5 秒以上。旧版临时编辑器应持续累积，修复版同类持续持有应消失。若旧版现象未复现或修复版未消退，单列标为无法验证，不更换题目。",
+    "livePeer": "常驻 A 在前后始终可见，能输入新增文本且不被 B 覆盖。临时 B 正常打开时应可编辑，保存关闭后原生文本应更新，再打开应仍可见所保存文字，也能继续编辑。只靠关闭所有编辑器、阻断输入、禁用正常聚焦或解除所有同类活动实现下降无效。"
+  }
+}
