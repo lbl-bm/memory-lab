@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "vscode-addon",
+  "pin": "6fc12183d352b949da4644d81882e9bc319d2d9b",
+  "intake": "../cases.json",
+  "protocol": "../PLAN.md",
+  "partition": "known-calibration",
+  "mode": "Standard",
+  "memsafe": false,
+  "warmupCycles": 1,
+  "budget": {
+    "armMs": 120000
+  },
+  "builds": [
+    {
+      "id": "VS01",
+      "node": "24.18.0",
+      "repo": "code-oss"
+    },
+    {
+      "id": "VS02",
+      "node": "22.21.1",
+      "repo": "code-pairs"
+    },
+    {
+      "id": "VS03",
+      "node": "22.22.1",
+      "repo": "code-pairs"
+    }
+  ]
+}

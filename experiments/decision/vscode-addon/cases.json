@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "cases": [
+    {
+      "id": "VS01",
+      "project": "Code - OSS",
+      "family": "notebook-generation",
+      "status": "candidate",
+      "tier": "browser-required",
+      "baseline": "active-before-invalidation",
+      "setup": "Local two-cell notebook, keep it open",
+      "trigger": "Split the first cell at the line break",
+      "return": "Join the two parts",
+      "completion": "Original cell count and contents restored",
+      "sibling": "Edit the other cell, check undo and redo separately",
+      "negative": "Keep active cells and valid history"
+    },
+    {
+      "id": "VS02",
+      "project": "Code - OSS",
+      "family": "split-comparison",
+      "status": "candidate",
+      "tier": "browser-required",
+      "baseline": "before-open",
+      "setup": "Two fixed local text files, measure normal warmed cache",
+      "trigger": "Open side-by-side diff and split editor",
+      "return": "Close all editors",
+      "completion": "Empty editor area and original group count",
+      "sibling": "Reopen comparison and verify both texts",
+      "negative": "Exclude warmed cache and active views"
+    },
+    {
+      "id": "VS03",
+      "project": "Code - OSS",
+      "family": "timeline-visibility",
+      "status": "candidate",
+      "tier": "browser-required",
+      "baseline": "active-before-invalidation",
+      "setup": "One local resource in Explorer with Timeline expanded",
+      "trigger": "Rapidly switch sidebar away and back",
+      "return": "Return to Timeline on same resource",
+      "completion": "Ordinary UI visibility transition logged",
+      "sibling": "Refresh and verify current provider result",
+      "negative": "No direct component calls or active subscription counted"
+    },
+    {
+      "id": "VS-R01",
+      "project": "Code - OSS",
+      "family": "marker-clear",
+      "status": "known-regression",
+      "tier": "node",
+      "baseline": "before-open",
+      "setup": "Use pinned archive only",
+      "trigger": "Set and clear final entry",
+      "return": "Return to empty",
+      "completion": "Archived assertions",
+      "sibling": "Archived control",
+      "negative": "Exclude from browser, candidate and blind totals"
+    }
+  ]
+}

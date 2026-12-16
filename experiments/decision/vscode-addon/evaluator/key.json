@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "cases": [
+    {
+      "id": "VS01",
+      "upstream": [
+        "https://github.com/microsoft/vscode/pull/328208"
+      ],
+      "before": "667ea72312b066db30cd156ee0e44c8ea690a12b",
+      "fixed": "b9b1422f1276a1d6cd6309edc866f8086103ac2d",
+      "source": "src/vs/workbench/contrib/notebook/browser/viewModel/notebookViewModelImpl.ts",
+      "criterion": "Retired cell view identity, not model or legal undo data. Check obsolete membership in notebook local disposal store."
+    },
+    {
+      "id": "VS02",
+      "upstream": [
+        "https://github.com/microsoft/vscode/issues/286336",
+        "https://github.com/microsoft/vscode/pull/286385"
+      ],
+      "before": "2294cd06ff23310d8ac282c40654a0f0f7e700d4",
+      "fixed": "0a29012f26a80170293ed80cf39977b188dda4f1",
+      "source": "src/vs/editor/browser/widget/diffEditor/utils/editorGutter.ts",
+      "criterion": "Track retired gutter item views beyond warmed cache, not aggregate editor counts. Check disposal on gutter teardown."
+    },
+    {
+      "id": "VS03",
+      "upstream": [
+        "https://github.com/microsoft/vscode/pull/304668"
+      ],
+      "before": "3bafa7dc2a2e035e832f4c0a21e20dfcf2be8f81",
+      "fixed": "befae3eaffeb27dff48b00a22587bfc2eac73a72",
+      "source": "src/vs/workbench/contrib/timeline/browser/timelinePane.ts",
+      "criterion": "Require repeated visible without intervening hide in ordinary UI. Check prior active-editor/focus subscriptions, not just the store."
+    },
+    {
+      "id": "VS-R01",
+      "upstream": [
+        "https://github.com/microsoft/vscode/issues/346501"
+      ],
+      "archive": "72e280b",
+      "entry": "experiments/map-slots/",
+      "before": null,
+      "fixed": null,
+      "criterion": "MarkerService final removal, retained outer map slot. Known probe tuning regression only."
+    }
+  ]
+}
