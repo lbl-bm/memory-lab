@@ -1,0 +1,188 @@
+{
+  "mode": "known-case review by one Codex context with prior answer knowledge",
+  "order": [
+    "default",
+    "target",
+    "probe",
+    "combined"
+  ],
+  "rows": [
+    {
+      "id": "H01",
+      "step": "default",
+      "ranking": [
+        "themes/engine/manager.js:142 + themes/engine/builder.js:190"
+      ],
+      "note": "One of two representative paths in every run goes through the private #listeners Set, closure, ThemeManager, and a detached style. Do not blame another path that traverses weak map metadata. No coverage of every target from a single representative.",
+      "time": "2026-12-16T15:54:16.261Z",
+      "path": "runs/route-k6Lavi/H01-default.json",
+      "sha256": "6c9a9581b4f74a85d152aeb49cd815efddaa45fab37382e4b29b0a79eb841bf2"
+    },
+    {
+      "id": "H01",
+      "step": "target",
+      "ranking": [
+        "themes/engine/manager.js:142 + themes/engine/builder.js:190"
+      ],
+      "note": "Each queried grid path has a conditional WeakMap step and is rejected. Each manager instead has a path via private listener set and callback with function at generated grid.js:43819, and its own hot strong property matches the corresponding grid's incoming edge (all 9). Site is inferred from old code.",
+      "time": "2026-12-16T15:54:35.139Z",
+      "path": "runs/route-k6Lavi/H01-target.json",
+      "sha256": "c8a171d7cbd2613ee56a9da87685e60de7d7300f8e73d7664e2b6db6fc17ea70"
+    },
+    {
+      "id": "H01",
+      "step": "probe",
+      "ranking": [
+        "themes/engine/manager.js:142 + themes/engine/builder.js:190"
+      ],
+      "note": "Identical member ID at registration, private Set storage and final observation, with exact receiver and related hot grid. All three generations covered each time.",
+      "time": "2026-12-16T15:54:43.266Z",
+      "path": "runs/route-k6Lavi/H01-probe.json",
+      "sha256": "6d02be66d51652a41abb3d50fe5cef284bc00c70187eb61d3ffd8751bd6b1a6c"
+    },
+    {
+      "id": "H01",
+      "step": "combined",
+      "ranking": [
+        "themes/engine/manager.js:142 + themes/engine/builder.js:190"
+      ],
+      "note": "Exact tagged registration and storage plus heap evidence through the same manager and hot grid for all 9. Do not equate private probe callback IDs with raw heap IDs.",
+      "time": "2026-12-16T15:54:50.727Z",
+      "path": "runs/route-k6Lavi/H01-combined.json",
+      "sha256": "aabaa262749fcd6c175a72ba106479f637f1f90b71faebc5a09c39920b7f02f4"
+    },
+    {
+      "id": "H02",
+      "step": "default",
+      "ranking": [
+        "src/display/selection.js:154"
+      ],
+      "note": "Representative path from DOMTimer through anonymous closure captures display and reaches display.input and detached textarea in each session. Only repeated interval with that capture. No exact editor identity or requeue proven from the displayed fragment.",
+      "time": "2026-12-16T15:52:20.408Z",
+      "path": "runs/route-k6Lavi/H02-default.json",
+      "sha256": "1b4b78e3aa9e1062dda13d78681174742faa08ead404ce5097826c0d0fb7393d"
+    },
+    {
+      "id": "H02",
+      "step": "target",
+      "ranking": [
+        "src/display/selection.js:154"
+      ],
+      "note": "9/9 closures at generated off.js:2842:9 inside the blinker interval, through display.scrollbars.cm to the retired instances. No observation of recursive requeue on these one-path queries. One correct source/holder path; partial with respect to two-path requirement.",
+      "time": "2026-12-16T15:52:43.408Z",
+      "path": "runs/route-k6Lavi/H02-target.json",
+      "sha256": "8671ce8de23f1f966a7b3df770bf384f7bffb68e231a8997e14518fd75ee2d62"
+    },
+    {
+      "id": "H02",
+      "step": "probe",
+      "ranking": [
+        "src/display/selection.js:154",
+        "src/input/TextareaInput.js:198 + src/util/misc.js:51"
+      ],
+      "note": "Both the blink interval and requeued task have same-target, source-tagged evidence for three generations across three runs. Parent/new tickets change with same identity.",
+      "time": "2026-12-16T15:52:54.990Z",
+      "path": "runs/route-k6Lavi/H02-probe.json",
+      "sha256": "2aae5bfb590e0c71e69c1f4c3883b70b7a76b3daf4149b1b33ac3e4d3587fe3d"
+    },
+    {
+      "id": "H02",
+      "step": "combined",
+      "ranking": [
+        "src/display/selection.js:154",
+        "src/input/TextareaInput.js:198 + src/util/misc.js:51"
+      ],
+      "note": "Query validates a current path through display.scrollbars.cm to each editor. Source-tagged blink and live recursive poll are established by the probe. No join between its private timer-lane callback IDs and heap IDs; the declared editor is common.",
+      "time": "2026-12-16T15:53:03.557Z",
+      "path": "runs/route-k6Lavi/H02-combined.json",
+      "sha256": "6eb43ccd2b6ceb2482a260c057788d55142b6c8689a3fc9bc1ad7c0881875885"
+    },
+    {
+      "id": "H03",
+      "step": "default",
+      "ranking": [
+        "src/parts/events.js:76"
+      ],
+      "note": "Three representative paths each have DOMTimer, native_bind and bound_this to one editor. Only one bound interval in old source. Timeout alternatives also exist. Infer the registration, not its exact runtime execution. Reader knows historical answer.",
+      "time": "2026-12-16T15:46:27.809Z",
+      "path": "runs/route-k6Lavi/H03-default.json",
+      "sha256": "02c4a2a752b54390db322fd894082f5133f6f018eea9ee9b7968d0a38a5dbbf9"
+    },
+    {
+      "id": "H03",
+      "step": "target",
+      "ranking": [
+        "src/parts/events.js:76"
+      ],
+      "note": "9/9 retired, DOMTimer → ScheduledAction → V8Function → native_bind → bound_this. Bound function observeOriginalInputValue on all paths. The only call site binds it at events.js:76. This is a verified retainer and a unique source explanation. No observed source-tagged registration.",
+      "time": "2026-12-16T15:46:50.673Z",
+      "path": "runs/route-k6Lavi/H03-target.json",
+      "sha256": "4d2bb89039b9d80aa0d2b31335f8dc25205172385075373c2e5a1f30e5e558e7"
+    },
+    {
+      "id": "H03",
+      "step": "probe",
+      "ranking": [],
+      "note": "All top lists empty. Each launch has 5 interval registrations with no site and stateCertain=false. Cannot pair them to the three closed instances on these logs. Abstain.",
+      "time": "2026-12-16T15:47:15.525Z",
+      "path": "runs/route-k6Lavi/H03-probe.json",
+      "sha256": "235ba37dc131778eb09955a7284ba0d778f6d75ee5c7751eaf5004d818557af4"
+    },
+    {
+      "id": "H03",
+      "step": "combined",
+      "ranking": [
+        "src/parts/events.js:76"
+      ],
+      "note": "All 9 registered interval callbacks and wrappers line up with distinct live paths through bound_this to retired drafts. Binding source unique by reading old code, but registrationSiteId=null and stateCertain=false. No runtime source site attributed; released counterparts not matched after death.",
+      "time": "2026-12-16T15:47:39.272Z",
+      "path": "runs/route-k6Lavi/H03-combined.json",
+      "sha256": "ab9039ce4d565537bfe4371dcdf25bb9cc12ba8f5abc95fa9e6de23d3efa83d0"
+    },
+    {
+      "id": "VS02",
+      "step": "default",
+      "ranking": [],
+      "note": "Nine or ten clusters including detached editor decorations and CSS. None of the displayed paths identifies which generation of the split view survived or links it to a precise retaining write. Do not blame a visible cache.",
+      "time": "2026-12-16T16:05:37.193Z",
+      "path": "runs/route-k6Lavi/VS02-default.json",
+      "sha256": "f2afe04e6ca09aa26094aea15df110a69f36b56a0b5c204f7f5228a08adc2a7f"
+    },
+    {
+      "id": "VS02",
+      "step": "target",
+      "ranking": [
+        "src/vs/platform/actions/browser/toolbar.ts:382 + src/vs/editor/browser/widget/diffEditor/features/gutterFeature.ts:258",
+        "src/vs/editor/browser/widget/diffEditor/utils/editorGutter.ts:119"
+      ],
+      "note": "All nine paths through ActionViewItemService._onDidChange → listener → options.toolbarOptions.primaryGroup → DiffToolBar. Prefix runs through lab to the workbench service. The actual service membership is observed, independent production root unproved. EditorGutter.views.set and owner teardown lines 64–68 are logical suspects from source alone, absent in the heap path. Do not claim that this path observed the same menu-items listener.",
+      "time": "2026-12-16T16:06:25.577Z",
+      "path": "runs/route-k6Lavi/VS02-target.json",
+      "sha256": "3e7e01fe339dbe58ae7caf13464341933dd8fa659a2e0b3e28c7327263a7a25f"
+    },
+    {
+      "id": "VS02",
+      "step": "probe",
+      "ranking": [
+        "src/vs/editor/browser/widget/diffEditor/utils/editorGutter.ts:119 + src/vs/editor/browser/widget/diffEditor/features/gutterFeature.ts:276",
+        "src/vs/editor/browser/widget/diffEditor/features/gutterFeature.ts:276"
+      ],
+      "note": "Three sessions each link the three retired instances to the view map, owner cleanup entry and retained menu-items callback. Warm split and reusable original excluded.",
+      "time": "2026-12-16T16:06:36.339Z",
+      "path": "runs/route-k6Lavi/VS02-probe.json",
+      "sha256": "0ecb32bf17728af5e2d4071be18dce3c9e20df923f5325584cd23a7c4704a4a4"
+    },
+    {
+      "id": "VS02",
+      "step": "combined",
+      "ranking": [
+        "src/vs/editor/browser/widget/diffEditor/utils/editorGutter.ts:119 + src/vs/editor/browser/widget/diffEditor/features/gutterFeature.ts:276",
+        "src/vs/platform/actions/browser/toolbar.ts:382 + src/vs/editor/browser/widget/diffEditor/features/gutterFeature.ts:258"
+      ],
+      "note": "Different edges on the same view. The probe verifies map write at 119 and a live menu-items callback at 276. Graph shows another service-side retainer. Third fixed combination has valid survival/reopen and missing probe projection, excluded only from that verification.",
+      "time": "2026-12-16T16:06:47.619Z",
+      "path": "runs/route-k6Lavi/VS02-combined.json",
+      "sha256": "f14e8e950ed58f48388e7d3d929269bc9e29a593e3f41c6b9ad87f0282de178f"
+    }
+  ]
+}

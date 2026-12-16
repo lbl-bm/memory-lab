@@ -3,6 +3,11 @@ import assert from 'node:assert/strict';
 import { displayed,identify,locations } from '../experiments/memlab-route/graph.mjs';
 import { auditSlots } from '../experiments/memlab-route/receipts.mjs';
 import { costs,evidence,joins,route } from '../experiments/memlab-route/evidence.mjs';
+import { observationMeter } from '../src/observation-meter.mjs';
+import { ownershipObserver,nativeBudget } from '../src/ownership-observer.mjs';
+import { installResourceObserver } from '../src/resource-observer.mjs';
+import { markWrites,writePlugin } from '../src/write-sites.mjs';
+import { projection } from '../src/ownership-report.mjs';
 
 test('only numbered representative path nodes count, not side properties, counts or arbitrary IDs',()=>{
   const p=displayed([{
@@ -71,4 +76,39 @@ test('a failed projection cannot silently lower a reported cost or supply a matc
   assert.equal(result.summary.D.n,2);
   assert.equal(result.summary.D.throughQuery,50);
   assert.deepEqual(result.pairedMs.DminusB,[0,0,null]);
+});
+
+test('an end-of-life journal agrees with same-turn counters but not a meter read after a late delivery',()=>{
+  const meter=observationMeter(), jobs=[];
+  const realm={EventTarget:class extends EventTarget {},AbortSignal,
+    setTimeout:fn=>jobs.push(fn),clearTimeout(){},setInterval(){},clearInterval(){}};
+  const writes=realm.__mlWrites=ownershipObserver(meter);
+  const native=installResourceObserver({realm,registry:{sites:[]},epochId:'timing',meter,...nativeBudget});
+  const build={initialOptions:{},onLoad(){}};
+  writePlugin('.',[]).setup(build);
+  const tagged=markWrites('function queue(obj) { globalThis.setTimeout(() => { obj.done = true; },1); }','task.js');
+  const queue=new Function('globalThis',build.initialOptions.banner.js+'\n'+tagged.code+'\nreturn queue;')(realm);
+  meter.phase('return-3');
+  const subject={};
+  assert.ok(writes.watch(subject,native.trackObject(subject,'example'),'example'));
+  const read=()=>{
+    const journal=writes.snapshot(), n=native.report(), counts=meter.report();
+    const report={resources:n.resources.length,events:n.events.length,objects:n.objects.length};
+    return {journal,report,counts};
+  };
+  for (let i=0;i<32;i++) { queue(subject); jobs[i](); }
+  queue(subject);
+  queue(subject);
+  meter.phase('followup');
+  const end=read();
+  assert.equal(end.journal.timers.rows.length,34);
+  delete realm.__mlWrites;
+  meter.phase('reopen');
+  jobs[32]();
+  // Only one journal read is allowed. The old host read the meter much later.
+  const late=meter.report();
+  assert.equal(late['return-3'].timerRecords.setTimeout.kept,33);
+  assert.equal(late['return-3'].timerGaps['history-evicted'].dropped,1);
+  assert.throws(()=>projection(late,end.report,end.journal),/report-mismatch:timerRecords/);
+  assert.ok(projection(end.counts,end.report,end.journal));
 });
