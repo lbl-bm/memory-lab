@@ -67,6 +67,9 @@ const build = async options => {
   return built;
 };
 const src = join(root, 'src');
+const sites = [];
+const instrumentation = process.argv[6] === '--writes'
+  ? [(await import('../../../src/write-sites.mjs')).writePlugin(root, sites)] : [];
 const font = JSON.parse(readFileSync(join(root, 'remote/web/package-lock.json'))).packages['node_modules/@vscode/codicons'];
 const output = await build({
   stdin: { contents: readFileSync(new URL('host.ts', import.meta.url), 'utf8'), resolveDir: src, loader: 'ts' },
@@ -74,7 +77,7 @@ const output = await build({
   tsconfigRaw: { compilerOptions: { experimentalDecorators: true, useDefineForClassFields: false } },
   external: ['@microsoft/1ds-core-js', '@microsoft/1ds-post-js'],
   loader: { '.ttf': 'dataurl', '.svg': 'dataurl', '.png': 'dataurl', '.woff': 'dataurl' },
-  plugins: [{ name: 'locked-font', setup(b) {
+  plugins: [...instrumentation, { name: 'locked-font', setup(b) {
     b.onResolve({ filter: /codicon\.ttf$/ }, args => {
       if (existsSync(resolve(args.resolveDir, args.path))) return;
       return { path: args.path, namespace: 'font' };
@@ -86,6 +89,10 @@ const output = await build({
   } }],
 });
 const [js, css] = output.outputFiles.map(o => o.contents);
+if (instrumentation.length) {
+  sites.sort((a, b) => a.id.localeCompare(b.id));
+  writeFileSync(join(out, 'sites.json'), JSON.stringify(sites));
+}
 const layout = 'vs/workbench/services/keybinding/browser/keyboardLayouts/layout.contribution.win';
 const workerPath = 'vs/editor/common/services/editorWebWorkerMain';
 const extPath = 'vs/workbench/api/worker/extensionHostWorkerMain';

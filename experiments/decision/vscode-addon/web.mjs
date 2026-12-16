@@ -6,16 +6,22 @@ import { createServer } from 'node:http';
 import { once } from 'node:events';
 import { findBrowser, hash } from '../../../src/config.mjs';
 import { withDeadline } from '../../../src/deadline.mjs';
+import { projection, assessOwnership } from '../../../src/ownership-report.mjs';
 import assert from 'node:assert/strict';
 
-export function bundle(repo, sha, version) {
+export function bundle(repo, sha, version, writes = false) {
   const root = resolve('runs', sha);
   const tool = resolve('runs/oss-tools', 'node-v' + version + '-win-x64', 'node.exe');
   const out = mkdtempSync(resolve('runs', 'oss-build-'));
   try {
-    const data = JSON.parse(execFileSync(tool, [join(import.meta.dirname, 'build.mjs'), root, repo, sha, out],
+    const data = JSON.parse(execFileSync(tool, [join(import.meta.dirname, 'build.mjs'), root, repo, sha, out, ...(writes ? ['--writes'] : [])],
       { encoding: 'utf8', timeout: 180000, windowsHide: true, stdio: ['ignore', 'pipe', 'pipe'] }));
-    const app = { src: join(root, 'src'), layout: data.layout, workerPath: data.workerPath, data };
+    const app = { root, src: join(root, 'src'), layout: data.layout, workerPath: data.workerPath, data };
+    if (writes) {
+      const bytes = readFileSync(join(out, 'sites.json'));
+      app.sites = JSON.parse(bytes);
+      data.registry = { sha256: hash(bytes), size: app.sites.length };
+    }
     for (const [name, expected] of Object.entries(data.hashes)) {
       app[name] = readFileSync(join(out, name));
       assert.equal(hash(app[name]), expected);
@@ -34,6 +40,7 @@ export async function session(app, row, runtime, budget, fn) {
   const server = createServer((req, res) => {
     const path = req.url.split('?')[0];
     if (path === '/observer.mjs') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(readFileSync('src/resource-observer.mjs'));
+    if (path === '/ownership.mjs') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(readFileSync('src/ownership-observer.mjs'));
     if (path === '/meter.mjs') return res.writeHead(200, { 'Content-Type': 'text/javascript' }).end(readFileSync('src/observation-meter.mjs'));
     if (path === '/') return res.writeHead(200, { 'Content-Type': 'text/html' }).end(
       '<!doctype html><html style="height:100%"><link rel="icon" href="data:,"><link rel="stylesheet" href="/app.css"><body style="margin:0;height:100%"><script>globalThis.labCase="' + id + '";globalThis._VSCODE_FILE_ROOT=location.origin+"/"</script><script type="module" src="/app.js"></script></body></html>');
@@ -83,9 +90,20 @@ export async function session(app, row, runtime, budget, fn) {
       const { coverage, resources, events, objects } = lab.observer.report();
       if (!lab.meter) return { coverage };
       return { coverage, counts: lab.meter.report(),
-        report: { resources: resources.length, events: events.length, objects: objects.length },
-        exported: { resources: 0, events: 0, objects: 0 } };
+        report: { resources: resources.length, events: events.length, objects: objects.length } };
     }));
+    if (row.probe && app.sites) {
+      row.projection = projection(row.counts, row.report, row.journal);
+      const { verifyWrites } = await import('../../../src/write-sites.mjs');
+      row.sources = verifyWrites(row.journal, app.sites, app.js, file => readFileSync(join(app.root, file), 'utf8'));
+      const [warm, ...returns] = row.cycles;
+      row.lifecycle = [
+        ...warm.ids.map((label, i) => ({ label, role: i === 0 ? 'live' : 'warmup', phase: 'warmup', alive: row.live.includes(label) })),
+        ...returns.map(({ cycle, ids }) => ({ label: ids[1], role: 'retired', phase: 'return-' + cycle,
+          ended: row.actions, alive: row.live.includes(ids[1]) })),
+      ];
+      row.evidence = assessOwnership(row.journal, row.sources, row.lifecycle);
+    }
     assert.deepEqual(row.missing, [], 'Missing local asset');
     assert.equal(row.pageErrors, 0, 'Uncaught error in workbench');
 

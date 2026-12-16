@@ -3,7 +3,8 @@ const object = value => value !== null && ['object', 'function'].includes(typeof
 
 // Development-only same-realm adapter. Native callback identity changes while installed.
 // Metadata contains weak object identities; only native registrations retain callback wrappers.
-export function installResourceObserver({ realm = globalThis, registry, epochId, maxEvents = 2048, maxResources = 512, meter }) {
+export function installResourceObserver({ realm = globalThis, registry, epochId, maxEvents = 2048, maxResources = 512, maxObjects = 4096, meter, eventQuota }) {
+  if (!Number.isInteger(maxObjects) || maxObjects < 1 || maxObjects > 4096) throw Error('invalid-resource-observer-options');
   if (!epochId || !Array.isArray(registry?.sites) || !Number.isInteger(maxEvents) || maxEvents < 1 || maxEvents > 2048 || !Number.isInteger(maxResources) || maxResources < 1 || maxResources > 512) throw Error('invalid-resource-observer-options');
   const proto = realm.EventTarget.prototype, native = { addEventListener: proto.addEventListener, removeEventListener: proto.removeEventListener };
   for (const name of resourceOperations.slice(2)) native[name] = realm[name];
@@ -14,17 +15,18 @@ export function installResourceObserver({ realm = globalThis, registry, epochId,
     if (!object(value)) return null;
     let key = objectIds.get(value);
     if (!key) {
-      meter?.record('objects', role, objects.size >= 4096 ? 'dropped' : 'kept');
-      if (objects.size >= 4096) { dropped++; return null; }
+      meter?.record('objects', role, objects.size >= maxObjects ? 'dropped' : 'kept');
+      if (objects.size >= maxObjects) { dropped++; return null; }
       key = 'o' + nextObject++; objectIds.set(value, key); objects.set(key, { ref: new WeakRef(value), roles: new Set() });
     }
     objects.get(key).roles.add(role); return key;
   }
   function note(operation, resource, detail = {}) {
-    meter?.record('events', operation, events.length >= maxEvents ? 'dropped' : 'kept');
+    const full = events.length >= maxEvents || (eventQuota && events.length >= eventQuota(meter.current));
+    meter?.record('events', operation, full ? 'dropped' : 'kept');
     if (detail.outcome === 'registered') meter?.record('resources', operation, 'kept');
     if (detail.reason === 'resource-budget') meter?.record('resources', operation, 'dropped');
-    if (events.length >= maxEvents) { dropped++; return; }
+    if (full) { dropped++; return; }
     events.push({ sequence: events.length + 1, operation, siteId: currentSite, resourceId: resource?.id ?? null, ...detail });
   }
   function unknown(operation, reason) {
@@ -215,7 +217,7 @@ export function installResourceObserver({ realm = globalThis, registry, epochId,
         return { ...record, ...(unavailable ? { state: 'target-unavailable', lastObservedState: record.state } : {}), stateCertain: !unavailable && !(record.kind === 'listener' ? uncertainListeners : uncertainTimers) };
       });
       const unavailableActiveTargets = resources.filter(record => record.state === 'target-unavailable').length;
-      return { schemaVersion: '0.1.0', adapter: 'browser-resources', epochId, resources, declarations: declarations.map(value => ({ ...value })), events: events.map(event => ({ ...event })), objects: [...objects].map(([key, value]) => ({ id: key, roles: [...value.roles], weakResolution: value.ref.deref() === undefined ? 'cleared' : 'available' })), coverage: { completeWithinScope: unsupported === 0 && dropped === 0 && unavailableActiveTargets === 0, unsupported, dropped, unavailableActiveTargets, unknownSourceCalls, maxEvents, maxResources, maxObjects: 4096 },
+      return { schemaVersion: '0.1.0', adapter: 'browser-resources', epochId, resources, declarations: declarations.map(value => ({ ...value })), events: events.map(event => ({ ...event })), objects: [...objects].map(([key, value]) => ({ id: key, roles: [...value.roles], weakResolution: value.ref.deref() === undefined ? 'cleared' : 'available' })), coverage: { completeWithinScope: unsupported === 0 && dropped === 0 && unavailableActiveTargets === 0, unsupported, dropped, unavailableActiveTargets, unknownSourceCalls, maxEvents, maxResources, maxObjects },
         interpretation: 'Native registration semantics observed through a development adapter. Active/released/completed describe registration or timer execution, not object GC or certified retaining paths. Source unknown remains visible. Exotic options, nonfunction timers, pre-existing registrations and modified intrinsics are outside scope.' };
     },
     restore() {

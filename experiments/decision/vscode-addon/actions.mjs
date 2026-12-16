@@ -58,8 +58,16 @@ export async function actions(page, cdp, row, policy) {
   await cdp.send('HeapProfiler.enable');
   if (row.probe) await page.evaluate(async measure => {
     const { installResourceObserver } = await import('/observer.mjs');
-    if (measure) lab.meter = (await import('/meter.mjs')).observationMeter();
-    lab.observer = installResourceObserver({ registry: { sites: [] }, epochId: crypto.randomUUID(), meter: lab.meter });
+    let budget;
+    if (measure) {
+      lab.meter = (await import('/meter.mjs')).observationMeter();
+      if (globalThis.__mlPrepare) {
+        const { ownershipObserver, nativeBudget } = await import('/ownership.mjs');
+        globalThis.__mlWrites = lab.writes = ownershipObserver(lab.meter);
+        budget = nativeBudget;
+      }
+    }
+    lab.observer = installResourceObserver({ registry: { sites: [] }, epochId: crypto.randomUUID(), meter: lab.meter, ...budget });
   }, !!row.measure);
   await page.evaluate(() => {
     let next = 0;
@@ -67,6 +75,7 @@ export async function actions(page, cdp, row, policy) {
       const ref = new WeakRef(obj);
       const id = lab.observer?.trackObject(obj, String(++next));
       if (lab.observer && !id) throw Error('Object tracking budget exceeded');
+      lab.writes?.watch(obj, id, next);
       return { deref() {
         const value = ref.deref();
         if (id && lab.observer.resolve(id) !== value) throw Error('Probe and independent witness disagree');
@@ -144,12 +153,19 @@ async function diff(page, row, { cycles, settle }, sample) {
   await page.waitForTimeout(settle.followupMs);
   await sample(cycles);
   row.live = await snapshot();
+  if (row.measure && row.probe) row.journal = await page.evaluate(() => {
+    const journal = lab.writes?.snapshot();
+    globalThis.__mlWrites = undefined;
+    return journal;
+  });
   row.extra = row.live.filter(id => !row.cycles[0].ids.includes(id));
   row.actions = true;
   await phase('reopen');
   await open();
-  row.sibling = true;
   const [warm, ...measured] = row.cycles;
+  row.reopened = await page.evaluate(() => lab.ids.get(lab.gutters()[0][0].gutterItemView));
+  row.sibling = row.reopened === warm.ids[0];
+  assert.ok(row.sibling, 'Reopened pane differs from the warm control');
   const split = measured.map(c => c.ids[1]);
   assert.ok(measured.every(c => c.ids[0] === warm.ids[0]), 'Unstable cached pane');
   assert.equal(new Set([...warm.ids, ...split]).size, cycles + 2, 'Ambiguous split identity');

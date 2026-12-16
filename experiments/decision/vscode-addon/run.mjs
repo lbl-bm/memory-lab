@@ -5,6 +5,7 @@ import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { hash } from '../../../src/config.mjs';
 import { actions } from './actions.mjs';
 import { bundle, session } from './web.mjs';
+import { checkChain } from './evaluator/check-chain.mjs';
 
 const bytes = file => readFileSync(new URL(file, import.meta.url));
 const read = file => JSON.parse(bytes(file));
@@ -29,6 +30,8 @@ const result = { started: new Date().toISOString(), head: git('rev-parse','HEAD'
   runtime: { node: runtime.node, pnpm: runtime.pnpm, chrome: runtime.chrome, platform: process.platform },
   manifest, policy,
   digests: Object.fromEntries(['cases.json','manifest.json','host.ts','build.mjs','actions.mjs','web.mjs','run.mjs',
+    'evaluator/check-chain.mjs', '../../../src/observation-meter.mjs','../../../src/ownership-observer.mjs',
+    '../../../src/write-sites.mjs','../../../src/ownership-report.mjs',
     '../../../src/resource-observer.mjs','../../../src/runner.mjs'].map(name => [name, hash(bytes(name))])),
   cases: [] };
 const save = () => writeFileSync(output, JSON.stringify(result, null, 2) + '\n');
@@ -95,11 +98,33 @@ async function runCase(record, k) {
     return;
   }
   const on = [];
+  if (id === 'VS02') {
+    record.instrumented = {};
+    for (const side of sides) {
+      const start = performance.now();
+      apps[side] = bundle(repo, k[side], spec.node, true);
+      const data = apps[side].data;
+      assert.deepEqual(data.locks, record.builds[side].locks);
+      assert.equal(data.tree, record.builds[side].tree);
+      record.instrumented[side] = { sha: k[side], ...data, ms: Math.round(performance.now() - start) };
+      console.log(id, side, 'instrumented', data.registry.size);
+      save();
+    }
+  }
   for (const r of off) on.push(await trial(id, apps[r.side], r.side, true, r.repeat, record));
   if (on.some(r => !r.completed)) { record.reason = 'Probe-on incomplete'; return; }
-  record.parity = on.every((r, i) => good(r) && JSON.stringify([r.handles,r.returns,r.facts,r.cycles,r.live]) ===
-    JSON.stringify([off[i].handles,off[i].returns,off[i].facts,off[i].cycles,off[i].live]));
+  record.parity = on.every((r, i) => good(r) && JSON.stringify([r.handles,r.returns,r.facts,r.cycles,r.live,r.reopened]) ===
+    JSON.stringify([off[i].handles,off[i].returns,off[i].facts,off[i].cycles,off[i].live,off[i].reopened]));
   record.eventCoverage = on.every(r => r.coverage?.completeWithinScope);
+  if (id === 'VS02') {
+    for (const r of on) r.review = checkChain(r, k.source);
+    record.evidenceGate = record.parity && on.every(r => r.review.status === 'verified');
+    if (!record.evidenceGate) {
+      record.reason = 'Insufficient evidence or parity failure';
+      process.exitCode = 1;
+    } else record.reason = 'Known calibration only. Matched ownership evidence verified. Native event coverage is partial.';
+    return;
+  }
   if (!record.parity) record.reason = 'Probe parity failed';
   else if (!record.eventCoverage) record.reason = 'Behavior and identity only; incomplete observer event coverage';
 }

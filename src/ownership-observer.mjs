@@ -1,0 +1,218 @@
+// Bounded, same-realm write history. A watch transfers matching rows to the
+// protected pool. It never copies the contents of the global stream.
+const limits = Object.freeze({ map: 152, set: 40, subscription: 88, paired: 24, protected: 64, watches: 64 });
+export const nativeBudget = Object.freeze({
+  maxResources: 144, maxEvents: 1024, maxObjects: 2048,
+  // Cumulative ceilings. Unused early slots are available to later phases.
+  eventQuota: phase => ({ setup: 32, warmup: 224, 'return-1': 448, 'return-2': 672,
+    'return-3': 896, followup: 960 })[phase] ?? 1024,
+});
+const object = x => x !== null && (typeof x === 'object' || typeof x === 'function');
+const weak = x => object(x) ? new WeakRef(x) : null;
+const field = (obj, key) => Object.getOwnPropertyDescriptor(obj, key)?.value;
+const fields = obj => Object.getOwnPropertyNames(obj).slice(0, 96).filter(k => /^[\w$]{1,80}$/.test(k));
+function type(obj) {
+  const ctor = field(Object.getPrototypeOf(obj) ?? {}, 'constructor');
+  const name = typeof ctor === 'function' && field(ctor, 'name');
+  return typeof name === 'string' ? name.slice(0, 100) : null;
+}
+const inMap = (map, key, value) => map instanceof Map && Map.prototype.get.call(map, key) === value;
+const inSet = (set, value) => set instanceof Set && Set.prototype.has.call(set, value);
+
+function findCallback(receiver, callback) {
+  const queue = [[receiver, []]], seen = new Set([receiver]);
+  for (let i = 0; i < queue.length && i < 512; i++) {
+    const [obj, path] = queue[i];
+    for (const name of fields(obj)) {
+      const value = field(obj, name);
+      if (value === callback) return [...path, name];
+      if (value && typeof value === 'object' && path.length < 3 && !seen.has(value) && queue.length < 512) {
+        seen.add(value);
+        queue.push([value, [...path, name]]);
+      }
+    }
+  }
+  return null;
+}
+
+// Recheck the original slot and the exact identity at each boundary. A
+// collected container and an unlinked member are different observations.
+function inspect(entry, target) {
+  const owner = entry.owner.deref(), value = entry.value.deref();
+  if (!owner) return 'owner-collected';
+  if (!target || !value) return 'member-collected';
+  if (entry.kind === 'subscription') {
+    let current = owner;
+    for (const key of entry.path) current = object(current) && field(current, key);
+    return current === value && entry.parent.deref() === target ? 'present' : 'changed';
+  }
+  if ((entry.path.length ? field(value, entry.path[0]) : value) !== target) return 'changed';
+  if (entry.kind === 'set') return inSet(owner, value) ? 'present' : 'changed';
+  const key = entry.weakKey ? entry.weakKey.deref() : entry.key;
+  if (entry.weakKey && !key) return 'key-collected';
+  return inMap(owner, key, value) ? 'present' : 'changed';
+}
+
+function match(entry, target) {
+  const owner = entry.owner.deref(), value = entry.value.deref();
+  if (!owner || !value) return;
+  if (entry.kind === 'subscription') {
+    if (entry.parent.deref() !== target) return;
+    return findCallback(owner, value);
+  }
+  if (value === target) return [];
+  const name = fields(value).find(k => field(value, k) === target);
+  if (name) return [name];
+}
+
+export function ownershipObserver(meter) {
+  const recent = { map: [], set: [], subscription: [], paired: [] }, watches = [];
+  const subscribers = new WeakMap();
+  const roles = new WeakMap(), ids = new WeakMap();
+  let seq = 0, next = 0, pinned = 0, errors = 0, ends = 0;
+  const count = (stage, op, kept, phase) => meter.record(stage, op, kept ? 'kept' : 'dropped', phase);
+  function identify(obj) {
+    if (!object(obj)) return null;
+    if (!ids.has(obj)) ids.set(obj, 'w' + ++next);
+    return ids.get(obj);
+  }
+  function role(obj, item, key) {
+    if (!object(obj)) return;
+    if (!roles.has(obj)) roles.set(obj, []);
+    roles.get(obj).push({ item, key });
+  }
+  function push(pool, entry) {
+    const queue = recent[pool];
+    if (queue.length === limits[pool]) {
+      const evicted = queue.shift();
+      meter.record('writes', evicted.kind, 'rejected', evicted.phase);
+      const parent = evicted.parent?.deref();
+      if (parent && subscribers.get(parent) === evicted) subscribers.delete(parent);
+    }
+    queue.push(entry);
+  }
+  // A container write following a callback that captures the same object
+  // is a possible ownership chain. Reserve both events without duplicating them.
+  function pair(obj) {
+    const previous = subscribers.get(obj);
+    if (!previous) return;
+    const index = recent.subscription.indexOf(previous);
+    if (index < 0) return;
+    recent.subscription.splice(index, 1);
+    subscribers.delete(obj);
+    push('paired', previous);
+  }
+  function write(receiver, op, site, self, args, index, result) {
+    const kind = op === 'set' ? 'map' : op === 'add' ? 'set' : 'subscription';
+    try {
+      let owner = receiver;
+      const value = args[kind === 'map' ? 1 : index], key = args[0];
+      if (!object(value) || !object(receiver)) return count('writeCalls', kind, false);
+      if (kind === 'map' && !inMap(owner, key, value)) {
+        // A collection facade may expose a single own Map containing this pair.
+        if (!object(self) || receiver instanceof WeakMap) return count('writeCalls', kind, false);
+        const maps = fields(receiver).map(k => field(receiver, k)).filter(v => inMap(v, key, value));
+        if (maps.length !== 1) return count('writeCalls', kind, false);
+        owner = maps[0];
+      }
+      if (kind === 'set' && !inSet(owner, value)) return count('writeCalls', kind, false);
+      if (kind === 'subscription' && (!object(self) || typeof value !== 'function')) return count('writeCalls', kind, false);
+      const entry = { seq: ++seq, phase: meter.current, kind, site, owner: weak(owner), value: weak(value), parent: weak(self) };
+      if (kind === 'map') {
+        if (object(key)) entry.weakKey = weak(key);
+        else entry.key = key;
+        if (entry.parent) {
+          pair(value);
+          for (const k of fields(value)) pair(field(value, k));
+        }
+      }
+      if (kind === 'subscription') {
+        entry.token = weak(result);
+        subscribers.set(self, entry);
+      }
+      push(kind, entry);
+      count('writeCalls', kind, true);
+      count('writes', kind, true);
+    } catch {
+      errors++;
+      count('writeCalls', kind, false);
+    }
+  }
+  function watch(target, objectId, label) {
+    if (!object(target) || watches.length === limits.watches || watches.some(w => w.label === label)) {
+      count('links', 'watch', false);
+      return false;
+    }
+    const row = { objectId, label, identity: identify(target), type: type(target), ref: weak(target),
+      phase: meter.current, links: [], ends: {} };
+    watches.push(row);
+    count('links', 'watch', true);
+    role(target, row, 'target');
+    for (const queue of Object.values(recent)) {
+      for (let i = queue.length - 1; i >= 0; i--) {
+        const entry = queue[i];
+        try {
+          const path = match(entry, target);
+          if (!path) {
+            if (entry.kind === 'subscription' && entry.parent.deref() === target) count('unverified', 'subscription', false);
+            continue;
+          }
+          if (pinned === limits.protected || row.links.length >= 8) {
+            count('links', entry.kind, false);
+            continue;
+          }
+          const link = { ...entry, path, ends: {}, ids: {}, types: {}, target: row.ref };
+          if (inspect(link, target) !== 'present') continue;
+          for (const name of ['parent', 'owner', 'value', 'token']) {
+            const obj = entry[name]?.deref();
+            if (!obj) continue;
+            link.ids[name] = identify(obj);
+            link.types[name] = type(obj);
+            if (name !== 'parent' || entry.kind !== 'subscription') role(obj, link, name);
+          }
+          row.links.push(link);
+          queue.splice(i, 1);
+          if (subscribers.get(target) === entry) subscribers.delete(target);
+          pinned++;
+          count('links', entry.kind, true);
+        } catch { errors++; }
+      }
+    }
+    return true;
+  }
+  function closing(obj, site) {
+    const matches = roles.get(obj);
+    let stored = false;
+    for (const { item, key } of matches ?? []) {
+      if (item.ends[key]) continue;
+      try {
+        item.ends[key] = { site, phase: meter.current, ...(item.target && { slot: inspect(item, item.target.deref()) }) };
+        ends++;
+        count('ends', key, true);
+        stored = true;
+      } catch { errors++; }
+    }
+    count('writeCalls', 'lifecycle', stored);
+  }
+  function snapshot() {
+    const rows = watches.map(({ ref, links, ...target }) => {
+      const value = ref.deref();
+      count('checks', 'target', true);
+      return { ...target, alive: !!value, links: links.map(entry => {
+        const { seq, kind, phase, site, ids, types, path, ends } = entry;
+        let after = 'unknown';
+        try { after = inspect(entry, value); } catch { errors++; }
+        count('checks', kind, true);
+        return { seq, kind, phase, site, ids, types, path, ends, atWatch: 'present', after };
+      }) };
+    });
+    const pending = Object.values(recent).reduce((sum, list) => sum + list.length, 0);
+    const resources = pending + pinned;
+    // Bound five weak identities per write even when slots share objects.
+    return structuredClone({ rows, errors, limits, at: meter.current,
+      slots: { resources, events: resources + ends + 2 * (watches.length + pinned),
+        identitiesUpperBound: resources * 5 + watches.length },
+      protected: pinned, pending, ends });
+  }
+  return { write, watch, closing, snapshot };
+}
