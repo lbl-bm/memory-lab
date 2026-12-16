@@ -1,0 +1,18 @@
+{
+  "mode": "Standard",
+  "node": "24.13.0",
+  "pnpm": "10.15.0",
+  "chrome": "158.0.8127.109",
+  "scenario": "editor-v1",
+  "steps": ["open", "edit", "close"],
+  "repeats": 2,
+  "warmupCycles": 1,
+  "cycles": 3,
+  "settleMs": 150,
+  "gc": 2,
+  "actionTimeoutMs": 8000,
+  "trialBudgetMs": 60000,
+  "outRoot": "runs/windows",
+  "probes": [false, true],
+  "memsafe": false
+}
