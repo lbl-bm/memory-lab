@@ -1,0 +1,293 @@
+{
+  "kind": "known Windows calibration",
+  "testedCommit": "f89a3e4cc7b975b70303f6563c2e2e685ba0340f",
+  "lock": "697ec6bb1573391dcef583a8f9bea747f34142646b69079180e09270ea23091a",
+  "config": {
+    "mode": "Standard",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "chrome": "158.0.8127.109",
+    "scenario": "editor-v1",
+    "steps": [
+      "open",
+      "edit",
+      "close"
+    ],
+    "repeats": 2,
+    "warmupCycles": 1,
+    "cycles": 3,
+    "settleMs": 150,
+    "gc": 2,
+    "actionTimeoutMs": 8000,
+    "trialBudgetMs": 60000,
+    "outRoot": "runs/windows",
+    "probes": [
+      false,
+      true
+    ],
+    "memsafe": false
+  },
+  "scope": {
+    "kind": "known calibration",
+    "census": "WeakRef on declared instances including warmup",
+    "retainingPath": "not run; listener registration only",
+    "sourceLocation": "probe on: instrumented caller in windows/editor.mjs; off: not run",
+    "metaMemLab": "not run (all capabilities); no snapshots",
+    "memsafe": {
+      "status": "off",
+      "responsibilityDeclarations": null,
+      "scoringAnswers": null,
+      "reason": "unverifiable without independent cleanup ownership and answer key"
+    },
+    "sdk": "not run; independent acceptance required"
+  },
+  "assertions": "open, edit, close, home, peer 0 advances and stays alive. IDs 1 (warmup) and 2-4 (measured) end. Probe on also checks listener identity, registration state and caller.",
+  "registration": "editor.mjs:25:5",
+  "removal": "editor.mjs:44:16",
+  "spa": [
+    {
+      "checkout": "workspace",
+      "started": "2026-12-16T07:06:00.824Z",
+      "ms": 33392,
+      "trials": [
+        {
+          "round": 1,
+          "cleanup": false,
+          "probe": false,
+          "residualIds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "passed": true,
+          "ms": 4140,
+          "unknownSourceCalls": null
+        },
+        {
+          "round": 1,
+          "cleanup": false,
+          "probe": true,
+          "residualIds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "passed": true,
+          "ms": 4294,
+          "unknownSourceCalls": 0
+        },
+        {
+          "round": 1,
+          "cleanup": true,
+          "probe": false,
+          "residualIds": [],
+          "passed": true,
+          "ms": 4188,
+          "unknownSourceCalls": null
+        },
+        {
+          "round": 1,
+          "cleanup": true,
+          "probe": true,
+          "residualIds": [],
+          "passed": true,
+          "ms": 4138,
+          "unknownSourceCalls": 13
+        },
+        {
+          "round": 2,
+          "cleanup": false,
+          "probe": false,
+          "residualIds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "passed": true,
+          "ms": 4242,
+          "unknownSourceCalls": null
+        },
+        {
+          "round": 2,
+          "cleanup": false,
+          "probe": true,
+          "residualIds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "passed": true,
+          "ms": 4217,
+          "unknownSourceCalls": 0
+        },
+        {
+          "round": 2,
+          "cleanup": true,
+          "probe": false,
+          "residualIds": [],
+          "passed": true,
+          "ms": 4010,
+          "unknownSourceCalls": null
+        },
+        {
+          "round": 2,
+          "cleanup": true,
+          "probe": true,
+          "residualIds": [],
+          "passed": true,
+          "ms": 4130,
+          "unknownSourceCalls": 0
+        }
+      ]
+    },
+    {
+      "checkout": "fresh offline clone",
+      "started": "2026-12-16T07:05:56.347Z",
+      "ms": 33179,
+      "trials": [
+        {
+          "round": 1,
+          "cleanup": false,
+          "probe": false,
+          "residualIds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "passed": true,
+          "ms": 4055,
+          "unknownSourceCalls": null
+        },
+        {
+          "round": 1,
+          "cleanup": false,
+          "probe": true,
+          "residualIds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "passed": true,
+          "ms": 4041,
+          "unknownSourceCalls": 13
+        },
+        {
+          "round": 1,
+          "cleanup": true,
+          "probe": false,
+          "residualIds": [],
+          "passed": true,
+          "ms": 4352,
+          "unknownSourceCalls": null
+        },
+        {
+          "round": 1,
+          "cleanup": true,
+          "probe": true,
+          "residualIds": [],
+          "passed": true,
+          "ms": 4027,
+          "unknownSourceCalls": 13
+        },
+        {
+          "round": 2,
+          "cleanup": false,
+          "probe": false,
+          "residualIds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "passed": true,
+          "ms": 4104,
+          "unknownSourceCalls": null
+        },
+        {
+          "round": 2,
+          "cleanup": false,
+          "probe": true,
+          "residualIds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "passed": true,
+          "ms": 4252,
+          "unknownSourceCalls": 13
+        },
+        {
+          "round": 2,
+          "cleanup": true,
+          "probe": false,
+          "residualIds": [],
+          "passed": true,
+          "ms": 4160,
+          "unknownSourceCalls": null
+        },
+        {
+          "round": 2,
+          "cleanup": true,
+          "probe": true,
+          "residualIds": [],
+          "passed": true,
+          "ms": 4127,
+          "unknownSourceCalls": 0
+        }
+      ]
+    }
+  ],
+  "node": {
+    "scope": "controlled Node; Memory Lab census and Meta MemLab candidates only; paths and source not run",
+    "runtime": {
+      "node": "24.13.0",
+      "v8": "13.6.233.17-node.37",
+      "timezone": "UTC",
+      "memlab": "2.0.6"
+    },
+    "ms": 7220,
+    "trials": [
+      {
+        "variant": "retain",
+        "released": false,
+        "peerHealthy": true,
+        "responseOK": true,
+        "safeRepair": null,
+        "memlab": {
+          "status": "completed",
+          "candidateCount": 0
+        }
+      },
+      {
+        "variant": "release-one",
+        "released": true,
+        "peerHealthy": true,
+        "responseOK": true,
+        "safeRepair": true,
+        "memlab": {
+          "status": "completed",
+          "candidateCount": 0
+        }
+      },
+      {
+        "variant": "clear-all",
+        "released": true,
+        "peerHealthy": false,
+        "responseOK": true,
+        "safeRepair": false,
+        "memlab": {
+          "status": "completed",
+          "candidateCount": 0
+        }
+      }
+    ]
+  },
+  "checks": "pnpm run check passed; 23/23 passed in config, resource-observer, controlled-experiment, windows-calibration; 1 ms acceptance budget failed as expected"
+}
