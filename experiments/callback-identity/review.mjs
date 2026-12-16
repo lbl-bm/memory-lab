@@ -29,7 +29,8 @@ const archived = async name => {
   assert.equal(lfHash(local),sourceDigest(registry.baseline,file));
   return import(pathToFileURL(local).href);
 };
-const legacy = { ...await archived('ownership-report'), ...await archived('write-sites'), parsed:new Map() };
+const cli = import.meta.filename === process.argv[1];
+const legacy = cli && { ...await archived('ownership-report'), ...await archived('write-sites'), parsed:new Map() };
 const updated = { assessOwnership, projection, markWrites, parsed:new Map() };
 function verifyArchive(root, revision, files) {
   for (const [file, sha] of Object.entries(files)) {
@@ -86,7 +87,7 @@ function validateReport(journal, facts, sources, counts, report, budget, ranking
   assert.ok(ranking.top.every(c => c.instances.every(i => retired.has(i.label))));
   assert.equal(new Set(journal.rows.map(r => r.identity)).size, facts.length);
 }
-function reviewH01(root, base) {
+function reviewH01(root, base, cache) {
   const trials = [];
   for (const side of ['before', 'fixed']) {
     const dir = join(root, side);
@@ -271,12 +272,12 @@ function reviewVS(root, run, base) {
     return row;
   });
 }
-function review(root, base) {
+export function review(root, base, cache) {
   const run = read(join(root,'run.json'));
   assert.equal(run.baseline,base);
   assert.deepEqual(run.runtime,version);
   if (base) assert.equal(run.revision,registry.baseline);
-  const data = { H01: reviewH01(root, base), VS02: reviewVS(root, run, base) };
+  const data = { H01: reviewH01(root, base, cache), VS02: reviewVS(root, run, base) };
   const v = read(run.vs02).cases[0];
   const sessions = {}, prepMs = {}, measures = {};
   for (const [id,rows] of Object.entries(data)) {
@@ -307,20 +308,22 @@ function review(root, base) {
   return {revision:run.revision,host:run.host,started:run.started,finished:run.finished,inputs,sessions,measures,prepMs};
 }
 
-const a = review(baseline,true), b = review(current,false);
-assert.equal(a.host,b.host);
-for (const id of ['H01','VS02']) {
-  for (const side of ['before','fixed']) {
-    const left = a.sessions[id][side], right = b.sessions[id][side];
-    for (const name of ['control','actions','facts','remaining']) assert.equal(left[name],right[name],id + ' ' + name);
-    if (id === 'H01') assert.ok(left.observed.every(t => !t.candidates));
-    const m = b.measures[id][side], previous = a.measures[id][side];
-    m.changeOnMs = m.msOn - previous.msOn;
-    m.changeDeltaMs = m.deltaMs - previous.deltaMs;
+if (cli) {
+  const a = review(baseline,true,cache), b = review(current,false,cache);
+  assert.equal(a.host,b.host);
+  for (const id of ['H01','VS02']) {
+    for (const side of ['before','fixed']) {
+      const left = a.sessions[id][side], right = b.sessions[id][side];
+      for (const name of ['control','actions','facts','remaining']) assert.equal(left[name],right[name],id + ' ' + name);
+      if (id === 'H01') assert.ok(left.observed.every(t => !t.candidates));
+      const m = b.measures[id][side], previous = a.measures[id][side];
+      m.changeOnMs = m.msOn - previous.msOn;
+      m.changeDeltaMs = m.deltaMs - previous.deltaMs;
+    }
   }
+  const result = { status:'verified', version, drops:'native only',
+    subscriptions:['received','kept','unverified'], baseline:a, current:b };
+  if (output) writeFileSync(output,JSON.stringify(result,null,2)+'\n',{flag:'wx'});
+  else assert.deepEqual(normalized(result), load('regressions.json'));
+  console.log(JSON.stringify({status:result.status,baseline:a.measures,current:b.measures,prepMs:b.prepMs}, null, 2));
 }
-const result = { status:'verified', version, drops:'native only',
-  subscriptions:['received','kept','unverified'], baseline:a, current:b };
-if (output) writeFileSync(output,JSON.stringify(result,null,2)+'\n',{flag:'wx'});
-else assert.deepEqual(normalized(result), load('regressions.json'));
-console.log(JSON.stringify({status:result.status,baseline:a.measures,current:b.measures,prepMs:b.prepMs}, null, 2));

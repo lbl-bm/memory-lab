@@ -1,5 +1,6 @@
 param([switch]$Baseline,
       [ValidateSet('both','H01','VS02')][string]$CaseId = 'both',
+      [ValidatePattern('^[0-9a-f]{40}$')][string]$ProbeRevision,
       [ref]$Receipt,
       [string]$Cache = 'runs/holdout-0f8a0e02-3b67-4be5-85f9-37dc9e3d065f')
 $ErrorActionPreference = 'Stop'
@@ -10,6 +11,10 @@ try {
     & .\windows\preflight.ps1 -Manifest $manifest
     $seal = Get-Content -LiteralPath "$PSScriptRoot/freeze.json" -Raw | ConvertFrom-Json
     $revision = if ($Baseline) { $seal.baseline } else { $seal.probe }
+    if ($ProbeRevision) {
+        if ($Baseline) { throw 'The historical baseline is fixed' }
+        $revision = $ProbeRevision
+    }
     $run = New-Item -ItemType Directory -Path ('runs/callback-' + [guid]::NewGuid().ToString('N'))
     Write-Host "Receipt $run revision $revision"
     $archive = Join-Path $run.FullName 'source.tar'
