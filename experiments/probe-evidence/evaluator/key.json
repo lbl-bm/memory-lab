@@ -1,0 +1,50 @@
+{
+  "case": "H01",
+  "partition": "single held-out real editor",
+  "selectedUTC": "2026-12-16 10:07:45 UTC",
+  "upstream": "https://github.com/handsontable/handsontable/pull/12570",
+  "probe": "b4b0585b6af60d92b6d2ff16ce51be23504f7f10",
+  "before": {
+    "revision": "86f60d244f735b218cfaeb4345ea7512edac8db3",
+    "tree": "8d4228d3a2cbb90d1b255f59a1a3a8516f14a9b1",
+    "matched": 2200,
+    "node": "22.21.1",
+    "lock": "5ca85bf1cc869f59297c3fd556fe94df3ca582df69d8216b0641491469bcfa37",
+    "packages": [
+      "@handsontable/pikaday@1.0.0",
+      "dompurify@3.4.2",
+      "moment@2.30.1",
+      "numbro@2.5.0",
+      "bignumber.js@9.3.1",
+      "sass@1.99.0",
+      "chokidar@4.0.3",
+      "immutable@5.1.5",
+      "source-map-js@1.2.1",
+      "readdirp@4.1.2"
+    ],
+    "css": "e161d0a172156572a0f89a0cf288306a49863c59e34236382a810847deb539ec"
+  },
+  "fixed": {
+    "revision": "afa0265bc0b9c074747e833e42c133b9d1c5b1c6",
+    "tree": "3751e35513ea0532554be581eb1cb9cae87942c8",
+    "matched": 2200
+  },
+  "target": "Retired grid or its per-instance manager, never the persistent grid or the shared theme itself.",
+  "holder": "Shared theme retains the exact subscriber function in its private listener set. Its lexical receiver refers to the retired grid.",
+  "beforeSites": [
+    {
+      "file": "handsontable/src/themes/engine/manager.js",
+      "line": 142,
+      "operation": "subscribe",
+      "method": "ThemeManager.update"
+    },
+    {
+      "file": "handsontable/src/themes/engine/builder.js",
+      "line": 190,
+      "operation": "add",
+      "method": "subscribe"
+    }
+  ],
+  "required": "A top-three frozen-probe entry must identify one of the two actual writes and prove the same ended instance's subscriber is still in the responsible holder. Require both runtime identity and verified original source. A manual guess, merely finding the class, or the static diff cannot be credited. No blame for the reusable sibling.",
+  "fixedControl": "With the exact same actions, old residuals are released and the persistent grid remains editable. Score this separately."
+}
