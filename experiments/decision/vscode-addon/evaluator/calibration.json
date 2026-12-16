@@ -1,0 +1,319 @@
+{
+  "head": "1f10fcdd225934f2e58b7ce50f7b509796fd3fc0",
+  "started": "2026-12-16T08:06:02.801Z",
+  "updated": "2026-12-16T08:10:51.558Z",
+  "rawSha256": "1bfc31257b7b972d834c7575c2fa5fe4922a15c9febf5cdfc761106c0dfe4f00",
+  "runtime": {
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "chrome": "158.0.8127.109",
+    "platform": "win32"
+  },
+  "mode": "Standard",
+  "partition": "known-calibration",
+  "memsafe": false,
+  "scope": "Chrome, main page only. Each side and switch: three fresh sessions, one warmup then three returns. Arrays of identities are per session, identical across completed repeats. No blind scoring.",
+  "sessions": 30,
+  "distinctIsolates": 30,
+  "passedActionsAndSibling": 30,
+  "controls": "No missing local assets or page errors. A negative preflight with Node 24.13.0 against the VS01 .nvmrc exited 1.",
+  "cases": [
+    {
+      "id": "VS01",
+      "status": "candidate",
+      "score": null,
+      "parity": true,
+      "eventCoverage": false,
+      "reason": "Behavior and identity only; incomplete observer event coverage",
+      "node": "24.18.0",
+      "npm": "11.16.0",
+      "esbuild": "0.27.2",
+      "locks": {
+        ".": "ccc2287fe65ae8fa47a004a576652cca08ac91aa2bec9549d83890967be5f4c8",
+        "build": "470894cc7bb409ba315ba07a0a6af8cfe9bfc14bcaf1bdea8c20126044d751ff",
+        "remote/web": "872f16659c4c8a05d3c143f82d98516bcdf15378380655326badafb55345e4bf"
+      },
+      "versions": {
+        "before": {
+          "sha": "667ea72312b066db30cd156ee0e44c8ea690a12b",
+          "checkedFiles": 4312,
+          "js": "871ccddcc88da9d01fffb4e7251e1af0149f2e514560b221b3f4d4f35e8d84e9",
+          "buildMs": 7707,
+          "offMs": [
+            8696,
+            8449,
+            8582
+          ],
+          "onMs": [
+            8645,
+            8749,
+            8546
+          ],
+          "dropped": [
+            20482,
+            20175,
+            19812
+          ],
+          "unsupported": [
+            11595,
+            11358,
+            11268
+          ],
+          "current": true,
+          "peer": true,
+          "measuredHandles": [
+            3,
+            4,
+            5
+          ],
+          "alive": [
+            true,
+            true,
+            true
+          ],
+          "held": [
+            true,
+            true,
+            true
+          ]
+        },
+        "fixed": {
+          "sha": "b9b1422f1276a1d6cd6309edc866f8086103ac2d",
+          "checkedFiles": 4312,
+          "js": "d7c842fdc24bcbe2ca5dafc40870c9c3eaed92c0bce33f64604d1f7978924417",
+          "buildMs": 7639,
+          "offMs": [
+            8721,
+            8756,
+            8675
+          ],
+          "onMs": [
+            8724,
+            8770,
+            8573
+          ],
+          "dropped": [
+            21002,
+            20297,
+            20475
+          ],
+          "unsupported": [
+            11864,
+            11712,
+            11544
+          ],
+          "current": true,
+          "peer": true,
+          "measuredHandles": [
+            3,
+            4,
+            5
+          ],
+          "alive": [
+            false,
+            false,
+            false
+          ],
+          "held": [
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "id": "VS02",
+      "status": "candidate",
+      "score": null,
+      "parity": true,
+      "eventCoverage": false,
+      "reason": "Behavior and identity only; incomplete observer event coverage",
+      "node": "22.21.1",
+      "npm": "10.9.4",
+      "esbuild": "0.25.5",
+      "locks": {
+        ".": "597f8d3df12ac74d072d7106fcf14db092bebf5eb13ad5869040ea3029e6a113",
+        "build": "dead2b35482b70e2420798f7812255a50b038e5504b476bedaa065825649968e",
+        "remote/web": "42b77b3e173245fab38009b8e4f0e5e11702b463a493278d436d25333a6246f6"
+      },
+      "versions": {
+        "before": {
+          "sha": "2294cd06ff23310d8ac282c40654a0f0f7e700d4",
+          "checkedFiles": 3613,
+          "js": "04af14eeec2961da703691ebac7cb7eb7f6826560391ab5bba3ef6fd323e68fc",
+          "buildMs": 7794,
+          "offMs": [
+            7627,
+            7284,
+            7247
+          ],
+          "onMs": [
+            7442,
+            7398,
+            7264
+          ],
+          "dropped": [
+            13647,
+            13755,
+            13623
+          ],
+          "unsupported": [
+            8168,
+            8205,
+            8156
+          ],
+          "warmLive": [
+            1,
+            2
+          ],
+          "splitIds": [
+            3,
+            4,
+            5
+          ],
+          "live": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "extra": [
+            3,
+            4,
+            5
+          ]
+        },
+        "fixed": {
+          "sha": "0a29012f26a80170293ed80cf39977b188dda4f1",
+          "checkedFiles": 3613,
+          "js": "6f09e27660bd797f0fbc52756053c027997142b8209b0e4f2db6f7e46345841c",
+          "buildMs": 7885,
+          "offMs": [
+            7320,
+            7212,
+            7170
+          ],
+          "onMs": [
+            7305,
+            7282,
+            7262
+          ],
+          "dropped": [
+            13874,
+            13764,
+            13551
+          ],
+          "unsupported": [
+            8248,
+            8174,
+            8073
+          ],
+          "warmLive": [
+            1
+          ],
+          "splitIds": [
+            3,
+            4,
+            5
+          ],
+          "live": [
+            1
+          ],
+          "extra": []
+        }
+      }
+    },
+    {
+      "id": "VS03",
+      "status": "candidate",
+      "score": null,
+      "parity": null,
+      "reason": "Probe off: no complete stable positive and release pair",
+      "node": "22.22.1",
+      "npm": "10.9.4",
+      "esbuild": "0.27.2",
+      "locks": {
+        ".": "88d78b06146ad7b872d7b4849d9b398bf7267d1187f48184715ff4ca98c30f6d",
+        "build": "76aa92d9febcd900cad1b800a6193d0c13c5cb58fdd54a477aa79d51ca58cc90",
+        "remote/web": "5f5cc4c10948f7ada58ba042a1b1d7eef173b53bd9208b835fbf82080993d1d5"
+      },
+      "versions": {
+        "before": {
+          "sha": "3bafa7dc2a2e035e832f4c0a21e20dfcf2be8f81",
+          "checkedFiles": 3881,
+          "js": "0b80f0f052f27d3ca0cfea27e69e5aca9fe5878c72c718398289458a69f8ddfa",
+          "buildMs": 12204,
+          "offMs": [
+            6872,
+            6823,
+            6982
+          ],
+          "onMs": [],
+          "dropped": [],
+          "unsupported": [],
+          "hiddenDisposed": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "refresh": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "oldTokensAlive": 0,
+          "listenerDeltaLive": [
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        "fixed": {
+          "sha": "befae3eaffeb27dff48b00a22587bfc2eac73a72",
+          "checkedFiles": 3881,
+          "js": "d4deaba89809d78fcd7015d3572191b1a63da73b1e5ab8faee09e1f63efa3409",
+          "buildMs": 11793,
+          "offMs": [
+            6945,
+            7068,
+            6898
+          ],
+          "onMs": [],
+          "dropped": [],
+          "unsupported": [],
+          "hiddenDisposed": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "refresh": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "oldTokensAlive": 0,
+          "listenerDeltaLive": [
+            0,
+            0,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "id": "VS-R01",
+      "status": "known-regression",
+      "score": null,
+      "parity": null,
+      "reason": "72e280b unavailable locally. Pinned versions and Node entry unavailable."
+    }
+  ]
+}
