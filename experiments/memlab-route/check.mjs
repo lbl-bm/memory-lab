@@ -41,13 +41,21 @@ const rerun=verify(diag.dir);
 assert.equal(digest(join(diag.dir,'results.json')),diag.digest);
 assert.equal(rerun.sessions,24);
 assert.deepEqual(rerun.partial,[]);
+assert.deepEqual(rerun.applications,primary.applications);
+assert.deepEqual(rerun.runtime,primary.runtime);
+assert.equal(rerun.memlab,primary.memlab);
 function kept(meter) {
   return Object.values(meter).flatMap(c=>Object.values(c.timerRecords??{})).reduce((n,c)=>n+c.kept,0);
+}
+function evicted(meter) {
+  return Object.values(meter).reduce((n,c)=>n+(c.timerGaps?.['history-evicted']?.dropped??0),0);
 }
 const rowsAtEnd=rerun.batches.flatMap(b=>read(b.file).cases[0].trials.filter(t=>t.probe).map(t=>{
   assert.equal(t.journal.timers.rows.length,kept(t.counts));
   assert.ok(t.afterReopen.counts.reopen && !t.counts.reopen);
-  return [b.label,t.side,t.repeat,t.journal.timers.rows.length,kept(t.counts),kept(t.afterReopen.counts)];
+  return [b.label,t.side,t.repeat,t.journal.timers.rows.length,kept(t.counts),kept(t.afterReopen.counts),
+    evicted(t.counts),evicted(t.afterReopen.counts)];
 }));
+assert.equal(rowsAtEnd.length,12);
 assert.deepEqual(rowsAtEnd,diag.counters);
 console.log('Separate timing check',rerun.sessions,'sessions,',rowsAtEnd.length,'same-turn projections');

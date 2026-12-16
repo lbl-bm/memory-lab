@@ -1,0 +1,158 @@
+{
+  "dir": "runs/route-YdYmA9",
+  "digest": "c05782ae59595efc1c1f155397b0ad5c1ac7cbb8e56a858c0292c6ecc734e944",
+  "status": "supplemental VS02 only, excluded from all primary results and timings",
+  "started": "2026-12-16T16:07:15.559Z",
+  "finished": "2026-12-16T16:17:51.861Z",
+  "inputs": [
+    {
+      "home": "runs/route-YdYmA9",
+      "ids": [
+        "VS02"
+      ],
+      "launch": "c8096877861375382f491d9f7fa4734ab8d28258",
+      "files": 92,
+      "sha256": "ebe3c608c85b32e0ef3c49bc2cc963eff0933be16ded5cea7c1594e2088d0719"
+    }
+  ],
+  "sessions": 24,
+  "shots": 36,
+  "bytes": 5859096488,
+  "partial": [],
+  "files": [
+    "runs/vscode-addon-fNmUcH/result.json",
+    "runs/vscode-addon-rP090b/result.json"
+  ],
+  "columns": [
+    "batch",
+    "side",
+    "repeat",
+    "journal",
+    "sameTurn",
+    "afterReopen",
+    "historyEvictedSameTurn",
+    "historyEvictedAfterReopen"
+  ],
+  "counters": [
+    [
+      "VS02-pair-plain",
+      "before",
+      1,
+      34,
+      34,
+      34,
+      475,
+      475
+    ],
+    [
+      "VS02-pair-plain",
+      "fixed",
+      1,
+      34,
+      34,
+      34,
+      474,
+      474
+    ],
+    [
+      "VS02-pair-plain",
+      "before",
+      2,
+      34,
+      34,
+      34,
+      477,
+      477
+    ],
+    [
+      "VS02-pair-plain",
+      "fixed",
+      2,
+      34,
+      34,
+      34,
+      472,
+      472
+    ],
+    [
+      "VS02-pair-plain",
+      "before",
+      3,
+      34,
+      34,
+      34,
+      470,
+      470
+    ],
+    [
+      "VS02-pair-plain",
+      "fixed",
+      3,
+      34,
+      34,
+      34,
+      475,
+      475
+    ],
+    [
+      "VS02-pair-heap",
+      "before",
+      1,
+      34,
+      34,
+      33,
+      492,
+      493
+    ],
+    [
+      "VS02-pair-heap",
+      "fixed",
+      1,
+      34,
+      34,
+      33,
+      490,
+      491
+    ],
+    [
+      "VS02-pair-heap",
+      "before",
+      2,
+      34,
+      34,
+      33,
+      491,
+      492
+    ],
+    [
+      "VS02-pair-heap",
+      "fixed",
+      2,
+      34,
+      34,
+      33,
+      492,
+      493
+    ],
+    [
+      "VS02-pair-heap",
+      "before",
+      3,
+      34,
+      34,
+      33,
+      506,
+      507
+    ],
+    [
+      "VS02-pair-heap",
+      "fixed",
+      3,
+      33,
+      33,
+      33,
+      491,
+      491
+    ]
+  ]
+}
