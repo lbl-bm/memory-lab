@@ -1,0 +1,300 @@
+{
+  "id": "H03",
+  "probe": "f9209f843c37fe5d4f59d6e2a3ca0d85248369dd",
+  "freeze": "482b49884f77ad0bf1ac0a8a077dc6a6df1fb9fc",
+  "cache": "setter-1fa4e3c7a3bd410ab3052aa02f30c463",
+  "runtime": {
+    "mode": "Standard",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "chrome": "159.0.8154.59",
+    "memsafe": false
+  },
+  "script": "fd64ffbd449912da5e8999fb1a0af04779cdcaca95e260d8ebdc58602fc8fe55",
+  "profiles": 12,
+  "controls": true,
+  "parity": true,
+  "checksPerSession": 25,
+  "reopenChecks": 4,
+  "reproduced": true,
+  "released": true,
+  "required": 2,
+  "hits": 0,
+  "status": "miss",
+  "controlBlame": 0,
+  "scoring": "Empty sealed lists. Static registry entries give no credit.",
+  "old": {
+    "sha": "a4fc91ab9e19a6d3466acc29a6ede95add786fc2",
+    "tree": "afb206c17f663d9dd720ea86a4400504252198df",
+    "files": 11,
+    "folder": "before",
+    "experiment": "run-0f483ad0b8478b08",
+    "manifest": "1c7dc5d9d334af4420a84469640891e38fcfb0293ffaf336983394e834208522",
+    "frozenAt": "2026-12-16T14:28:55.167Z",
+    "plan": "b8685734fb3df35dd880bc566604151c3c9af1fd6f573d76951634229895bc27",
+    "started": "2026-12-16T14:29:11.458Z",
+    "finished": "2026-12-16T14:29:55.412Z",
+    "sessions": [
+      {
+        "name": "off-1",
+        "ms": 7228,
+        "facts": "0388b61781033d1c5580a2c0daae2a2e0b05ae74154802659790cf0972a6f79c",
+        "warmup": true,
+        "remaining": 3
+      },
+      {
+        "name": "off-2",
+        "ms": 7278,
+        "facts": "0388b61781033d1c5580a2c0daae2a2e0b05ae74154802659790cf0972a6f79c",
+        "warmup": true,
+        "remaining": 3
+      },
+      {
+        "name": "off-3",
+        "ms": 7335,
+        "facts": "0388b61781033d1c5580a2c0daae2a2e0b05ae74154802659790cf0972a6f79c",
+        "warmup": true,
+        "remaining": 3
+      },
+      {
+        "name": "on-1",
+        "ms": 7298,
+        "facts": "0388b61781033d1c5580a2c0daae2a2e0b05ae74154802659790cf0972a6f79c",
+        "warmup": true,
+        "remaining": 3,
+        "probe": {
+          "top": [],
+          "prediction": "907ed312bb2d5cc9927673a9163c1c5dc6120ea35dfdb6bbdb79fa10aa542ae3",
+          "insufficient": 3,
+          "used": {
+            "resources": 66,
+            "events": 490,
+            "identitiesUpperBound": 225
+          },
+          "nativeDrops": 0,
+          "intervalsNative": 5,
+          "intervalsLinked": 0,
+          "unreadable": 9,
+          "verifiedSites": [
+            [
+              "src/parts/events.js",
+              452,
+              "setTimeout"
+            ],
+            [
+              "src/tagify.js",
+              298,
+              "destroy"
+            ]
+          ]
+        }
+      },
+      {
+        "name": "on-2",
+        "ms": 7252,
+        "facts": "0388b61781033d1c5580a2c0daae2a2e0b05ae74154802659790cf0972a6f79c",
+        "warmup": true,
+        "remaining": 3,
+        "probe": {
+          "top": [],
+          "prediction": "907ed312bb2d5cc9927673a9163c1c5dc6120ea35dfdb6bbdb79fa10aa542ae3",
+          "insufficient": 3,
+          "used": {
+            "resources": 66,
+            "events": 490,
+            "identitiesUpperBound": 225
+          },
+          "nativeDrops": 0,
+          "intervalsNative": 5,
+          "intervalsLinked": 0,
+          "unreadable": 9,
+          "verifiedSites": [
+            [
+              "src/parts/events.js",
+              452,
+              "setTimeout"
+            ],
+            [
+              "src/tagify.js",
+              298,
+              "destroy"
+            ]
+          ]
+        }
+      },
+      {
+        "name": "on-3",
+        "ms": 7283,
+        "facts": "0388b61781033d1c5580a2c0daae2a2e0b05ae74154802659790cf0972a6f79c",
+        "warmup": true,
+        "remaining": 3,
+        "probe": {
+          "top": [],
+          "prediction": "907ed312bb2d5cc9927673a9163c1c5dc6120ea35dfdb6bbdb79fa10aa542ae3",
+          "insufficient": 3,
+          "used": {
+            "resources": 66,
+            "events": 489,
+            "identitiesUpperBound": 225
+          },
+          "nativeDrops": 0,
+          "intervalsNative": 5,
+          "intervalsLinked": 0,
+          "unreadable": 9,
+          "verifiedSites": [
+            [
+              "src/parts/events.js",
+              452,
+              "setTimeout"
+            ],
+            [
+              "src/tagify.js",
+              298,
+              "destroy"
+            ]
+          ]
+        }
+      }
+    ],
+    "off": 7278,
+    "on": 7283,
+    "deltaMs": 5
+  },
+  "fixed": {
+    "sha": "5b4b69fd01677e8a750ffe2fd0f464ee063a6011",
+    "tree": "396b501a649ce1f5d32f719380f89800414e4907",
+    "files": 11,
+    "folder": "after",
+    "experiment": "run-005b07f169a02281",
+    "manifest": "52be1f319ea4dcf913fa87997019b3e293c01eff594e02f2bbcd0ca3c2c8d1a5",
+    "frozenAt": "2026-12-16T14:30:36.668Z",
+    "plan": "c91d92964acf2b20e77623163f15ccf2daa84e325fe0f6b90ed14bccdca58e19",
+    "started": "2026-12-16T14:30:37.240Z",
+    "finished": "2026-12-16T14:31:21.877Z",
+    "sessions": [
+      {
+        "name": "off-1",
+        "ms": 7291,
+        "facts": "df84b40cced48ac201baa9561801bd8d9f1ec15cfe7aa7b9b836060133788817",
+        "warmup": false,
+        "remaining": 0
+      },
+      {
+        "name": "off-2",
+        "ms": 7234,
+        "facts": "df84b40cced48ac201baa9561801bd8d9f1ec15cfe7aa7b9b836060133788817",
+        "warmup": false,
+        "remaining": 0
+      },
+      {
+        "name": "off-3",
+        "ms": 7288,
+        "facts": "df84b40cced48ac201baa9561801bd8d9f1ec15cfe7aa7b9b836060133788817",
+        "warmup": false,
+        "remaining": 0
+      },
+      {
+        "name": "on-1",
+        "ms": 7440,
+        "facts": "df84b40cced48ac201baa9561801bd8d9f1ec15cfe7aa7b9b836060133788817",
+        "warmup": false,
+        "remaining": 0,
+        "probe": {
+          "top": [],
+          "prediction": "995693c5520f10eda8147376a6137820477efa8fbe1eb82c7548963d588f45e7",
+          "insufficient": 3,
+          "used": {
+            "resources": 66,
+            "events": 461,
+            "identitiesUpperBound": 225
+          },
+          "nativeDrops": 0,
+          "intervalsNative": 5,
+          "intervalsLinked": 0,
+          "unreadable": 9,
+          "verifiedSites": [
+            [
+              "src/parts/events.js",
+              452,
+              "setTimeout"
+            ],
+            [
+              "src/tagify.js",
+              298,
+              "destroy"
+            ]
+          ]
+        }
+      },
+      {
+        "name": "on-2",
+        "ms": 7287,
+        "facts": "df84b40cced48ac201baa9561801bd8d9f1ec15cfe7aa7b9b836060133788817",
+        "warmup": false,
+        "remaining": 0,
+        "probe": {
+          "top": [],
+          "prediction": "995693c5520f10eda8147376a6137820477efa8fbe1eb82c7548963d588f45e7",
+          "insufficient": 3,
+          "used": {
+            "resources": 66,
+            "events": 461,
+            "identitiesUpperBound": 225
+          },
+          "nativeDrops": 0,
+          "intervalsNative": 5,
+          "intervalsLinked": 0,
+          "unreadable": 9,
+          "verifiedSites": [
+            [
+              "src/parts/events.js",
+              452,
+              "setTimeout"
+            ],
+            [
+              "src/tagify.js",
+              298,
+              "destroy"
+            ]
+          ]
+        }
+      },
+      {
+        "name": "on-3",
+        "ms": 7245,
+        "facts": "df84b40cced48ac201baa9561801bd8d9f1ec15cfe7aa7b9b836060133788817",
+        "warmup": false,
+        "remaining": 0,
+        "probe": {
+          "top": [],
+          "prediction": "995693c5520f10eda8147376a6137820477efa8fbe1eb82c7548963d588f45e7",
+          "insufficient": 3,
+          "used": {
+            "resources": 66,
+            "events": 461,
+            "identitiesUpperBound": 225
+          },
+          "nativeDrops": 0,
+          "intervalsNative": 5,
+          "intervalsLinked": 0,
+          "unreadable": 9,
+          "verifiedSites": [
+            [
+              "src/parts/events.js",
+              452,
+              "setTimeout"
+            ],
+            [
+              "src/tagify.js",
+              298,
+              "destroy"
+            ]
+          ]
+        }
+      }
+    ],
+    "off": 7288,
+    "on": 7287,
+    "deltaMs": -1
+  }
+}

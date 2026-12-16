@@ -1,0 +1,75 @@
+{
+  "selectedAt": "2026-12-16T14:21:12Z",
+  "locked": true,
+  "selectedCount": 1,
+  "selection": "按单次本地文档标签编辑的业务价值、普通用户可重复操作、直接编译上游源码的可行性和公开修复证据选定。只核对了公开资料与原始源码，未构建，未实测。此处的页面布局是承载真实编辑器的本地宿主约定。",
+  "sources": {
+    "issue": "https://github.com/yairEO/tagify/issues/1068",
+    "commit": "https://github.com/yairEO/tagify/commit/5b4b69fd01677e8a750ffe2fd0f464ee063a6011",
+    "parent": "https://github.com/yairEO/tagify/commit/a4fc91ab9e19a6d3466acc29a6ede95add786fc2",
+    "originalWrite": "https://github.com/yairEO/tagify/blob/a4fc91ab9e19a6d3466acc29a6ede95add786fc2/src/parts/events.js#L73-L79",
+    "originalCallback": "https://github.com/yairEO/tagify/blob/a4fc91ab9e19a6d3466acc29a6ede95add786fc2/src/parts/events.js#L636-L640",
+    "originalDestroy": "https://github.com/yairEO/tagify/blob/a4fc91ab9e19a6d3466acc29a6ede95add786fc2/src/tagify.js#L298-L304",
+    "fixedDestroy": "https://github.com/yairEO/tagify/blob/5b4b69fd01677e8a750ffe2fd0f464ee063a6011/src/tagify.js#L298-L305",
+    "fixedFallback": "https://github.com/yairEO/tagify/blob/5b4b69fd01677e8a750ffe2fd0f464ee063a6011/src/parts/events.js#L636-L644"
+  },
+  "material": {
+    "repo": "yairEO/tagify",
+    "repoUrl": "https://github.com/yairEO/tagify",
+    "old": "a4fc91ab9e19a6d3466acc29a6ede95add786fc2",
+    "fixed": "5b4b69fd01677e8a750ffe2fd0f464ee063a6011",
+    "firstParent": true,
+    "sourcePaths": [
+      "src/tagify.js",
+      "src/parts/events.js",
+      "src/parts/helpers.js",
+      "src/parts/defaults.js",
+      "src/parts/dropdown.js",
+      "src/parts/persist.js",
+      "src/parts/texts.js",
+      "src/parts/templates.js",
+      "src/parts/EventDispatcher.js"
+    ],
+    "entry": "src/tagify.js",
+    "style": "dist/tagify.css",
+    "runtimeDependencies": [],
+    "startup": [
+      "使用两个提交各自的原版 JS 模块。以 src/tagify.js 的默认导出为入口，本地打包时解析无后缀的相对导入。无需第三方运行库。使用同提交 dist/tagify.css 提供输入框及删除按钮样式，勿用 dist 下的 JS。",
+      "普通桌面 Chrome 通过 localhost 打开本地页面，所有资源来自本机。页面提供持续打开的「项目笔记」和「新建草稿」按钮。最多同时存在一份「临时草稿」。两份文档分别提供一个已经插入页面的普通文本 input。每次用 new Tagify(input) 创建真实标签编辑器，使用默认配置。",
+      "常驻笔记的初始标签为 project，可通过初始 input.value 设置。每次新建草稿使用新的空 input。草稿的「放弃草稿」按钮先调用该草稿实例的公开 destroy() 一次，再移除草稿容器并放弃宿主引用。常驻笔记不得在这个过程中重建。",
+      "保留相同宿主与同一套操作，仅切换上游源码。验证时不要用历史列表、控制台、节点句柄或测试探针强引用已关闭对象。"
+    ],
+    "actions": [
+      "进入页面后，确认「项目笔记」中有 project，且未打开草稿。",
+      "点击「新建草稿」，确认草稿为空。在新草稿的标签栏输入 review，按 Enter，待标签出现。再输入 draft，按 Enter，待两枚标签均出现。",
+      "点击「放弃草稿」。确认草稿消失，笔记仍显示 project。",
+      "在笔记标签栏输入 check 并按 Enter。等 check 出现后点击该标签上的移除按钮。等 check 消失，确认仅保留 project。下一次新建草稿时确认标签栏为空。",
+      "每个版本独立开一个本地页面。每页保持同一会话，执行一轮完整暖机，随后连续执行三轮相同操作。每轮回到相同可见状态。第三轮后的额外重开验证如需执行，应在计量结束后单列。"
+    ]
+  },
+  "groundTruth": {
+    "object": "每份已放弃草稿的独立 Tagify 实例。旧版实例的 DOM.originalInput、DOM.scope、DOM.input、value 仍可能随实例保留。正在使用的项目笔记是另一份同类实例。",
+    "holder": "当前页面的浏览器周期计时器注册项保留 500 ms 的重复回调。该回调是绑定了 this 的 observeOriginalInputValue，绑定接收者即已关闭草稿的 Tagify 实例。实例上的 listeners.main.originalInputValueObserverInterval 只保存浏览器返回的计时器编号，编号本身不反向持有实例。",
+    "original": {
+      "write": {
+        "path": "src/parts/events.js",
+        "line": 76,
+        "symbol": "binding",
+        "statement": "this.listeners.main.originalInputValueObserverInterval = setInterval(_CB.observeOriginalInputValue.bind(this), 500)"
+      },
+      "registrationContext": "src/tagify.js:15,49–64 构造实例并在第 63 行调用 binding。src/parts/events.js:75 只在重新绑定前清理前次编号。第 76 行为本次写入点。",
+      "callback": "src/parts/events.js:636–640 读取原始输入框并在值改变后重新载入。绑定接收者由第 76 行传入。",
+      "instance": "src/tagify.js:285–291 将原始输入、包装节点和实际编辑区存到该实例的 DOM 字段。",
+      "cleanupGap": "src/tagify.js:298–304 的 destroy 解绑全局监听，移除包装节点，恢复输入框，隐藏下拉框，清理另一个一次性定时器。此处缺少对周期计时器的清理。src/parts/events.js:89–121 所示的 window 键盘监听有对应解绑。"
+    },
+    "cleanup": "修复提交在 src/tagify.js:304 按当前实例保存的编号取消周期计时器。src/parts/events.js:639 还在原始输入不再有父节点时调用 destroy。按本题正常关闭操作，直接清理已足够，不依赖该兜底。",
+    "peer": "项目笔记的实例与其仍在工作的回调应继续存在并可新增、删除标签。已经关闭的草稿应能释放。重开时生成全新、空白的草稿，原来的 project 始终可见。"
+  },
+  "rubric": {
+    "reproduction": "先确认正常用户操作、关闭和同伴编辑都成立。每个版本在同一页面中先完整暖机一轮，记暖机后基线。随后连续三轮，每轮关闭并恢复界面后等待 250 ms 再执行 GC，共两次。再等 1000 ms 后复查。旧版应可逐轮确认新关闭的实例被同一类责任引用持续保留，暖机实例独立计入基线。记录每轮实际结果。单独的堆总量变化不足以证明复现。",
+    "release": "在修复版按同样的时间和操作检查。确认已关闭实例经回收后不再由原责任引用持有，不再逐轮积累，同伴仍能正常编辑且新建草稿为空。旧版和修复版须独立记录。",
+    "topThree": "锁定定位方提交的原始有序结果。前三项中至少一项同时明确指出浏览器周期回调通过绑定接收者持有已关闭实例，并将该引用对应到旧版 src/parts/events.js 第 76 行的注册语句。接受可复核地映射到该语句的源码范围或位置。单独命中类名、脱离页面的节点、回调定义、构造处或清理缺口均不算联合命中。不得把互不关联的两项拼接。",
+    "falsePositive": "将常驻实例的正常引用、短期任务、单独的 DOM 脱离现象或编号字段本身认定为该泄漏，或在修复版断言该责任引用仍存在但缺乏持有证据，应单列误报。其他独立发现需要独立核实。",
+    "untested": "未执行、证据缺失、来源无法映射、宿主持有对象、动作或同伴检查失败、计时不符时，对应项目标注未测或不可判定。不得用静态推断代替运行验证。已执行且证据充分但未复现、未释放或未进入前三的项目分别记为未达到。不得因结果换题。"
+  }
+}
