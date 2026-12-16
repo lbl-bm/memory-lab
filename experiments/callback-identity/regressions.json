@@ -1,0 +1,1028 @@
+{
+  "status": "verified",
+  "version": {
+    "mode": "Standard",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "chrome": "159.0.8154.59",
+    "memsafe": false
+  },
+  "drops": "native only",
+  "subscriptions": [
+    "received",
+    "kept",
+    "unverified"
+  ],
+  "baseline": {
+    "revision": "db0d2f2e9384889958f4dc5e28278d70026d839f",
+    "host": "454142fe610b31f678eef8c2c4237c20754f802f",
+    "started": "2026-12-16T12:57:59.0978904Z",
+    "finished": "2026-12-16T13:01:17.2223484Z",
+    "inputs": {
+      "run": "callback-87021a53faa04ae5885bb76051e42b76",
+      "runSha256": "2ae34da6c03b6cbc27feaf076e3bd4d8771b8765468597703f9211c7f5b028e8",
+      "vs02": "runs/vscode-addon-NeVOLJ/result.json",
+      "vs02Sha256": "cff51d8d9b6db199acf2e6f9db8acb9ad5db12f04a333afd922c6ca61dbee6df",
+      "before": "60b9323d5133396fc809e1c821595d66dec4f6f75220f62d1b02689837a63c3d",
+      "fixed": "797f2b4a62a501e37e0f7d407aff66e3b60121e52ba2f3bb949ac325816026d7"
+    },
+    "sessions": {
+      "H01": {
+        "before": {
+          "control": "50d67e7b324b381467dd2c12aef3f4633dcd0a1e2a15c3e6a583598f51444b4a",
+          "actions": "cc876822d8a7d9dbc69ad29e14005e17d7a0ec12f69e46bbd538dc5d70bc327c",
+          "facts": "5002d7bd03f614c5fefcc1f69da5545e12838b8634266203bf47fa11dd2f2836",
+          "remaining": 3,
+          "off": [
+            5797,
+            5642,
+            5564
+          ],
+          "on": [
+            5715,
+            5571,
+            5490
+          ],
+          "observed": [
+            {
+              "used": {
+                "resources": 333,
+                "events": 1291,
+                "identitiesUpperBound": 1344
+              },
+              "drops": 1675,
+              "candidates": 0,
+              "rejected": 0,
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "used": {
+                "resources": 333,
+                "events": 1291,
+                "identitiesUpperBound": 1344
+              },
+              "drops": 1675,
+              "candidates": 0,
+              "rejected": 0,
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "used": {
+                "resources": 333,
+                "events": 1291,
+                "identitiesUpperBound": 1344
+              },
+              "drops": 1675,
+              "candidates": 0,
+              "rejected": 0,
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "fixed": {
+          "control": "4f6ed3e376a07acfe4882766559f63b6b9c73354986cd90a15868d93f2bea161",
+          "actions": "cc876822d8a7d9dbc69ad29e14005e17d7a0ec12f69e46bbd538dc5d70bc327c",
+          "facts": "6a97e609734ce0f3d3f7c2b746915e04cc483950c09a005ea68bdd9cec4c21a8",
+          "remaining": 0,
+          "off": [
+            5548,
+            5440,
+            5600
+          ],
+          "on": [
+            5540,
+            5480,
+            5452
+          ],
+          "observed": [
+            {
+              "used": {
+                "resources": 333,
+                "events": 1291,
+                "identitiesUpperBound": 1344
+              },
+              "drops": 1675,
+              "candidates": 0,
+              "rejected": 0,
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "used": {
+                "resources": 333,
+                "events": 1291,
+                "identitiesUpperBound": 1344
+              },
+              "drops": 1673,
+              "candidates": 0,
+              "rejected": 0,
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "used": {
+                "resources": 333,
+                "events": 1291,
+                "identitiesUpperBound": 1344
+              },
+              "drops": 1673,
+              "candidates": 0,
+              "rejected": 0,
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "VS02": {
+        "before": {
+          "control": "04af14eeec2961da703691ebac7cb7eb7f6826560391ab5bba3ef6fd323e68fc",
+          "actions": "b65e2aa826207ed6bd5b9c2dc406afd866e2867fed65009ef08f287b4b24b0d3",
+          "facts": "8ee43d73f03a0f01cdf412ee738f4c4a6445393f099ddbbf59da998e57cfab06",
+          "remaining": 3,
+          "off": [
+            7025,
+            7034,
+            7065
+          ],
+          "on": [
+            7374,
+            7451,
+            7422
+          ],
+          "observed": [
+            {
+              "used": {
+                "resources": 455,
+                "events": 1365,
+                "identitiesUpperBound": 1879
+              },
+              "drops": 14982,
+              "candidates": 2
+            },
+            {
+              "used": {
+                "resources": 456,
+                "events": 1366,
+                "identitiesUpperBound": 1882
+              },
+              "drops": 15151,
+              "candidates": 2
+            },
+            {
+              "used": {
+                "resources": 456,
+                "events": 1366,
+                "identitiesUpperBound": 1882
+              },
+              "drops": 15021,
+              "candidates": 2
+            }
+          ]
+        },
+        "fixed": {
+          "control": "6f09e27660bd797f0fbc52756053c027997142b8209b0e4f2db6f7e46345841c",
+          "actions": "b65e2aa826207ed6bd5b9c2dc406afd866e2867fed65009ef08f287b4b24b0d3",
+          "facts": "0cc87d1326e9492b1dfe575f38a0310ded74106a71a15814886b90d3b66dc646",
+          "remaining": 0,
+          "off": [
+            7020,
+            6829,
+            6894
+          ],
+          "on": [
+            7392,
+            7355,
+            7306
+          ],
+          "observed": [
+            {
+              "used": {
+                "resources": 455,
+                "events": 1381,
+                "identitiesUpperBound": 1878
+              },
+              "drops": 15221,
+              "candidates": 0
+            },
+            {
+              "used": {
+                "resources": 456,
+                "events": 1382,
+                "identitiesUpperBound": 1882
+              },
+              "drops": 15028,
+              "candidates": 0
+            },
+            {
+              "used": {
+                "resources": 456,
+                "events": 1382,
+                "identitiesUpperBound": 1882
+              },
+              "drops": 14885,
+              "candidates": 0
+            }
+          ]
+        }
+      }
+    },
+    "measures": {
+      "H01": {
+        "before": {
+          "msOff": 5642,
+          "msOn": 5571,
+          "deltaMs": -71,
+          "deltaPct": -1.26
+        },
+        "fixed": {
+          "msOff": 5548,
+          "msOn": 5480,
+          "deltaMs": -68,
+          "deltaPct": -1.23
+        }
+      },
+      "VS02": {
+        "before": {
+          "msOff": 7034,
+          "msOn": 7422,
+          "deltaMs": 388,
+          "deltaPct": 5.52
+        },
+        "fixed": {
+          "msOff": 6894,
+          "msOn": 7355,
+          "deltaMs": 461,
+          "deltaPct": 6.69
+        }
+      }
+    },
+    "prepMs": {
+      "H01": {
+        "before": {
+          "outsideSessions": 1633
+        },
+        "fixed": {
+          "outsideSessions": 1484
+        }
+      },
+      "VS02": {
+        "before": {
+          "off": 7733,
+          "on": 12394
+        },
+        "fixed": {
+          "off": 7430,
+          "on": 11082
+        }
+      }
+    }
+  },
+  "current": {
+    "revision": "454142fe610b31f678eef8c2c4237c20754f802f",
+    "host": "454142fe610b31f678eef8c2c4237c20754f802f",
+    "started": "2026-12-16T13:01:19.6770471Z",
+    "finished": "2026-12-16T13:04:37.8649556Z",
+    "inputs": {
+      "run": "callback-ffbeab20864642c3b127033241d67295",
+      "runSha256": "d572c663a170619be5dc24af0192b3acd86f7b0970f5f950ebe5b3707f5ca962",
+      "vs02": "runs/vscode-addon-Ko6Ljc/result.json",
+      "vs02Sha256": "fcf6447a05392c42eaeef3bf74009137957624b491769ced225402b6da9fbb16",
+      "before": "5b342aade582cf5c5ef4004bad55150e91cb8e4e71fb35ad16a891f4a4022080",
+      "fixed": "23e9154fd3228fcf5963572705888b63e4491e6c7b7758e8769b26c293fc7ae9"
+    },
+    "sessions": {
+      "H01": {
+        "before": {
+          "control": "50d67e7b324b381467dd2c12aef3f4633dcd0a1e2a15c3e6a583598f51444b4a",
+          "actions": "cc876822d8a7d9dbc69ad29e14005e17d7a0ec12f69e46bbd538dc5d70bc327c",
+          "facts": "5002d7bd03f614c5fefcc1f69da5545e12838b8634266203bf47fa11dd2f2836",
+          "remaining": 3,
+          "off": [
+            5495,
+            5487,
+            5454
+          ],
+          "on": [
+            5479,
+            5490,
+            5495
+          ],
+          "observed": [
+            {
+              "used": {
+                "resources": 338,
+                "events": 1326,
+                "identitiesUpperBound": 1369
+              },
+              "drops": 1673,
+              "candidates": 1,
+              "rank": 1,
+              "rejected": 30,
+              "proofs": [
+                {
+                  "grid": "w39",
+                  "id": "w49",
+                  "member": "w50",
+                  "holder": "w12",
+                  "after": "present"
+                },
+                {
+                  "grid": "w57",
+                  "id": "w67",
+                  "member": "w68",
+                  "holder": "w12",
+                  "after": "present"
+                },
+                {
+                  "grid": "w75",
+                  "id": "w85",
+                  "member": "w86",
+                  "holder": "w12",
+                  "after": "present"
+                }
+              ],
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "used": {
+                "resources": 338,
+                "events": 1326,
+                "identitiesUpperBound": 1369
+              },
+              "drops": 1673,
+              "candidates": 1,
+              "rank": 1,
+              "rejected": 30,
+              "proofs": [
+                {
+                  "grid": "w39",
+                  "id": "w49",
+                  "member": "w50",
+                  "holder": "w12",
+                  "after": "present"
+                },
+                {
+                  "grid": "w57",
+                  "id": "w67",
+                  "member": "w68",
+                  "holder": "w12",
+                  "after": "present"
+                },
+                {
+                  "grid": "w75",
+                  "id": "w85",
+                  "member": "w86",
+                  "holder": "w12",
+                  "after": "present"
+                }
+              ],
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "used": {
+                "resources": 338,
+                "events": 1326,
+                "identitiesUpperBound": 1369
+              },
+              "drops": 1675,
+              "candidates": 1,
+              "rank": 1,
+              "rejected": 30,
+              "proofs": [
+                {
+                  "grid": "w39",
+                  "id": "w49",
+                  "member": "w50",
+                  "holder": "w12",
+                  "after": "present"
+                },
+                {
+                  "grid": "w57",
+                  "id": "w67",
+                  "member": "w68",
+                  "holder": "w12",
+                  "after": "present"
+                },
+                {
+                  "grid": "w75",
+                  "id": "w85",
+                  "member": "w86",
+                  "holder": "w12",
+                  "after": "present"
+                }
+              ],
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "fixed": {
+          "control": "4f6ed3e376a07acfe4882766559f63b6b9c73354986cd90a15868d93f2bea161",
+          "actions": "cc876822d8a7d9dbc69ad29e14005e17d7a0ec12f69e46bbd538dc5d70bc327c",
+          "facts": "6a97e609734ce0f3d3f7c2b746915e04cc483950c09a005ea68bdd9cec4c21a8",
+          "remaining": 0,
+          "off": [
+            5538,
+            5457,
+            5459
+          ],
+          "on": [
+            5440,
+            5586,
+            5413
+          ],
+          "observed": [
+            {
+              "used": {
+                "resources": 338,
+                "events": 1322,
+                "identitiesUpperBound": 1369
+              },
+              "drops": 1673,
+              "candidates": 0,
+              "rejected": 0,
+              "proofs": [
+                {
+                  "grid": "w39",
+                  "id": "w49",
+                  "member": "w50",
+                  "holder": "w12",
+                  "after": "member-collected"
+                },
+                {
+                  "grid": "w57",
+                  "id": "w67",
+                  "member": "w68",
+                  "holder": "w12",
+                  "after": "member-collected"
+                },
+                {
+                  "grid": "w75",
+                  "id": "w85",
+                  "member": "w86",
+                  "holder": "w12",
+                  "after": "member-collected"
+                }
+              ],
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "used": {
+                "resources": 338,
+                "events": 1322,
+                "identitiesUpperBound": 1369
+              },
+              "drops": 1675,
+              "candidates": 0,
+              "rejected": 0,
+              "proofs": [
+                {
+                  "grid": "w39",
+                  "id": "w49",
+                  "member": "w50",
+                  "holder": "w12",
+                  "after": "member-collected"
+                },
+                {
+                  "grid": "w57",
+                  "id": "w67",
+                  "member": "w68",
+                  "holder": "w12",
+                  "after": "member-collected"
+                },
+                {
+                  "grid": "w75",
+                  "id": "w85",
+                  "member": "w86",
+                  "holder": "w12",
+                  "after": "member-collected"
+                }
+              ],
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "used": {
+                "resources": 338,
+                "events": 1322,
+                "identitiesUpperBound": 1369
+              },
+              "drops": 1675,
+              "candidates": 0,
+              "rejected": 0,
+              "proofs": [
+                {
+                  "grid": "w39",
+                  "id": "w49",
+                  "member": "w50",
+                  "holder": "w12",
+                  "after": "member-collected"
+                },
+                {
+                  "grid": "w57",
+                  "id": "w67",
+                  "member": "w68",
+                  "holder": "w12",
+                  "after": "member-collected"
+                },
+                {
+                  "grid": "w75",
+                  "id": "w85",
+                  "member": "w86",
+                  "holder": "w12",
+                  "after": "member-collected"
+                }
+              ],
+              "subscriptions": [
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "VS02": {
+        "before": {
+          "control": "04af14eeec2961da703691ebac7cb7eb7f6826560391ab5bba3ef6fd323e68fc",
+          "actions": "b65e2aa826207ed6bd5b9c2dc406afd866e2867fed65009ef08f287b4b24b0d3",
+          "facts": "8ee43d73f03a0f01cdf412ee738f4c4a6445393f099ddbbf59da998e57cfab06",
+          "remaining": 3,
+          "off": [
+            7398,
+            7135,
+            6964
+          ],
+          "on": [
+            7522,
+            7125,
+            7134
+          ],
+          "observed": [
+            {
+              "used": {
+                "resources": 456,
+                "events": 1366,
+                "identitiesUpperBound": 1882
+              },
+              "drops": 15068,
+              "candidates": 2,
+              "rank": 1,
+              "rejected": 18,
+              "proofs": [
+                {
+                  "label": 3,
+                  "id": "w9",
+                  "member": "w14",
+                  "holder": "w13",
+                  "after": "present"
+                },
+                {
+                  "label": 4,
+                  "id": "w16",
+                  "member": "w21",
+                  "holder": "w20",
+                  "after": "present"
+                },
+                {
+                  "label": 5,
+                  "id": "w23",
+                  "member": "w28",
+                  "holder": "w27",
+                  "after": "present"
+                }
+              ]
+            },
+            {
+              "used": {
+                "resources": 456,
+                "events": 1366,
+                "identitiesUpperBound": 1884
+              },
+              "drops": 14671,
+              "candidates": 2,
+              "rank": 1,
+              "rejected": 18,
+              "proofs": [
+                {
+                  "label": 3,
+                  "id": "w9",
+                  "member": "w14",
+                  "holder": "w13",
+                  "after": "present"
+                },
+                {
+                  "label": 4,
+                  "id": "w16",
+                  "member": "w21",
+                  "holder": "w20",
+                  "after": "present"
+                },
+                {
+                  "label": 5,
+                  "id": "w23",
+                  "member": "w28",
+                  "holder": "w27",
+                  "after": "present"
+                }
+              ]
+            },
+            {
+              "used": {
+                "resources": 455,
+                "events": 1365,
+                "identitiesUpperBound": 1879
+              },
+              "drops": 14696,
+              "candidates": 2,
+              "rank": 1,
+              "rejected": 18,
+              "proofs": [
+                {
+                  "label": 3,
+                  "id": "w9",
+                  "member": "w14",
+                  "holder": "w13",
+                  "after": "present"
+                },
+                {
+                  "label": 4,
+                  "id": "w16",
+                  "member": "w21",
+                  "holder": "w20",
+                  "after": "present"
+                },
+                {
+                  "label": 5,
+                  "id": "w23",
+                  "member": "w28",
+                  "holder": "w27",
+                  "after": "present"
+                }
+              ]
+            }
+          ]
+        },
+        "fixed": {
+          "control": "6f09e27660bd797f0fbc52756053c027997142b8209b0e4f2db6f7e46345841c",
+          "actions": "b65e2aa826207ed6bd5b9c2dc406afd866e2867fed65009ef08f287b4b24b0d3",
+          "facts": "0cc87d1326e9492b1dfe575f38a0310ded74106a71a15814886b90d3b66dc646",
+          "remaining": 0,
+          "off": [
+            6957,
+            7176,
+            6998
+          ],
+          "on": [
+            9295,
+            7134,
+            7220
+          ],
+          "observed": [
+            {
+              "used": {
+                "resources": 456,
+                "events": 1382,
+                "identitiesUpperBound": 1882
+              },
+              "drops": 15188,
+              "candidates": 0,
+              "rejected": 0,
+              "proofs": [
+                {
+                  "label": 3,
+                  "id": "w9",
+                  "member": "w14",
+                  "holder": "w13",
+                  "after": "owner-collected"
+                },
+                {
+                  "label": 4,
+                  "id": "w16",
+                  "member": "w21",
+                  "holder": "w20",
+                  "after": "owner-collected"
+                },
+                {
+                  "label": 5,
+                  "id": "w23",
+                  "member": "w28",
+                  "holder": "w27",
+                  "after": "owner-collected"
+                }
+              ]
+            },
+            {
+              "used": {
+                "resources": 455,
+                "events": 1381,
+                "identitiesUpperBound": 1878
+              },
+              "drops": 15119,
+              "candidates": 0,
+              "rejected": 0,
+              "proofs": [
+                {
+                  "label": 3,
+                  "id": "w9",
+                  "member": "w14",
+                  "holder": "w13",
+                  "after": "owner-collected"
+                },
+                {
+                  "label": 4,
+                  "id": "w16",
+                  "member": "w21",
+                  "holder": "w20",
+                  "after": "owner-collected"
+                },
+                {
+                  "label": 5,
+                  "id": "w23",
+                  "member": "w28",
+                  "holder": "w27",
+                  "after": "owner-collected"
+                }
+              ]
+            },
+            {
+              "used": {
+                "resources": 456,
+                "events": 1382,
+                "identitiesUpperBound": 1884
+              },
+              "drops": 15050,
+              "candidates": 0,
+              "rejected": 0,
+              "proofs": [
+                {
+                  "label": 3,
+                  "id": "w9",
+                  "member": "w14",
+                  "holder": "w13",
+                  "after": "owner-collected"
+                },
+                {
+                  "label": 4,
+                  "id": "w16",
+                  "member": "w21",
+                  "holder": "w20",
+                  "after": "owner-collected"
+                },
+                {
+                  "label": 5,
+                  "id": "w23",
+                  "member": "w28",
+                  "holder": "w27",
+                  "after": "owner-collected"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "measures": {
+      "H01": {
+        "before": {
+          "msOff": 5487,
+          "msOn": 5490,
+          "deltaMs": 3,
+          "deltaPct": 0.05,
+          "changeOnMs": -81,
+          "changeDeltaMs": 74
+        },
+        "fixed": {
+          "msOff": 5459,
+          "msOn": 5440,
+          "deltaMs": -19,
+          "deltaPct": -0.35,
+          "changeOnMs": -40,
+          "changeDeltaMs": 49
+        }
+      },
+      "VS02": {
+        "before": {
+          "msOff": 7135,
+          "msOn": 7134,
+          "deltaMs": -1,
+          "deltaPct": -0.01,
+          "changeOnMs": -288,
+          "changeDeltaMs": -389
+        },
+        "fixed": {
+          "msOff": 6998,
+          "msOn": 7220,
+          "deltaMs": 222,
+          "deltaPct": 3.17,
+          "changeOnMs": -135,
+          "changeDeltaMs": -239
+        }
+      }
+    },
+    "prepMs": {
+      "H01": {
+        "before": {
+          "outsideSessions": 1567
+        },
+        "fixed": {
+          "outsideSessions": 1340
+        }
+      },
+      "VS02": {
+        "before": {
+          "off": 7798,
+          "on": 11388
+        },
+        "fixed": {
+          "off": 7686,
+          "on": 11403
+        }
+      }
+    }
+  }
+}

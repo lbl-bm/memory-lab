@@ -16,12 +16,8 @@ try {
             throw "Sealed manifest changed $file"
         }
     }
-    node.exe "$PSScriptRoot/compare.mjs" runs/vscode-addon-20ovVM/result.json runs/vscode-addon-rchl1l/result.json $After
-    if ($LASTEXITCODE) { throw 'VS02 evidence mismatch' }
-    node.exe "$PSScriptRoot/evaluator/verify.mjs" $Cache
-    if ($LASTEXITCODE) { throw 'Frozen inputs differ' }
-    node.exe "$PSScriptRoot/evaluator/review.mjs" (Join-Path $Cache 'driver')
-    if ($LASTEXITCODE) { throw 'H01 receipt mismatch' }
+    node.exe "$PSScriptRoot/../callback-identity/archive-review.mjs" $After $Cache
+    if ($LASTEXITCODE) { throw 'Historical receipt or frozen input mismatch' }
     $checks = Get-Content -LiteralPath "$PSScriptRoot/checks.json" -Raw | ConvertFrom-Json
     foreach ($entry in $checks.logs.PSObject.Properties) {
         $file = Join-Path $checks.folder $entry.Name
