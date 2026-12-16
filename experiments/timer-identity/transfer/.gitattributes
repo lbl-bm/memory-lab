@@ -1,0 +1,6 @@
+# Preserve the bytes measured in the independent packet on Windows.
+run.mjs -text whitespace=cr-at-eol
+reproduce.md -text
+tools.json -text
+action.json -text
+key.json -text whitespace=cr-at-eol
