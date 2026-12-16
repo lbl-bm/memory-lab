@@ -1,0 +1,54 @@
+{
+  "protocol": "3fc37cc3db17dfa4aa83756b5d200a1fbc85ca6b64cc4eed01f03232fd18c12a",
+  "code": {
+    "src/cli.mjs": "272cf3b38ff9dcbc50f8f782bec6416a20aa0f2c344032d95c9e42fedad255f8",
+    "src/candidates.mjs": "01624e71dc6c6cbcbb762a9f2c34b1d5a7c145952e6b039ae87dc455194ec646",
+    "src/experiment/tools.mjs": "659861bfc01890d0e3df764d00410689975a61d916d27a0fd8c4835ceb3ace17",
+    "src/experiment/command.mjs": "92a7a8aec7c6c026ad5d2407fbc98f89be3d38cab030438e6a06fcc531dc69d4",
+    "experiments/triplet/terminal.mjs": "40b907fc453f293030e87a8ebf1472c8709407c73cdd9a3a763121a2dba645d6",
+    "experiments/triplet/screen.mjs": "3b66796fc6a3f2b51cb0f89a8e174d02fb4b74a27dfde7ce552ee8706a657a60",
+    "pnpm-lock.yaml": "7c293b76fa573c8bb4fb01c8e15bbe6e71aee338217ee17b10441409c98162e4",
+    "experiments/collaboration/runtime.mjs": "55129c74e86184497e64a3d3dcf09848c7e1133cfd3ef583262ee60c400dfe52",
+    "experiments/collaboration/slot-capture.mjs": "aac54fd8fd4b3abc67f86e3c767cef3c0b3bf25c834fbbb8e0aae1f64758cb77",
+    "experiments/collaboration/cases.json": "d362b885814c2ead0d93d49f8fe198aa9736c489c697eeac464df7358981bef2",
+    "experiments/collaboration/pnpm-lock.yaml": "a28fc0a8303543294847ee52ea7c482260059deeda51b4265abeef33122c5389",
+    "experiments/decision/protocol.mjs": "5040ff19150c54b1b38eb0ee710d0c6c0e8326ba032fb173c35fbf257c600bd0",
+    "experiments/decision/run.mjs": "07b8d721e9ed12aadcf5152879afc44a6503a0cf08ce2f02c8a75b9e514050fd",
+    "experiments/decision/engines.mjs": "1686fd119aa2bc201dd12ebcaf74050f942b6bb94cd68f95504f0341ee2670ed",
+    "experiments/decision/evaluator/score.mjs": "1cadbc122541b4013e24ed55d1c930f4162193e723f6ff1e30627dd95c671929"
+  },
+  "runtime": {
+    "node": "24.22.3",
+    "jsdom": "26.1.0",
+    "timezone": "UTC",
+    "captureFlags": [
+      "--expose-gc",
+      "--enable-source-maps"
+    ]
+  },
+  "versions": {
+    "A": {
+      "engine": "memlab",
+      "version": "2.0.6",
+      "static": "off"
+    },
+    "B": {
+      "engine": "memory-lab",
+      "version": "0.1.0",
+      "static": "off"
+    },
+    "C": {
+      "engine": "memory-lab",
+      "version": "0.1.0",
+      "static": "memsafe-v1"
+    },
+    "D": {
+      "engine": "memlab",
+      "version": "2.0.6",
+      "static": "memsafe-v1"
+    }
+  },
+  "preflight": "a8fc4a47caabbd0de7b857fe984b44a50ae5af6b2945d4b6b5cc03c5792d8127",
+  "predictions": "3d11dacbe5ed393b1a60703fb8904d89168380a3b4b4191136a55972409c4a25",
+  "labels": "cb4f0b52c8c2091184ea520b680d11d543b92eb1b497e7b4de6a8da4def1e80c"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "public-retention-pilot",
+  "pin": "6dd2b3b8ee3171675e1264d7f97cbd6d820af859",
+  "runtime": {"node":"24.22.3", "jsdom":"26.1.0", "timezone":"UTC", "captureFlags":["--expose-gc","--enable-source-maps"]},
+  "arms": {
+    "A":{"engine":"memlab","version":"2.0.6","static":"off"},
+    "B":{"engine":"memory-lab","version":"0.1.0","static":"off"},
+    "C":{"engine":"memory-lab","version":"0.1.0","static":"memsafe-v1"},
+    "D":{"engine":"memlab","version":"2.0.6","static":"memsafe-v1"}
+  },
+  "memsafe":{"implementation":null,"interface":"independent-handoff","schema":"memsafe.schema.json"},
+  "common":{"actions":"sealed","runtimeCue":null,"source":null,"sourceMaps":null,"manualContract":null,"rootIds":[1]},
+  "budget":{"armMs":120000,"maxBuffer":8388608,"topK":3,"diagnosticEndpoints":64,"agents":0},
+  "metaProfiles":{"default":[],"selected":["--trace-all-objects=selected-js-objects"]},
+  "additionalMetaModes":{"--trace-all-objects=default":"unrun","--leak-filter":"unrun"},
+  "tracks":{
+    "mounted":{"points":[["baseline",0],["target",3],["followup",3]],"slices":[[0,1,2]],"native":false},
+    "returns":{"points":[["baseline",0],["back",1],["back",2],["back",3],["followup",3]],"slices":[[0,1,4],[0,2,4],[0,3,4]],"native":true}
+  },
+  "calibration":{"case":"P02","driver":"slot-capture.mjs","builds":["before","fixed"],"cycles":3,"repetitions":1,"checkpoints":{"waitMs":35,"gc":3},"timeoutMs":90000},
+  "pilot":{"minimum":8,"maximum":12,"projects":3,"holdouts":4,"holdoutProjects":2,"repeats":3,"minReproductions":2,"additionalSafeCases":2,"costReduction":0.25}
+}
