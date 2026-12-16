@@ -1,0 +1,123 @@
+{
+  "directory": "runs/route-check-769866061",
+  "env": "Windows / PowerShell 7.7.0 / Node 24.13.0 / pnpm 10.15.0 / real Chrome 159.0.8154.59",
+  "exports": "git archive f395eac and 108f9c0 extracted in new directories. No installation changes outside the local copies. Historical checks read existing local receipts in the workspace.",
+  "logs": {
+    "f395eac-install.log": {
+      "cwd": "f395eac",
+      "command": "pnpm.cmd install --frozen-lockfile --offline --ignore-scripts",
+      "exit": 0,
+      "elapsedMs": 33484,
+      "sha256": "09eceea5922f9ee760d95eae0e9af1690c84b55d9e330503a164586d749be362",
+      "ended": "2026-12-16T16:18:43.564Z"
+    },
+    "baseline-handoff.log": {
+      "cwd": "f395eac",
+      "command": "node.exe --test test/handoff.test.mjs",
+      "exit": 1,
+      "elapsedMs": 9752,
+      "sha256": "add125b07f451a8ffa0bc873ded8c0240af4adc4ea7d0a0fcf10b9791845731f",
+      "ended": "2026-12-16T16:18:53.372Z",
+      "tests": 8,
+      "pass": 6,
+      "fail": 2,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "failure": "Windows EPERM creating a file symlink at test/handoff.test.mjs lines 61 and 159"
+    },
+    "108f9c0-install.log": {
+      "cwd": "108f9c0",
+      "command": "pnpm.cmd install --frozen-lockfile --offline --ignore-scripts",
+      "exit": 0,
+      "elapsedMs": 16263,
+      "sha256": "6e150717b53f9d0e29565eec3980afaeab420bbc2304ab8f0823ffeed4981ea5",
+      "ended": "2026-12-16T16:19:10.115Z"
+    },
+    "check.log": {
+      "cwd": "108f9c0",
+      "command": "pnpm.cmd run check",
+      "exit": 0,
+      "elapsedMs": 537,
+      "sha256": "8e0c6291b19e0e5606e4946a975214a3852b121f84d93dbc4c320f3f0313dd02",
+      "ended": "2026-12-16T16:19:10.478Z"
+    },
+    "targeted.log": {
+      "cwd": "108f9c0",
+      "command": "node.exe --test test/memlab-route.test.mjs test/timer-identity.test.mjs test/ownership.test.mjs test/callback-identity.test.mjs test/resource-observer.test.mjs test/vscode-addon.test.mjs",
+      "exit": 0,
+      "elapsedMs": 1232,
+      "sha256": "c0797c12036ccfc033e5d8e31c3916fb29d5aa0f230c577bc5dc57b2f9963658",
+      "ended": "2026-12-16T16:19:11.925Z",
+      "tests": 51,
+      "pass": 51,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "full.log": {
+      "cwd": "108f9c0",
+      "command": "pnpm.cmd test",
+      "exit": 1,
+      "elapsedMs": 20482,
+      "sha256": "e616c5288647adabb1ffa874799059d75fefb3bd5dd28fc0250fcecdb7ba71c2",
+      "ended": "2026-12-16T16:19:32.094Z",
+      "tests": 307,
+      "pass": 305,
+      "fail": 2,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "failure": "Windows EPERM creating a file symlink at test/handoff.test.mjs lines 61 and 159"
+    },
+    "smoke-clean.log": {
+      "cwd": "108f9c0",
+      "command": "node.exe experiments/memlab-route/smoke.mjs",
+      "exit": 0,
+      "elapsedMs": 7461,
+      "sha256": "9f2de5994e9e1faca6dc157737ce17c1bd856e07d1a2f74f4db63231290bc0d0",
+      "ended": "2026-12-16T16:19:39.874Z"
+    },
+    "original-callback.log": {
+      "cwd": "workspace",
+      "command": "./experiments/callback-identity/verify.ps1",
+      "exit": 0,
+      "elapsedMs": 90877,
+      "sha256": "2082084055e7af64d325de2a4ba899b682c09213d006aef837a8a39f28e1c646",
+      "ended": "2026-12-16T16:21:10.702Z"
+    },
+    "original-timer.log": {
+      "cwd": "workspace",
+      "command": "./experiments/timer-identity/verify.ps1",
+      "exit": 0,
+      "elapsedMs": 14415,
+      "sha256": "3d373fa7fb90c124aa2b94bb666bebfe72edc4420a60e197c107872fe23144ac",
+      "ended": "2026-12-16T16:21:25.196Z"
+    },
+    "route-receipts.log": {
+      "cwd": "workspace",
+      "command": "node.exe experiments/memlab-route/check.mjs",
+      "exit": 0,
+      "elapsedMs": 2472,
+      "sha256": "0dc9d064213812589ba93999e881ba84f57b3905aa44edcf005254f42a2bcb48",
+      "ended": "2026-12-16T16:21:27.677Z"
+    },
+    "original-tagify.log": {
+      "cwd": "workspace",
+      "command": "node.exe experiments/timer-identity/transfer/review.mjs",
+      "exit": 0,
+      "elapsedMs": 7769,
+      "sha256": "e4b93799debd56a0f07b59665ed94b8215ab1c44990ef7100d002733de2225c4",
+      "ended": "2026-12-16T16:21:35.450Z"
+    },
+    "original-probe.log": {
+      "cwd": "workspace",
+      "command": "./experiments/probe-evidence/verify.ps1",
+      "exit": 0,
+      "elapsedMs": 3593,
+      "sha256": "f8cc1cbcf719adab70f7622893d77ff17c18f83a9b5f97a54cbb17940cfb47f7",
+      "ended": "2026-12-16T16:22:00.139Z"
+    }
+  }
+}

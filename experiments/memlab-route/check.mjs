@@ -4,7 +4,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join,resolve } from 'node:path';
 import { read } from './offline.mjs';
-import { digest,appRoot,cases } from './receipts.mjs';
+import { digest,appRoot,cases,load } from './receipts.mjs';
+import { evidence,route } from './evidence.mjs';
 import { compile } from './report.mjs';
 
 const here=import.meta.dirname;
@@ -59,3 +60,30 @@ const rowsAtEnd=rerun.batches.flatMap(b=>read(b.file).cases[0].trials.filter(t=>
 assert.equal(rowsAtEnd.length,12);
 assert.deepEqual(rowsAtEnd,diag.counters);
 console.log('Separate timing check',rerun.sessions,'sessions,',rowsAtEnd.length,'same-turn projections');
+
+// Audit the published totals after extraction. A one-step property edge
+// needs an independently valid path to its source in the same snapshot.
+const sessions=r=>r.inputs.flatMap(x=>load(x.home,x.ids));
+const main=sessions(primary);
+const both=main.concat(sessions(rerun));
+for (const field of ['profile','isolate']) {
+  assert.equal(new Set(both.map(r=>r.meta[field])).size,both.length);
+}
+for (const arm of ['B','D']) {
+  const totals={endpoint:0,onPath:0,direct:0,viaProperty:0,nativeJoin:arm==='D'?0:null};
+  for (const r of main.filter(x=>x.arm===arm && x.side==='old')) {
+    const {slots}=evidence(r);
+    for (const [i,subject] of slots.entries()) {
+      if (!subject.primary) continue;
+      const slot=r.q.slots[i];
+      totals.endpoint+=Number(subject.endpoint);
+      totals.onPath+=Number(subject.appears);
+      if (arm==='D') totals.nativeJoin+=Number(subject.joins.length>0);
+      if (subject.usable) totals.direct++;
+      else if (slot.incoming.some(e=>e.type==='property' && r.q.slots.some(other=>
+        other.id===e.id && route(other) && !other.path.some(p=>p.id===slot.id)))) totals.viaProperty++;
+    }
+  }
+  assert.deepEqual(totals,{endpoint:0,onPath:3,direct:27,viaProperty:9,nativeJoin:arm==='D'?9:null});
+  console.log(arm,'old targets',totals);
+}
