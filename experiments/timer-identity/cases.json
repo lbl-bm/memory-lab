@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "baseline": "4d8771158e103511488d7410d80a1bb883e0c34e",
+  "cases": [
+    {
+      "id": "VS02",
+      "project": "Code - OSS",
+      "status": "known-regression",
+      "action": "../decision/vscode-addon/actions.mjs",
+      "history": "../callback-identity/regressions.json"
+    },
+    {
+      "id": "H01",
+      "project": "Handsontable",
+      "status": "known-regression",
+      "action": "../probe-evidence/editor-trial.mjs",
+      "history": "../probe-evidence/h01.json"
+    },
+    {
+      "id": "H02",
+      "project": "CodeMirror 5",
+      "status": "known-regression",
+      "action": "../callback-identity/transfer/run.mjs",
+      "history": "../callback-identity/transfer/result.json"
+    }
+  ]
+}
