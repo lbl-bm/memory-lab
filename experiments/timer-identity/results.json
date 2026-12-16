@@ -1,0 +1,1947 @@
+{
+  "status": "verified",
+  "type": "known-regression",
+  "version": {
+    "mode": "Standard",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "chrome": "159.0.8154.59",
+    "memsafe": false
+  },
+  "baseline": "4d8771158e103511488d7410d80a1bb883e0c34e",
+  "originalHoldout": {
+    "H01": "0/3",
+    "H02": "0/3"
+  },
+  "timerCounts": [
+    "received",
+    "kept",
+    "dropped"
+  ],
+  "nativeDrops": "Separate from timer counters",
+  "hits": {
+    "VS02": 3,
+    "H01": 3,
+    "H02": 3
+  },
+  "revision": "f9209f843c37fe5d4f59d6e2a3ca0d85248369dd",
+  "host": "454142fe610b31f678eef8c2c4237c20754f802f",
+  "started": "2026-12-16T14:07:48.3716922Z",
+  "finished": "2026-12-16T14:17:46.218Z",
+  "inputs": {
+    "run": "callback-7fe7f563d3084b159b1a86c4bcbb726d",
+    "runSha256": "bf672e17af543cb471e236cf54beeda586bd7c92847e7f58267cf011d71aa0e9",
+    "vs02": "runs/vscode-addon-cNLJ4Z/result.json",
+    "vs02Sha256": "cec4c3c58c5eeaefd85c31195dfd552065dd2d4f707bbbf6bcbfbc330060d9b6",
+    "before": "5e2e76417b4ff4be7e31619d0c88fd58c710fe529494520f46d4d58266e74158",
+    "fixed": "9c6168d12cb29076b286daad4aa5c6cd6cf66e1f3b03820c11ecab51721abf49",
+    "vsRun": "callback-929070267df5494b84c7bb3252120cb8",
+    "vsRunSha256": "9c36dd62ecf9455db528b0f4666b1f54c72ca7fa9aa85187c6d406a80e3c7b36",
+    "interrupted": {
+      "vs02": "runs/vscode-addon-xJoXG7/result.json",
+      "sha256": "222e0adcac802963fd52e3f8291b2fce2988e44562b3e627b39b07d262f5efd9",
+      "off": 6,
+      "on": 0,
+      "excluded": true,
+      "error": "EPERM"
+    }
+  },
+  "sessions": {
+    "H01": {
+      "before": {
+        "control": "50d67e7b324b381467dd2c12aef3f4633dcd0a1e2a15c3e6a583598f51444b4a",
+        "actions": "cc876822d8a7d9dbc69ad29e14005e17d7a0ec12f69e46bbd538dc5d70bc327c",
+        "facts": "5002d7bd03f614c5fefcc1f69da5545e12838b8634266203bf47fa11dd2f2836",
+        "remaining": 3,
+        "off": [
+          5516,
+          5684,
+          5372
+        ],
+        "on": [
+          5379,
+          5490,
+          5445
+        ],
+        "observed": [
+          {
+            "used": {
+              "resources": 306,
+              "events": 1230,
+              "identitiesUpperBound": 1477
+            },
+            "drops": 1700,
+            "candidates": 1,
+            "rank": 1,
+            "rejected": 30,
+            "proofs": [
+              {
+                "grid": "w39",
+                "id": "w49",
+                "member": "w50",
+                "holder": "w12",
+                "after": "present"
+              },
+              {
+                "grid": "w57",
+                "id": "w67",
+                "member": "w68",
+                "holder": "w12",
+                "after": "present"
+              },
+              {
+                "grid": "w75",
+                "id": "w85",
+                "member": "w86",
+                "holder": "w12",
+                "after": "present"
+              }
+            ],
+            "subscriptions": [
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ]
+            ],
+            "timers": {
+              "warmup": {
+                "setTimeout": [
+                  17,
+                  5,
+                  12
+                ],
+                "unreadable-callback": 8,
+                "history-evicted": 4
+              },
+              "return-1": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-2": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-3": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              }
+            }
+          },
+          {
+            "used": {
+              "resources": 306,
+              "events": 1230,
+              "identitiesUpperBound": 1477
+            },
+            "drops": 1700,
+            "candidates": 1,
+            "rank": 1,
+            "rejected": 30,
+            "proofs": [
+              {
+                "grid": "w39",
+                "id": "w49",
+                "member": "w50",
+                "holder": "w12",
+                "after": "present"
+              },
+              {
+                "grid": "w57",
+                "id": "w67",
+                "member": "w68",
+                "holder": "w12",
+                "after": "present"
+              },
+              {
+                "grid": "w75",
+                "id": "w85",
+                "member": "w86",
+                "holder": "w12",
+                "after": "present"
+              }
+            ],
+            "subscriptions": [
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ]
+            ],
+            "timers": {
+              "warmup": {
+                "setTimeout": [
+                  17,
+                  5,
+                  12
+                ],
+                "unreadable-callback": 8,
+                "history-evicted": 4
+              },
+              "return-1": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-2": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-3": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              }
+            }
+          },
+          {
+            "used": {
+              "resources": 306,
+              "events": 1230,
+              "identitiesUpperBound": 1477
+            },
+            "drops": 1700,
+            "candidates": 1,
+            "rank": 1,
+            "rejected": 30,
+            "proofs": [
+              {
+                "grid": "w39",
+                "id": "w49",
+                "member": "w50",
+                "holder": "w12",
+                "after": "present"
+              },
+              {
+                "grid": "w57",
+                "id": "w67",
+                "member": "w68",
+                "holder": "w12",
+                "after": "present"
+              },
+              {
+                "grid": "w75",
+                "id": "w85",
+                "member": "w86",
+                "holder": "w12",
+                "after": "present"
+              }
+            ],
+            "subscriptions": [
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ]
+            ],
+            "timers": {
+              "warmup": {
+                "setTimeout": [
+                  17,
+                  5,
+                  12
+                ],
+                "unreadable-callback": 8,
+                "history-evicted": 4
+              },
+              "return-1": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-2": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-3": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              }
+            }
+          }
+        ]
+      },
+      "fixed": {
+        "control": "4f6ed3e376a07acfe4882766559f63b6b9c73354986cd90a15868d93f2bea161",
+        "actions": "cc876822d8a7d9dbc69ad29e14005e17d7a0ec12f69e46bbd538dc5d70bc327c",
+        "facts": "6a97e609734ce0f3d3f7c2b746915e04cc483950c09a005ea68bdd9cec4c21a8",
+        "remaining": 0,
+        "off": [
+          5443,
+          5411,
+          10797
+        ],
+        "on": [
+          7931,
+          35090,
+          6870
+        ],
+        "observed": [
+          {
+            "used": {
+              "resources": 306,
+              "events": 1226,
+              "identitiesUpperBound": 1477
+            },
+            "drops": 1700,
+            "candidates": 0,
+            "rejected": 0,
+            "proofs": [
+              {
+                "grid": "w39",
+                "id": "w49",
+                "member": "w50",
+                "holder": "w12",
+                "after": "member-collected"
+              },
+              {
+                "grid": "w57",
+                "id": "w67",
+                "member": "w68",
+                "holder": "w12",
+                "after": "member-collected"
+              },
+              {
+                "grid": "w75",
+                "id": "w85",
+                "member": "w86",
+                "holder": "w12",
+                "after": "member-collected"
+              }
+            ],
+            "subscriptions": [
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ]
+            ],
+            "timers": {
+              "warmup": {
+                "setTimeout": [
+                  17,
+                  5,
+                  12
+                ],
+                "unreadable-callback": 8,
+                "history-evicted": 4
+              },
+              "return-1": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-2": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-3": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              }
+            }
+          },
+          {
+            "used": {
+              "resources": 306,
+              "events": 1226,
+              "identitiesUpperBound": 1477
+            },
+            "drops": 1700,
+            "candidates": 0,
+            "rejected": 0,
+            "proofs": [
+              {
+                "grid": "w39",
+                "id": "w49",
+                "member": "w50",
+                "holder": "w12",
+                "after": "member-collected"
+              },
+              {
+                "grid": "w57",
+                "id": "w67",
+                "member": "w68",
+                "holder": "w12",
+                "after": "member-collected"
+              },
+              {
+                "grid": "w75",
+                "id": "w85",
+                "member": "w86",
+                "holder": "w12",
+                "after": "member-collected"
+              }
+            ],
+            "subscriptions": [
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ]
+            ],
+            "timers": {
+              "warmup": {
+                "setTimeout": [
+                  17,
+                  5,
+                  12
+                ],
+                "unreadable-callback": 8,
+                "history-evicted": 4
+              },
+              "return-1": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-2": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-3": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              }
+            }
+          },
+          {
+            "used": {
+              "resources": 306,
+              "events": 1226,
+              "identitiesUpperBound": 1477
+            },
+            "drops": 1700,
+            "candidates": 0,
+            "rejected": 0,
+            "proofs": [
+              {
+                "grid": "w39",
+                "id": "w49",
+                "member": "w50",
+                "holder": "w12",
+                "after": "member-collected"
+              },
+              {
+                "grid": "w57",
+                "id": "w67",
+                "member": "w68",
+                "holder": "w12",
+                "after": "member-collected"
+              },
+              {
+                "grid": "w75",
+                "id": "w85",
+                "member": "w86",
+                "holder": "w12",
+                "after": "member-collected"
+              }
+            ],
+            "subscriptions": [
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ]
+            ],
+            "timers": {
+              "warmup": {
+                "setTimeout": [
+                  17,
+                  5,
+                  12
+                ],
+                "unreadable-callback": 8,
+                "history-evicted": 4
+              },
+              "return-1": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-2": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              },
+              "return-3": {
+                "setTimeout": [
+                  19,
+                  9,
+                  10
+                ],
+                "unreadable-callback": 10
+              }
+            }
+          }
+        ]
+      }
+    },
+    "VS02": {
+      "before": {
+        "control": "04af14eeec2961da703691ebac7cb7eb7f6826560391ab5bba3ef6fd323e68fc",
+        "actions": "b65e2aa826207ed6bd5b9c2dc406afd866e2867fed65009ef08f287b4b24b0d3",
+        "facts": "8ee43d73f03a0f01cdf412ee738f4c4a6445393f099ddbbf59da998e57cfab06",
+        "remaining": 3,
+        "off": [
+          7726,
+          7678,
+          11214
+        ],
+        "on": [
+          23457,
+          7303,
+          7171
+        ],
+        "observed": [
+          {
+            "used": {
+              "resources": 426,
+              "events": 1246,
+              "identitiesUpperBound": 2016
+            },
+            "drops": 14446,
+            "candidates": 2,
+            "rank": 1,
+            "rejected": 18,
+            "proofs": [
+              {
+                "label": 3,
+                "id": "w9",
+                "member": "w14",
+                "holder": "w13",
+                "after": "present"
+              },
+              {
+                "label": 4,
+                "id": "w16",
+                "member": "w21",
+                "holder": "w20",
+                "after": "present"
+              },
+              {
+                "label": 5,
+                "id": "w23",
+                "member": "w28",
+                "holder": "w27",
+                "after": "present"
+              }
+            ],
+            "timers": {
+              "warmup": {
+                "setTimeout": [
+                  284,
+                  1,
+                  283
+                ],
+                "unreadable-callback": 127,
+                "history-evicted": 133,
+                "capacity": 23
+              },
+              "return-1": {
+                "setTimeout": [
+                  206,
+                  0,
+                  206
+                ],
+                "unreadable-callback": 79,
+                "history-evicted": 106,
+                "capacity": 21
+              },
+              "return-2": {
+                "setTimeout": [
+                  252,
+                  1,
+                  251
+                ],
+                "unreadable-callback": 110,
+                "history-evicted": 102,
+                "capacity": 39
+              },
+              "return-3": {
+                "setTimeout": [
+                  228,
+                  0,
+                  228
+                ],
+                "unreadable-callback": 98,
+                "history-evicted": 107,
+                "capacity": 23
+              },
+              "followup": {
+                "setTimeout": [
+                  61,
+                  32,
+                  29
+                ],
+                "history-evicted": 25,
+                "unreadable-callback": 4,
+                "no-declared-path": 2
+              }
+            }
+          },
+          {
+            "used": {
+              "resources": 426,
+              "events": 1246,
+              "identitiesUpperBound": 2011
+            },
+            "drops": 14330,
+            "candidates": 2,
+            "rank": 1,
+            "rejected": 18,
+            "proofs": [
+              {
+                "label": 3,
+                "id": "w9",
+                "member": "w14",
+                "holder": "w13",
+                "after": "present"
+              },
+              {
+                "label": 4,
+                "id": "w16",
+                "member": "w21",
+                "holder": "w20",
+                "after": "present"
+              },
+              {
+                "label": 5,
+                "id": "w23",
+                "member": "w28",
+                "holder": "w27",
+                "after": "present"
+              }
+            ],
+            "timers": {
+              "warmup": {
+                "setTimeout": [
+                  238,
+                  1,
+                  237
+                ],
+                "unreadable-callback": 91,
+                "history-evicted": 118,
+                "capacity": 28
+              },
+              "return-1": {
+                "setTimeout": [
+                  209,
+                  0,
+                  209
+                ],
+                "unreadable-callback": 81,
+                "history-evicted": 107,
+                "capacity": 21
+              },
+              "return-2": {
+                "setTimeout": [
+                  263,
+                  1,
+                  262
+                ],
+                "unreadable-callback": 112,
+                "history-evicted": 120,
+                "capacity": 30
+              },
+              "return-3": {
+                "setTimeout": [
+                  229,
+                  0,
+                  229
+                ],
+                "unreadable-callback": 99,
+                "history-evicted": 107,
+                "capacity": 23
+              },
+              "followup": {
+                "setTimeout": [
+                  61,
+                  32,
+                  29
+                ],
+                "history-evicted": 25,
+                "unreadable-callback": 4,
+                "no-declared-path": 2
+              }
+            }
+          },
+          {
+            "used": {
+              "resources": 425,
+              "events": 1245,
+              "identitiesUpperBound": 2011
+            },
+            "drops": 14223,
+            "candidates": 2,
+            "rank": 1,
+            "rejected": 18,
+            "proofs": [
+              {
+                "label": 3,
+                "id": "w9",
+                "member": "w14",
+                "holder": "w13",
+                "after": "present"
+              },
+              {
+                "label": 4,
+                "id": "w16",
+                "member": "w21",
+                "holder": "w20",
+                "after": "present"
+              },
+              {
+                "label": 5,
+                "id": "w23",
+                "member": "w28",
+                "holder": "w27",
+                "after": "present"
+              }
+            ],
+            "timers": {
+              "warmup": {
+                "setTimeout": [
+                  234,
+                  1,
+                  233
+                ],
+                "unreadable-callback": 89,
+                "history-evicted": 116,
+                "capacity": 28
+              },
+              "return-1": {
+                "setTimeout": [
+                  208,
+                  0,
+                  208
+                ],
+                "unreadable-callback": 81,
+                "history-evicted": 106,
+                "capacity": 21
+              },
+              "return-2": {
+                "setTimeout": [
+                  262,
+                  1,
+                  261
+                ],
+                "unreadable-callback": 111,
+                "history-evicted": 120,
+                "capacity": 30
+              },
+              "return-3": {
+                "setTimeout": [
+                  229,
+                  0,
+                  229
+                ],
+                "unreadable-callback": 98,
+                "history-evicted": 108,
+                "capacity": 23
+              },
+              "followup": {
+                "setTimeout": [
+                  61,
+                  32,
+                  29
+                ],
+                "history-evicted": 25,
+                "unreadable-callback": 4,
+                "no-declared-path": 2
+              }
+            }
+          }
+        ]
+      },
+      "fixed": {
+        "control": "6f09e27660bd797f0fbc52756053c027997142b8209b0e4f2db6f7e46345841c",
+        "actions": "b65e2aa826207ed6bd5b9c2dc406afd866e2867fed65009ef08f287b4b24b0d3",
+        "facts": "0cc87d1326e9492b1dfe575f38a0310ded74106a71a15814886b90d3b66dc646",
+        "remaining": 0,
+        "off": [
+          15063,
+          18757,
+          18286
+        ],
+        "on": [
+          7596,
+          7187,
+          7150
+        ],
+        "observed": [
+          {
+            "used": {
+              "resources": 425,
+              "events": 1261,
+              "identitiesUpperBound": 2007
+            },
+            "drops": 14477,
+            "candidates": 0,
+            "rejected": 0,
+            "proofs": [
+              {
+                "label": 3,
+                "id": "w9",
+                "member": "w14",
+                "holder": "w13",
+                "after": "owner-collected"
+              },
+              {
+                "label": 4,
+                "id": "w16",
+                "member": "w21",
+                "holder": "w20",
+                "after": "owner-collected"
+              },
+              {
+                "label": 5,
+                "id": "w23",
+                "member": "w28",
+                "holder": "w27",
+                "after": "owner-collected"
+              }
+            ],
+            "timers": {
+              "warmup": {
+                "setTimeout": [
+                  239,
+                  1,
+                  238
+                ],
+                "unreadable-callback": 90,
+                "history-evicted": 120,
+                "capacity": 28
+              },
+              "return-1": {
+                "setTimeout": [
+                  208,
+                  0,
+                  208
+                ],
+                "unreadable-callback": 81,
+                "history-evicted": 106,
+                "capacity": 21
+              },
+              "return-2": {
+                "setTimeout": [
+                  267,
+                  1,
+                  266
+                ],
+                "unreadable-callback": 120,
+                "history-evicted": 124,
+                "capacity": 22
+              },
+              "return-3": {
+                "setTimeout": [
+                  227,
+                  0,
+                  227
+                ],
+                "unreadable-callback": 97,
+                "history-evicted": 107,
+                "capacity": 23
+              },
+              "followup": {
+                "setTimeout": [
+                  61,
+                  32,
+                  29
+                ],
+                "history-evicted": 25,
+                "unreadable-callback": 4,
+                "no-declared-path": 2
+              }
+            }
+          },
+          {
+            "used": {
+              "resources": 426,
+              "events": 1262,
+              "identitiesUpperBound": 2011
+            },
+            "drops": 14372,
+            "candidates": 0,
+            "rejected": 0,
+            "proofs": [
+              {
+                "label": 3,
+                "id": "w9",
+                "member": "w14",
+                "holder": "w13",
+                "after": "owner-collected"
+              },
+              {
+                "label": 4,
+                "id": "w16",
+                "member": "w21",
+                "holder": "w20",
+                "after": "owner-collected"
+              },
+              {
+                "label": 5,
+                "id": "w23",
+                "member": "w28",
+                "holder": "w27",
+                "after": "owner-collected"
+              }
+            ],
+            "timers": {
+              "setup": {
+                "setTimeout": [
+                  1,
+                  0,
+                  1
+                ],
+                "unreadable-callback": 1
+              },
+              "warmup": {
+                "setTimeout": [
+                  224,
+                  1,
+                  223
+                ],
+                "unreadable-callback": 85,
+                "history-evicted": 115,
+                "capacity": 23
+              },
+              "return-1": {
+                "setTimeout": [
+                  205,
+                  0,
+                  205
+                ],
+                "unreadable-callback": 79,
+                "history-evicted": 104,
+                "capacity": 22
+              },
+              "return-2": {
+                "setTimeout": [
+                  263,
+                  1,
+                  262
+                ],
+                "unreadable-callback": 119,
+                "history-evicted": 121,
+                "capacity": 22
+              },
+              "return-3": {
+                "setTimeout": [
+                  216,
+                  0,
+                  216
+                ],
+                "unreadable-callback": 88,
+                "history-evicted": 105,
+                "capacity": 23
+              },
+              "followup": {
+                "setTimeout": [
+                  61,
+                  32,
+                  29
+                ],
+                "history-evicted": 25,
+                "unreadable-callback": 4,
+                "no-declared-path": 2
+              }
+            }
+          },
+          {
+            "used": {
+              "resources": 426,
+              "events": 1262,
+              "identitiesUpperBound": 2015
+            },
+            "drops": 14144,
+            "candidates": 0,
+            "rejected": 0,
+            "proofs": [
+              {
+                "label": 3,
+                "id": "w9",
+                "member": "w14",
+                "holder": "w13",
+                "after": "owner-collected"
+              },
+              {
+                "label": 4,
+                "id": "w16",
+                "member": "w21",
+                "holder": "w20",
+                "after": "owner-collected"
+              },
+              {
+                "label": 5,
+                "id": "w23",
+                "member": "w28",
+                "holder": "w27",
+                "after": "owner-collected"
+              }
+            ],
+            "timers": {
+              "warmup": {
+                "setTimeout": [
+                  222,
+                  1,
+                  221
+                ],
+                "unreadable-callback": 81,
+                "history-evicted": 113,
+                "capacity": 27
+              },
+              "return-1": {
+                "setTimeout": [
+                  207,
+                  0,
+                  207
+                ],
+                "unreadable-callback": 80,
+                "history-evicted": 105,
+                "capacity": 22
+              },
+              "return-2": {
+                "setTimeout": [
+                  270,
+                  1,
+                  269
+                ],
+                "unreadable-callback": 122,
+                "history-evicted": 125,
+                "capacity": 22
+              },
+              "return-3": {
+                "setTimeout": [
+                  228,
+                  0,
+                  228
+                ],
+                "unreadable-callback": 98,
+                "history-evicted": 107,
+                "capacity": 23
+              },
+              "followup": {
+                "setTimeout": [
+                  61,
+                  32,
+                  29
+                ],
+                "history-evicted": 25,
+                "unreadable-callback": 4,
+                "no-declared-path": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    "H02": {
+      "before": {
+        "sha": "147a2f916c9c40902ab126fff284e0f87f4258e1",
+        "tree": "ad7db83f908e7d80423510e958851eed0b0368c7",
+        "manifest": "7d452d45f08047ec3049111f4c743001e1e737b9e72f3410665069ffb102dc6c",
+        "plan": "42704476b95dfb8a88801a2be3e298325a1c534149d9dc328c33b28399b906e7",
+        "frozenAt": "2026-12-16T14:16:36.996Z",
+        "started": "2026-12-16T14:16:37.570Z",
+        "checkedAt": "2026-12-16T14:17:08.300Z",
+        "facts": "7efa13f8924decaec507a6e66eafa7f0743f75c93a1e008f4ad6e1f567a14db1",
+        "remaining": 3,
+        "documents": 3,
+        "checks": 13,
+        "live": 2,
+        "off": [
+          5244,
+          4950,
+          4950
+        ],
+        "on": [
+          4897,
+          4929,
+          4985
+        ],
+        "observed": [
+          {
+            "name": "on-1",
+            "ms": 4897,
+            "used": {
+              "resources": 120,
+              "events": 460,
+              "identitiesUpperBound": 514
+            },
+            "drops": 55,
+            "timers": {
+              "setup": {
+                "setTimeout": [
+                  5,
+                  0,
+                  5
+                ],
+                "setInterval": [
+                  10,
+                  0,
+                  10
+                ],
+                "history-evicted": 15
+              },
+              "warmup": {
+                "setTimeout": [
+                  12,
+                  0,
+                  12
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 12
+              },
+              "return-1": {
+                "setTimeout": [
+                  13,
+                  0,
+                  13
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 13
+              },
+              "return-2": {
+                "setTimeout": [
+                  18,
+                  0,
+                  18
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 18
+              },
+              "return-3": {
+                "setTimeout": [
+                  23,
+                  0,
+                  23
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 23
+              },
+              "followup": {
+                "setTimeout": [
+                  57,
+                  36,
+                  21
+                ],
+                "history-evicted": 21
+              }
+            },
+            "paths": [
+              {
+                "rank": 1,
+                "source": "5262dcf62ea652a5e7261b33",
+                "holder": "5262dcf62ea652a5e7261b33",
+                "proofs": [
+                  {
+                    "label": "preview-2-editor",
+                    "target": "w6",
+                    "wrapper": "p94",
+                    "member": "p95",
+                    "ticket": 33,
+                    "fires": 5,
+                    "rejected": 7
+                  },
+                  {
+                    "label": "preview-3-editor",
+                    "target": "w8",
+                    "wrapper": "p125",
+                    "member": "p126",
+                    "ticket": 47,
+                    "fires": 4,
+                    "rejected": 7
+                  },
+                  {
+                    "label": "preview-4-editor",
+                    "target": "w10",
+                    "wrapper": "p168",
+                    "member": "p169",
+                    "ticket": 67,
+                    "fires": 3,
+                    "rejected": 7
+                  }
+                ]
+              },
+              {
+                "rank": 2,
+                "source": "6ea5104f847537189c902c5d",
+                "holder": "11c437eab2b359e1579fceaf",
+                "proofs": [
+                  {
+                    "label": "preview-2-editor",
+                    "target": "w6",
+                    "wrapper": "p315",
+                    "member": "p89",
+                    "ticket": 140,
+                    "previous": 136,
+                    "oldJob": "p308",
+                    "newJob": "p316",
+                    "rejected": 10
+                  },
+                  {
+                    "label": "preview-3-editor",
+                    "target": "w8",
+                    "wrapper": "p319",
+                    "member": "p120",
+                    "ticket": 142,
+                    "previous": 138,
+                    "oldJob": "p312",
+                    "newJob": "p320",
+                    "rejected": 10
+                  },
+                  {
+                    "label": "preview-4-editor",
+                    "target": "w10",
+                    "wrapper": "p313",
+                    "member": "p163",
+                    "ticket": 139,
+                    "previous": 135,
+                    "oldJob": "p306",
+                    "newJob": "p314",
+                    "rejected": 10
+                  }
+                ]
+              }
+            ],
+            "prediction": "ac49f7ae6ca48cc4bfd47c8a150843f6233d3ee4d003dadea9e0859599484e73"
+          },
+          {
+            "name": "on-2",
+            "ms": 4929,
+            "used": {
+              "resources": 120,
+              "events": 460,
+              "identitiesUpperBound": 514
+            },
+            "drops": 55,
+            "timers": {
+              "setup": {
+                "setTimeout": [
+                  5,
+                  0,
+                  5
+                ],
+                "setInterval": [
+                  10,
+                  0,
+                  10
+                ],
+                "history-evicted": 15
+              },
+              "warmup": {
+                "setTimeout": [
+                  12,
+                  0,
+                  12
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 12
+              },
+              "return-1": {
+                "setTimeout": [
+                  13,
+                  0,
+                  13
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 13
+              },
+              "return-2": {
+                "setTimeout": [
+                  19,
+                  0,
+                  19
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 19
+              },
+              "return-3": {
+                "setTimeout": [
+                  23,
+                  0,
+                  23
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 23
+              },
+              "followup": {
+                "setTimeout": [
+                  56,
+                  36,
+                  20
+                ],
+                "history-evicted": 20
+              }
+            },
+            "paths": [
+              {
+                "rank": 1,
+                "source": "5262dcf62ea652a5e7261b33",
+                "holder": "5262dcf62ea652a5e7261b33",
+                "proofs": [
+                  {
+                    "label": "preview-2-editor",
+                    "target": "w6",
+                    "wrapper": "p96",
+                    "member": "p97",
+                    "ticket": 34,
+                    "fires": 5,
+                    "rejected": 7
+                  },
+                  {
+                    "label": "preview-3-editor",
+                    "target": "w8",
+                    "wrapper": "p127",
+                    "member": "p128",
+                    "ticket": 48,
+                    "fires": 4,
+                    "rejected": 7
+                  },
+                  {
+                    "label": "preview-4-editor",
+                    "target": "w10",
+                    "wrapper": "p168",
+                    "member": "p169",
+                    "ticket": 67,
+                    "fires": 3,
+                    "rejected": 7
+                  }
+                ]
+              },
+              {
+                "rank": 2,
+                "source": "6ea5104f847537189c902c5d",
+                "holder": "11c437eab2b359e1579fceaf",
+                "proofs": [
+                  {
+                    "label": "preview-2-editor",
+                    "target": "w6",
+                    "wrapper": "p317",
+                    "member": "p91",
+                    "ticket": 141,
+                    "previous": 137,
+                    "oldJob": "p310",
+                    "newJob": "p318",
+                    "rejected": 10
+                  },
+                  {
+                    "label": "preview-3-editor",
+                    "target": "w8",
+                    "wrapper": "p315",
+                    "member": "p122",
+                    "ticket": 140,
+                    "previous": 136,
+                    "oldJob": "p308",
+                    "newJob": "p316",
+                    "rejected": 10
+                  },
+                  {
+                    "label": "preview-4-editor",
+                    "target": "w10",
+                    "wrapper": "p313",
+                    "member": "p163",
+                    "ticket": 139,
+                    "previous": 135,
+                    "oldJob": "p306",
+                    "newJob": "p314",
+                    "rejected": 10
+                  }
+                ]
+              }
+            ],
+            "prediction": "ceb23d669c8e674082e26f9fb332171b89bb01e2b41401a8cad0e130f633902d"
+          },
+          {
+            "name": "on-3",
+            "ms": 4985,
+            "used": {
+              "resources": 120,
+              "events": 462,
+              "identitiesUpperBound": 514
+            },
+            "drops": 55,
+            "timers": {
+              "setup": {
+                "setTimeout": [
+                  5,
+                  0,
+                  5
+                ],
+                "setInterval": [
+                  10,
+                  0,
+                  10
+                ],
+                "history-evicted": 15
+              },
+              "warmup": {
+                "setTimeout": [
+                  12,
+                  0,
+                  12
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 12
+              },
+              "return-1": {
+                "setTimeout": [
+                  13,
+                  0,
+                  13
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 13
+              },
+              "return-2": {
+                "setTimeout": [
+                  18,
+                  0,
+                  18
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 18
+              },
+              "return-3": {
+                "setTimeout": [
+                  23,
+                  0,
+                  23
+                ],
+                "setInterval": [
+                  1,
+                  1,
+                  0
+                ],
+                "history-evicted": 23
+              },
+              "followup": {
+                "setTimeout": [
+                  59,
+                  36,
+                  23
+                ],
+                "history-evicted": 23
+              }
+            },
+            "paths": [
+              {
+                "rank": 1,
+                "source": "5262dcf62ea652a5e7261b33",
+                "holder": "5262dcf62ea652a5e7261b33",
+                "proofs": [
+                  {
+                    "label": "preview-2-editor",
+                    "target": "w6",
+                    "wrapper": "p94",
+                    "member": "p95",
+                    "ticket": 33,
+                    "fires": 5,
+                    "rejected": 7
+                  },
+                  {
+                    "label": "preview-3-editor",
+                    "target": "w8",
+                    "wrapper": "p129",
+                    "member": "p130",
+                    "ticket": 49,
+                    "fires": 4,
+                    "rejected": 7
+                  },
+                  {
+                    "label": "preview-4-editor",
+                    "target": "w10",
+                    "wrapper": "p166",
+                    "member": "p167",
+                    "ticket": 66,
+                    "fires": 3,
+                    "rejected": 7
+                  }
+                ]
+              },
+              {
+                "rank": 2,
+                "source": "6ea5104f847537189c902c5d",
+                "holder": "11c437eab2b359e1579fceaf",
+                "proofs": [
+                  {
+                    "label": "preview-2-editor",
+                    "target": "w6",
+                    "wrapper": "p321",
+                    "member": "p89",
+                    "ticket": 143,
+                    "previous": 139,
+                    "oldJob": "p314",
+                    "newJob": "p322",
+                    "rejected": 10
+                  },
+                  {
+                    "label": "preview-3-editor",
+                    "target": "w8",
+                    "wrapper": "p317",
+                    "member": "p124",
+                    "ticket": 141,
+                    "previous": 137,
+                    "oldJob": "p310",
+                    "newJob": "p318",
+                    "rejected": 10
+                  },
+                  {
+                    "label": "preview-4-editor",
+                    "target": "w10",
+                    "wrapper": "p319",
+                    "member": "p161",
+                    "ticket": 142,
+                    "previous": 138,
+                    "oldJob": "p312",
+                    "newJob": "p320",
+                    "rejected": 10
+                  }
+                ]
+              }
+            ],
+            "prediction": "d1eefeff6975d842eb6f9aaf1c971178c3cb17a7376457c2c23fd8a764a624b4"
+          }
+        ]
+      },
+      "fixed": {
+        "sha": "2250b4a848974c3b2b0a9b1aec1ed8dea83d6d9d",
+        "tree": "c984e3ffcd08f14df9910e9ce799c6a6d11f2ca8",
+        "manifest": "8f2476d13122ead843eb37aaa371668a22dc9861ba72b2d682ee270682cbcd40",
+        "plan": "416e54be4dd1c2f6542861c1f91301929c0d6670d780aa0a420030b757044bd7",
+        "frozenAt": "2026-12-16T14:17:15.308Z",
+        "started": "2026-12-16T14:17:15.867Z",
+        "checkedAt": "2026-12-16T14:17:46.218Z",
+        "facts": "b9a8daf712ce86b710e701e6a3a20230d570f1ab3526c55b9a2b61b114f203b3",
+        "remaining": 0,
+        "documents": 0,
+        "checks": 13,
+        "live": 2,
+        "off": [
+          5038,
+          4874,
+          4916
+        ],
+        "on": [
+          4904,
+          4842,
+          4933
+        ],
+        "observed": [
+          {
+            "name": "on-1",
+            "ms": 4904,
+            "used": {
+              "resources": 107,
+              "events": 297,
+              "identitiesUpperBound": 410
+            },
+            "drops": 55,
+            "timers": {
+              "setup": {
+                "setTimeout": [
+                  5,
+                  5,
+                  0
+                ],
+                "setInterval": [
+                  10,
+                  10,
+                  0
+                ]
+              },
+              "warmup": {
+                "setTimeout": [
+                  6,
+                  6,
+                  0
+                ]
+              },
+              "return-1": {
+                "setTimeout": [
+                  2,
+                  2,
+                  0
+                ]
+              },
+              "return-2": {
+                "setTimeout": [
+                  2,
+                  2,
+                  0
+                ]
+              },
+              "return-3": {
+                "setTimeout": [
+                  2,
+                  2,
+                  0
+                ]
+              }
+            },
+            "paths": [],
+            "prediction": "30bb0b5495e596fcfeaf72ddf76138eb0c3560ebd5bb833749732b83b44c4d03"
+          },
+          {
+            "name": "on-2",
+            "ms": 4842,
+            "used": {
+              "resources": 106,
+              "events": 292,
+              "identitiesUpperBound": 402
+            },
+            "drops": 55,
+            "timers": {
+              "setup": {
+                "setTimeout": [
+                  5,
+                  5,
+                  0
+                ],
+                "setInterval": [
+                  10,
+                  10,
+                  0
+                ]
+              },
+              "warmup": {
+                "setTimeout": [
+                  5,
+                  5,
+                  0
+                ]
+              },
+              "return-1": {
+                "setTimeout": [
+                  2,
+                  2,
+                  0
+                ]
+              },
+              "return-2": {
+                "setTimeout": [
+                  2,
+                  2,
+                  0
+                ]
+              },
+              "return-3": {
+                "setTimeout": [
+                  2,
+                  2,
+                  0
+                ]
+              }
+            },
+            "paths": [],
+            "prediction": "30bb0b5495e596fcfeaf72ddf76138eb0c3560ebd5bb833749732b83b44c4d03"
+          },
+          {
+            "name": "on-3",
+            "ms": 4933,
+            "used": {
+              "resources": 107,
+              "events": 297,
+              "identitiesUpperBound": 410
+            },
+            "drops": 55,
+            "timers": {
+              "setup": {
+                "setTimeout": [
+                  5,
+                  5,
+                  0
+                ],
+                "setInterval": [
+                  10,
+                  10,
+                  0
+                ]
+              },
+              "warmup": {
+                "setTimeout": [
+                  6,
+                  6,
+                  0
+                ]
+              },
+              "return-1": {
+                "setTimeout": [
+                  2,
+                  2,
+                  0
+                ]
+              },
+              "return-2": {
+                "setTimeout": [
+                  2,
+                  2,
+                  0
+                ]
+              },
+              "return-3": {
+                "setTimeout": [
+                  2,
+                  2,
+                  0
+                ]
+              }
+            },
+            "paths": [],
+            "prediction": "30bb0b5495e596fcfeaf72ddf76138eb0c3560ebd5bb833749732b83b44c4d03"
+          }
+        ]
+      }
+    }
+  },
+  "measures": {
+    "H01": {
+      "before": {
+        "msOff": 5516,
+        "msOn": 5445,
+        "deltaMs": -71,
+        "deltaPct": -1.29,
+        "changeOnMs": -45,
+        "changeDeltaMs": -74
+      },
+      "fixed": {
+        "msOff": 5443,
+        "msOn": 7931,
+        "deltaMs": 2488,
+        "deltaPct": 45.71,
+        "changeOnMs": 2491,
+        "changeDeltaMs": 2507
+      }
+    },
+    "VS02": {
+      "before": {
+        "msOff": 7726,
+        "msOn": 7303,
+        "deltaMs": -423,
+        "deltaPct": -5.48,
+        "changeOnMs": 169,
+        "changeDeltaMs": -422
+      },
+      "fixed": {
+        "msOff": 18286,
+        "msOn": 7187,
+        "deltaMs": -11099,
+        "deltaPct": -60.7,
+        "changeOnMs": -33,
+        "changeDeltaMs": -11321
+      }
+    },
+    "H02": {
+      "before": {
+        "msOff": 4950,
+        "msOn": 4929,
+        "deltaMs": -21,
+        "deltaPct": -0.42,
+        "changeOnMs": -106,
+        "changeDeltaMs": -53
+      },
+      "fixed": {
+        "msOff": 4916,
+        "msOn": 4904,
+        "deltaMs": -12,
+        "deltaPct": -0.24,
+        "changeOnMs": -150,
+        "changeDeltaMs": -88
+      }
+    }
+  },
+  "prepMs": {
+    "H01": {
+      "before": {
+        "outsideSessions": 1550
+      },
+      "fixed": {
+        "outsideSessions": 1419
+      }
+    },
+    "VS02": {
+      "before": {
+        "off": 7393,
+        "on": 11003
+      },
+      "fixed": {
+        "off": 14803,
+        "on": 15415
+      }
+    },
+    "H02": {
+      "before": {
+        "outsideSessions": 25178
+      },
+      "fixed": {
+        "outsideSessions": 8406
+      }
+    }
+  }
+}

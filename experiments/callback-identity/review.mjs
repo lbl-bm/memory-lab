@@ -272,13 +272,15 @@ function reviewVS(root, run, base) {
     return row;
   });
 }
-export function review(root, base, cache) {
+export function review(root, base, cache, vsRoot = root) {
   const run = read(join(root,'run.json'));
+  const vsRun = read(join(vsRoot,'run.json'));
+  for (const key of ['revision','host','runtime','baseline']) assert.deepEqual(run[key],vsRun[key]);
   assert.equal(run.baseline,base);
   assert.deepEqual(run.runtime,version);
   if (base) assert.equal(run.revision,registry.baseline);
-  const data = { H01: reviewH01(root, base, cache), VS02: reviewVS(root, run, base) };
-  const v = read(run.vs02).cases[0];
+  const data = { H01: reviewH01(root, base, cache), VS02: reviewVS(vsRoot, vsRun, base) };
+  const v = read(vsRun.vs02).cases[0];
   const sessions = {}, prepMs = {}, measures = {};
   for (const [id,rows] of Object.entries(data)) {
     assert.equal(rows.length,12);
@@ -303,9 +305,14 @@ export function review(root, base, cache) {
       measures[id][side] = {msOff,msOn,deltaMs:msOn-msOff,deltaPct:Number(((msOn/msOff-1)*100).toFixed(2))};
     }
   }
-  const inputs = { run:basename(root),runSha256:digest(join(root,'run.json')),vs02:run.vs02,
-    vs02Sha256:digest(run.vs02),before:digest(join(root,'before/SHA256SUMS')),fixed:digest(join(root,'fixed/SHA256SUMS')) };
-  return {revision:run.revision,host:run.host,started:run.started,finished:run.finished,inputs,sessions,measures,prepMs};
+  const inputs = { run:basename(root),runSha256:digest(join(root,'run.json')),vs02:vsRun.vs02,
+    vs02Sha256:digest(vsRun.vs02),before:digest(join(root,'before/SHA256SUMS')),fixed:digest(join(root,'fixed/SHA256SUMS')) };
+  if (vsRoot !== root) {
+    assert.ok(run.finished < vsRun.started);
+    inputs.vsRun = basename(vsRoot);
+    inputs.vsRunSha256 = digest(join(vsRoot,'run.json'));
+  }
+  return {revision:run.revision,host:run.host,started:run.started,finished:vsRun.finished,inputs,sessions,measures,prepMs};
 }
 
 if (cli) {

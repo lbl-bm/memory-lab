@@ -1,0 +1,46 @@
+{
+  "dir": "runs/timer-small-jljUHE",
+  "off": "e5d741793a834ed18b75ba9339f897c7dea29253a755f313b6ec70b58615b551",
+  "on": "d45a4a2553e7f64524f3be34e9445a693881fb5075dff75e2bcf8177932a0f8a",
+  "chrome": "159.0.8154.59",
+  "live": [
+    "interval",
+    "loop",
+    "queue",
+    "peer"
+  ],
+  "ranked": [
+    "interval",
+    "loop",
+    "queue"
+  ],
+  "hits": {
+    "off": {
+      "interval": 205,
+      "loop": 187,
+      "queue": 187,
+      "cancelled": 0,
+      "handoff": 1,
+      "peer": 186
+    },
+    "on": {
+      "interval": 206,
+      "loop": 189,
+      "queue": 189,
+      "cancelled": 0,
+      "handoff": 1,
+      "peer": 188
+    }
+  },
+  "warmup": {
+    "received": 200,
+    "kept": 80,
+    "dropped": 120
+  },
+  "used": {
+    "resources": 116,
+    "events": 324,
+    "identitiesUpperBound": 540
+  },
+  "retained": 36
+}

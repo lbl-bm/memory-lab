@@ -9,7 +9,7 @@ import { verifyWrites } from '../../src/write-sites.mjs';
 import { review } from '../callback-identity/review.mjs';
 import { verifyTools, checkCodeMirror } from './packet.mjs';
 
-const [root,grid,cache,output] = process.argv.slice(2);
+const [root,vsRoot,grid,cache,output] = process.argv.slice(2);
 const read = path => JSON.parse(readFileSync(path));
 const load = path => read(new URL(path,import.meta.url));
 const digest = path => hash(readFileSync(path));
@@ -178,7 +178,14 @@ function editorArm(side) {
 
 checkCodeMirror(cache);
 assert.equal(history.hits,0);
-const result=review(root,false,grid);
+const result=review(root,false,grid,vsRoot);
+const initial = read(join(root,'run.json'));
+if (initial.vs02Exit) {
+  const partial = read(initial.vs02).cases[0];
+  assert.ok(partial.trials.every(t=>!t.probe));
+  result.inputs.interrupted={vs02:initial.vs02,sha256:digest(initial.vs02),
+    off:partial.trials.length,on:0,excluded:true,error:partial.reason.split(',')[0]};
+}
 assert.equal(result.revision,spec.probe);
 assert.equal(result.host,prior.host);
 for (const id of ['VS02','H01']) for (const side of ['before','fixed']) {
@@ -207,9 +214,15 @@ for (const [side,{measures,prepMs,...session}] of Object.entries({before,fixed})
   result.measures.H02[side]=measures;
   result.prepMs.H02[side]={outsideSessions:prepMs};
 }
+const hits=Object.fromEntries(spec.cases.map(({id})=>{
+  const count=result.sessions[id].before.observed.filter(o=>id==='H02'?
+    o.paths.length===2 && o.paths.every(p=>p.proofs.length===3):o.rank<=3 && o.proofs.length===3).length;
+  assert.equal(count,3,id);
+  return [id,count];
+}));
 const report=normalized({status:'verified',type:'known-regression',version,baseline:spec.baseline,
   originalHoldout:{H01:'0/3',H02:'0/3'},timerCounts:['received','kept','dropped'],
-  nativeDrops:'Separate from timer counters',hits:{VS02:3,H01:3,H02:3},...result});
+  nativeDrops:'Separate from timer counters',hits,...result});
 if (output) writeFileSync(output,JSON.stringify(report,null,2)+'\n',{flag:'wx'});
 else assert.deepEqual(report,load('results.json'));
 console.log(JSON.stringify({status:report.status,hits:report.hits,measures:report.measures,inputs:report.inputs},null,2));
