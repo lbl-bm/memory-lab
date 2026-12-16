@@ -1,0 +1,149 @@
+{
+  "format": "memory-lab-validation/1",
+  "os": "win32",
+  "node": "24.13.0",
+  "command": "pnpm.cmd test",
+  "cleanArchives": [
+    {
+      "commit": "e9000852cb17c6f2e599df098df130e8571c7b3e",
+      "archiveSha256": "d616eadea78a7fb23ac3a3c8e360bf6ddff9e4d93dcbdd2993e58094f1a0c561",
+      "install": "offline-frozen",
+      "check": 0,
+      "started": "2026-12-16T18:22:25.3937153Z",
+      "finished": "2026-12-16T18:22:37.3225722Z",
+      "exit": 1,
+      "tests": 307,
+      "pass": 305,
+      "fail": 2,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 11232.8798,
+      "sha256": "751a83672a5f52ee5cdddc9a07d83e873af0a3aac763fbdfcb1de8bd948bbeaa",
+      "failure": {
+        "operation": "file symlink",
+        "code": "EPERM",
+        "test": "test/handoff.test.mjs",
+        "lines": [
+          61,
+          159
+        ]
+      }
+    },
+    {
+      "commit": "51ea8d3a9a172fdfa7c096d51fa63a19d19f9c3f",
+      "archiveSha256": "233157445ea69a18a46ec7059a19a0b0d0988442f8fb1a4b8d91c42754e476ca",
+      "install": "offline-frozen",
+      "check": 0,
+      "started": "2026-12-16T18:22:05.8895643Z",
+      "finished": "2026-12-16T18:22:25.2772708Z",
+      "exit": 1,
+      "tests": 319,
+      "pass": 317,
+      "fail": 2,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 18511.7234,
+      "sha256": "f42236728f6ad35807d8459b3915beae23c2cc87bdb61bc8bb98434f62565911",
+      "failure": {
+        "operation": "file symlink",
+        "code": "EPERM",
+        "test": "test/handoff.test.mjs",
+        "lines": [
+          61,
+          159
+        ]
+      }
+    },
+    {
+      "commit": "a0c391e7475ff25f791c9e8996963d0594d363b7",
+      "archiveSha256": "1b2fa1e9ec40b092443fa9b7c69ee85c2d23cbfa2dfc4ff73b7a10085f33b37d",
+      "install": "offline-frozen",
+      "check": 0,
+      "started": "2026-12-16T18:48:52.8593296Z",
+      "finished": "2026-12-16T18:49:05.2001975Z",
+      "exit": 1,
+      "tests": 323,
+      "pass": 321,
+      "fail": 2,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 11515.1776,
+      "sha256": "59886ab5dbfe085cac120cc5ede44502a2054ae4b20a9b0dc70be1ea919a1618",
+      "failure": {
+        "operation": "file symlink",
+        "code": "EPERM",
+        "test": "test/handoff.test.mjs",
+        "lines": [
+          61,
+          159
+        ]
+      }
+    }
+  ],
+  "related": {
+    "command": "node.exe --test test/toolbox.test.mjs test/memlab-route.test.mjs test/timer-identity.test.mjs test/ownership.test.mjs test/callback-identity.test.mjs test/resource-observer.test.mjs test/resource-regression.test.mjs test/vscode-addon.test.mjs test/toolbox-publication.test.mjs",
+    "started": "2026-12-16T18:47:26.5930053Z",
+    "finished": "2026-12-16T18:47:29.4701454Z",
+    "exit": 0,
+    "tests": 77,
+    "pass": 77,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "duration_ms": 2648.3866,
+    "sha256": "5070291a3f12a519775fbe27fd59c721169add405a6c50f2aa7a0914a378fcd9"
+  },
+  "integration": {
+    "mcp": {
+      "protocol": "2025-06-18",
+      "tools": [
+        "memory_lab_info",
+        "memory_lab_cases",
+        "memory_lab_inspect",
+        "memory_lab_evidence",
+        "memory_lab_compare"
+      ],
+      "old": 3,
+      "fixed": 0,
+      "firstSite": {
+        "file": "panel.js",
+        "line": 12,
+        "column": 7,
+        "sourceHash": "03b2ca269701491550f63bb0a59c29a3a5eb921d01b6f97bd9958f2e73f28719"
+      },
+      "compare": "verified-for-declared-lifetime",
+      "rejectedUnboundProject": true,
+      "rawReceiptSha256": "36bca5f8feebcab7d6be51debf2b348b72465f55f44969479cab8cc08cc5dd74"
+    },
+    "unlabelled": {
+      "old": 3,
+      "fixed": 0,
+      "subjects": null,
+      "compare": {
+        "status": "not-verified",
+        "reasons": [
+          "unverified-application",
+          "missing-instance-declaration",
+          "retention-not-reproduced",
+          "release-not-confirmed",
+          "unverified-peer"
+        ]
+      }
+    },
+    "blockedCrossOrigin": {
+      "blocked": 1,
+      "remoteHits": 0,
+      "status": "failed",
+      "temporaryProfileRemoved": true
+    },
+    "changedSidecar": {
+      "verify": "rejected",
+      "export": "rejected"
+    },
+    "skillFormat": "passed"
+  }
+}
