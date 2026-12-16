@@ -9,6 +9,8 @@ import {modes, root, read, save, artifactHashes} from '../toolbox/lib.mjs';
 import {policy, project, budgetFor} from '../toolbox/run.mjs';
 import {compare, verifySession} from '../toolbox/review.mjs';
 import {provider} from '../toolbox/mcp.mjs';
+import {scan} from '../toolbox/memsafe/packet.mjs';
+import {unknown} from '../toolbox/memsafe/project.mjs';
 import {trace} from '../toolbox/heap.mjs';
 import {manifest, select} from '../benchmarks/frontend-v1/batch.mjs';
 import {inputs, home} from '../benchmarks/frontend-v1/projects.mjs';
@@ -96,6 +98,11 @@ test('static MemSafe has its own explicit input, budget and result',async()=>{
   assert.equal(result.index.typeErrors,0);
   assert.equal(result.projection.hints[0].status,'possible-escape');
   assert.equal(result.projection.limits.files,12);
+  for (const stage of [unknown,{...data.stage,scope:'active'}]) {
+    const {hints}=scan({...data,stage}).projection;
+    assert.equal(hints.length,1);
+    assert.equal(hints[0].status,'unknown');
+  }
 });
 
 test('MCP refuses unbound paths, missing sessions and unexpected tools',async()=>{

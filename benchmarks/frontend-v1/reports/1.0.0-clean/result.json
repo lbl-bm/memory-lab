@@ -1,0 +1,663 @@
+{
+  "format": "memory-lab-publication/1",
+  "tool": {
+    "version": "1.0.0",
+    "digest": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+    "commit": null
+  },
+  "dataset": "frontend-v1",
+  "datasetDigest": "26f9b3d305690e21ec1d5f625f8d7a1a7fb1beda2a8d6860424e9d8a461a0f2a",
+  "suite": "standard",
+  "kind": "known-calibration",
+  "started": "2026-12-16T18:25:03.401Z",
+  "finished": "2026-12-16T18:45:20.244Z",
+  "runtime": {
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "memlab": "2.0.6",
+    "expectedChrome": "159.0.8154.59"
+  },
+  "status": "passed",
+  "scope": "regression checks only, unresolved candidates are not passes",
+  "verifiedSessions": 168,
+  "paired": [
+    "CTL01",
+    "MAP01",
+    "MAP02",
+    "CH01",
+    "DAG01",
+    "DAG02"
+  ],
+  "unresolved": [
+    "AV01"
+  ],
+  "snapshots": 252,
+  "snapshotBytes": 2109123154,
+  "verified": true,
+  "originalSha256": "570833c77b485da7087546d216ea613801e9f78377fbdbf5c3916ef0b7b15580",
+  "cases": [
+    {
+      "id": "CTL01",
+      "name": "Dashboard control",
+      "category": "control",
+      "status": "paired",
+      "sessions": 24,
+      "gate": true,
+      "controls": true,
+      "parity": true,
+      "safe": true,
+      "retained": true,
+      "released": true,
+      "paired": true,
+      "data": {
+        "baseline": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 5109,
+          "fixedMs": 5061
+        },
+        "heap": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 3,
+          "direct": 9,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 8162,
+          "fixedMs": 8162
+        },
+        "probe": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": 3,
+          "oldMs": 5059,
+          "fixedMs": 5033
+        },
+        "combined": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 3,
+          "direct": 9,
+          "nativeJoin": 0,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": 3,
+          "oldMs": 8330,
+          "fixedMs": 8238
+        }
+      },
+      "costs": {
+        "old": {
+          "probeMinusBaseline": -16,
+          "combinedMinusHeap": 108
+        },
+        "fixed": {
+          "probeMinusBaseline": -28,
+          "combinedMinusHeap": 76
+        }
+      },
+      "elapsedMs": 161836,
+      "versions": {
+        "old": "d9d3685022352bcf764586c21bbc5bc20021eae3f77277f3547c212dc8c48d76",
+        "fixed": "2f8d574e82194585db41f353f90441786472c21993ef6543d0091c41ab58bc8d"
+      },
+      "evidenceSha256": "0ae140b8d880e76f535d73e3d2c0ee00a64dbc3aba4298b105de564984c8414c"
+    },
+    {
+      "id": "MAP01",
+      "name": "OpenLayers",
+      "category": "known-regression",
+      "status": "paired",
+      "sessions": 24,
+      "gate": true,
+      "controls": true,
+      "parity": true,
+      "safe": true,
+      "retained": true,
+      "released": true,
+      "paired": true,
+      "data": {
+        "baseline": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 5618,
+          "fixedMs": 5620
+        },
+        "heap": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 3,
+          "direct": 9,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 9155,
+          "fixedMs": 9037
+        },
+        "probe": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": 0,
+          "oldMs": 5631,
+          "fixedMs": 5670
+        },
+        "combined": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 3,
+          "direct": 9,
+          "nativeJoin": 9,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": 0,
+          "oldMs": 9241,
+          "fixedMs": 9219
+        }
+      },
+      "costs": {
+        "old": {
+          "probeMinusBaseline": 18,
+          "combinedMinusHeap": 79
+        },
+        "fixed": {
+          "probeMinusBaseline": 45,
+          "combinedMinusHeap": 121
+        }
+      },
+      "elapsedMs": 183968,
+      "versions": {
+        "old": "707470d6b2e1bd18a023632fe24c4ca2d9096b5d",
+        "fixed": "2c6709054187dad6617e1f34f704a88a564fbac7"
+      },
+      "evidenceSha256": "ece18119a80c85799054213e9ae141d61929a31b8cb5367291e3fe16f9c28e27"
+    },
+    {
+      "id": "MAP02",
+      "name": "Leaflet",
+      "category": "known-regression",
+      "status": "paired",
+      "sessions": 24,
+      "gate": true,
+      "controls": true,
+      "parity": true,
+      "safe": true,
+      "retained": true,
+      "released": true,
+      "paired": true,
+      "data": {
+        "baseline": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 5127,
+          "fixedMs": 5133
+        },
+        "heap": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 0,
+          "direct": 9,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 8528,
+          "fixedMs": 8505
+        },
+        "probe": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": 0,
+          "oldMs": 5127,
+          "fixedMs": 5081
+        },
+        "combined": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 0,
+          "direct": 9,
+          "nativeJoin": 0,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": 0,
+          "oldMs": 8566,
+          "fixedMs": 8534
+        }
+      },
+      "costs": {
+        "old": {
+          "probeMinusBaseline": -13,
+          "combinedMinusHeap": -17
+        },
+        "fixed": {
+          "probeMinusBaseline": -50,
+          "combinedMinusHeap": 24
+        }
+      },
+      "elapsedMs": 166907,
+      "versions": {
+        "old": "22d9cfee93c026a2334def84cee2274789d9b14a",
+        "fixed": "27989c55dd679577b3544a234471b2004ac971b3"
+      },
+      "evidenceSha256": "a871eb3bc5e9bd31aeae052d1c5a03816ad28f3d7cea4b0f03025f8603f094b8"
+    },
+    {
+      "id": "CH01",
+      "name": "Chart.js",
+      "category": "known-regression",
+      "status": "paired",
+      "sessions": 24,
+      "gate": true,
+      "controls": true,
+      "parity": true,
+      "safe": true,
+      "retained": true,
+      "released": true,
+      "paired": true,
+      "data": {
+        "baseline": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 5197,
+          "fixedMs": 5154
+        },
+        "heap": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 0,
+          "direct": 9,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 8711,
+          "fixedMs": 8693
+        },
+        "probe": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": 3,
+          "oldMs": 5217,
+          "fixedMs": 5188
+        },
+        "combined": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 0,
+          "direct": 9,
+          "nativeJoin": 0,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": 3,
+          "oldMs": 8781,
+          "fixedMs": 8751
+        }
+      },
+      "costs": {
+        "old": {
+          "probeMinusBaseline": 20,
+          "combinedMinusHeap": 26
+        },
+        "fixed": {
+          "probeMinusBaseline": 31,
+          "combinedMinusHeap": 60
+        }
+      },
+      "elapsedMs": 170655,
+      "versions": {
+        "old": "b77f2585b10d7332ca200a027d6006abf7d7c510",
+        "fixed": "a6a12282c49e006d3a6fc06297f39b84fe409deb"
+      },
+      "evidenceSha256": "66e0a79503b644918a9e1b286bbcd470180f5605b37135256540d0a077bd3ec8"
+    },
+    {
+      "id": "DAG01",
+      "name": "AntV X6",
+      "category": "known-regression",
+      "status": "paired",
+      "sessions": 24,
+      "gate": true,
+      "controls": true,
+      "parity": true,
+      "safe": true,
+      "retained": true,
+      "released": true,
+      "paired": true,
+      "data": {
+        "baseline": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 9,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 5076,
+          "fixedMs": 5068
+        },
+        "heap": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 3,
+          "direct": 9,
+          "nativeJoin": null,
+          "domOld": 9,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 8909,
+          "fixedMs": 8923
+        },
+        "probe": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 9,
+          "domFixed": 0,
+          "taggedSessions": 0,
+          "oldMs": 5070,
+          "fixedMs": 5073
+        },
+        "combined": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 3,
+          "direct": 9,
+          "nativeJoin": 0,
+          "domOld": 9,
+          "domFixed": 0,
+          "taggedSessions": 0,
+          "oldMs": 9062,
+          "fixedMs": 9020
+        }
+      },
+      "costs": {
+        "old": {
+          "probeMinusBaseline": -6,
+          "combinedMinusHeap": 153
+        },
+        "fixed": {
+          "probeMinusBaseline": 4,
+          "combinedMinusHeap": 97
+        }
+      },
+      "elapsedMs": 175177,
+      "versions": {
+        "old": "c91a89f6425c6086b35b11588cad00c5fa059f38",
+        "fixed": "8d0a8506ec5a7f0ffe736ad50d9531579e23dd4e"
+      },
+      "evidenceSha256": "a83bc4afa890d4f8b634f5beb1e9be836536630127706b010c53bb02ef779dc1"
+    },
+    {
+      "id": "DAG02",
+      "name": "AntV G6",
+      "category": "known-regression",
+      "status": "paired",
+      "sessions": 24,
+      "gate": true,
+      "controls": true,
+      "parity": true,
+      "safe": true,
+      "retained": true,
+      "released": true,
+      "paired": true,
+      "data": {
+        "baseline": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 5120,
+          "fixedMs": 5137
+        },
+        "heap": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 0,
+          "direct": 9,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": null,
+          "oldMs": 9743,
+          "fixedMs": 9693
+        },
+        "probe": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": 0,
+          "oldMs": 5203,
+          "fixedMs": 5244
+        },
+        "combined": {
+          "old": 9,
+          "fixed": 0,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 0,
+          "direct": 9,
+          "nativeJoin": 3,
+          "domOld": 0,
+          "domFixed": 0,
+          "taggedSessions": 0,
+          "oldMs": 9734,
+          "fixedMs": 9728
+        }
+      },
+      "costs": {
+        "old": {
+          "probeMinusBaseline": 23,
+          "combinedMinusHeap": 92
+        },
+        "fixed": {
+          "probeMinusBaseline": 106,
+          "combinedMinusHeap": 35
+        }
+      },
+      "elapsedMs": 188785,
+      "versions": {
+        "old": "cfb133fd865572112d74ff174421774097fe876d",
+        "fixed": "49d2b5745a709ed2d8bd86b6ff2087c373c660f4"
+      },
+      "evidenceSha256": "227be642739f7a8f7f8fc4196989d51d43c2187d5baa74aa0c062ca7e8ea33bc"
+    },
+    {
+      "id": "AV01",
+      "name": "Plyr",
+      "category": "candidate",
+      "status": "release-not-confirmed",
+      "sessions": 24,
+      "gate": true,
+      "controls": true,
+      "parity": true,
+      "safe": true,
+      "retained": true,
+      "released": false,
+      "paired": false,
+      "data": {
+        "baseline": {
+          "old": 9,
+          "fixed": 9,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 9,
+          "domFixed": 9,
+          "taggedSessions": null,
+          "oldMs": 5144,
+          "fixedMs": 5128
+        },
+        "heap": {
+          "old": 9,
+          "fixed": 9,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 2,
+          "direct": 9,
+          "nativeJoin": null,
+          "domOld": 9,
+          "domFixed": 9,
+          "taggedSessions": null,
+          "oldMs": 8602,
+          "fixedMs": 8588
+        },
+        "probe": {
+          "old": 9,
+          "fixed": 9,
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "direct": null,
+          "nativeJoin": null,
+          "domOld": 9,
+          "domFixed": 9,
+          "taggedSessions": null,
+          "oldMs": 5176,
+          "fixedMs": 5140
+        },
+        "combined": {
+          "old": 9,
+          "fixed": 9,
+          "defaultEndpoint": 0,
+          "defaultOnPath": 3,
+          "direct": 9,
+          "nativeJoin": 0,
+          "domOld": 9,
+          "domFixed": 9,
+          "taggedSessions": null,
+          "oldMs": 8669,
+          "fixedMs": 8718
+        }
+      },
+      "costs": {
+        "old": {
+          "probeMinusBaseline": 2,
+          "combinedMinusHeap": 42
+        },
+        "fixed": {
+          "probeMinusBaseline": 35,
+          "combinedMinusHeap": 109
+        }
+      },
+      "elapsedMs": 169132,
+      "versions": {
+        "old": "b3759e966d96b4a9f3ed3f7795c42e611b63d104",
+        "fixed": "650ee2c18f7a5e3d18bff4dd9ce120d4fe80c6d7"
+      },
+      "evidenceSha256": "1d30e8229a0409d95e9246d5ea8e1e2f26c47bcab37faab2ab7906b95624533b"
+    }
+  ],
+  "sites": [
+    {
+      "key": "s1",
+      "write": {
+        "file": "panel.js",
+        "line": 12,
+        "column": 7,
+        "sha256": "03b2ca269701491550f63bb0a59c29a3a5eb921d01b6f97bd9958f2e73f28719"
+      },
+      "holder": {
+        "file": "panel.js",
+        "line": 12,
+        "column": 7,
+        "sha256": "03b2ca269701491550f63bb0a59c29a3a5eb921d01b6f97bd9958f2e73f28719"
+      },
+      "distinct": 3
+    },
+    {
+      "key": "s2",
+      "write": {
+        "file": "src/core/core.config.js",
+        "line": 254,
+        "column": 7,
+        "sha256": "0a1520267f2b70ea664f089fa61ea2ed677e815311c31d1645a2a252cb9865e7"
+      },
+      "holder": {
+        "file": "src/core/core.config.js",
+        "line": 254,
+        "column": 7,
+        "sha256": "0a1520267f2b70ea664f089fa61ea2ed677e815311c31d1645a2a252cb9865e7"
+      },
+      "distinct": 3
+    }
+  ],
+  "tableSha256": "8895f0428cc6e5e107e703ef2c6bdb16627d479d55e970aca0272ae1766701d8"
+}
