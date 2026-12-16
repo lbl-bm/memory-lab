@@ -1,0 +1,73 @@
+[
+  {
+    "id": "MAP01",
+    "repo": "openlayers/openlayers",
+    "old": "707470d6b2e1bd18a023632fe24c4ca2d9096b5d",
+    "fixed": "2c6709054187dad6617e1f34f704a88a564fbac7",
+    "paths": [
+      "src/ol",
+      "package.json"
+    ]
+  },
+  {
+    "id": "MAP02",
+    "repo": "Leaflet/Leaflet",
+    "old": "22d9cfee93c026a2334def84cee2274789d9b14a",
+    "fixed": "27989c55dd679577b3544a234471b2004ac971b3",
+    "paths": [
+      "src",
+      "package.json",
+      "dist/leaflet.css"
+    ]
+  },
+  {
+    "id": "CH01",
+    "repo": "chartjs/Chart.js",
+    "old": "b77f2585b10d7332ca200a027d6006abf7d7c510",
+    "fixed": "a6a12282c49e006d3a6fc06297f39b84fe409deb",
+    "paths": [
+      "src",
+      "package.json"
+    ]
+  },
+  {
+    "id": "DAG01",
+    "repo": "antvis/X6",
+    "old": "c91a89f6425c6086b35b11588cad00c5fa059f38",
+    "fixed": "8d0a8506ec5a7f0ffe736ad50d9531579e23dd4e",
+    "paths": [
+      "packages/x6/src",
+      "packages/x6/package.json",
+      "packages/x6-common/src",
+      "packages/x6-common/package.json",
+      "packages/x6-geometry/src",
+      "packages/x6-geometry/package.json"
+    ]
+  },
+  {
+    "id": "AV01",
+    "repo": "sampotts/plyr",
+    "old": "b3759e966d96b4a9f3ed3f7795c42e611b63d104",
+    "fixed": "650ee2c18f7a5e3d18bff4dd9ce120d4fe80c6d7",
+    "paths": [
+      "src/js/plyr.js",
+      "package.json"
+    ]
+  },
+  {
+    "id": "DAG02",
+    "repo": "antvis/G6",
+    "old": "cfb133fd865572112d74ff174421774097fe876d",
+    "fixed": "49d2b5745a709ed2d8bd86b6ff2087c373c660f4",
+    "paths": [
+      "packages/core/src",
+      "packages/core/package.json",
+      "packages/pc/src",
+      "packages/pc/package.json",
+      "packages/element/src",
+      "packages/element/package.json",
+      "packages/plugin/src",
+      "packages/plugin/package.json"
+    ]
+  }
+]

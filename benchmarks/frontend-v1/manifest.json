@@ -1,0 +1,151 @@
+{
+  "format": "memory-lab-suite/1",
+  "id": "frontend-v1",
+  "mode": "Standard",
+  "memsafe": false,
+  "kind": "known-calibration",
+  "repeats": 3,
+  "modes": [
+    "baseline",
+    "heap",
+    "probe",
+    "combined"
+  ],
+  "runtime": {
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "chrome": "159.0.8154.59",
+    "memlab": "2.0.6"
+  },
+  "cases": [
+    {
+      "id": "CTL01",
+      "name": "Dashboard control",
+      "driver": "portable",
+      "operation": "Open a panel, change its value, close and use the resident panel.",
+      "subject": "panel",
+      "status": "control",
+      "requireTagged": true
+    },
+    {
+      "id": "MAP01",
+      "name": "OpenLayers",
+      "driver": "upstream",
+      "operation": "Zoom a local map with the mouse wheel, detach its target and zoom the resident map.",
+      "subject": "map",
+      "status": "known-regression"
+    },
+    {
+      "id": "MAP02",
+      "name": "Leaflet",
+      "driver": "upstream",
+      "operation": "Draw and edit a polyline on an active canvas, then remove it. Edit the resident line.",
+      "subject": "polyline",
+      "status": "known-regression"
+    },
+    {
+      "id": "CH01",
+      "name": "Chart.js",
+      "driver": "upstream",
+      "operation": "Preview a dataset, update a data point, destroy the preview and keep its empty configuration as a template.",
+      "subject": "dataset",
+      "status": "known-regression"
+    },
+    {
+      "id": "DAG01",
+      "name": "AntV X6",
+      "driver": "upstream",
+      "operation": "Create a diagram, move a node, dispose the view while preserving its host, then move the peer node.",
+      "subject": "graph view",
+      "status": "known-regression"
+    },
+    {
+      "id": "DAG02",
+      "name": "AntV G6",
+      "driver": "upstream",
+      "operation": "Draw a graph with drag enabled, edit a connected node and destroy the graph. Keep a second graph usable.",
+      "subject": "interaction behavior",
+      "status": "known-regression"
+    },
+    {
+      "id": "AV01",
+      "name": "Plyr",
+      "driver": "upstream",
+      "operation": "Create an offline audio control, toggle mute, destroy it and leave the other player usable.",
+      "subject": "media element",
+      "status": "candidate"
+    },
+    {
+      "id": "VS02",
+      "name": "Code - OSS Diff",
+      "driver": "legacy",
+      "operation": "Split a local comparison, close all editors and reopen with the normal reusable pane.",
+      "subject": "split toolbar",
+      "status": "known-regression",
+      "requireTagged": true
+    },
+    {
+      "id": "H01",
+      "name": "Handsontable",
+      "driver": "legacy",
+      "operation": "Edit and destroy a temporary grid while another grid remains editable.",
+      "subject": "grid",
+      "status": "known-regression",
+      "requireTagged": true
+    },
+    {
+      "id": "H02",
+      "name": "CodeMirror 5",
+      "driver": "legacy",
+      "operation": "Preview and close an editor while a document and its editor remain in use.",
+      "subject": "editor",
+      "status": "known-regression",
+      "requireTagged": true
+    },
+    {
+      "id": "H03",
+      "name": "Tagify",
+      "driver": "legacy",
+      "operation": "Discard new drafts without closing the resident tag editor.",
+      "subject": "draft editor",
+      "status": "known-regression"
+    }
+  ],
+  "suites": {
+    "smoke": [
+      "CTL01"
+    ],
+    "standard": [
+      "CTL01",
+      "MAP01",
+      "MAP02",
+      "CH01",
+      "DAG01",
+      "DAG02",
+      "AV01"
+    ],
+    "full": [
+      "CTL01",
+      "MAP01",
+      "MAP02",
+      "CH01",
+      "DAG01",
+      "DAG02",
+      "AV01",
+      "VS02",
+      "H01",
+      "H02",
+      "H03"
+    ]
+  },
+  "history": [
+    {
+      "ids": "P01-P08",
+      "file": "experiments/decision/cases.json"
+    },
+    {
+      "ids": "VS01,VS03,VS-R01",
+      "file": "experiments/decision/vscode-addon/cases.json"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "stage": {
+    "kind": "explicit-protocol",
+    "scope": "ended",
+    "task": "settled",
+    "durationMs": null,
+    "settleMs": null
+  },
+  "sources": [
+    {
+      "path": "view.ts",
+      "text": "import { buffer as courier } from './store'\nexport class Card {\n  title = 'one'\n  finish() {\n    const other = this\n    courier(other)\n  }\n}\n"
+    },
+    {
+      "path": "store.ts",
+      "text": "export const outbox = new Map<string, () => string>()\noutbox.set('peer', () => 'two')\nexport function buffer(item: { title: string }) {\n  const copy = item\n  const fn = () => copy.title\n  const dest = outbox\n  dest.set('current', fn)\n}\n"
+    }
+  ]
+}

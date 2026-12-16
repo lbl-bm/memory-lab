@@ -1,0 +1,91 @@
+{
+  "CTL01": {
+    "required": [
+      [
+        "panel.js:12"
+      ]
+    ]
+  },
+  "MAP01": {
+    "required": [
+      [
+        "src/ol/interaction/MouseWheelZoom.js:194",
+        "src/ol/interaction/MouseWheelZoom.js:205"
+      ]
+    ],
+    "upstream": "https://github.com/openlayers/openlayers/pull/17640"
+  },
+  "MAP02": {
+    "required": [
+      [
+        "src/layer/vector/Canvas.js:273"
+      ]
+    ],
+    "upstream": "https://github.com/Leaflet/Leaflet/pull/6117"
+  },
+  "CH01": {
+    "required": [
+      [
+        "src/core/core.config.js:235",
+        "src/core/core.config.js:254"
+      ]
+    ],
+    "upstream": "https://github.com/chartjs/Chart.js/pull/8438"
+  },
+  "DAG01": {
+    "required": [
+      [
+        "packages/x6/src/view/view.ts:19"
+      ]
+    ],
+    "upstream": "https://github.com/antvis/X6/pull/4114"
+  },
+  "DAG02": {
+    "required": [
+      [
+        "packages/core/src/behavior/behaviorOption.ts:57"
+      ]
+    ],
+    "upstream": "https://github.com/antvis/G6/pull/6326"
+  },
+  "AV01": {
+    "required": [
+      [
+        "src/js/plyr.js:3148"
+      ]
+    ],
+    "note": "No attribution score unless the selected subject is released by the paired fix.",
+    "upstream": "https://github.com/sampotts/plyr/pull/700"
+  },
+  "VS02": {
+    "required": [
+      [
+        "src/vs/editor/browser/widget/diffEditor/utils/editorGutter.ts:119 > src/vs/editor/browser/widget/diffEditor/features/gutterFeature.ts:276"
+      ]
+    ]
+  },
+  "H01": {
+    "required": [
+      [
+        "themes/engine/manager.js:142 > themes/engine/builder.js:190"
+      ]
+    ]
+  },
+  "H02": {
+    "required": [
+      [
+        "src/display/selection.js:154"
+      ],
+      [
+        "src/input/TextareaInput.js:198 > src/util/misc.js:51"
+      ]
+    ]
+  },
+  "H03": {
+    "required": [
+      [
+        "src/parts/events.js:76"
+      ]
+    ]
+  }
+}
