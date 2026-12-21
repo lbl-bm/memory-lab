@@ -33,6 +33,18 @@ test('an inherited data path needs an explicit base step',()=>{
   assert.equal(result.rows[0].problem,'missing-field');
   assert.equal(result.rows[1].matches[0].slot,0);
 });
+test('a selected Map key and bound receivers need exact object identity and CDP',()=>{
+  const service={table:new Map([['on',new Set([subject])],['off',new Set([peer])]]),
+    hook:(function(){}).bind(subject)};
+  const {rows}=check({service},['table','@get:on','@set'],['table','@get:off','@set'],
+    ['table','@get:missing','@set'],['hook','@boundThis']);
+  assert.deepEqual(rows.map(x=>x.matches.map(m=>m.slot)),[[0],[1],[],[]]);
+  assert.equal(rows[3].problem,'unsupported');
+  const terminal=inspectPaths({anchors:{service},claims:[{id:'a',anchor:'service',path:['hook','@boundThis']}],refs,collect:true});
+  assert.equal(terminal.pending[0].fn,service.hook);
+  assert.equal(terminal.report.rows[0].matches.length,0);
+  assert(!JSON.stringify(terminal.report).includes('hook'));
+});
 test('one terminal check distinguishes peer, retired, unknown and released identities',()=>{
   const obs=check({service:{list:[subject,peer]}},['list','@items'],['unknown']);
   const facts=[0,1,2,3].map(slot=>({slot,role:slot===1?'companion':'retired',ended:slot!==1,alive:slot!==3}));

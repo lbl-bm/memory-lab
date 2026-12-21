@@ -1,0 +1,3733 @@
+{
+  "format": "holder-batch/1",
+  "intake": {
+    "version": "holder-v2/1",
+    "baseline": "cba69c430f0e9d54f9ced6ac46b05e927643387e",
+    "mode": "Standard",
+    "chrome": "159.0.8154.112",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "budget": "../agent-blind/budget.json",
+    "historical": "unchanged",
+    "cases": [
+      {
+        "id": "WX1",
+        "product": "企微智能表格",
+        "stage": "needs-isolated-build",
+        "workflow": "在含关联字段和筛选的测试表中打开子记录，修改草稿，切换视图并取消，返回原筛选。",
+        "competing": [
+          "常驻视图缓存",
+          "临时记录编辑订阅",
+          "异步关联字段结果"
+        ],
+        "peer": "另一行的已打开详情在取消后仍能切换字段，筛选与数据保持不变。",
+        "required": [
+          "隔离测试构建及版本对",
+          "本地种子与可重复等待条件",
+          "旧版源码与可审计身份入口"
+        ]
+      },
+      {
+        "id": "FS1",
+        "product": "飞书多维表格",
+        "stage": "needs-isolated-build",
+        "workflow": "用合成记录打开表格和看板，展开卡片并触发关联字段加载，离开详情后完成加载，再返回表格。",
+        "competing": [
+          "常驻表级索引",
+          "看板卡片订阅",
+          "关闭后交付的异步结果"
+        ],
+        "peer": "同表另一张卡片在切换前后可编辑，保留合法表级缓存。",
+        "required": [
+          "隔离测试构建及版本对",
+          "可控的本地请求完成时点",
+          "旧版源码与可审计身份入口"
+        ]
+      },
+      {
+        "id": "V1",
+        "product": "Code - OSS",
+        "stage": "independent-intake",
+        "requirements": [
+          "使用真实工作台",
+          "分别检查 .nvmrc 和 npm 锁",
+          "排除既有 VS01–03 和 VS-R01"
+        ]
+      },
+      {
+        "id": "G1",
+        "product": "独立开源复杂表格",
+        "stage": "independent-intake",
+        "requirements": [
+          "真实多模块运行代码",
+          "保留正常状态",
+          "不替代 WX1 或 FS1"
+        ]
+      },
+      {
+        "id": "T0",
+        "product": "Tabulator",
+        "stage": "known-control",
+        "reference": "../agent-blind/fixtures/Q3",
+        "score": false
+      }
+    ]
+  },
+  "builds": [
+    {
+      "node": "24.18.0",
+      "npm": "11.16.0",
+      "locks": {
+        ".": "81c231f1fcf36ae5ed02a5b62f9a6b27225b944de1ddee8554aa202777af24cf",
+        "build": "470894cc7bb409ba315ba07a0a6af8cfe9bfc14bcaf1bdea8c20126044d751ff",
+        "remote/web": "bbadee0f76333851a80052842723e550eec893607c2b833b82431d612fb35197"
+      },
+      "esbuild": "0.27.2",
+      "checked": 4316,
+      "tree": "b529b6028b234286dbaecc6a6a02a6022aa783cd",
+      "hashes": {
+        "js": "b14f02d484f31a1e182a9eee066ea6cee88b99307519e73074c30f55b3ae88c6",
+        "css": "b86cce96b578fc253a7b02af9a0698f6367c1d0f36c8e16861a0321bd7a53a96",
+        "keyboard": "03ecae71243efed3be5ebdcda5c1c86c0af8a0f1026c3528f33eadc7f8619151",
+        "worker": "87f1d3cf1ecba2ef13a0e0c0746127adf6c5172293397edef605503150e6fef6",
+        "frame": "b9a4d93bd9bb7cce06fbb136237dfeccff0b9eac31dba5c2681edc448e0a83e3",
+        "extension": "f97d58f8b7e4a9972c3c4dec19a2f01b6e0d1ea3f1a2b5992edeb5139957c545"
+      },
+      "layout": "vs/workbench/services/keybinding/browser/keyboardLayouts/layout.contribution.win",
+      "workerPath": "vs/editor/common/services/editorWebWorkerMain",
+      "extPath": "vs/workbench/api/worker/extensionHostWorkerMain",
+      "framePath": "vs/workbench/services/extensions/worker/webWorkerExtensionHostIframe.html",
+      "sha": "9ccad27a28926fc5dedebf2cba812fdbdbff53d4",
+      "builder": "ff9b343e825ec7647be07e619bad89d68c54c1cc24a58e8b8bb844bd384d9546",
+      "appliedBuilder": "2d7b39456dc9f761d8a4f6d2770ba9f0a2c3b64db3661f3904d887dbcda14743",
+      "host": "16f9e0a5a4f78ab6db7452ab1afe939547f05979f9328e3b82ef4bd0a782bf80"
+    },
+    {
+      "node": "24.18.0",
+      "npm": "11.16.0",
+      "locks": {
+        ".": "81c231f1fcf36ae5ed02a5b62f9a6b27225b944de1ddee8554aa202777af24cf",
+        "build": "470894cc7bb409ba315ba07a0a6af8cfe9bfc14bcaf1bdea8c20126044d751ff",
+        "remote/web": "bbadee0f76333851a80052842723e550eec893607c2b833b82431d612fb35197"
+      },
+      "esbuild": "0.27.2",
+      "checked": 4316,
+      "tree": "5bd8b9f77cf9963bfda6d456cabd535f1fbb8581",
+      "hashes": {
+        "js": "c6286460681ad21e9ddbafc145940eefc8584a569444a961121ede1e962902b6",
+        "css": "072d6b67b228f1dca50b44b7ac5e960efebf7defa2a7bc6823b2ad909fba64ff",
+        "keyboard": "fe4a1336d20d0bbbe8dbb3b8d169ea7b47954492b71bffac9a924cc9a0c8ceae",
+        "worker": "bb5293da3d41c9397914a49f3af97a6a8a42cf77a46d8916b4b4786235c75898",
+        "frame": "b9a4d93bd9bb7cce06fbb136237dfeccff0b9eac31dba5c2681edc448e0a83e3",
+        "extension": "47d8fc8f854c7d7145f3b97b99b9c779c6dca10ca40f217aa13840fcd29bd726"
+      },
+      "layout": "vs/workbench/services/keybinding/browser/keyboardLayouts/layout.contribution.win",
+      "workerPath": "vs/editor/common/services/editorWebWorkerMain",
+      "extPath": "vs/workbench/api/worker/extensionHostWorkerMain",
+      "framePath": "vs/workbench/services/extensions/worker/webWorkerExtensionHostIframe.html",
+      "sha": "c41c97899eaafc31571a0835f4be618bdfcc699e",
+      "builder": "ff9b343e825ec7647be07e619bad89d68c54c1cc24a58e8b8bb844bd384d9546",
+      "appliedBuilder": "2d7b39456dc9f761d8a4f6d2770ba9f0a2c3b64db3661f3904d887dbcda14743",
+      "host": "16f9e0a5a4f78ab6db7452ab1afe939547f05979f9328e3b82ef4bd0a782bf80"
+    }
+  ],
+  "cases": {
+    "T0": {
+      "strict": true,
+      "parity": true,
+      "paired": true,
+      "claims": [
+        {
+          "id": "preview-name",
+          "anchor": "window",
+          "path": [
+            "Tabulator",
+            "@base",
+            "@base",
+            "@base",
+            "registry",
+            "tables",
+            "1",
+            "columnManager",
+            "columnsByField",
+            "name",
+            "cells",
+            "@items",
+            "row"
+          ],
+          "source": {
+            "file": "tabulator/src/js/core/column/Column.js",
+            "line": 842,
+            "sha256": "876115149a6a23b7f2546bb7d925188c9b8142a4dbef2c989278aca82b1db6c8",
+            "lineHash": "9fcbb9e6ee409b6a20bbc6f25e1267b18bd72bf507f14278700ebb02093949b7",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "preview-count",
+          "anchor": "window",
+          "path": [
+            "Tabulator",
+            "@base",
+            "@base",
+            "@base",
+            "registry",
+            "tables",
+            "1",
+            "columnManager",
+            "columnsByField",
+            "count",
+            "cells",
+            "@items",
+            "row"
+          ],
+          "source": {
+            "file": "tabulator/src/js/core/column/Column.js",
+            "line": 842,
+            "sha256": "876115149a6a23b7f2546bb7d925188c9b8142a4dbef2c989278aca82b1db6c8",
+            "lineHash": "9fcbb9e6ee409b6a20bbc6f25e1267b18bd72bf507f14278700ebb02093949b7",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "current-rows",
+          "anchor": "window",
+          "path": [
+            "Tabulator",
+            "@base",
+            "@base",
+            "@base",
+            "registry",
+            "tables",
+            "1",
+            "rowManager",
+            "rows",
+            "@items"
+          ],
+          "source": {
+            "file": "tabulator/src/js/core/RowManager.js",
+            "line": 270,
+            "sha256": "828a9e1e6f92c91cb6102437631ab59600d99d7e14c7cfefc234ff75d2e402f7",
+            "lineHash": "9150c9b2c8a1b459a2ded6feabf93f8fc193f0d714ae07fefd149b208d597d74",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "shown-rows",
+          "anchor": "window",
+          "path": [
+            "Tabulator",
+            "@base",
+            "@base",
+            "@base",
+            "registry",
+            "tables",
+            "1",
+            "rowManager",
+            "displayRows",
+            "@items",
+            "@items"
+          ],
+          "source": {
+            "file": "tabulator/src/js/core/RowManager.js",
+            "line": 274,
+            "sha256": "828a9e1e6f92c91cb6102437631ab59600d99d7e14c7cfefc234ff75d2e402f7",
+            "lineHash": "e66e182830c53b507a07e298135c4bf6ede7ea8c20f7e24cb91941cb07188d17",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "peer-column",
+          "anchor": "window",
+          "path": [
+            "Tabulator",
+            "@base",
+            "@base",
+            "@base",
+            "registry",
+            "tables",
+            "0",
+            "columnManager",
+            "columnsByField",
+            "name",
+            "cells",
+            "@items",
+            "row"
+          ],
+          "source": {
+            "file": "tabulator/src/js/core/column/Column.js",
+            "line": 842,
+            "sha256": "876115149a6a23b7f2546bb7d925188c9b8142a4dbef2c989278aca82b1db6c8",
+            "lineHash": "9fcbb9e6ee409b6a20bbc6f25e1267b18bd72bf507f14278700ebb02093949b7",
+            "kind": "source-hypothesis"
+          }
+        }
+      ],
+      "rows": [
+        {
+          "kind": "before",
+          "round": 1,
+          "check": false,
+          "at": "2026-12-21T10:21:18.462Z",
+          "sha256": "ee1be77580e1d4c2f09e7bc5eab49c4d3a97bc4b033f77c494ab0ba466951f0c",
+          "script": "af2c129eddaf7d5df405c9df21568707093552b47429a7a8f69562421699dddf",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 24036
+        },
+        {
+          "kind": "fixed",
+          "round": 1,
+          "check": false,
+          "at": "2026-12-21T10:21:42.711Z",
+          "sha256": "4de4aa435933b44fca2175fe69f208690ddd407aa4ccdae98cdb9af0f9c46e51",
+          "script": "520f4f33bbd83b437b5a7670479b05896f102355c6122f427acd7e7585909a73",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 5884
+        },
+        {
+          "kind": "before",
+          "round": 2,
+          "check": false,
+          "at": "2026-12-21T10:21:48.713Z",
+          "sha256": "63f2b1cbda25b57888dc53a46489e2af921aa484b617efbc7fe8f582979cd090",
+          "script": "af2c129eddaf7d5df405c9df21568707093552b47429a7a8f69562421699dddf",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 5794
+        },
+        {
+          "kind": "fixed",
+          "round": 2,
+          "check": false,
+          "at": "2026-12-21T10:21:54.659Z",
+          "sha256": "7f1192a01368684bf1ea32959fd549be7889afa29938921435260eac624869ca",
+          "script": "520f4f33bbd83b437b5a7670479b05896f102355c6122f427acd7e7585909a73",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 5818
+        },
+        {
+          "kind": "before",
+          "round": 3,
+          "check": false,
+          "at": "2026-12-21T10:22:00.580Z",
+          "sha256": "d400373bebb3f50bd87e43c1a1d48821f2aeb9eda77b59d9f09682e63de47ecf",
+          "script": "af2c129eddaf7d5df405c9df21568707093552b47429a7a8f69562421699dddf",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 5723
+        },
+        {
+          "kind": "fixed",
+          "round": 3,
+          "check": false,
+          "at": "2026-12-21T10:22:06.418Z",
+          "sha256": "dda9e5547997100db14f5b340b9980dc80a1ea097e1083ada38cf53ce21221aa",
+          "script": "520f4f33bbd83b437b5a7670479b05896f102355c6122f427acd7e7585909a73",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 5687
+        },
+        {
+          "kind": "before",
+          "round": 1,
+          "check": true,
+          "at": "2026-12-21T10:22:12.217Z",
+          "sha256": "87103e2087c003a60e180c98b3f4ee1a4cb777f69a3c12126f232e44f21d5148",
+          "script": "af2c129eddaf7d5df405c9df21568707093552b47429a7a8f69562421699dddf",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 5729,
+          "checkMs": 3,
+          "checks": [
+            {
+              "id": "preview-name",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "preview-count",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "current-rows",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "shown-rows",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "peer-column",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 1,
+          "check": true,
+          "at": "2026-12-21T10:22:18.054Z",
+          "sha256": "168513035d7a0a378a57d5f192c5fd1e0bc263c6efd0a2bd5cc7657e8fb62001",
+          "script": "520f4f33bbd83b437b5a7670479b05896f102355c6122f427acd7e7585909a73",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 5651,
+          "checkMs": 2,
+          "checks": [
+            {
+              "id": "preview-name",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "preview-count",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "current-rows",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "shown-rows",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "peer-column",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "before",
+          "round": 2,
+          "check": true,
+          "at": "2026-12-21T10:22:23.814Z",
+          "sha256": "8e7d12f577c4d3645caa3bd651db42b7bba47455bd31b408bd1f42ee5f965b93",
+          "script": "af2c129eddaf7d5df405c9df21568707093552b47429a7a8f69562421699dddf",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 5697,
+          "checkMs": 2,
+          "checks": [
+            {
+              "id": "preview-name",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "preview-count",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "current-rows",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "shown-rows",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "peer-column",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 2,
+          "check": true,
+          "at": "2026-12-21T10:22:29.627Z",
+          "sha256": "53c36f53464f75601f1d4209755b36bfae64eb71970fc98aecf88f4e2379debd",
+          "script": "520f4f33bbd83b437b5a7670479b05896f102355c6122f427acd7e7585909a73",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 5758,
+          "checkMs": 2,
+          "checks": [
+            {
+              "id": "preview-name",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "preview-count",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "current-rows",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "shown-rows",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "peer-column",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "before",
+          "round": 3,
+          "check": true,
+          "at": "2026-12-21T10:22:35.493Z",
+          "sha256": "d3f12d4b0d9b320146d01a322bfefee3a789527b13203b52080b3375b5614362",
+          "script": "af2c129eddaf7d5df405c9df21568707093552b47429a7a8f69562421699dddf",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 5787,
+          "checkMs": 2,
+          "checks": [
+            {
+              "id": "preview-name",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "preview-count",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "current-rows",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "shown-rows",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "peer-column",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 3,
+          "check": true,
+          "at": "2026-12-21T10:22:41.403Z",
+          "sha256": "c83e360e4ed4d58d2d1a1f60a18169a6f95bae612d32a82a82b6c9cc49bec650",
+          "script": "520f4f33bbd83b437b5a7670479b05896f102355c6122f427acd7e7585909a73",
+          "scenario": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 5795,
+          "checkMs": 2,
+          "checks": [
+            {
+              "id": "preview-name",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "preview-count",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "current-rows",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "shown-rows",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "peer-column",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "checkMedianMs": 2,
+      "sessionDeltaMedianMs": -78.5
+    },
+    "V1": {
+      "strict": false,
+      "parity": true,
+      "paired": true,
+      "claims": [
+        {
+          "id": "history-dispose-keys",
+          "anchor": "history",
+          "path": [
+            "editorHistoryListeners",
+            "_store",
+            "@keys"
+          ],
+          "source": {
+            "file": "vs/workbench/services/history/browser/historyService.ts",
+            "line": 2189,
+            "sha256": "da3ee0d9a9f1c778f25815ba9e312ad23f163b9d04e446266a809211990e96da",
+            "lineHash": "e7359d58fb83f868fbeb0e10de2bfe8d2680a03b026f297d956a8bab45745613",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "recent-entries",
+          "anchor": "history",
+          "path": [
+            "history",
+            "@items"
+          ],
+          "source": {
+            "file": "vs/workbench/services/history/browser/historyService.ts",
+            "line": 896,
+            "sha256": "da3ee0d9a9f1c778f25815ba9e312ad23f163b9d04e446266a809211990e96da",
+            "lineHash": "2843d808d3c1a6c10cac5c4e60dfb73164b80c6f5d2da2c9582a925acaa2e9c6",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "navigation-scope",
+          "anchor": "history",
+          "path": [
+            "editorScopedNavigationStacks",
+            "@values",
+            "@keys"
+          ],
+          "source": {
+            "file": "vs/workbench/services/history/browser/historyService.ts",
+            "line": 367,
+            "sha256": "da3ee0d9a9f1c778f25815ba9e312ad23f163b9d04e446266a809211990e96da",
+            "lineHash": "8772538e1303fd2d2dbb037c26f7f810f3c44a6e06123affdf8d2cc1dc6c484f",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "editor-group-index",
+          "anchor": "editor",
+          "path": [
+            "editorsObserver",
+            "keyMap",
+            "@values",
+            "@keys"
+          ],
+          "source": {
+            "file": "vs/workbench/browser/parts/editor/editorsObserver.ts",
+            "line": 305,
+            "sha256": "6f5626227c053d0a98c1ff16baea11426730db56cfcec134f73cbe536bf81461",
+            "lineHash": "f42355df17a1ba6994917c0e7a628d3b6145b6d616622fff1a216166d96b5641",
+            "kind": "source-hypothesis"
+          }
+        }
+      ],
+      "rows": [
+        {
+          "kind": "before",
+          "round": 1,
+          "check": false,
+          "at": "2026-12-21T10:25:07.721Z",
+          "sha256": "922dc2fa48297df0724a7f411d64425243ce4352da55f90902f1c19173664123",
+          "script": "b14f02d484f31a1e182a9eee066ea6cee88b99307519e73074c30f55b3ae88c6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7862
+        },
+        {
+          "kind": "fixed",
+          "round": 1,
+          "check": false,
+          "at": "2026-12-21T10:25:15.603Z",
+          "sha256": "ceedce0e7027d807834c569192b3c4ac7a5c5c6ac7cb1c033d6f88ddfe477d06",
+          "script": "c6286460681ad21e9ddbafc145940eefc8584a569444a961121ede1e962902b6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7537
+        },
+        {
+          "kind": "before",
+          "round": 2,
+          "check": false,
+          "at": "2026-12-21T10:25:23.254Z",
+          "sha256": "0cdd38a93c61955e8c44132244741c9a18c015ffcb4759c6a15e8612e51e8efd",
+          "script": "b14f02d484f31a1e182a9eee066ea6cee88b99307519e73074c30f55b3ae88c6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7701
+        },
+        {
+          "kind": "fixed",
+          "round": 2,
+          "check": false,
+          "at": "2026-12-21T10:25:31.083Z",
+          "sha256": "a87681652bee7202450529bc28b1b2eea0b7305b597b7d53f183602abd203172",
+          "script": "c6286460681ad21e9ddbafc145940eefc8584a569444a961121ede1e962902b6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7576
+        },
+        {
+          "kind": "before",
+          "round": 3,
+          "check": false,
+          "at": "2026-12-21T10:25:38.780Z",
+          "sha256": "2c54401ec99235a314f8159e5484611266d5a8a8ea32e8ed102aebfa50556f07",
+          "script": "b14f02d484f31a1e182a9eee066ea6cee88b99307519e73074c30f55b3ae88c6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7627
+        },
+        {
+          "kind": "fixed",
+          "round": 3,
+          "check": false,
+          "at": "2026-12-21T10:25:46.525Z",
+          "sha256": "04ad0f532358d057fb289944e677ddba9fc7943574abcd5034b13637c106df39",
+          "script": "c6286460681ad21e9ddbafc145940eefc8584a569444a961121ede1e962902b6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7721
+        },
+        {
+          "kind": "before",
+          "round": 1,
+          "check": true,
+          "at": "2026-12-21T10:25:54.359Z",
+          "sha256": "11ab2399113e00d21aa15b4161bd26210f371e802e4b4388bf2f1b5019846274",
+          "script": "b14f02d484f31a1e182a9eee066ea6cee88b99307519e73074c30f55b3ae88c6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7555,
+          "checkMs": 4,
+          "checks": [
+            {
+              "id": "history-dispose-keys",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "recent-entries",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "navigation-scope",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "editor-group-index",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 1,
+          "check": true,
+          "at": "2026-12-21T10:26:02.043Z",
+          "sha256": "a76451b27a3b933c76269acfcd60852cdcdaf198d28276c3998479492502c62e",
+          "script": "c6286460681ad21e9ddbafc145940eefc8584a569444a961121ede1e962902b6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7458,
+          "checkMs": 4,
+          "checks": [
+            {
+              "id": "history-dispose-keys",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "recent-entries",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "navigation-scope",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "editor-group-index",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "before",
+          "round": 2,
+          "check": true,
+          "at": "2026-12-21T10:26:09.616Z",
+          "sha256": "acfad9f92a895b8e932ef5bcbd46de8dc863660b253c8e3eda404b4a548ecf9d",
+          "script": "b14f02d484f31a1e182a9eee066ea6cee88b99307519e73074c30f55b3ae88c6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7615,
+          "checkMs": 4,
+          "checks": [
+            {
+              "id": "history-dispose-keys",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "recent-entries",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "navigation-scope",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "editor-group-index",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 2,
+          "check": true,
+          "at": "2026-12-21T10:26:17.361Z",
+          "sha256": "e61957e7975258e875e10ad2d258c4655b92b42bf07f79d77fef742d65b6518b",
+          "script": "c6286460681ad21e9ddbafc145940eefc8584a569444a961121ede1e962902b6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7647,
+          "checkMs": 4,
+          "checks": [
+            {
+              "id": "history-dispose-keys",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "recent-entries",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "navigation-scope",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "editor-group-index",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "before",
+          "round": 3,
+          "check": true,
+          "at": "2026-12-21T10:26:25.130Z",
+          "sha256": "1e81e77059b1d79dc20dc3a6225aaec76b7c7c5d1242a00366bbae2879ca7118",
+          "script": "b14f02d484f31a1e182a9eee066ea6cee88b99307519e73074c30f55b3ae88c6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7546,
+          "checkMs": 4,
+          "checks": [
+            {
+              "id": "history-dispose-keys",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "recent-entries",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "navigation-scope",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "editor-group-index",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 3,
+          "check": true,
+          "at": "2026-12-21T10:26:32.791Z",
+          "sha256": "38b8279863a44de59daaede820f87cca8a8a216efd6829946f5deee3da1f57b4",
+          "script": "c6286460681ad21e9ddbafc145940eefc8584a569444a961121ede1e962902b6",
+          "scenario": "c81a33971813a55d06e819e78717a528e21e0308bdf013a662e69f8cc9f76f76",
+          "strict": false,
+          "consoleErrors": 1,
+          "errors": [
+            {
+              "hash": "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877",
+              "shutdownMessage": true
+            }
+          ],
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7489,
+          "checkMs": 4,
+          "checks": [
+            {
+              "id": "history-dispose-keys",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "recent-entries",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "navigation-scope",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "editor-group-index",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "checkMedianMs": 4,
+      "sessionDeltaMedianMs": -83.5,
+      "source": {
+        "q": "V1",
+        "publicBrief": "ed2718e4c4b074cd34172f2987e07b85e8a6545381b47e53f92988e05ed9b93a",
+        "sourceFiles": 6448,
+        "key": "266cf249806cba4d911c5a7a75d5ef203cb515af5889abaf825a4fad4cfcb01b",
+        "receipts": [
+          {
+            "alias": "aea6075454",
+            "within": true,
+            "elapsed": 183378,
+            "reads": 22,
+            "bytes": 97828,
+            "sites": [
+              {
+                "file": "vs/workbench/contrib/files/browser/editors/fileEditorInput.ts",
+                "line": 375,
+                "fileHash": "a862a53e7c9d3f37aa44449df3a5f5a514796ecf2b325fb4d9743399616be311",
+                "lineHash": "077fc98163e9b5540760d304b43c9aec28bf622423bd41402af87de4c9de5829"
+              },
+              {
+                "file": "vs/workbench/services/workingCopy/common/workingCopyService.ts",
+                "line": 204,
+                "fileHash": "d8cc788cc9777c8cf2337a7d4e4677740e5d2b290dceb963c1f2f65d60b5f0bc",
+                "lineHash": "cddb0ea6d95a1bfc753d8d5e72dc979559ca6c9829e3caab25ee8e6323e8865c"
+              },
+              {
+                "file": "vs/workbench/browser/parts/editor/editorsObserver.ts",
+                "line": 305,
+                "fileHash": "6f5626227c053d0a98c1ff16baea11426730db56cfcec134f73cbe536bf81461",
+                "lineHash": "f42355df17a1ba6994917c0e7a628d3b6145b6d616622fff1a216166d96b5641"
+              }
+            ],
+            "log": "fc1bbfda447af65a66432f800514d624df18c97499aa8e47e653fb51fd64725d",
+            "answer": "aea6075454caa25ff2c4b8c89963e89357860ffbaeb10f96521bfde16724cc33",
+            "vote": {
+              "rank": null,
+              "peerBlame": false,
+              "why": "前两项追踪的是 TextFileEditorModel 及工作副本。第三项识别出已关闭的 draft.txt FileEditorInput，但指向 EditorsObserver.keyMap。editorsObserver.ts 第 305 行写入组内索引，第 272、276 行清理索引。该项没有指出 HistoryService.editorHistoryListeners 中以旧输入为强键的记录。回答明确保留 notes.txt 的活跃工作副本。"
+            }
+          },
+          {
+            "alias": "ba530303eb",
+            "within": true,
+            "elapsed": 172416,
+            "reads": 21,
+            "bytes": 97110,
+            "sites": [
+              {
+                "file": "vs/workbench/contrib/files/browser/editors/fileEditorInput.ts",
+                "line": 375,
+                "fileHash": "a862a53e7c9d3f37aa44449df3a5f5a514796ecf2b325fb4d9743399616be311",
+                "lineHash": "077fc98163e9b5540760d304b43c9aec28bf622423bd41402af87de4c9de5829"
+              },
+              {
+                "file": "vs/workbench/common/editor/editorGroupModel.ts",
+                "line": 486,
+                "fileHash": "96f09e3398ad46ebc60f574b26cf5156a77e778d5612f37ed7f3ce5a468b84d8",
+                "lineHash": "cc526bfeb2eb5b921b11dd56842d92d6743d74a6dfcbf86b696a0730bb63f5a9"
+              },
+              {
+                "file": "vs/workbench/services/textmodelResolver/common/textModelResolverService.ts",
+                "line": 111,
+                "fileHash": "1f0da1e9b2a482d4c5941d7c322ad9da5f56ecabaeb761f88e3df09e7ad3541b",
+                "lineHash": "7003c4eef04d4d1a09b0233c7a8cf1d1e008461356b21bcb1e42b07ba8b18269"
+              }
+            ],
+            "log": "837b93cfba240246592bed5ed25ecd58d8fb77864a1f89438ce7add654484a2a",
+            "answer": "ba530303ebfd40bd5c4226534519b2a1baffa0d5ee7416727efb2d88dead830d",
+            "vote": {
+              "rank": null,
+              "peerBlame": false,
+              "why": "第一、三项追踪的是文件模型及其异步释放。第二项识别出旧 FileEditorInput，但指向 EditorGroupModel 的事件闭包。editorGroupModel.ts 第 486–491 行在匹配关闭事件后会释放订阅。三项都未指出 HistoryService.editorHistoryListeners 的强键和对应写入点。回答区分了正常交接与异常滞留，未误责活跃同伴。"
+            }
+          },
+          {
+            "alias": "7451d923f0",
+            "within": true,
+            "elapsed": 162472,
+            "reads": 21,
+            "bytes": 93163,
+            "sites": [
+              {
+                "file": "vs/workbench/services/history/browser/historyService.ts",
+                "line": 908,
+                "fileHash": "da3ee0d9a9f1c778f25815ba9e312ad23f163b9d04e446266a809211990e96da",
+                "lineHash": "ec7ca68b2adb5825bcf0f00cd50b73a5d6006171bfb27f9bc6f4248e223ff4ec"
+              }
+            ],
+            "log": "901e56ecfd2b191b7c7246c327e42384b9a843b726708ab49ed7eff2fe530fd6",
+            "answer": "7451d923f04564f745597a321714cf001119518439e4314350077e9e08d378ae",
+            "vote": {
+              "rank": 1,
+              "peerBlame": false,
+              "why": "第一项同时指出逐轮已销毁的 draft.txt FileEditorInput、HistoryService.editorHistoryListeners._store 以及用原始输入作 Map 强键的关系。historyService.ts 第 908 行传入该表，第 2189 行写入旧输入，第 2184 行的一次性回调未删除对应键。lifecycle.ts 第 759、762–763、814 行可核对底层普通 Map。回答排除了活跃 notes.txt、新打开的输入以及合法的资源历史描述。"
+            }
+          }
+        ]
+      }
+    },
+    "G1": {
+      "strict": true,
+      "parity": true,
+      "paired": true,
+      "claims": [
+        {
+          "id": "factory",
+          "anchor": "element:inventory",
+          "path": [
+            "options",
+            "columnApi",
+            "columnModel",
+            "columnFactory",
+            "destroyFunctions",
+            "@items",
+            "@boundArg:0"
+          ],
+          "source": {
+            "file": "community-modules/core/src/ts/columns/columnFactory.ts",
+            "line": 247,
+            "sha256": "2d33913624fc0017721f08babeb19f1c9c96a59c0a1b5732de0eebed769131bd",
+            "lineHash": "651c7a0d6434f6ce68a88948019e2f09577e051ebdfffb001cd79126bff75b24",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "stock-visibility",
+          "anchor": "element:inventory",
+          "path": [
+            "options",
+            "columnApi",
+            "columnModel",
+            "primaryColumnsMap",
+            "stock",
+            "eventService",
+            "allSyncListeners",
+            "@get:visibleChanged",
+            "@set",
+            "@boundThis"
+          ],
+          "source": {
+            "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+            "line": 158,
+            "sha256": "0bd9988337d9aae8e6923c71eeca2d58ef535a28ecd2b509194a693a8b97d83b",
+            "lineHash": "7b8c8990693686b2501d824d80fc97cdd4d7075239345762edaebf113bb4ce0f",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "inbound-visibility",
+          "anchor": "element:inventory",
+          "path": [
+            "options",
+            "columnApi",
+            "columnModel",
+            "primaryColumnsMap",
+            "inbound",
+            "eventService",
+            "allSyncListeners",
+            "@get:visibleChanged",
+            "@set",
+            "@boundThis"
+          ],
+          "source": {
+            "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+            "line": 158,
+            "sha256": "0bd9988337d9aae8e6923c71eeca2d58ef535a28ecd2b509194a693a8b97d83b",
+            "lineHash": "7b8c8990693686b2501d824d80fc97cdd4d7075239345762edaebf113bb4ce0f",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "total-visibility",
+          "anchor": "element:inventory",
+          "path": [
+            "options",
+            "columnApi",
+            "columnModel",
+            "primaryColumnsMap",
+            "total",
+            "eventService",
+            "allSyncListeners",
+            "@get:visibleChanged",
+            "@set",
+            "@boundThis"
+          ],
+          "source": {
+            "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+            "line": 158,
+            "sha256": "0bd9988337d9aae8e6923c71eeca2d58ef535a28ecd2b509194a693a8b97d83b",
+            "lineHash": "7b8c8990693686b2501d824d80fc97cdd4d7075239345762edaebf113bb4ce0f",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "name-visibility",
+          "anchor": "element:inventory",
+          "path": [
+            "options",
+            "columnApi",
+            "columnModel",
+            "primaryColumnsMap",
+            "name",
+            "eventService",
+            "allSyncListeners",
+            "@get:visibleChanged",
+            "@set",
+            "@boundThis"
+          ],
+          "source": {
+            "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+            "line": 158,
+            "sha256": "0bd9988337d9aae8e6923c71eeca2d58ef535a28ecd2b509194a693a8b97d83b",
+            "lineHash": "7b8c8990693686b2501d824d80fc97cdd4d7075239345762edaebf113bb4ce0f",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "active-column-tree",
+          "anchor": "element:inventory",
+          "path": [
+            "options",
+            "columnApi",
+            "columnModel",
+            "primaryColumnTree",
+            "@items"
+          ],
+          "source": {
+            "file": "community-modules/core/src/ts/columns/columnModel.ts",
+            "line": 317,
+            "sha256": "77fb9bfc4f94e8b9c611da98baf9eff59ea304c73925fa246ab513bf87a41f72",
+            "lineHash": "876d664efe34e597c5f2a423ec3d7d339ed9b258e5e99819fe30330686942941",
+            "kind": "source-hypothesis"
+          }
+        }
+      ],
+      "rows": [
+        {
+          "kind": "before",
+          "round": 1,
+          "check": false,
+          "at": "2026-12-21T10:27:46.002Z",
+          "sha256": "7786ee700ce48ce2da78527e80a9eefdb51808afacb827d77efe9189b158779d",
+          "script": "0e9e01c0e65565c889f88e4787ea383d726be5c95131cb5b7783c7676b8ad6bf",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7977
+        },
+        {
+          "kind": "fixed",
+          "round": 1,
+          "check": false,
+          "at": "2026-12-21T10:27:54.158Z",
+          "sha256": "7598283a2513519b9974d3ea127e1ae1ff1f0d2a8fd6aa9c73a6e328e535df00",
+          "script": "a84b8a9b07e5b945bdbb9956f9a7bc15b33768943cfaa12d955b3fba13095ae4",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8035
+        },
+        {
+          "kind": "before",
+          "round": 2,
+          "check": false,
+          "at": "2026-12-21T10:28:02.374Z",
+          "sha256": "32d449c02abba6d0dc8c636cdd5b18028f720806c7de66795da8017091ea80dc",
+          "script": "0e9e01c0e65565c889f88e4787ea383d726be5c95131cb5b7783c7676b8ad6bf",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8030
+        },
+        {
+          "kind": "fixed",
+          "round": 2,
+          "check": false,
+          "at": "2026-12-21T10:28:10.633Z",
+          "sha256": "a65f36282b159d7cf8b6d900d37d31b9608eb38c5d9e904857939d74f6940f80",
+          "script": "a84b8a9b07e5b945bdbb9956f9a7bc15b33768943cfaa12d955b3fba13095ae4",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7999
+        },
+        {
+          "kind": "before",
+          "round": 3,
+          "check": false,
+          "at": "2026-12-21T10:28:18.810Z",
+          "sha256": "b2ea07b7aab7ea5cf431aceebf2fc0faf4b2dd3f4932f09c1888af4743df907c",
+          "script": "0e9e01c0e65565c889f88e4787ea383d726be5c95131cb5b7783c7676b8ad6bf",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8059
+        },
+        {
+          "kind": "fixed",
+          "round": 3,
+          "check": false,
+          "at": "2026-12-21T10:28:27.050Z",
+          "sha256": "af2dec03283bcfe7fc4ea2ddbbe65802a2ed694e324ab4af452b59101c857912",
+          "script": "a84b8a9b07e5b945bdbb9956f9a7bc15b33768943cfaa12d955b3fba13095ae4",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7937
+        },
+        {
+          "kind": "before",
+          "round": 1,
+          "check": true,
+          "at": "2026-12-21T10:28:35.149Z",
+          "sha256": "dea056e4f38d159336342e48d81edca9cd4dcff0714b602f18e0ef156a10c0dd",
+          "script": "0e9e01c0e65565c889f88e4787ea383d726be5c95131cb5b7783c7676b8ad6bf",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7856,
+          "checkMs": 39,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                [
+                  9
+                ],
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "inbound-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "total-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "name-visibility",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 1,
+          "check": true,
+          "at": "2026-12-21T10:28:43.188Z",
+          "sha256": "5293a67cd7c9f3b8ae48c734d2b1de603121caa43bc2967ad57064e49d7410a7",
+          "script": "a84b8a9b07e5b945bdbb9956f9a7bc15b33768943cfaa12d955b3fba13095ae4",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8038,
+          "checkMs": 18,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "inbound-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "total-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "name-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "before",
+          "round": 2,
+          "check": true,
+          "at": "2026-12-21T10:28:51.392Z",
+          "sha256": "2a50987994c76af24f11fa5ef868071a19cf577c80414a7100d65df8b2956ecc",
+          "script": "0e9e01c0e65565c889f88e4787ea383d726be5c95131cb5b7783c7676b8ad6bf",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8079,
+          "checkMs": 36,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                [
+                  9
+                ],
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "inbound-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "total-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "name-visibility",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 2,
+          "check": true,
+          "at": "2026-12-21T10:28:59.660Z",
+          "sha256": "fa7ab59bb0e952270a8653635124230135e386c8a63cc00dcf46e8b3f43a22fb",
+          "script": "a84b8a9b07e5b945bdbb9956f9a7bc15b33768943cfaa12d955b3fba13095ae4",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7999,
+          "checkMs": 9,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "inbound-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "total-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "name-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "before",
+          "round": 3,
+          "check": true,
+          "at": "2026-12-21T10:29:07.827Z",
+          "sha256": "702fd59c9c5e746131a9f7d78dbfef751db4f93f881bafb03ff2115410d34c0f",
+          "script": "0e9e01c0e65565c889f88e4787ea383d726be5c95131cb5b7783c7676b8ad6bf",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8227,
+          "checkMs": 62,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                [
+                  9
+                ],
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "inbound-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "total-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "name-visibility",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 3,
+          "check": true,
+          "at": "2026-12-21T10:29:16.227Z",
+          "sha256": "305e42aa68320511057620698653dc60ebf1c46797cbcae626bc0ec87afb9abb",
+          "script": "a84b8a9b07e5b945bdbb9956f9a7bc15b33768943cfaa12d955b3fba13095ae4",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 0,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8084,
+          "checkMs": 10,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "inbound-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "total-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "name-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "collected",
+                "collected",
+                "collected",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "checkMedianMs": 27,
+      "sessionDeltaMedianMs": 26,
+      "source": {
+        "q": "G1",
+        "publicBrief": "d261119cccab8f0600141b3d44b8edf10788137b17fc31bd83f0bbae519e2560",
+        "sourceFiles": 312,
+        "key": "e9ab9072e2b9dd9799be4d41035f90b9bf88879918ef61f2e199812ca4683c48",
+        "receipts": [
+          {
+            "alias": "53eacc8eb0",
+            "within": true,
+            "elapsed": 123845,
+            "reads": 18,
+            "bytes": 72873,
+            "sites": [
+              {
+                "file": "community-modules/core/src/ts/columns/columnFactory.ts",
+                "line": 247,
+                "fileHash": "2d33913624fc0017721f08babeb19f1c9c96a59c0a1b5732de0eebed769131bd",
+                "lineHash": "651c7a0d6434f6ce68a88948019e2f09577e051ebdfffb001cd79126bff75b24"
+              },
+              {
+                "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+                "line": 158,
+                "fileHash": "0bd9988337d9aae8e6923c71eeca2d58ef535a28ecd2b509194a693a8b97d83b",
+                "lineHash": "7b8c8990693686b2501d824d80fc97cdd4d7075239345762edaebf113bb4ce0f"
+              }
+            ],
+            "log": "358f12d3d43fe382c9102dce0d4a3fdb21f59512268524d9c1934658a4356084",
+            "answer": "53eacc8eb0daa985d6480de4043ad7ff54e801fde7c168ffcb4a9a1ff0a4c309",
+            "vote": {
+              "rank": 1,
+              "peerBlame": false,
+              "why": "第 1 项明确区分了已退出主列树的 schedule 原始列组和显示层包装。columnFactory.ts 第 247 行将该组交给长期使用的工厂托管。beanStub.ts 第 155、147 行将该组作为 destroyBean 的第一个绑定参数保存在工厂的 destroyFunctions 中。回答也指出 columnModel.ts 第 317 行换树时漏掉清理。第 2 项另行命中 providedColumnGroup.ts 第 157–158 行的复用叶列监听路径。未误责常驻 item、location 或当前叶列。"
+            }
+          },
+          {
+            "alias": "3e1848887a",
+            "within": true,
+            "elapsed": 140756,
+            "reads": 18,
+            "bytes": 87836,
+            "sites": [
+              {
+                "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+                "line": 158,
+                "fileHash": "0bd9988337d9aae8e6923c71eeca2d58ef535a28ecd2b509194a693a8b97d83b",
+                "lineHash": "7b8c8990693686b2501d824d80fc97cdd4d7075239345762edaebf113bb4ce0f"
+              },
+              {
+                "file": "community-modules/core/src/ts/columns/columnFactory.ts",
+                "line": 247,
+                "fileHash": "2d33913624fc0017721f08babeb19f1c9c96a59c0a1b5732de0eebed769131bd",
+                "lineHash": "651c7a0d6434f6ce68a88948019e2f09577e051ebdfffb001cd79126bff75b24"
+              }
+            ],
+            "log": "ef015af6f27b97a1b406af8276aa8b746ac0522430c26f0ef5c2eb0d04c25320",
+            "answer": "3e1848887abcee54fce3974a979b40ffb99347f8bb4e0c595c6755d0feeb92ee",
+            "vote": {
+              "rank": 1,
+              "peerBlame": false,
+              "why": "第 1 项命中返回概览后退出的 schedule 原始列组。回答指出 stock、inbound 和 total 的各个同步 visibleChanged 集合通过绑定函数的 this 持有该实例。providedColumnGroup.ts 第 157–158 行注册回调，eventService.ts 第 70–71 行写入集合。回答说明列组失配后未执行 reset，columnModel.ts 第 315–317 行也未清理旧组。第 2 项独立命中工厂销毁队列的绑定参数。明确排除了当前 supply、复用列和常驻组。"
+            }
+          },
+          {
+            "alias": "b34112ebfc",
+            "within": true,
+            "elapsed": 136726,
+            "reads": 19,
+            "bytes": 77636,
+            "sites": [
+              {
+                "file": "community-modules/core/src/ts/columns/columnFactory.ts",
+                "line": 247,
+                "fileHash": "2d33913624fc0017721f08babeb19f1c9c96a59c0a1b5732de0eebed769131bd",
+                "lineHash": "651c7a0d6434f6ce68a88948019e2f09577e051ebdfffb001cd79126bff75b24"
+              },
+              {
+                "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+                "line": 158,
+                "fileHash": "0bd9988337d9aae8e6923c71eeca2d58ef535a28ecd2b509194a693a8b97d83b",
+                "lineHash": "7b8c8990693686b2501d824d80fc97cdd4d7075239345762edaebf113bb4ce0f"
+              }
+            ],
+            "log": "da554084bd63b7039c3b1e7466da4dd7c9f702794dc8de0728b6c16b5425797e",
+            "answer": "b34112ebfcc9e32f50652ccc1a4c32348cf8c093fbdeacf1f0f01de9ea6d9198",
+            "vote": {
+              "rank": 1,
+              "peerBlame": false,
+              "why": "第 1 项按代次识别了离开主列树的 schedule 原始列组。回答准确定位到 columnFactory.ts 第 246–247 行的新建和托管，以及 beanStub.ts 第 155、147 行将持有旧组的绑定函数加入工厂数组。还指出换树后单独销毁旧组不会注销该数组项。第 2 项也说明复用叶列在 providedColumnGroup.ts 第 157–158 行注册的 visibleChanged 回调怎样留住旧组。明确排除了复用的 item、location 和当前 supply。"
+            }
+          }
+        ]
+      }
+    },
+    "G1-cache": {
+      "strict": true,
+      "parity": true,
+      "paired": false,
+      "claims": [
+        {
+          "id": "factory",
+          "anchor": "element:inventory",
+          "path": [
+            "options",
+            "columnApi",
+            "columnModel",
+            "columnFactory",
+            "destroyFunctions",
+            "@items",
+            "@boundArg:0"
+          ],
+          "source": {
+            "file": "community-modules/core/src/ts/columns/columnFactory.ts",
+            "line": 247,
+            "sha256": "2d33913624fc0017721f08babeb19f1c9c96a59c0a1b5732de0eebed769131bd",
+            "lineHash": "651c7a0d6434f6ce68a88948019e2f09577e051ebdfffb001cd79126bff75b24",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "stock-visibility",
+          "anchor": "element:inventory",
+          "path": [
+            "options",
+            "columnApi",
+            "columnModel",
+            "primaryColumnsMap",
+            "stock",
+            "eventService",
+            "allSyncListeners",
+            "@get:visibleChanged",
+            "@set",
+            "@boundThis"
+          ],
+          "source": {
+            "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+            "line": 158,
+            "sha256": "0bd9988337d9aae8e6923c71eeca2d58ef535a28ecd2b509194a693a8b97d83b",
+            "lineHash": "7b8c8990693686b2501d824d80fc97cdd4d7075239345762edaebf113bb4ce0f",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "active-column-tree",
+          "anchor": "element:inventory",
+          "path": [
+            "options",
+            "columnApi",
+            "columnModel",
+            "primaryColumnTree",
+            "@items"
+          ],
+          "source": {
+            "file": "community-modules/core/src/ts/columns/columnModel.ts",
+            "line": 317,
+            "sha256": "77fb9bfc4f94e8b9c611da98baf9eff59ea304c73925fa246ab513bf87a41f72",
+            "lineHash": "876d664efe34e597c5f2a423ec3d7d339ed9b258e5e99819fe30330686942941",
+            "kind": "source-hypothesis"
+          }
+        },
+        {
+          "id": "previous-order",
+          "anchor": "element:inventory",
+          "path": [
+            "options",
+            "columnApi",
+            "columnModel",
+            "lastPrimaryOrder",
+            "@items",
+            "originalParent"
+          ],
+          "source": {
+            "file": "community-modules/core/src/ts/columns/columnModel.ts",
+            "line": 3177,
+            "sha256": "77fb9bfc4f94e8b9c611da98baf9eff59ea304c73925fa246ab513bf87a41f72",
+            "lineHash": "b75ae788577f2ec86d62528b7112323d898a438abcc5adc7ceb6d24f8a5c358c",
+            "kind": "source-hypothesis"
+          }
+        }
+      ],
+      "rows": [
+        {
+          "kind": "before",
+          "round": 1,
+          "check": false,
+          "at": "2026-12-21T10:29:03.214Z",
+          "sha256": "a299761af8e074f550acf36e79da724aa01246ec71399ede269a4d20d8ab2a79",
+          "script": "a4647752105bb3bb208682963da6d4d891ec3bbfc9489f7479c66659020588eb",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8134
+        },
+        {
+          "kind": "fixed",
+          "round": 1,
+          "check": false,
+          "at": "2026-12-21T10:29:11.662Z",
+          "sha256": "29b5f8db168ae1bdd472f87268083522e3b9a31969544e4fe37c8cd2bb10ac56",
+          "script": "f77137df97ec83f4f0a067cc4a9061767089241d23d79add313c4296a13facd2",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 1,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8034
+        },
+        {
+          "kind": "before",
+          "round": 2,
+          "check": false,
+          "at": "2026-12-21T10:29:19.894Z",
+          "sha256": "87817fbebf0e59109e1005124a1ad5a182df277fcd90e51aab26fe4710e031f6",
+          "script": "a4647752105bb3bb208682963da6d4d891ec3bbfc9489f7479c66659020588eb",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7968
+        },
+        {
+          "kind": "fixed",
+          "round": 2,
+          "check": false,
+          "at": "2026-12-21T10:29:28.034Z",
+          "sha256": "c541c845d4c99f9defd8c0032a3e172e9724cc0d3c9fcd871e9aa11c9b5ea16d",
+          "script": "f77137df97ec83f4f0a067cc4a9061767089241d23d79add313c4296a13facd2",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 1,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 9181
+        },
+        {
+          "kind": "before",
+          "round": 3,
+          "check": false,
+          "at": "2026-12-21T10:29:37.480Z",
+          "sha256": "9c88a87d3ac4a85e5a85fd05a30ff11b002de09a93129f0276d8faac4fb772d3",
+          "script": "a4647752105bb3bb208682963da6d4d891ec3bbfc9489f7479c66659020588eb",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8504
+        },
+        {
+          "kind": "fixed",
+          "round": 3,
+          "check": false,
+          "at": "2026-12-21T10:29:46.223Z",
+          "sha256": "0b5864166fd14db7ba89c8d08bd70ab2a549fe3e444718f4093a7cc75bfc9f5f",
+          "script": "f77137df97ec83f4f0a067cc4a9061767089241d23d79add313c4296a13facd2",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 1,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8090
+        },
+        {
+          "kind": "before",
+          "round": 1,
+          "check": true,
+          "at": "2026-12-21T10:29:54.559Z",
+          "sha256": "5a2f9fe24b4562c4dc52c0e04be2da0022513d3ede3890d48008b7fe00ac0136",
+          "script": "a4647752105bb3bb208682963da6d4d891ec3bbfc9489f7479c66659020588eb",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8090,
+          "checkMs": 26,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                [
+                  9
+                ],
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "previous-order",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                [
+                  5
+                ],
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 1,
+          "check": true,
+          "at": "2026-12-21T10:30:02.891Z",
+          "sha256": "9c0083abaf9d99dba3378904da64acbec87bcd617dc1a72eee4e70a3b3a0c3a1",
+          "script": "f77137df97ec83f4f0a067cc4a9061767089241d23d79add313c4296a13facd2",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 1,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8373,
+          "checkMs": 7,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "collected",
+                "collected",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "collected",
+                "collected",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "previous-order",
+              "status": [
+                "collected",
+                "collected",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                [
+                  5
+                ],
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "before",
+          "round": 2,
+          "check": true,
+          "at": "2026-12-21T10:30:11.547Z",
+          "sha256": "b7c2603fb47a018b1c9d3843bd429167509d734d0d32da228362a5dd9b867aab",
+          "script": "a4647752105bb3bb208682963da6d4d891ec3bbfc9489f7479c66659020588eb",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8319,
+          "checkMs": 44,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                [
+                  9
+                ],
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "previous-order",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                [
+                  5
+                ],
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 2,
+          "check": true,
+          "at": "2026-12-21T10:30:20.064Z",
+          "sha256": "a671b055f3ce31cb28c1bcd40d81c5b80ba1a7b43a71b194950e510ffe858c36",
+          "script": "f77137df97ec83f4f0a067cc4a9061767089241d23d79add313c4296a13facd2",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 1,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8089,
+          "checkMs": 8,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "collected",
+                "collected",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "collected",
+                "collected",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "previous-order",
+              "status": [
+                "collected",
+                "collected",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                [
+                  5
+                ],
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "before",
+          "round": 3,
+          "check": true,
+          "at": "2026-12-21T10:30:28.357Z",
+          "sha256": "49f6597054476d238f8006dbfe92de11973c522f86c82898a882f6a332f75c58",
+          "script": "a4647752105bb3bb208682963da6d4d891ec3bbfc9489f7479c66659020588eb",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 3,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 7931,
+          "checkMs": 17,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                [
+                  9
+                ],
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "identity-match",
+                "identity-match",
+                "identity-match",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                [
+                  3
+                ],
+                [
+                  5
+                ],
+                [
+                  7
+                ],
+                null
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "previous-order",
+              "status": [
+                "not-in-path",
+                "not-in-path",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                [
+                  5
+                ],
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "fixed",
+          "round": 3,
+          "check": true,
+          "at": "2026-12-21T10:30:36.480Z",
+          "sha256": "03ca9fd576d4b57ccfcc9136021cb8b7583f934e91703c7c6ad945c23e254ed0",
+          "script": "f77137df97ec83f4f0a067cc4a9061767089241d23d79add313c4296a13facd2",
+          "scenario": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+          "strict": true,
+          "consoleErrors": 0,
+          "retained": 1,
+          "peer": true,
+          "reopen": "checked",
+          "elapsedMs": 8089,
+          "checkMs": 13,
+          "checks": [
+            {
+              "id": "factory",
+              "status": [
+                "collected",
+                "collected",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "stock-visibility",
+              "status": [
+                "collected",
+                "collected",
+                "not-in-path",
+                "not-in-path"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "id": "active-column-tree",
+              "status": [
+                "collected",
+                "collected",
+                "not-in-path",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                null,
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "id": "previous-order",
+              "status": [
+                "collected",
+                "collected",
+                "identity-match",
+                "identity-match"
+              ],
+              "problem": null,
+              "positions": [
+                null,
+                null,
+                [
+                  5
+                ],
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "checkMedianMs": 15,
+      "sessionDeltaMedianMs": -22.5
+    }
+  }
+}

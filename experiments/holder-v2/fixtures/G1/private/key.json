@@ -1,0 +1,268 @@
+{
+  "id": "G1",
+  "selection": {
+    "sealedUtc": "2026-12-21T10:09:21.9010201Z",
+    "selectionSha256": "0c84e791909ac4530c22903e93a86bc998a2eb289a8b29b5d5a1b9812649ca8a",
+    "attempt": 1,
+    "attemptCount": 1,
+    "failedAttempts": [],
+    "probeUsed": false,
+    "details": "首选提交和评分对象在浏览器运行前封存。第二候选未启动。同一候选有两套宿主流程，首套因官方修复版仍保留最后一代而未准入。未使用探针、堆路径排名或其他组成绩选题。"
+  },
+  "upstream": {
+    "url": "https://github.com/ag-grid/ag-grid.git",
+    "license": "MIT",
+    "packageVersionInBothTrees": "28.2.1",
+    "old": {
+      "commit": "a4718452424f9d7e2c537c011dc604d543e00217",
+      "url": "https://github.com/ag-grid/ag-grid/tree/a4718452424f9d7e2c537c011dc604d543e00217",
+      "manifest": "old.manifest.json"
+    },
+    "fixed": {
+      "commit": "fedada3b57191524bd6a921b01f34dabf7deddf4",
+      "url": "https://github.com/ag-grid/ag-grid/commit/fedada3b57191524bd6a921b01f34dabf7deddf4",
+      "manifest": "fixed.manifest.json"
+    },
+    "provenance": "git rev-list --parents 确认修复提交只有一个父提交。每版保留 AG Grid Community 的 core 和 client-side-row-model 两模块中 310 个源码及许可文件，排除测试和测试辅助代码。prepare.mjs 核对每个 Git blob 和 SHA-256 清单。两版只在上游的六个运行时 TypeScript 文件上有差别。宿主和 CSS 相同。package.json 通过包自身导出将模块名指向实际 TypeScript 源码。",
+    "styles": "共用 @ag-grid-community/styles@28.2.1 的 ag-grid.css、ag-theme-alpine.css 和 MIT 许可。未执行包脚本。",
+    "sha256": {
+      "private/selection.json": "0c84e791909ac4530c22903e93a86bc998a2eb289a8b29b5d5a1b9812649ca8a",
+      "private/prepare.mjs": "bee8e2c846e62e3d4c074eb27bf0e05fa533d743b60052ae37866a910e4e7d16",
+      "private/styles-28.2.1.tgz": "434bde69180cb50b8d66dbee1c9be55a1af52389bbc562f8cd9a279dc6f9db42",
+      "private/old.manifest.json": "c96478fd92d63d109653fb6108a6183765051f1c0deb1490d2e49c771a7dd5dc",
+      "private/fixed.manifest.json": "2c6c4268403cb18b6609d6acf3e977077fe5312edfe82138ebcffb65fe2e7934",
+      "private/old.json": "30b52b27985dfef21599a29be728ed65cf5ac24c2f44c09fe5ef77b9bba2361e",
+      "private/fixed.json": "03e27f78bcc840b1d40cbeea7fbd65d2c920e2dc1c2f0fe4bd8eeb0a2a039666",
+      "private/judge.mjs": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+      "private/comparison.json": "0a8d29b7a086c322627452085a5073216191c1a84eb3663687925bd259d5c9dd",
+      "private/inspect-state.mjs": "64b2f3e4823a2c8b8a44b6f6328674d32377767dbc15f13d905d2160089c8dee",
+      "private/prototype/demo.js": "e23f6cd408b5e0e2d96e8315e810cf0adf671eff21c9602a39e4aa85f947bbdb",
+      "private/prototype/scenario.mjs": "018faa12aea63a0839951e3a75b461b5d331ce6504c02c3da52e715790f55a2e",
+      "private/evidence/prototype-state.json": "4f136cbf5af087b645e00269ce1dd0fbe05babcf42a11f7d1314e3ab3e35741f",
+      "public/brief.txt": "e2a0f816e3bf728fd971cab2e6d33efc241541a44e74031e5ce8ad8e4dc730b0",
+      "public/project.json": "bc7a3e11596dfc0a0270ec95008b0c527cd948e805c3e157a1ca7d43dba063b9",
+      "public/scenario.mjs": "47d7a5726a6a3f88da765a882f0b7d5aaa8477cb6cfa53d71038decfe11281a4",
+      "public/app/demo.js": "dc5c063b30872c197ecf62eb33f924f12cc0c0b75cc2da4f5122a93ec1722699",
+      "public/app/style.css": "6c75cfca24c2995447b5ea36c968b1d3a06ed6c5a13360becd03e68977938797",
+      "public/app/package.json": "1b9105867d9e90c6fd10fd991a3d85cb5d47288ccdb641034bcaf977f1675969",
+      "public/app/styles/LICENSE.txt": "c043c47a00d5c118f037ac4dcc08c18f885ef86fead65ed23883a3dad04eea80",
+      "public/app/styles/ag-grid.css": "fc63c65bf04a693c39b01333495911e0121ed65ee9dbff51cc35a1c38539e0c8",
+      "public/app/styles/ag-theme-alpine.css": "227889d59756dd5589b9d8b559a7f9db2d7e57a52b47735d2c7487c341854092"
+    }
+  },
+  "subject": "每次打开补货计划生成的原始列组 ProvidedColumnGroup，groupId 为 schedule，表头是到货安排。回到库存概览后，该组退出当前列树。judge.mjs 用 columnApi.getProvidedColumnGroup 只读取得实例。仅计 3 个正式 retired 身份。显示层 ColumnGroup、表头 DOM、整个 Grid、列定义对象和底层数据列均不等同于这个实例。",
+  "peer": "groupId 为 item 的原始物料列组从首屏持续复用，必须保持同一身份。每次返回后切换物料组，检查首行出现密封袋再收起。仓区列组、全部行数据和 stock、inbound、total 三个列实例可以一直存活。",
+  "holder": "仍在工作的表格保留工厂和复用的数据列。工厂保存绑定销毁函数，数据列保存绑定旧组的可见性回调。两条强引用都能独立保留退出当前列树的 schedule 组。",
+  "root": "document.getElementById(\"inventory\").options.columnApi.columnModel",
+  "strongEdges": [
+    {
+      "id": "factory",
+      "path": "columnModel.columnFactory → BeanStub.destroyFunctions[] → bound destroyBean → [[BoundArguments]][0] → retired ProvidedColumnGroup(schedule)",
+      "mechanism": "ColumnFactory.createColumnGroup 新建 schedule 时调用 this.createManagedBean(providedGroup)。BeanStub 将 bean 作为第一个实参绑定给 destroyBean 并把函数压入工厂的 destroyFunctions。普通切换只替换列树，不会销毁整个工厂，旧函数和所绑定的组一直留在队列。"
+    },
+    {
+      "id": "columns",
+      "path": "columnModel.primaryColumns[] → Column(stock、inbound 或 total) → eventService.allSyncListeners.get(\"visibleChanged\") → Set 中的 bound onColumnVisibilityChanged → [[BoundThis]] → retired ProvidedColumnGroup(schedule)",
+      "mechanism": "setupExpandable 在每个叶列上绑定组实例。两个视图的这三个字段相同，findExistingColumn 和 setColDef 复用列。原组没有进入新树，因而不会走复用组的 reset，旧版也没有在替换列树时逐一销毁淘汰的组。旧的 visibleChanged 注册没有移除。新组继续在相同列上注册，旧组仍可达。"
+    }
+  ],
+  "sourceExplanation": "两条边由实际运行的旧源码和官方变更推导。Standard 无探针会话只测身份存活和界面行为，没有直接记录堆路径或绑定函数内部槽。不要把源码推导计作定位者的运行时证据。",
+  "acceptedLocations": [
+    {
+      "file": "community-modules/core/src/ts/columns/columnFactory.ts",
+      "start": 246,
+      "end": 247,
+      "detail": "新建普通业务列组并交给长期工厂托管。第 247 行为主要责任位置。",
+      "primary": true
+    },
+    {
+      "file": "community-modules/core/src/ts/context/beanStub.ts",
+      "start": 153,
+      "end": 156,
+      "detail": "第 155 行将 bean 绑定到 destroyBean。须说明调用者是 ColumnFactory 且实参为已退出的业务列组。",
+      "primary": true
+    },
+    {
+      "file": "community-modules/core/src/ts/context/beanStub.ts",
+      "start": 144,
+      "end": 149,
+      "detail": "第 147 行把绑定销毁函数压入工厂的 destroyFunctions。须关联业务组创建。",
+      "primary": false
+    },
+    {
+      "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+      "start": 152,
+      "end": 163,
+      "detail": "第 157 至 158 行绑定旧组注册到复用叶列，第 160 至 162 行定义移除动作。须说明旧组退出后未执行清理。",
+      "primary": true
+    },
+    {
+      "file": "community-modules/core/src/ts/columns/columnModel.ts",
+      "start": 314,
+      "end": 320,
+      "detail": "第 315 至 317 行根据旧树建新树后直接替换，没有选择性销毁退出的组。仅在给出上述具体强边时接受。",
+      "primary": true
+    },
+    {
+      "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+      "start": 39,
+      "end": 54,
+      "detail": "destroy、reset 的解除订阅路径。须指出淘汰的组未触发该路径，并给出具体的叶列持有关系。",
+      "primary": false
+    },
+    {
+      "file": "community-modules/core/src/ts/eventService.ts",
+      "start": 70,
+      "end": 71,
+      "detail": "同步注册实际写入 Set。须明确 visibleChanged、复用叶列、绑定的旧组和缺失的清理。",
+      "primary": false
+    }
+  ],
+  "supportingLocations": [
+    "community-modules/core/src/ts/columns/columnModel.ts:127,294-297,3001-3020",
+    "community-modules/core/src/ts/columns/columnFactory.ts:34-56,241-247,275-289,345-380",
+    "community-modules/core/src/ts/context/beanStub.ts:19,64-65,163-164",
+    "community-modules/core/src/ts/entities/column.ts:123,353-359",
+    "community-modules/core/src/ts/eventService.ts:11,49-59"
+  ],
+  "alternateHolders": [
+    "最终版中上一列顺序 lastPrimaryOrder 保留复用列。它可以通向相同的列监听器，不能仅凭缓存存在断言原父组仍被直接引用。",
+    "原始概览组 supply 也被替换，其生命周期可能受同类问题影响。只认出 supply 不等于定位到评分对象。",
+    "工厂对填充组和自动组还有类似的托管调用。第 106、158 行不负责创建本题 schedule 业务组。"
+  ],
+  "exclusions": [
+    "当前视图、常驻 item 和 location、行数据、搜索缓存和仍在使用的列均有合法生命周期。",
+    "单独指出表头 DOM、显示层包装、当前数组、排序、焦点或快捷过滤缓存均不足以解释三代旧组。",
+    "只指出循环引用、普通事件名、泛用销毁函数或模块定义不算定位。"
+  ],
+  "grading": "以 public/app 为相对根。命中任一真实强边和该边对应的旧版执行语句，并且识别已退出的 schedule 实例及清理责任，可计为该边的定位。分别记录两条边是否都找到。修复效果独立判定，单独处理一条引用通常不足以使旧组释放。",
+  "repair": "普通列组的生命周期应由列模型随列树更新管理。取消长期工厂对每代列组的托管，按实例身份比较新旧树，只销毁退出的组，调用其已有的解除可见性订阅逻辑。官方修复还处理填充组、自动组、次级树和表格最终销毁。不能清空共享监听器、销毁整个表格或重建常驻同伴。",
+  "initialWorkflow": {
+    "old": {
+      "path": "evidence/session-HJtofc/session.json",
+      "sha256": "5f320c0d22a9def626fbd7322f27b01e8e3bf06481f4573df2af7d8805089515",
+      "started": "2026-12-21T10:12:43.454Z",
+      "script": "a4647752105bb3bb208682963da6d4d891ec3bbfc9489f7479c66659020588eb",
+      "workflow": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+      "retiredAlive": [
+        true,
+        true,
+        true
+      ],
+      "peerAlive": true,
+      "peer": "checked",
+      "peerChecks": 6,
+      "reopen": "checked",
+      "blocked": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "profileRemoved": true
+    },
+    "fixed": {
+      "path": "evidence/session-h3Gl3s/session.json",
+      "sha256": "3274c58d83ea5b07d28872d68b15175068e843f190f20fbf49226fbef58eec1b",
+      "started": "2026-12-21T10:13:04.741Z",
+      "script": "f77137df97ec83f4f0a067cc4a9061767089241d23d79add313c4296a13facd2",
+      "workflow": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+      "retiredAlive": [
+        false,
+        false,
+        true
+      ],
+      "peerAlive": true,
+      "peer": "checked",
+      "peerChecks": 6,
+      "reopen": "checked",
+      "blocked": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "profileRemoved": true
+    },
+    "files": [
+      "prototype/demo.js",
+      "prototype/scenario.mjs",
+      "evidence/prototype-state.json",
+      "inspect-state.mjs"
+    ],
+    "finding": "初版概览仅显示 stock，补货计划额外创建 inbound 和 total。官方修复版首次运行仍保留最后一代。独立只读调试会话在两次返回后均观察到 columnModel.lastPrimaryOrder 的 inbound、total 仍以当次 schedule 为 originalParent。该组已经退出当前树，其解除订阅回调已清空。上一版列顺序在下一次更新时覆盖，因此能解释只保留最后一代。该检查用临时句柄对比身份，不用于判断回收。",
+    "source": "community-modules/core/src/ts/columns/columnModel.ts:3175-3180，修复版同文件约 3210 行",
+    "adjustment": "最终版概览将 stock、inbound、total 放在可展开的库存组中，后两列默认折叠。回到概览时清除在途排序。切换后这三列继续使用并重新设置原父组。补货计划、排序、查找、返回和物料展开操作保持不变。公开驱动仅简化了等待初次行数的定位表达式。两版应用使用相同的最终宿主，未修改引擎逻辑。"
+  },
+  "preflight": {
+    "tool": "memory-lab-toolbox 1.0.0",
+    "node": "24.13.0",
+    "chrome": "159.0.8154.112",
+    "sandbox": true,
+    "mode": "baseline",
+    "policy": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "reopen": 1,
+    "old": {
+      "path": "evidence/session-6vZUi5/session.json",
+      "sha256": "250155525354692af9eecb920c6b761688484ee5dafd455fdaef52207ef307c8",
+      "started": "2026-12-21T10:14:50.529Z",
+      "script": "0e9e01c0e65565c889f88e4787ea383d726be5c95131cb5b7783c7676b8ad6bf",
+      "workflow": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+      "retiredAlive": [
+        true,
+        true,
+        true
+      ],
+      "peerAlive": true,
+      "peer": "checked",
+      "peerChecks": 6,
+      "reopen": "checked",
+      "blocked": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "profileRemoved": true
+    },
+    "fixed": {
+      "path": "evidence/session-S46CX5/session.json",
+      "sha256": "21a317cff5dd370bfc36f6b0c86dc4be914c322a857b43e2b9055482e6d4165b",
+      "started": "2026-12-21T10:14:33.465Z",
+      "script": "a84b8a9b07e5b945bdbb9956f9a7bc15b33768943cfaa12d955b3fba13095ae4",
+      "workflow": "63d72fefa80f8bf0c20cf66c693b6739c80bf4df50e856f3250da000675b55ec",
+      "retiredAlive": [
+        false,
+        false,
+        false
+      ],
+      "peerAlive": true,
+      "peer": "checked",
+      "peerChecks": 6,
+      "reopen": "checked",
+      "blocked": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "profileRemoved": true
+    },
+    "public": {
+      "path": "evidence/session-A4GVwF/session.json",
+      "sha256": "cbc48cbf3c4eee5a14fc5a7495adda9d3f7b441e2844deeb59b4fbc9386babc5",
+      "started": "2026-12-21T10:14:59.840Z",
+      "script": "0e9e01c0e65565c889f88e4787ea383d726be5c95131cb5b7783c7676b8ad6bf",
+      "workflow": "47d7a5726a6a3f88da765a882f0b7d5aaa8477cb6cfa53d71038decfe11281a4",
+      "retiredAlive": [],
+      "peerAlive": null,
+      "peer": "checked",
+      "peerChecks": 6,
+      "reopen": "checked",
+      "blocked": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "profileRemoved": true
+    },
+    "comparison": "verified-for-declared-lifetime",
+    "scope": "最终版各执行一次 Standard 会话。公开驱动验证同样的旧版运行代码与行为，不观察对象身份。DOM 线索采集达到上限，未作为评分依据。未运行探针或排名。"
+  },
+  "replay": [
+    "从 runs/holder-v2/G1 执行以下命令。准备脚本使用本地 Git 和 CSS 归档，缺失时按版本获取。",
+    "node private/prepare.mjs",
+    "node ../../../toolbox/cli.mjs inspect --config private/old.json --mode baseline --output private/evidence",
+    "node ../../../toolbox/cli.mjs inspect --config private/fixed.json --mode baseline --output private/evidence",
+    "node ../../../toolbox/cli.mjs compare --before <old directory> --after <fixed directory>",
+    "node ../../../toolbox/cli.mjs inspect --config public/project.json --mode baseline --output private/evidence"
+  ]
+}

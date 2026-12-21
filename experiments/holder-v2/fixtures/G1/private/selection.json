@@ -1,0 +1,21 @@
+{
+  "policy": "Select by preflight only. Try in listed order. Record blocked builds or failed identity, peer or operation checks privately. Do not run probes or score diagnostics for selection.",
+  "sealedUtc": "2026-12-21T10:09:21.9010201Z",
+  "attemptOrder": [
+    {
+      "subject": "Each retired ProvidedColumnGroup for details alongside a surviving peer group",
+      "old": "first parent",
+      "repo": "ag-grid/ag-grid",
+      "scope": "Community grid, dynamic detail layout with persistent base group and reused columns, active sorting, expandable headers",
+      "fixed": "fedada3b57191524bd6a921b01f34dabf7deddf4"
+    },
+    {
+      "subject": "Retiring details ProvidedColumnGroup and persistent peer",
+      "old": "first parent",
+      "repo": "ag-grid/ag-grid",
+      "scope": "Alternative official revision of the same case if first revision fails",
+      "fixed": "d4a31685ae94063941e2269429905d40d3732898"
+    }
+  ],
+  "id": "G1"
+}

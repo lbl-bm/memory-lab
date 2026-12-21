@@ -1,0 +1,34 @@
+{
+  "id": "V1",
+  "repository": "https://github.com/microsoft/vscode.git",
+  "excluded": "All six commits available locally belong to VS01, VS02 and VS03. Also exclude MarkerService and other used scenarios.",
+  "intake": "Prefer ordinary web workbench actions on local resources, with significant legal history or cache, then offline eligibility. Reject if upstream pair, exact toolchain, lockfiles, subject identity or required UI are unavailable. No retention or probe result permits substitution.",
+  "order": [
+    {
+      "fixed": "c41c97899eaafc31571a0835f4be618bdfcc699e",
+      "before": "c41c97899eaafc31571a0835f4be618bdfcc699e^1",
+      "upstream": "https://github.com/microsoft/vscode/commit/c41c97899eaafc31571a0835f4be618bdfcc699e",
+      "subject": "fix: memory leak in historyService (#327518)"
+    },
+    {
+      "fixed": "4eacb4740c0c3b34f522a77305402608bb506fe9",
+      "before": "4eacb4740c0c3b34f522a77305402608bb506fe9^1",
+      "upstream": "https://github.com/microsoft/vscode/commit/4eacb4740c0c3b34f522a77305402608bb506fe9",
+      "subject": "fix: memory leak in settings-tree (#327909)"
+    },
+    {
+      "fixed": "0f8c167483955d0841c82c46bdcebcb68520ebc1",
+      "before": "0f8c167483955d0841c82c46bdcebcb68520ebc1^1",
+      "upstream": "https://github.com/microsoft/vscode/commit/0f8c167483955d0841c82c46bdcebcb68520ebc1",
+      "subject": "fix: memory leak in pane composite bar (#282589)"
+    },
+    {
+      "fixed": "1c9f4bbd70295a020288f89e76393718a757fe52",
+      "before": "1c9f4bbd70295a020288f89e76393718a757fe52^1",
+      "upstream": "https://github.com/microsoft/vscode/commit/1c9f4bbd70295a020288f89e76393718a757fe52",
+      "subject": "fix: memory leak in search results (#282309)"
+    }
+  ],
+  "first": "Keep one saved peer editor open while opening, navigating and closing a second text editor through the UI. Retire the closed editor input, excluding navigation locations, undo and serialized history. Require input disposal and intact peer.",
+  "protocol": "1 warmup + 3 returns, 250 ms and GC twice, 1000 ms followup, reopen and peer behavior."
+}

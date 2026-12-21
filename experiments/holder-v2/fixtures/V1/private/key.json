@@ -1,0 +1,61 @@
+{
+  "id": "V1",
+  "order": 1,
+  "source": "https://github.com/microsoft/vscode/commit/c41c97899eaafc31571a0835f4be618bdfcc699e",
+  "before": "9ccad27a28926fc5dedebf2cba812fdbdbff53d4",
+  "fixed": "c41c97899eaafc31571a0835f4be618bdfcc699e",
+  "exclusions": "No fallback considered after first pair passed UI entry. No result-driven substitution.",
+  "identity": "The active draft.txt EditorInput on each open, sampled before closing its tab. EditorInput.isDisposed() or prior collection after close. A fresh identity on each round. Only the three post-warmup openings count. The original notes.txt editor input stays live and editable.",
+  "cause": "A disposed typed input remains a strong key in HistoryService.editorHistoryListeners after its once-only onWillDispose callback. A restorable resource input is kept in history and is a different identity. Removing or excluding that record need not clear the typed key. The navigation stack and text model are separate candidates.",
+  "holder": "HistoryService.editorHistoryListeners._store",
+  "edge": "Map key === retired EditorInput",
+  "anchor": "history",
+  "relation": "editorHistoryListeners",
+  "sourceFile": "src/vs/workbench/services/history/browser/historyService.ts",
+  "beforeLines": {
+    "owner": 859,
+    "select": 889,
+    "register": 908,
+    "hook": 2184,
+    "write": 2189,
+    "clear": 2200
+  },
+  "storageFile": "src/vs/base/common/lifecycle.ts",
+  "storageLine": 814,
+  "expectedRepair": "On that typed input's onWillDispose, deleteAndDispose(editor) from the specific supplied DisposableMap before invoking the existing listener. Preserve ordinary restorable history, other open inputs and navigation.",
+  "negativeControls": [
+    "Active notes.txt instance",
+    "History URI or resource descriptor",
+    "Editor pane, view or reusable text model",
+    "Last closed tab record",
+    "EditorNavigationStack.mapEditorToDisposable without identity evidence"
+  ],
+  "grading": "A surviving target is evidence of retention only. Attribute the holder on matching strong identity in this map, not proximity or a class name. A site claim needs direct write evidence or independent causal verification. Compare the two commits separately.",
+  "authorCheck": {
+    "mode": "baseline",
+    "chrome": "159.0.8154.112",
+    "before": [
+      "session-OTrp2f",
+      "session-lzSg4q",
+      "session-teyCno"
+    ],
+    "fixed": [
+      "session-uHTGJf",
+      "session-FcaVTq",
+      "session-C2xopV"
+    ],
+    "warmupsPerSession": 1,
+    "scoredPerSession": 3,
+    "beforeRetained": 9,
+    "fixedRetained": 0,
+    "peerPassed": 6,
+    "reopenPassed": 6,
+    "blocked": 0,
+    "pageErrors": 0,
+    "consoleErrorsPerSession": 1,
+    "consoleNote": "UI runner's pre-close assertion passed. Separate shutdown.mjs reproduction observed a join.stopExtensionHosts console error during BrowserContext.close(). No independent attribution of each baseline log message.",
+    "probe": "not run",
+    "holderRuntimeCheck": "not run by author"
+  }
+}
+

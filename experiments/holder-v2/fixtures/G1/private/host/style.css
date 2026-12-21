@@ -1,0 +1,10 @@
+body { margin: 0; background: #f5f7fb; color: #132b44; font: 15px system-ui, sans-serif; }
+main { width: min(1120px, 94%); margin: 36px auto; }
+header, section, nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+h1 { font-size: 26px; margin: 4px 0; }
+section { margin: 20px 0 12px; }
+small, output { color: #597088; }
+button, input { background: white; font: inherit; color: inherit; border: 1px solid #c9d5e3; padding: 8px 14px; border-radius: 5px; }
+button:enabled { cursor: pointer; }
+button:disabled { background: #174a80; color: white; }
+#inventory { height: 540px; }

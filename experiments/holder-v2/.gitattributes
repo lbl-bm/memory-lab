@@ -1,1 +1,3 @@
 * text eol=lf
+# Frozen input hashes include the original Windows line endings and terminal blank lines.
+fixtures/** -text whitespace=cr-at-eol,-blank-at-eof
