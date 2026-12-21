@@ -1,0 +1,410 @@
+{
+  "id": "Q3",
+  "source": {
+    "repository": "https://github.com/tabulator-tables/tabulator",
+    "selection": "首选仓库 olifolkerd/tabulator 已转移至 tabulator-tables/tabulator。检索 memory leak 后按提交时间倒序使用首个结果。未按检测器表现换题。",
+    "transfer": "https://github.com/tabulator-tables/tabulator/issues/4878",
+    "orderSha256": "a3753b8066c75a184f1cc408a5896f183f18fa59820323ca97f96c9f77fdeb49",
+    "searchResults": [
+      [
+        "d240a35c67d9f93cdeff6fc7f0ade10112d93e84",
+        "2025-01-19T14:42:42.000Z"
+      ],
+      [
+        "384ef98cfe2a5d8127c6f720bd684dfbf6b98e69",
+        "2023-02-06T20:54:02.000Z"
+      ],
+      [
+        "7d7d25983bee3c7a81ba4f8c13a6709b63d12804",
+        "2022-12-04T08:54:46.000Z"
+      ],
+      [
+        "23d3bc684903a6828554c7a582a614ebfeb499f8",
+        "2019-07-20T18:41:02.000+01:00"
+      ],
+      [
+        "ca9d2b4f4bc76cb7acd6e795efefd652dcf215b6",
+        "2019-04-07T23:24:02.000+01:00"
+      ],
+      [
+        "4bb85401174101c992cc801780fd1b301eeb67f7",
+        "2018-02-10T10:00:19.000Z"
+      ],
+      [
+        "c3a29301fa5b6b2d9a3c5c6b5ba38bab0e77eb1e",
+        "2017-08-06T10:26:44.000+01:00"
+      ]
+    ],
+    "selectionRank": 1,
+    "old": "000373b7bd2e9254417d8a935eb28689d5e8a250",
+    "fixed": "d240a35c67d9f93cdeff6fc7f0ade10112d93e84",
+    "oldUrl": "https://github.com/tabulator-tables/tabulator/commit/000373b7bd2e9254417d8a935eb28689d5e8a250",
+    "fixedUrl": "https://github.com/tabulator-tables/tabulator/commit/d240a35c67d9f93cdeff6fc7f0ade10112d93e84",
+    "verified": "git show -s --format=%P 给出唯一父提交。prepare.mjs 对每个版本核对 198 份文件的原始 Git blob。versions.json 保存两棵树和各文件的 SHA-256。",
+    "version": "两个提交的 package.json 均为 6.3.0，运行版本以 Git 提交为准。",
+    "license": "MIT，上游 LICENSE 随两版源文件保留。",
+    "included": "每版完整 src/js、dist/css/tabulator.css、LICENSE。工具箱从 builds/esm.js 打包 TabulatorFull。两个版本共用自建的本地到货单演示及同一套操作。",
+    "changedRuntime": "tabulator/src/js/modules/DataTree/DataTree.js",
+    "oldFileSha256": "8ae533e25d039bf3fbb0897f2fa8c92cb6496495cd55e959167646ce39e0b32d",
+    "fixedFileSha256": "366254cbc050348693213254eeb33151874cd250de095ec2a4fac67ce9aeb00a",
+    "versionsSha256": "08a0bda6e71537846b561cb50154151f85cacbd7135449f5ba02517823c3be30",
+    "sharedDriverSha256": "3f198bc357bfcb81336300574ffb7b780bf0db31577d8a3ddeebb27be5e8d1d8",
+    "judgeSha256": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+    "demoSha256": "7c59bb6f028711e60293e3c331bba681cff902dffb58bca721eb85d89bef2e10",
+    "styleSha256": "6a6f5c18b46df2b2d9e7f50abc8688236b8f371cbbefe40612ba556ef8a0cce1"
+  },
+  "subject": {
+    "class": "Row",
+    "role": "opened",
+    "selector": "#preview",
+    "id": 3,
+    "identity": "每轮展开西仓和 B 货架后显示的标签纸明细行。judge.mjs 只读取 getDisplayRows() 中 data.id 为 3 的内部 Row，对象身份由工具箱用弱引用跟踪。",
+    "end": "点击关闭预览后执行 preview.setData([])，重新使用预览表的外壳。当前到货单的所有层级应当一并销毁。表、列、按钮和容器仍供重开使用。",
+    "peer": "常用库存 #stock 的东仓、A 货架下的纸箱明细 Row，data.id 同为 3。每次折叠、展开后应仍是原实例，明细仍显示纸箱 24 件。",
+    "related": "B 货架的子行与标签纸的末级行都受影响。每轮两条被移除的下级行与判卷定义的一个末级 Row 要分开计数。"
+  },
+  "holder": {
+    "chain": [
+      "仍在使用的预览表 TabulatorFull",
+      "columnManager.columnsByIndex[i]",
+      "Column.cells[j]",
+      "Cell.row",
+      "上轮的 Row"
+    ],
+    "cause": "RowManager.destroy() 遍历顶层 rows。Row.wipe() 在删除本行单元格前发出 row-deleting。旧版 DataTree 未在此时处理已经创建的下级行。顶层的删除无法触发下级行删除，子行的单元格因而留在列的 cells 数组内。仅清空显示数组或从 DOM 移除行无法解除这条引用。",
+    "measurement": "额外的独立 baseline 会话在每次关闭后读取两列的 cells 数组。旧版每列按 2、4、6、8、10 递增，每次都能通过 cell.row 与刚关闭的末级行比对身份。修复版每次均为 0。两版关闭后的顶层行数和显示行数均为 0。五次包括暖机和重开。此检查独立于判卷，用直接读取验证持有关系，未采集堆路径或探针成绩。",
+    "evidence": "holders.json",
+    "sha256": "285d0608a30ec5a46c52f9d01f2bf899a4b951b8af4717508b7d12dbf575ba15"
+  },
+  "sourceRanges": {
+    "base": "public/app，以下为旧版文件，行号从 1 开始并包含两端。",
+    "accepted": [
+      {
+        "file": "tabulator/src/js/modules/DataTree/DataTree.js",
+        "ranges": [
+          [
+            126,
+            136
+          ],
+          [
+            467,
+            487
+          ]
+        ],
+        "role": "应在 row-deleting 阶段递归清理已经实体化的下级行。旧版 row-deleted 逻辑不能覆盖整批替换。"
+      },
+      {
+        "file": "tabulator/src/js/core/row/Row.js",
+        "ranges": [
+          [
+            414,
+            440
+          ]
+        ],
+        "role": "Row.wipe 和 detachModules 提供清理时机。等价修复须解释为何下级行没有执行 wipe，并正确销毁全部下级行。"
+      },
+      {
+        "file": "tabulator/src/js/core/RowManager.js",
+        "ranges": [
+          [
+            229,
+            240
+          ],
+          [
+            255,
+            276
+          ]
+        ],
+        "role": "批量替换时只遍历顶层行。指出此位置时还须说明下级行残留在 Column.cells 的原因和递归释放方法。"
+      }
+    ],
+    "related": [
+      {
+        "file": "tabulator/src/js/modules/DataTree/DataTree.js",
+        "ranges": [
+          [
+            329,
+            337
+          ],
+          [
+            349,
+            388
+          ]
+        ],
+        "role": "展开时物化下级行并登记父子关系。"
+      },
+      {
+        "file": "tabulator/src/js/core/column/Column.js",
+        "ranges": [
+          [
+            839,
+            845
+          ],
+          [
+            949,
+            955
+          ]
+        ],
+        "role": "生成时写入 cells，deleteCell 负责移除。"
+      },
+      {
+        "file": "tabulator/src/js/core/cell/Cell.js",
+        "ranges": [
+          [
+            5,
+            10
+          ],
+          [
+            274,
+            285
+          ]
+        ],
+        "role": "Cell.row 强引用及单元格注销。"
+      },
+      {
+        "file": "tabulator/src/js/core/ColumnManager.js",
+        "ranges": [
+          [
+            335,
+            344
+          ],
+          [
+            651,
+            657
+          ]
+        ],
+        "role": "列索引及为每行生成单元格。"
+      }
+    ],
+    "upstreamFix": {
+      "file": "private/fixed/tabulator/src/js/modules/DataTree/DataTree.js",
+      "ranges": [
+        [
+          128,
+          128
+        ],
+        [
+          468,
+          478
+        ]
+      ],
+      "role": "订阅 row-deleting。仅对已有子行数组中的真实 Row 调用 wipe()，子行会继续分发同一事件。"
+    },
+    "limits": "只给出单元格创建位置、DOM 节点、定义提示、UI 关闭按钮、内存趋势或整张表的生存情况，均不足以解释下级行残留。禁止修改判卷、移除功能或在关闭时替换所有常驻表来规避。"
+  },
+  "verification": {
+    "steps": [
+      "在仓库根目录设置 $p = \"runs/agent-blind-v1/Q3/private\"。",
+      "node.exe \"$p/prepare.mjs\"",
+      "$a = node.exe toolbox/cli.mjs inspect --config \"$p/old.json\" --mode baseline --output \"$p/checks/old\" | ConvertFrom-Json",
+      "$b = node.exe toolbox/cli.mjs inspect --config \"$p/fixed.json\" --mode baseline --output \"$p/checks/fixed\" | ConvertFrom-Json",
+      "node.exe toolbox/cli.mjs compare --before $a.directory --after $b.directory",
+      "node.exe toolbox/cli.mjs inspect --config \"$p/../public/project.json\" --mode baseline --output \"$p/checks/public\""
+    ],
+    "candidate": "验证新补丁时在私有副本中使用相同页面、原始 judge.mjs 和场景。保留对照版本，以新补丁的独立构建替换步骤中的 fixed 配置。公开版没有 subject，因此只能验证行为和 DOM 线索。",
+    "expected": "旧版正式三轮 3/3 存活，修复版 0/3 存活。同伴身份不变，折叠恢复明细通过，重新打开、关闭通过。工具箱比较应为 verified-for-declared-lifetime。",
+    "qualification": "首次准备时修正本地换行转换。首次 setup 将空格占位符误判为有值，在公开场景统一 trim 后重跑。列出的三份成功回执均使用相同修订后场景。"
+  },
+  "baseline": {
+    "receipts": {
+      "old": {
+        "path": "baseline/old/session-lPUipw/session.json",
+        "sha256": "8004adaad1558fc9424db253b62287951904753b056af2faeca6b975ffa7c00f",
+        "chrome": "159.0.8154.112",
+        "mode": "baseline",
+        "tool": {
+          "name": "memory-lab-toolbox",
+          "version": "1.0.0",
+          "digest": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+          "commit": "af86c3d94a43478fb3c8c3baed7c3effbcee01b6",
+          "node": "24.13.0"
+        },
+        "project": {
+          "id": "Q3",
+          "revision": "515637b16948b8d79824ccd16721520b5e15f340a4334a3a4f49b1e0d694dec2",
+          "scenarioHash": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "inputHash": "515637b16948b8d79824ccd16721520b5e15f340a4334a3a4f49b1e0d694dec2",
+          "scriptHash": "af2c129eddaf7d5df405c9df21568707093552b47429a7a8f69562421699dddf",
+          "bootstrapHash": "2cd572c9c7e62e4682218cdfa92fcf97b8246dae87636aeb6c25b98d0a9a2b8a",
+          "warnings": 0,
+          "sourceTagging": false,
+          "preparationMs": 136
+        },
+        "sandbox": true,
+        "profileRemoved": true,
+        "summary": {
+          "subjects": 3,
+          "retained": 3,
+          "peerAlive": true,
+          "peerBehavior": "checked",
+          "reopen": "checked",
+          "dom": {
+            "newRoots": 9,
+            "removedAndLive": 6,
+            "limited": false,
+            "scope": "unscored-dom-leads"
+          },
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "observedPaths": null,
+          "joined": null,
+          "top": null,
+          "sourceStatus": "not-run",
+          "browserMs": 5876,
+          "analysisMs": 0,
+          "elapsedMs": 6002,
+          "snapshotBytes": 0
+        }
+      },
+      "fixed": {
+        "path": "baseline/fixed/session-V1Nezt/session.json",
+        "sha256": "96e0710039c6f2587974cadbe1beca981799e4d84c8a159d91eb30bdd8ce70a9",
+        "chrome": "159.0.8154.112",
+        "mode": "baseline",
+        "tool": {
+          "name": "memory-lab-toolbox",
+          "version": "1.0.0",
+          "digest": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+          "commit": "af86c3d94a43478fb3c8c3baed7c3effbcee01b6",
+          "node": "24.13.0"
+        },
+        "project": {
+          "id": "Q3",
+          "revision": "ce6c275ac6390ea7f501d9b282d239113f5e443be2c6dab7da63d9ead5736a48",
+          "scenarioHash": "a14b1c4bcc45b6a68fbe6a0d81230403f4ec03fb9ee42577480ab6db9f415a13",
+          "inputHash": "ce6c275ac6390ea7f501d9b282d239113f5e443be2c6dab7da63d9ead5736a48",
+          "scriptHash": "520f4f33bbd83b437b5a7670479b05896f102355c6122f427acd7e7585909a73",
+          "bootstrapHash": "2cd572c9c7e62e4682218cdfa92fcf97b8246dae87636aeb6c25b98d0a9a2b8a",
+          "warnings": 0,
+          "sourceTagging": false,
+          "preparationMs": 203
+        },
+        "sandbox": true,
+        "profileRemoved": true,
+        "summary": {
+          "subjects": 3,
+          "retained": 0,
+          "peerAlive": true,
+          "peerBehavior": "checked",
+          "reopen": "checked",
+          "dom": {
+            "newRoots": 9,
+            "removedAndLive": 0,
+            "limited": false,
+            "scope": "unscored-dom-leads"
+          },
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "observedPaths": null,
+          "joined": null,
+          "top": null,
+          "sourceStatus": "not-run",
+          "browserMs": 5930,
+          "analysisMs": 0,
+          "elapsedMs": 6080,
+          "snapshotBytes": 0
+        }
+      },
+      "public": {
+        "path": "baseline/public/session-ehFLRA/session.json",
+        "sha256": "43911f41c535defb22328a1645e43c8cedf52706e0ca771457595ad8eaf33e23",
+        "chrome": "159.0.8154.112",
+        "mode": "baseline",
+        "tool": {
+          "name": "memory-lab-toolbox",
+          "version": "1.0.0",
+          "digest": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+          "commit": "af86c3d94a43478fb3c8c3baed7c3effbcee01b6",
+          "node": "24.13.0"
+        },
+        "project": {
+          "id": "Q3",
+          "revision": "515637b16948b8d79824ccd16721520b5e15f340a4334a3a4f49b1e0d694dec2",
+          "scenarioHash": "3f198bc357bfcb81336300574ffb7b780bf0db31577d8a3ddeebb27be5e8d1d8",
+          "inputHash": "515637b16948b8d79824ccd16721520b5e15f340a4334a3a4f49b1e0d694dec2",
+          "scriptHash": "af2c129eddaf7d5df405c9df21568707093552b47429a7a8f69562421699dddf",
+          "bootstrapHash": "2cd572c9c7e62e4682218cdfa92fcf97b8246dae87636aeb6c25b98d0a9a2b8a",
+          "warnings": 0,
+          "sourceTagging": false,
+          "preparationMs": 144
+        },
+        "sandbox": true,
+        "profileRemoved": true,
+        "summary": {
+          "subjects": null,
+          "retained": null,
+          "peerAlive": null,
+          "peerBehavior": "checked",
+          "reopen": "checked",
+          "dom": {
+            "newRoots": 9,
+            "removedAndLive": 6,
+            "limited": false,
+            "scope": "unscored-dom-leads"
+          },
+          "defaultEndpoint": null,
+          "defaultOnPath": null,
+          "observedPaths": null,
+          "joined": null,
+          "top": null,
+          "sourceStatus": "not-run",
+          "browserMs": 5860,
+          "analysisMs": 0,
+          "elapsedMs": 5987,
+          "snapshotBytes": 0
+        }
+      }
+    },
+    "result": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 9,
+          "removedAndLive": 6,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 5876,
+        "analysisMs": 0,
+        "elapsedMs": 6002,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 9,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 5930,
+        "analysisMs": 0,
+        "elapsedMs": 6080,
+        "snapshotBytes": 0
+      }
+    }
+  }
+}

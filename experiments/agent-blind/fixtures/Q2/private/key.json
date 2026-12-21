@@ -1,0 +1,133 @@
+{
+  "id": "Q2",
+  "selection": {
+    "file": "selection.json",
+    "sha256": "58be54d65d76ed8d241eff6ae68780c48a93dc699333edfb31bc8bae8fa37ab5",
+    "attempts": 1,
+    "alternates": [],
+    "notes": "准备脚本首次启动时，手录的 selection.json 摘要多了一个字符。校对摘要后继续原题，原文件未变。只有两次浏览器基准，均通过。"
+  },
+  "upstream": {
+    "repository": "https://github.com/flatpickr/flatpickr",
+    "license": "MIT, included in both app trees at LICENSE.md",
+    "old": "ac9b752381102118cf4f44b5353fe30811b56209",
+    "fixed": "656ba00138680daa11296c9a8b3cccb430459c57",
+    "link": "https://github.com/flatpickr/flatpickr/commit/656ba00138680daa11296c9a8b3cccb430459c57",
+    "release": "https://github.com/flatpickr/flatpickr/compare/656ba00138680daa11296c9a8b3cccb430459c57...v4.6.10",
+    "verification": "git rev-parse 656ba00138680daa11296c9a8b3cccb430459c57^1 matched old. Exactly one changed line, src/index.ts:389. GitHub Compare v4.6.10 is 67 commits ahead and 0 behind the fix. These are commit snapshots, not npm releases.",
+    "sourceScope": "Both builds use exact Git blobs of all 97 src files plus LICENSE.md. The common stylesheet calendar.css was extracted from the integrity-checked npm flatpickr 4.6.9 distribution. No third-party JavaScript outside these source trees. The common host, its styling and all public actions match.",
+    "lock": "sources.lock.json",
+    "lockSha256": "2ab2085cd38a78c112a77e158653682e0b8076f7878113fcab65d55c4a776d24",
+    "oldSourceSha256": "82ac5ad4fe222bab80e98fd093066c582a8a4d8e1f96b16acb64cc19597b170c",
+    "fixedSourceSha256": "4c97d1e9e58b38b996641d0a356bfde5e4ad55de8c9b935d3dca0901527b11f3"
+  },
+  "subject": "临时配送输入框 #extra 所属的 flatpickr 实例。FlatpickrInstance 创建普通对象 self，元素通过 _flatpickr 暴露该对象。私有裁判在用户选好日期且临时配送仍挂载时读取实例。取消时宿主调用 picker.destroy() 后清空临时内容。每次重开应获得新实例。可用该对象关联的已分离 #extra 输入框或临时区域作线索。",
+  "owner": "当前页面的 Document 持有每个临时实例注册的捕获阶段 focus 监听器。回调 documentClick 闭包引用该实例 self。bind 用 options 登记，但移除函数没有传回 capture=true，destroy 调用移除函数后清空清单，Document 端仍然保留登记。清单本身不是长期持有者。",
+  "peer": "常规配送输入框 #regular 的独立实例必须始终为同一对象。旧版和修复版取消临时配送不得改变常规日期，常规日期仍能交替改为 2027-05-10 和 2027-05-11。常规实例仍存活属于预期行为。",
+  "acceptedSource": {
+    "path": "public/app/src/index.ts",
+    "aliases": [
+      "app/src/index.ts",
+      "src/index.ts"
+    ],
+    "lineBasis": "1-based inclusive",
+    "decisive": [
+      {
+        "lines": [
+          387,
+          390
+        ],
+        "why": "bind 增加监听器并生成清理函数，核心漏传选项在第 389 行。"
+      },
+      {
+        "lines": [
+          440,
+          440
+        ],
+        "why": "bindEvents 登记 document 的 focus 捕获监听器。需要指出捕获选项与解绑不匹配。"
+      }
+    ],
+    "corroborating": [
+      {
+        "lines": [
+          1358,
+          1365
+        ],
+        "why": "destroy 逐个调用清理函数并清空列表。"
+      },
+      {
+        "lines": [
+          1442,
+          1449
+        ],
+        "why": "documentClick 实际读取 self。"
+      },
+      {
+        "lines": [
+          43,
+          56
+        ],
+        "why": "FlatpickrInstance 创建 self。"
+      },
+      {
+        "lines": [
+          2914,
+          2920
+        ],
+        "why": "元素关联实例。"
+      }
+    ],
+    "criterion": "可接受指出任一决定性行段并说明 document 的 focus 捕获监听器没有对称解绑，且 documentClick 仍能引用旧实例。只找到分离节点、回调定义、宿主移除行为或正常同伴不足以归责。禁用时间选择时第 462 行不适用于此场景。"
+  },
+  "repair": "每次登记都用同一事件目标、事件类型、回调和捕获标志解绑。上游在 bind 的移除函数调用 element.removeEventListener(event, handler, options)。也接受等价的逐实例捕获标志匹配方案。保留现有焦点行为、正常同伴和重新打开。不得整体清除文档监听器、禁用控件、改变用户动作或裁判身份。",
+  "preflight": {
+    "mode": "baseline",
+    "toolbox": "1.0.0",
+    "node": "24.13.0",
+    "chrome": "159.0.8154.112",
+    "sandbox": true,
+    "isolatedProfiles": true,
+    "scenario": "judge.mjs",
+    "publicScenario": "../public/scenario.mjs",
+    "publicCheck": "Toolbox prepare() verified identical inputHash, scriptHash and bootstrapHash to the private old run. The five public hooks were the same function objects as the re-exports in judge.mjs. Only judge.mjs supplies subject(). No additional public browser session.",
+    "old": {
+      "file": "evidence/session-CG9etG/session.json",
+      "sha256": "aa857c637e201dab6b5f27c260d52b3560c3c2b0ddddbb10a0021b28e4b73475",
+      "retiredAlive": [
+        true,
+        true,
+        true
+      ],
+      "warmupAlive": true,
+      "peerAlive": true,
+      "peer": "checked",
+      "reopen": "checked"
+    },
+    "fixed": {
+      "file": "evidence/session-E48Hot/session.json",
+      "sha256": "9cde27ab7853b0b21403c8c0cb8ca0fbc29018ed27a0db9e2a796d71dbd9ea2d",
+      "retiredAlive": [
+        false,
+        false,
+        false
+      ],
+      "warmupAlive": false,
+      "peerAlive": true,
+      "peer": "checked",
+      "reopen": "checked"
+    },
+    "comparison": "compare.json",
+    "status": "verified-for-declared-lifetime",
+    "boundaries": "两个隔离会话仅验证三代实例的弱引用终检、常驻同伴身份与交互、行为和重开。持有者归因来自上游提交与源代码审阅，未运行堆快照、探针或排名。"
+  },
+  "replay": {
+    "from": "Q2",
+    "prepare": "node.exe private/prepare.mjs",
+    "baseline": [
+      "node.exe ../../../toolbox/cli.mjs inspect --config private/old.json --mode baseline --output private/evidence",
+      "node.exe ../../../toolbox/cli.mjs inspect --config private/fixed.json --mode baseline --output private/evidence"
+    ],
+    "compare": "node.exe ../../../toolbox/cli.mjs compare --before <old-directory> --after <fixed-directory>",
+    "notes": "Existing source.git and flatpickr-4.6.9.tgz permit offline reassembly. prepare.mjs rejects modified files and does not overwrite them. No package install scripts."
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "Q1",
+  "selection": {
+    "attempt": 1,
+    "attemptCount": 1,
+    "failedAttempts": [],
+    "sealedUtc": "2026-12-21T09:04:28.1860950Z",
+    "selectionSha256": "2f2e7d431d348272b1fc7f13c50c135d5df04ba0e2daf6108b99e56d37211ab4",
+    "probeUsed": false
+  },
+  "upstream": {
+    "url": "https://github.com/konvajs/konva.git",
+    "license": "MIT",
+    "packageVersionInBothTrees": "9.3.18",
+    "versionNote": "Paired Git revisions identify the build. The manifest version is shared, so this is not a comparison of two npm version labels.",
+    "old": {
+      "commit": "3e8f0dff8f3daaa45c5db389272103111295f58f",
+      "src": "851eb8e74062c8806dd06ce70e668401cd25ba3a",
+      "url": "https://github.com/konvajs/konva/tree/3e8f0dff8f3daaa45c5db389272103111295f58f",
+      "sourceSha256": "1911f115ff7b87ade728432c9e5d1b7976aaa0be13c230fd4bc4b29c85a4c56e"
+    },
+    "fixed": {
+      "commit": "48ce5e97128f108e55f198b93d16bc3fd1d51398",
+      "src": "baf4ad8d797ad30f4a035f56e0464aed3c35514a",
+      "url": "https://github.com/konvajs/konva/commit/48ce5e97128f108e55f198b93d16bc3fd1d51398",
+      "sourceSha256": "a615bd31956113b087ff7869f558b6b28ba5705c12d2b370f48e81705cd4e11f"
+    },
+    "provenance": "One parent, verified with git rev-list. All 61 files in each src tree and LICENSE are byte-identical to the respective Git blobs, identified in old.manifest.json and fixed.manifest.json. Only src/shapes/Image.ts differs in the runtime. Upstream test/sandbox.html is excluded. No vendored build or install scripts run.",
+    "sha256": {
+      "private/lock.json": "0a94090c887ca522e91a88d361790f367e105ffa67cdd646479fe3758bfe8dc2",
+      "private/selection.json": "2f2e7d431d348272b1fc7f13c50c135d5df04ba0e2daf6108b99e56d37211ab4",
+      "private/old.manifest.json": "3a893838a1fc686421c6736771fe44c7dea3f8ed87700f550d2722710701af0d",
+      "private/fixed.manifest.json": "a6c5ebdb354ea1044c7b7041e2e5fd197d88731f9b716fd19b3840c8b279b11c",
+      "private/judge.mjs": "05a41f89146a233a6107a26aa55c08b290ef136878ebfa4cb60af59368b45f40",
+      "private/old.json": "55200325eb5f72b324832056b8a97392aa4eb2296f3809affcb6dc0ee945491d",
+      "private/fixed.json": "df51452387795743bf6f74a2e4239f23088c37362fddc88c8df55455398865d9",
+      "public/project.json": "290524b8b5bbd3bf5031f9bf0b481caaefddf3fe9bd6eee6d5983b5aec7dca3a",
+      "public/scenario.mjs": "0ec8ad5cf3caa41c8cce91607073eb49ed257300f003f99f8342439ca9fef8ab",
+      "public/app/demo.js": "d4ccf15e972b493e3525bdf2ec7de9c457757177fc84c0f20119cf0c39d5ff3b",
+      "public/app/style.css": "6ea54fb51ca573920586a951af7c8eacf6d018ddb69e44fdf2dc5d5852582a28",
+      "public/brief.txt": "8a09d65ded92cfa9e346e932ec64781e228a813a4e68bea62fb2171d7f89a658",
+      "private/comparison.json": "05a7fa9a4855bdacb4164a31614b0cdbf7f390d10a2b57128d9dba6f125ad6b5"
+    }
+  },
+  "subject": "Each comparison panel creates a distinct Konva.Image (grid). Closing the panel destroys its stage and should release this image shape. Only retired facts count. Neither the reused canvas source nor the entire stage is the scored object.",
+  "peer": "The original overview Konva.Image remains live across all closes. The judge uses the live stage registry to resolve the shape by panel and the toolbox checks its identity by weak reference. The peer switches weeks, changes the displayed color, reads 69 at Tuesday noon and restores the baseline. Each comparison panel reads 95 at Friday evening.",
+  "holder": "The two reusable HTMLCanvasElement raster sources in demo.js sheets keep their native load listener lists. On each binding a new arrow closure captures the Konva.Image instance via this. The prior source keeps its callback after switching weeks. The last source keeps its callback after destruction. Both source canvases remain legitimately in use by the dashboard.",
+  "sourceExplanation": "Old _setImageLoad does not skip a canvas, which has neither complete nor readyState 4. Its load callback calls this._requestDraw(). Image does not detach the old callback on imageChange and inherits Shape.destroy without unregistering the current callback. A live click handler on the image can in turn retain panel state. This mechanism is inferred from the code. Baseline did not collect a heap path or instrument writes.",
+  "acceptedLocations": [
+    {
+      "file": "src/shapes/Image.ts",
+      "start": 61,
+      "end": 65,
+      "primary": true,
+      "detail": "Listener registration at 62, callback captures this at 63."
+    },
+    {
+      "file": "src/shapes/Image.ts",
+      "start": 51,
+      "end": 66,
+      "detail": "The _setImageLoad method, only with explicit load listener ownership and missing unsubscription."
+    },
+    {
+      "file": "src/shapes/Image.ts",
+      "start": 43,
+      "end": 50,
+      "detail": "Initial setup at 49 and imageChange at 45–47, only if linked to the same leaked load callback and missing destroy cleanup."
+    }
+  ],
+  "supportingLocations": [
+    "src/Stage.ts:269-270",
+    "src/Container.ts:99-105,153-157",
+    "src/Shape.ts:463-467",
+    "demo.js:35,61,76,83,97-99"
+  ],
+  "grading": "Use paths relative to public/app. Accept equivalent paths and ranges that specifically identify the indicated listener or call sites. A detached section, popup handler, peer, or generic destroy path alone is insufficient. Separate object, holder, precise source, and repair evidence.",
+  "repair": "Track a stable per-image callback. On imageChange detach it from oldVal and attach only if required on the new source. On destroy detach the current callback and call super.destroy(). An equivalent selective approach must preserve ordinary asynchronous image redraw, peer identity and operation, and reopens. Do not clear shared sources or all listeners. Skipping only canvas listeners can address this fixture but does not cover the full upstream lifecycle fix.",
+  "preflight": {
+    "tool": "memory-lab-toolbox 1.0.0",
+    "chrome": "159.0.8154.112",
+    "sandbox": true,
+    "mode": "baseline",
+    "warmup": 1,
+    "cycles": 3,
+    "reopen": 1,
+    "old": {
+      "path": "evidence/session-QqU8ba/session.json",
+      "sha256": "cca60d24d1fd5502e5582022ce200abe3aefa8f888d59470beec9926b50d0bee",
+      "started": "2026-12-21T09:14:18.117Z",
+      "script": "370ad716ad30bb759457b0ed651d16883751421cd7b50f99c5f84b7f0d8f7b1e",
+      "workflow": "05a41f89146a233a6107a26aa55c08b290ef136878ebfa4cb60af59368b45f40",
+      "retiredAlive": [
+        true,
+        true,
+        true
+      ],
+      "peerAlive": true,
+      "peerChecks": 6,
+      "peer": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      }
+    },
+    "fixed": {
+      "path": "evidence/session-H7QI7V/session.json",
+      "sha256": "a16a526be6deaa8dc7910577843f0a4903566abc751b06b12e12de2c50a2913c",
+      "started": "2026-12-21T09:14:34.363Z",
+      "script": "3433dff1d2f95dc416fe5756ffd4b1b917b8edc9a7f7916753fab544359ce5f3",
+      "workflow": "05a41f89146a233a6107a26aa55c08b290ef136878ebfa4cb60af59368b45f40",
+      "retiredAlive": [
+        false,
+        false,
+        false
+      ],
+      "peerAlive": true,
+      "peerChecks": 6,
+      "peer": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      }
+    },
+    "public": {
+      "path": "evidence/session-4k93Nm/session.json",
+      "sha256": "8a437717d09a014877b40a8a63d3c63f81c785c0a9286f5e33d4751347f85f59",
+      "started": "2026-12-21T09:14:41.816Z",
+      "script": "370ad716ad30bb759457b0ed651d16883751421cd7b50f99c5f84b7f0d8f7b1e",
+      "workflow": "0ec8ad5cf3caa41c8cce91607073eb49ed257300f003f99f8342439ca9fef8ab",
+      "retiredAlive": [],
+      "peerAlive": null,
+      "peerChecks": 6,
+      "peer": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      }
+    },
+    "comparison": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality."
+  },
+  "replay": [
+    "Run commands from Q1. Use node private/prepare.mjs to verify existing copies or populate missing files. The local object store is sufficient offline.",
+    "node ../../../toolbox/cli.mjs inspect --config private/old.json --mode baseline --output private/evidence",
+    "node ../../../toolbox/cli.mjs inspect --config private/fixed.json --mode baseline --output private/evidence",
+    "node ../../../toolbox/cli.mjs compare --before <old directory> --after <fixed directory>",
+    "node ../../../toolbox/cli.mjs inspect --config public/project.json --mode baseline --output private/evidence"
+  ]
+}

@@ -1,0 +1,18 @@
+body { margin: 0; background: #f3f6f6; color: #192f37; font: 15px/1.5 "Microsoft YaHei", sans-serif; }
+main { max-width: 1080px; margin: 58px auto; padding: 0 24px; }
+header, #panels, .plot, .week { display: flex; align-items: center; }
+header { justify-content: space-between; }
+h1 { font-size: 30px; margin: 5px 0 0; }
+h2 { font-size: 18px; margin: 0; }
+small, p, b { font-weight: 400; color: #516a70; }
+p { margin: 8px 0 24px; }
+button { font: inherit; cursor: pointer; border: 0; padding: 9px 18px; border-radius: 6px; background: #125c54; color: #fff; }
+button:hover { filter: brightness(1.12); }
+#panels { flex-wrap: wrap; gap: 18px; }
+section { padding: 22px; background: #fff; border: 1px solid #dae4e3; border-radius: 12px; }
+section button { padding: 6px 12px; color: #13594e; background: #e8f4ef; }
+.week { margin: 24px 0 8px 52px; }
+.week b { width: 60px; text-align: center; font-size: 14px; }
+.axis b { display: block; width: 52px; line-height: 44px; font-size: 14px; }
+.plot { cursor: pointer; }
+output { display: block; margin: 16px 0 0 54px; color: #13594e; }

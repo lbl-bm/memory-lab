@@ -63,7 +63,10 @@ for (const q of [...new Set(Object.keys(index).map(alias=>alias.split('-')[0]))]
       const path=join(dir,d);
       if (read(join(path,'session.json')).status==='completed') {
         const r=check(path,q,alias);
+        const registrations=r.facts.filter(f=>f.role==='retired').map(f=>r.heap.paths[f.slot].registrations??[]);
         extra.push({mode:r.mode,subjects:summary(r).subjects,groups:r.heap.defaultGroups,
+          certain:registrations.filter(reg=>reg.some(entry=>entry.certain)).length,
+          withSite:registrations.filter(reg=>reg.some(entry=>entry.certain&&entry.site)).length,
           tagged:r.probe?.top.length,retained:summary(r).retained,paths:summary(r).observedPaths});
       } else extra.push({failed:true});
     }
@@ -81,7 +84,7 @@ for (const q of [...new Set(Object.keys(index).map(alias=>alias.split('-')[0]))]
       use:tools.map(t=>[t.op,t.ms,t.bytes]),extra,staticHints:safe?.projection.hints.length??null,
       safeAttempt:tools.some(t=>t.op==='safe'),rank:vote.rank,peerBlame:vote.peerBlame,
       hit:!!(reply?.within && vote.rank && !vote.peerBlame),file:claim?.file,line:claim?.line,
-      evidence:audit.evidence,patch:repair.status,repaired:repair.status==='passed' && audit.legitimate===true});
+      evidence:audit.evidence,watch:audit.watch,patch:repair.status,repaired:repair.status==='passed' && audit.legitimate===true});
   }
 }
 rows.sort((a,b)=>a.q.localeCompare(b.q)||a.round-b.round||a.arm.localeCompare(b.arm));

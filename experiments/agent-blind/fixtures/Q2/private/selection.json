@@ -1,0 +1,14 @@
+{
+  "id": "Q2",
+  "preregisteredAt": "2026-12-21T09:04:33.4012189Z",
+  "order": [
+    {
+      "repo": "https://github.com/flatpickr/flatpickr",
+      "fixed": "656ba00138680daa11296c9a8b3cccb430459c57",
+      "old": "656ba00138680daa11296c9a8b3cccb430459c57^1",
+      "task": "Create, open, use and destroy a temporary date input with an independent live peer in the same page. Observe the actual calendar instances."
+    }
+  ],
+  "criterion": "One warm-up, three retired instances in the old build and none in the fixed build, working peer, working reopen. Both runs use the same public actions with sandboxed Chrome. No ranking, heap or probes used for selection or acceptance.",
+  "fallback": "None. Keep failed trials and explain any unresolved outcome."
+}

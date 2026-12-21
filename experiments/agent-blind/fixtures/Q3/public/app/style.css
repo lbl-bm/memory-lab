@@ -1,0 +1,11 @@
+body { margin: 0; color: #20313e; font: 16px/1.6 system-ui, sans-serif; }
+main { max-width: 780px; margin: 36px auto; padding: 0 24px; }
+h1 { font-size: 24px; }
+h2 { font-size: 18px; }
+section { margin: 20px 0; }
+header { display: flex; align-items: center; justify-content: space-between; }
+button { color: white; background: #1b5661; border: 0; border-radius: 5px; padding: 8px 16px; font: inherit; cursor: pointer; }
+button:disabled { opacity: .45; cursor: default; }
+.tabulator { background-color: #f6f7f8; border: 1px solid #c8d3d6; border-radius: 5px; }
+.tabulator .tabulator-header .tabulator-col { background-color: #e6eef0; }
+.tabulator-row .tabulator-cell { padding: 6px 12px; }
