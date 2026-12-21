@@ -1,0 +1,202 @@
+{
+  "id": "T1",
+  "selection": {
+    "sealedUtc": "2026-12-21T11:09:00.3404791Z",
+    "attempt": 1,
+    "attemptCount": 1,
+    "probeUsed": false,
+    "details": "本题的第一个候选通过。旧题 Q3 的待选仓库表提过 DataTables 但未采用，未找到此提交或此缺陷的既有题。AG Grid 备选未运行。未按探针、堆路径或定位成绩挑题。",
+    "setupFailures": [
+      "首次编译受到上级仓库的 ESM 默认值影响，无法解析旧式 jQuery 的默认导出。在两版应用内放入 type=commonjs 的 package.json，未改上游实现。",
+      "首次 UI 检查在筛选后发现统计文案末尾有不可见空格。改用 innerText 检查可见文案，仍逐项核对记录内容和排序。原始失败保留在 controls/pair-sOonkG/session-YjloUb/session.json。"
+    ]
+  },
+  "upstream": {
+    "url": "https://github.com/DataTables/DataTablesSrc.git",
+    "license": "MIT",
+    "packageVersionInBothTrees": "DataTables 1.10.9-dev",
+    "old": {
+      "commit": "6557cfcebf7b7ab26c3d294776aeabfc38782e0b",
+      "url": "https://github.com/DataTables/DataTablesSrc/tree/6557cfcebf7b7ab26c3d294776aeabfc38782e0b",
+      "manifest": "old.manifest.json"
+    },
+    "fixed": {
+      "commit": "ebc2e72385dd467833107bcfb5bec7ea590add26",
+      "url": "https://github.com/DataTables/DataTablesSrc/commit/ebc2e72385dd467833107bcfb5bec7ea590add26",
+      "manifest": "fixed.manifest.json"
+    },
+    "provenance": "核实唯一父提交和官方唯一改动 js/api/api.rows.js。每版按 build/include.sh 的 js_require 顺序将 49 个共享作用域片段原文放进 js/DataTables.js，保留文件边界注释，未预编译。CommonJS 分支的 jquery 使用本地相对路径。表格代码由工具箱在运行时构建，公开和私有旧版编译的 JS 摘要相同。未加载示例、测试或其他主题。",
+    "jquery": {
+      "version": "1.11.3",
+      "url": "https://registry.npmjs.org/jquery/-/jquery-1.11.3.tgz",
+      "files": [
+        "dist/jquery.js",
+        "MIT-LICENSE.txt"
+      ],
+      "note": "原仓库自带压缩版同版本 jQuery。两版在应用目录内使用 npm 包的完整未压缩版。未执行安装脚本。"
+    },
+    "sha256": {
+      "../public/app/DataTables.js": "ae27bf1ff673c8d3810a66a0fb3afe712fecad7f4255c48c7558488eeaa7de83",
+      "../public/app/demo.js": "6f6b78229b4726aed6cc57892b92845e9d1715819b0caf6785b3aa6d50ef4f84",
+      "../public/app/jquery-license.txt": "44254c9a91a4647b9192584f17b2d27bf43696ba1ea16b0e88ac7bd6bf0780f1",
+      "../public/app/jquery.js": "2065aecca0fb9b0567358d352ed5f1ab72fce139bf449b4d09805f5d9c3725ed",
+      "../public/app/license-mit.txt": "33697a52e7a860c4978b5c00d169e22a8b5d37e6876d228de72bc400907445d5",
+      "../public/app/package.json": "a51bff776fdd53226e2e67d8f654d17dadfe3decc8bf8bf869cba3aff9813826",
+      "../public/app/style.css": "9824cedaa75561ff68a54e1fa1e7514fd9e6f150d47d9359fba9da1062e65790",
+      "../public/project.json": "ce816b27e39653d0ae89df521674fb8baf2d37848a466e6b654ab58ffac6d592",
+      "../public/scenario.md": "3ba32c159a42fb9559567f136209ec9d796cc29b2b7e3c79441d564b91460238",
+      "../public/scenario.mjs": "30c3b5857460a803f37e4c94d38c3967dd7b3dbd35e3564c708e75bfaf21fce1",
+      "fixed-app/DataTables.js": "aa2b6e5de7f055a0eecef6ee0162537a061333e601be8580c27f69fb2dc2c4a1",
+      "fixed-app/demo.js": "6f6b78229b4726aed6cc57892b92845e9d1715819b0caf6785b3aa6d50ef4f84",
+      "fixed-app/jquery-license.txt": "44254c9a91a4647b9192584f17b2d27bf43696ba1ea16b0e88ac7bd6bf0780f1",
+      "fixed-app/jquery.js": "2065aecca0fb9b0567358d352ed5f1ab72fce139bf449b4d09805f5d9c3725ed",
+      "fixed-app/license-mit.txt": "33697a52e7a860c4978b5c00d169e22a8b5d37e6876d228de72bc400907445d5",
+      "fixed-app/package.json": "a51bff776fdd53226e2e67d8f654d17dadfe3decc8bf8bf869cba3aff9813826",
+      "fixed-app/style.css": "9824cedaa75561ff68a54e1fa1e7514fd9e6f150d47d9359fba9da1062e65790",
+      "host/demo.js": "6f6b78229b4726aed6cc57892b92845e9d1715819b0caf6785b3aa6d50ef4f84",
+      "host/scenario.md": "3ba32c159a42fb9559567f136209ec9d796cc29b2b7e3c79441d564b91460238",
+      "host/scenario.mjs": "30c3b5857460a803f37e4c94d38c3967dd7b3dbd35e3564c708e75bfaf21fce1",
+      "host/style.css": "9824cedaa75561ff68a54e1fa1e7514fd9e6f150d47d9359fba9da1062e65790",
+      "selection.json": "0e5af0b85198bfe0fabb81bb40fed17c765e42bee37ed02ee5e9522ec2387255",
+      "judge.mjs": "37e55895553959723d1b1ef6edba65fae0bac953bd8d74de1a12486e24022467",
+      "prepare.mjs": "d8f350fc7df74bdd1f1fb97d8e09258a71fd3fffbf5873b8b74c6dc91543c71e",
+      "admit.mjs": "ed636d4802fe6ee3a40ac49c984f1011dc9627b900621734cce58e74d5af4100",
+      "old.json": "1aa05feaa996089f9cf123e3a54c88e5f050df8f030a0ba078bc67f40e80475c",
+      "fixed.json": "ee1d40742f1fb1c40096f275706c2a231559d06fba37c823c7227afa13101b04",
+      "old.manifest.json": "6bcf447acea8f916e79ef3d1c4df9cb442f1f750e76aa83068a74d61545bd6f7",
+      "fixed.manifest.json": "14f6c665b21fa0dcb95213c4d6596a95daed70c40e41d03b30bc19e3ee7d1d06",
+      "jquery-1.11.3.tgz": "8ee0cd3980c3fcb21905e67d489245ee2d2f0111a6081a9c4c8a00a4a137968e",
+      "controls/pair-KQe2LI/comparison.json": "61f4741b775ebac343e532f0aa108db0bcb5b59b680f3eb0e9896797e19a92f3"
+    }
+  },
+  "subject": "撤回该批预览前的 DataTables 内部行对象 oData（oRow 副本）。每次从当前表的 aoData[8] 取得第一张西区预览单，对应量杯。暖机 B101 不计分，三代正式样本是 B201、B301、B401。每次另外三张同时撤回的预览单使用相同机制。要指明这一类退出的实际内部行对象，不能把它与业务数据 _aData、DOM 行 nTr、行索引或临时 API 包装器混同。",
+  "peer": "同表 A101 的内部行对象自首次加载至重开保持同一身份。UI 通过行选择器更新复核状态并还原，替换 _aData 属于正常操作。judge 还按活跃行逐一核对 ID 检索、DOM ID、行序号和行对象身份，预览期 12 行，常态 8 行。",
+  "root": "globalThis.lab.services().get('receipts').context[0]",
+  "holder": "持续使用的收货表 settings 对象中的 aIds 普通对象。表格 API 的 context[0] 和 DataTables 全局设置注册表都能访问这份设置。",
+  "strongEdges": [
+    {
+      "id": "rowId",
+      "path": "table.context[0] → aIds → own property keyed by receipt → retired oData → nTr / anCells / _aData",
+      "mechanism": "每次预览使用新的收货单号，_fnAddData 按单号登记内部行对象。旧版 rows().remove() 清理 aoData 和显示索引后仍留下对应 aIds 自有属性。单号未复用，先前记录不会被新批次覆盖。"
+    }
+  ],
+  "sourceExplanation": "基线用 WeakRef 观察三代身份并核对业务状态。责任边来自旧源码、官方唯一变更和版本对照。基线没有在 GC 后直接查路径，也未记录责任语句执行，不能作为定位者自己的运行时证据。",
+  "acceptedLocations": [
+    {
+      "file": "DataTables.js",
+      "start": 1070,
+      "end": 1072,
+      "primary": true,
+      "upstream": "js/core/core.data.js:39-41",
+      "detail": "1072 以 oSettings.aIds[ id ] = oData 写入强引用。说明删行遗漏该键。"
+    },
+    {
+      "file": "DataTables.js",
+      "start": 7915,
+      "end": 7917,
+      "primary": true,
+      "upstream": "js/api/api.rows.js:168-170",
+      "detail": "7917 data.splice( row, 1 ) 从 aoData 移除该行，须同时说明仍有 aIds[receipt] 指向旧内部行。"
+    },
+    {
+      "file": "DataTables.js",
+      "start": 7927,
+      "end": 7929,
+      "primary": true,
+      "upstream": "js/api/api.rows.js:180-182",
+      "detail": "删行路径只维护显示与局部序号，同一候选须明确指出遗漏的具体 ID 强引用。"
+    }
+  ],
+  "supportingLocations": [
+    "demo.js:22,40,44,49,53",
+    "DataTables.js:1049,1054-1055,1730,6316,7818,7911,7932,7937,7957,13077"
+  ],
+  "repair": "上游在 fixed-app/DataTables.js:7916 于 splice 前保存 data[row]，7936-7938 通过 settings.rowIdFn(rowData._aData) 取得键，在 id !== undefined 时 delete settings.aIds[id]。等效方案可在 splice 前对每行单独清理。保留现有批量删行、筛选、排序、分页、行号维护和所有有效的 ID 查询。",
+  "exclusions": [
+    "常驻表格、表设置与 A101 等正式记录合法存活。不能清空整个索引或销毁重建表格。",
+    "aoData、aiDisplayMaster 和 aiDisplay 已执行删行维护。显示数组包含数字索引，不能凭这些容器存在就断言持有旧对象。",
+    "单独指称 DOM、排序与搜索缓存、jQuery 事件或临时 API 选择器不足以解释这批退役行。只指认定义、调用按钮、查询处或未明确哪条强引用，不算命中。"
+  ],
+  "grading": "以 public/app 为相对根。同一候选明确指出被撤回的预览内部行、存活设置的 aIds、按单号保留旧行的强边和上述可核对责任执行语句，且不误责正常对象。描述须覆盖被抽样的预览行。动态核验另判，仅计交卷前定位者实际选定的身份与命中的强路径，不能把同类其他实例、DOM 子节点、源码推断或评测方结果冒充目标核验。",
+  "admission": {
+    "status": "verified-for-declared-lifetime",
+    "comparison": "controls/pair-KQe2LI/comparison.json",
+    "policy": {
+      "mode": "Standard",
+      "warmup": 1,
+      "cycles": 3,
+      "settleMs": 250,
+      "gcPasses": 2,
+      "followupMs": 1000,
+      "actionMs": 10000,
+      "sessionMs": 120000,
+      "resources": 512,
+      "events": 2048,
+      "identities": 4096,
+      "heapMiB": 256,
+      "memsafe": false
+    },
+    "tool": {
+      "name": "memory-lab-toolbox",
+      "version": "1.0.0",
+      "digest": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+      "commit": "8cda83e83e15e4ec843fa6ec9f7029717aca590e",
+      "node": "24.13.0"
+    },
+    "baselineHash": "9c27a9f2037a805711a95c09525edf378172860c620fcb0f8443313047b92170",
+    "receipts": {
+      "old": {
+        "file": "controls/pair-KQe2LI/session-a5iKr4/session.json",
+        "sha256": "f51d8553551295d2525133eaaaf620b4d93250097c7dc7a856dc87c9caa10c8f",
+        "retiredAlive": [
+          true,
+          true,
+          true
+        ],
+        "peerAlive": true,
+        "browserMs": 5603,
+        "elapsedMs": 5713,
+        "preparationMs": 88,
+        "scriptHash": "5a037edc50abee0c7a6b2f715b941c79e6a2011ffd2db5c90ef9b5b15fb235fa",
+        "inputHash": "802f7db357900965821066c8cfbf58aaa9f24041d07c8595d9d6bf8b81026610",
+        "started": "2026-12-21T11:10:35.771Z",
+        "finished": "2026-12-21T11:10:41.380Z",
+        "chrome": "159.0.8154.112",
+        "peer": "checked",
+        "reopen": "checked",
+        "errors": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "file": "controls/pair-KQe2LI/session-EO374p/session.json",
+        "sha256": "50acd99cd9f338e57736950a18e1f6613b128f634533a9196654b90a07fceb2f",
+        "retiredAlive": [
+          false,
+          false,
+          false
+        ],
+        "peerAlive": true,
+        "browserMs": 5642,
+        "elapsedMs": 5645,
+        "preparationMs": 50,
+        "scriptHash": "2c9991501247c1c35682e3d8c908a0977363896ac29458339cdc5603725e128a",
+        "inputHash": "8867446dd10e5ee4a194f554be8d3bbe8aeeb30db7f4d8f4732d1962fe6c3314",
+        "started": "2026-12-21T11:10:41.444Z",
+        "finished": "2026-12-21T11:10:47.088Z",
+        "chrome": "159.0.8154.112",
+        "peer": "checked",
+        "reopen": "checked",
+        "errors": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "scope": "一次 Standard 旧修配对，分别使用独立 Chrome 进程配置和 isolate，沙箱开启。每侧一次暖机、三次正式关闭、收尾检查和重开。errors 依次为页面、控制台、阻断次数。无堆、无探针。"
+  },
+  "rebuild": "在仓库内的 T1/private 执行 node.exe prepare.mjs，然后 node.exe admit.mjs。重建材料为 selection.json、prepare.mjs、host 下四个文件、judge.mjs 和 admit.mjs。prepare.mjs 可在同一目录校验已有字节。"
+}

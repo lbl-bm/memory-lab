@@ -1,0 +1,18 @@
+body {font:16px/1.5 system-ui,sans-serif;color:#193348;background:#f6f8fa}
+main {margin:36px auto;max-width:960px}
+h1 {font-size:24px}
+.toolbar, .dataTables_filter {margin:16px 0}
+output {float:right}
+button,input,.paginate_button {font:inherit;background:white;padding:5px 12px;border:1px solid #bdcbd5;border-radius:4px}
+button:enabled,th,.paginate_button {cursor:pointer}
+input {margin-left:12px}
+table {width:100%;border-collapse:collapse;background:white}
+th,td {padding:10px 18px;text-align:left;border-bottom:1px solid #dbe3eb}
+th {background:#e3ebf2}
+.sorting_asc::after {content:" ↑"}
+.sorting_desc::after {content:" ↓"}
+.dataTables_info {margin-top:18px;float:left}
+.dataTables_paginate {margin-top:18px;text-align:right}
+.paginate_button {margin-left:4px}
+.current {background:#315877;color:white}
+.disabled {color:#78838f}

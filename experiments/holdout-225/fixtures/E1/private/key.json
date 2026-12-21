@@ -1,0 +1,260 @@
+{
+  "id": "E1",
+  "selection": {
+    "id": "E1",
+    "sealed": "2026-12-21T11:10:24.8125286Z",
+    "scope": "Search upstream leak and memory leak commits in editors. Prefer self-contained complex editor state with plausible active and history owners and an adjacent repair. Pick first confirmed pair in registered order. No tool results or detector outcomes used for selection.",
+    "attemptOrder": [
+      {
+        "repo": "meta/lexical",
+        "old": "d10c4e6e55261b2fdd7d1845aed46151d0f06a8c",
+        "fixed": "7ed7e89782a7af53077ceeaed45cc0aa82512dab",
+        "subject": "second formatted TextNode of each discarded paragraph in a live editor; a separate retained paragraph's second formatted TextNode is the companion",
+        "reason": "one runtime diff; self-contained browser rich text with live editor, history, multiple sibling nodes and editing"
+      },
+      {
+        "repo": "ajaxorg/ace",
+        "fixed": "c4434bdd793f1b06c774391bc8c343df9403be2d",
+        "reason": "fallback only; autocomplete popups in an AMD codebase require a loader adaptation"
+      },
+      {
+        "repo": "tinymce/tinymce",
+        "fixed": "ff0b839e4dceec1408224c9a53fa5e68ad293ab0",
+        "reason": "fallback only; autosave plugin"
+      }
+    ],
+    "screening": "Lexical 434af9e is another iteration of this same repair, excluded as independent case. Ace 6d205a8 is a merge primarily changing focus listener scope. Quill search had no adjacent commit for memory leak. Tiptap, VS Code and CodeMirror excluded due to earlier case coverage.",
+    "acceptance": "Standard baseline only. Require old 3/3 and fixed 0/3, same peer identity, edit/undo/redo and reopen checks, no browser errors or blocked loads."
+  },
+  "attempt": 1,
+  "failedAttempts": [],
+  "sealedAt": "2026-12-21T11:13:22.720Z",
+  "upstream": {
+    "repository": "https://github.com/meta/lexical",
+    "pr": "https://github.com/facebook/lexical/pull/4510",
+    "old": "d10c4e6e55261b2fdd7d1845aed46151d0f06a8c",
+    "oldUrl": "https://github.com/meta/lexical/tree/d10c4e6e55261b2fdd7d1845aed46151d0f06a8c",
+    "fixed": "7ed7e89782a7af53077ceeaed45cc0aa82512dab",
+    "fixedUrl": "https://github.com/meta/lexical/commit/7ed7e89782a7af53077ceeaed45cc0aa82512dab",
+    "license": "MIT",
+    "packageVersionBoth": "0.10.0",
+    "revisionBasis": "相邻 Git 提交。修复只有一个父提交。包版本相同，以提交和清单为准。",
+    "source": "每版 40 个 Git blob，含许可、完整 Lexical 核心与 rich-text、history、clipboard、selection、html、utils 模块运行时源码及所需 shared 源码。排除测试。唯一运行时差异为 packages/lexical/src/LexicalGC.ts。原始运行时逐字不改，应用的 browser 字段映射源码依赖，入口先设置 __DEV__ 为 false。未运行上游包脚本。",
+    "sha256": {
+      "selection.json": "a33576861d180976ebfac9eb6391e096957e4f2dce1829208ff665889b039cd0",
+      "prepare.mjs": "673ef94a33bcfe14a44bd392edb0c9dbbe7833fe1df53b1bdf7e4499fdad89f1",
+      "old.manifest.json": "33ac59f1d21b6b96d572a30fcfccaf07df0ac851a1a59ecbfbccd07e3e764c54",
+      "fixed.manifest.json": "2ebbd79245977369ac2dc1f0f4309c9c8bcd07db936a3b7f286e8ee8641a1635",
+      "old.json": "e7b53b5882098e0abf59f7b7c4e8ef141cec345b92b8b9356f91ec8ad5e7f631",
+      "fixed.json": "1dbc54179c5402e5b2e0262c660fc9482bacc8b5175513dc88cfb2098c53b443",
+      "judge.mjs": "c6ab62c13c62a0d89fef330aa6bd031b2d3134952bdeda2b1c2175bda660c869",
+      "comparison.json": "6d4d698a3ccf332190c2fd337e9c657a4070bf683bbce9c3b5b16579887919fa",
+      "host/demo.js": "d1411a32530f5bd8dc7a87f4275138343a91d822c3ad2375408076d7df5f9b40",
+      "host/scenario.mjs": "81c7a32544d8b24725b967a33c4a5a6f5444c1ee25f9e3ddbab9fa5229e63dc4",
+      "host/scenario.md": "3da9eef23cddb1f79a987e13c5f986cc46a8b07f80c22dbee24404d874208f08",
+      "../public/project.json": "40b96f968eb3defe0093785466c322d5e1fd58bc5c26819fa7936fbb2d7d197b",
+      "../public/app/package.json": "47ab8af6f62355e53595ad42cdd9864caf02ed5e7ae10c0ae0d1bd0c78cddf1d"
+    }
+  },
+  "subject": "每次试写草稿、编辑末尾并重做后，草稿段落第二个子节点，即加粗“北厅”的 Lexical TextNode 实例。放弃并返回后该段落退出文档，清空该草稿的撤销与重做历史。只计三次正式关闭，暖机不计。",
+  "peer": "常驻正文第二个子节点为加粗“南馆”的 TextNode。每次检查编辑正文末尾并撤销、重做、再撤销。要保留原对象和有效的正文历史。",
+  "holder": "常驻草稿编辑器的当前 EditorState 持有 _nodeMap。Map 的值强引用已丢弃段落中未被清除的后续 TextNode。之后克隆新状态时整个 Map 被复制，旧条目继续存活。",
+  "strongEdges": [
+    {
+      "path": "lab.services().get(\"draft\").editor → _editorState → _nodeMap → Map value → retired TextNode(北厅)",
+      "alternative": "element:draft → __lexicalEditor → _editorState → _nodeMap → @values",
+      "mechanism": "旧版遍历先删除当前子节点键，再检查 child.isAttached() 以决定是否访问下一个兄弟。isAttached 从当前键开始向父级追溯，此时键已经不存在。循环在首项后停止，后续原本没有单独标脏的兄弟留在节点表中。"
+    }
+  ],
+  "acceptedLocations": [
+    {
+      "file": "packages/lexical/src/LexicalGC.ts",
+      "start": 67,
+      "end": 69,
+      "primary": true,
+      "detail": "旧版 nodeMap.delete(childKey) 后以 child.isAttached() 为继续遍历的条件。必须具体说明为什么遗漏后续兄弟。"
+    },
+    {
+      "file": "packages/lexical/src/LexicalGC.ts",
+      "start": 47,
+      "end": 51,
+      "primary": false,
+      "detail": "仅限同时指出删除后有条件取得下个兄弟导致遍历中止。"
+    },
+    {
+      "file": "packages/lexical/src/LexicalGC.ts",
+      "start": 94,
+      "end": 107,
+      "primary": false,
+      "detail": "仅限同时准确指出被调函数的删除和提前中止语句。"
+    }
+  ],
+  "supportingLocations": [
+    "demo.js:37-40,52,55-59",
+    "packages/lexical/src/LexicalNode.ts:238-252",
+    "packages/lexical/src/LexicalUtils.ts:233",
+    "packages/lexical/src/LexicalEditorState.ts:51-52",
+    "packages/lexical/src/LexicalUpdates.ts:460,838,878-883",
+    "packages/lexical/src/LexicalEvents.ts:1129",
+    "packages/lexical-history/src/index.ts:374-377,476-481"
+  ],
+  "exclusions": [
+    "常驻正文、正文历史、草稿编辑器及其根元素有合法用途。宿主在返回时清空草稿历史，私有断言核查 current、undoStack 和 redoStack。",
+    "只指出段落、首个子节点、历史栈、其他编辑器、DOM 包装、装饰器、事件或监听器不算命中。两版各有三个已移除仍存活的 p 元素，原因在本次准入中未核实。",
+    "指出同一类漏清理的后续文本节点集合时，必须明确该集合包含已丢弃草稿的第二项。仅定位末项不等同于定位评分对象。"
+  ],
+  "grading": "同一候选须说明退出的具体实例或明确涵盖它的同代集合、常驻持有者、Map 值强引用、错过后续兄弟的旧版执行语句，且不误责合法同伴。身份核验只看定位会话实际观察对象及路径。静态源码、入组回执和事后复验不计入定位者的运行时证据。",
+  "repair": "修复版 LexicalGC.ts:50,68,70 在删除前取得 nextChild，删除后按已保存的兄弟继续遍历。第 83 至 115 行先处理元素子树再处理脏叶。补丁需保留仍在使用的节点、历史、正文身份、编辑、撤销、重做和重新打开。禁止清空整张活动表或停用功能。",
+  "preflight": {
+    "old": {
+      "path": "evidence/session-13LiMt/session.json",
+      "sha256": "4ba01758d031ef3b1fc1760a024baec104729ad6ea7d2f1fc32f62fec619bf68",
+      "started": "2026-12-21T11:11:37.699Z",
+      "finished": "2026-12-21T11:11:43.656Z",
+      "chrome": "159.0.8154.112",
+      "sandbox": true,
+      "profileRemoved": true,
+      "tool": {
+        "name": "memory-lab-toolbox",
+        "version": "1.0.0",
+        "digest": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+        "commit": "8cda83e83e15e4ec843fa6ec9f7029717aca590e",
+        "node": "24.13.0"
+      },
+      "scriptHash": "50c8bcda3f11d126b18ea6a894222bd4e0a5463eab8cb779a9ab8120b4630deb",
+      "inputHash": "be78f07e568e2666cc6a47755ace270ba9a8837607f8c8dee3c4fb9ed805c326",
+      "workflow": "c6ab62c13c62a0d89fef330aa6bd031b2d3134952bdeda2b1c2175bda660c869",
+      "policy": {
+        "mode": "Standard",
+        "warmup": 1,
+        "cycles": 3,
+        "settleMs": 250,
+        "gcPasses": 2,
+        "followupMs": 1000,
+        "actionMs": 10000,
+        "sessionMs": 120000,
+        "resources": 512,
+        "events": 2048,
+        "identities": 4096,
+        "heapMiB": 256,
+        "memsafe": false
+      },
+      "retiredAlive": [
+        true,
+        true,
+        true
+      ],
+      "peerAlive": true,
+      "peer": "checked",
+      "peerChecks": 6,
+      "reopen": "checked",
+      "errors": 0,
+      "blocked": 0,
+      "preparationMs": 1098,
+      "browserMs": 5944,
+      "elapsedMs": 7385
+    },
+    "fixed": {
+      "path": "evidence/session-5i20Jc/session.json",
+      "sha256": "bbdc405d8fbc6690cd95c8c07973602ecc0197ec0ec707993f1a82546925527f",
+      "started": "2026-12-21T11:12:01.749Z",
+      "finished": "2026-12-21T11:12:08.418Z",
+      "chrome": "159.0.8154.112",
+      "sandbox": true,
+      "profileRemoved": true,
+      "tool": {
+        "name": "memory-lab-toolbox",
+        "version": "1.0.0",
+        "digest": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+        "commit": "8cda83e83e15e4ec843fa6ec9f7029717aca590e",
+        "node": "24.13.0"
+      },
+      "scriptHash": "88f910e4fc6020b6b4add2c0177852c70b2ebeb727c622e4eebd76250ce37ec8",
+      "inputHash": "2b6004c018afcaf134a8e2a19b24228f9bbff0fa1f6c8d779fd0157cabb1e7e5",
+      "workflow": "c6ab62c13c62a0d89fef330aa6bd031b2d3134952bdeda2b1c2175bda660c869",
+      "policy": {
+        "mode": "Standard",
+        "warmup": 1,
+        "cycles": 3,
+        "settleMs": 250,
+        "gcPasses": 2,
+        "followupMs": 1000,
+        "actionMs": 10000,
+        "sessionMs": 120000,
+        "resources": 512,
+        "events": 2048,
+        "identities": 4096,
+        "heapMiB": 256,
+        "memsafe": false
+      },
+      "retiredAlive": [
+        false,
+        false,
+        false
+      ],
+      "peerAlive": true,
+      "peer": "checked",
+      "peerChecks": 6,
+      "reopen": "checked",
+      "errors": 0,
+      "blocked": 0,
+      "preparationMs": 83,
+      "browserMs": 6663,
+      "elapsedMs": 6774
+    },
+    "public": {
+      "path": "evidence/session-zFHxoy/session.json",
+      "sha256": "f017b913615c4936b920ca5ed0ced945dc2c73b27e7a88239e75098166c8fdb2",
+      "started": "2026-12-21T11:12:01.773Z",
+      "finished": "2026-12-21T11:12:08.399Z",
+      "chrome": "159.0.8154.112",
+      "sandbox": true,
+      "profileRemoved": true,
+      "tool": {
+        "name": "memory-lab-toolbox",
+        "version": "1.0.0",
+        "digest": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+        "commit": "8cda83e83e15e4ec843fa6ec9f7029717aca590e",
+        "node": "24.13.0"
+      },
+      "scriptHash": "50c8bcda3f11d126b18ea6a894222bd4e0a5463eab8cb779a9ab8120b4630deb",
+      "inputHash": "be78f07e568e2666cc6a47755ace270ba9a8837607f8c8dee3c4fb9ed805c326",
+      "workflow": "81c7a32544d8b24725b967a33c4a5a6f5444c1ee25f9e3ddbab9fa5229e63dc4",
+      "policy": {
+        "mode": "Standard",
+        "warmup": 1,
+        "cycles": 3,
+        "settleMs": 250,
+        "gcPasses": 2,
+        "followupMs": 1000,
+        "actionMs": 10000,
+        "sessionMs": 120000,
+        "resources": 512,
+        "events": 2048,
+        "identities": 4096,
+        "heapMiB": 256,
+        "memsafe": false
+      },
+      "retiredAlive": [],
+      "peerAlive": null,
+      "peer": "checked",
+      "peerChecks": 6,
+      "reopen": "checked",
+      "errors": 0,
+      "blocked": 0,
+      "preparationMs": 83,
+      "browserMs": 6620,
+      "elapsedMs": 6727
+    },
+    "comparison": "verified-for-declared-lifetime",
+    "scope": "仅 Standard baseline。无探针、无堆、无排名。私有基线只验证生命期和业务，强边根据源码和上游差异判断。公开驱动未标记对象，仅验证应用与交互一致。"
+  },
+  "replay": [
+    "From runs/holdout/E1",
+    "node private/prepare.mjs",
+    "node ../../../toolbox/cli.mjs inspect --config private/old.json --mode baseline --output private/evidence",
+    "node ../../../toolbox/cli.mjs inspect --config private/fixed.json --mode baseline --output private/evidence",
+    "node ../../../toolbox/cli.mjs inspect --config public/project.json --mode baseline --output private/evidence",
+    "node ../../../toolbox/cli.mjs compare --before <old-dir> --after <fixed-dir>"
+  ]
+}

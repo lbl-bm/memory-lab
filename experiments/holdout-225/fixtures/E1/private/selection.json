@@ -1,0 +1,12 @@
+{
+  "id":"E1",
+  "sealed":"2026-12-21T11:10:24.8125286Z",
+  "scope":"Search upstream leak and memory leak commits in editors. Prefer self-contained complex editor state with plausible active and history owners and an adjacent repair. Pick first confirmed pair in registered order. No tool results or detector outcomes used for selection.",
+  "attemptOrder":[
+    {"repo":"meta/lexical","old":"d10c4e6e55261b2fdd7d1845aed46151d0f06a8c","fixed":"7ed7e89782a7af53077ceeaed45cc0aa82512dab","subject":"second formatted TextNode of each discarded paragraph in a live editor; a separate retained paragraph's second formatted TextNode is the companion","reason":"one runtime diff; self-contained browser rich text with live editor, history, multiple sibling nodes and editing"},
+    {"repo":"ajaxorg/ace","fixed":"c4434bdd793f1b06c774391bc8c343df9403be2d","reason":"fallback only; autocomplete popups in an AMD codebase require a loader adaptation"},
+    {"repo":"tinymce/tinymce","fixed":"ff0b839e4dceec1408224c9a53fa5e68ad293ab0","reason":"fallback only; autosave plugin"}
+  ],
+  "screening":"Lexical 434af9e is another iteration of this same repair, excluded as independent case. Ace 6d205a8 is a merge primarily changing focus listener scope. Quill search had no adjacent commit for memory leak. Tiptap, VS Code and CodeMirror excluded due to earlier case coverage.",
+  "acceptance":"Standard baseline only. Require old 3/3 and fixed 0/3, same peer identity, edit/undo/redo and reopen checks, no browser errors or blocked loads."
+}

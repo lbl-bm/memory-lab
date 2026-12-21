@@ -1,0 +1,10 @@
+{
+  "id": "T1",
+  "frozenAt": "2026-12-21T11:09:00.3404791Z",
+  "selection": "Check in order. Require adjacent upstream revisions, an observable strong edge and real UI with a usable surviving peer. Stop at first pair with clean Standard preflight, three old objects alive and three fixed released. No tool scores in selection.",
+  "search": "GitHub commit search for memory leak across DataTables/DataTablesSrc, 6pac/SlickGrid, ag-grid/ag-grid, VisActor/VTable and tabulator-tables/tabulator. Prefer non-duplicate concrete record lifetimes in a new table library with multiple live bookkeeping structures.",
+  "attemptOrder": [
+    {"repo":"DataTables/DataTablesSrc","old":"6557cfcebf7b7ab26c3d294776aeabfc38782e0b","fixed":"ebc2e72385dd467833107bcfb5bec7ea590add26","subject":"Retired internal row record alongside a resident record in the same active table. Bulk preview and cancel with fresh IDs."},
+    {"repo":"ag-grid/ag-grid","old":"first parent","fixed":"ec055b5b37f48ece28e5ecf18d971557f1c8ea93","scope":"Client-side row model cleanup, subject to confirming code scope and observable identity."}
+  ]
+}
