@@ -1,0 +1,115 @@
+{
+  "format": "holder-plan/1",
+  "claims": [
+    {
+      "id": "preview-name",
+      "anchor": "window",
+      "path": [
+        "Tabulator",
+        "@base",
+        "@base",
+        "@base",
+        "registry",
+        "tables",
+        "1",
+        "columnManager",
+        "columnsByField",
+        "name",
+        "cells",
+        "@items",
+        "row"
+      ],
+      "source": {
+        "file": "tabulator/src/js/core/column/Column.js",
+        "line": 842
+      }
+    },
+    {
+      "id": "preview-count",
+      "anchor": "window",
+      "path": [
+        "Tabulator",
+        "@base",
+        "@base",
+        "@base",
+        "registry",
+        "tables",
+        "1",
+        "columnManager",
+        "columnsByField",
+        "count",
+        "cells",
+        "@items",
+        "row"
+      ],
+      "source": {
+        "file": "tabulator/src/js/core/column/Column.js",
+        "line": 842
+      }
+    },
+    {
+      "id": "current-rows",
+      "anchor": "window",
+      "path": [
+        "Tabulator",
+        "@base",
+        "@base",
+        "@base",
+        "registry",
+        "tables",
+        "1",
+        "rowManager",
+        "rows",
+        "@items"
+      ],
+      "source": {
+        "file": "tabulator/src/js/core/RowManager.js",
+        "line": 270
+      }
+    },
+    {
+      "id": "shown-rows",
+      "anchor": "window",
+      "path": [
+        "Tabulator",
+        "@base",
+        "@base",
+        "@base",
+        "registry",
+        "tables",
+        "1",
+        "rowManager",
+        "displayRows",
+        "@items",
+        "@items"
+      ],
+      "source": {
+        "file": "tabulator/src/js/core/RowManager.js",
+        "line": 274
+      }
+    },
+    {
+      "id": "peer-column",
+      "anchor": "window",
+      "path": [
+        "Tabulator",
+        "@base",
+        "@base",
+        "@base",
+        "registry",
+        "tables",
+        "0",
+        "columnManager",
+        "columnsByField",
+        "name",
+        "cells",
+        "@items",
+        "row"
+      ],
+      "source": {
+        "file": "tabulator/src/js/core/column/Column.js",
+        "line": 842
+      }
+    }
+  ]
+}
