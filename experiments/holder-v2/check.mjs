@@ -5,6 +5,7 @@ import {directory,root,parse,read,save,digest,ms,buildInfo} from '../../toolbox/
 import {policy,prepare,project,runSession} from '../../toolbox/run.mjs';
 import {compare,verifySession,summary} from '../../toolbox/review.mjs';
 import {freezePlan,inspectPaths,reconcile} from './paths.mjs';
+import {inspectBindings} from './bound.mjs';
 
 const intake=read(join(import.meta.dirname,'intake.json'));
 export async function capture(p,claims,parent,mode='baseline',onConsole) {
@@ -26,9 +27,13 @@ export async function capture(p,claims,parent,mode='baseline',onConsole) {
     prepared.scenario={...prepared.scenario,async action(page,cycle){
       if (cycle===policy.cycles+1) {
         const start=performance.now();
-        const handle=original.anchors?await page.evaluateHandle(original.anchors):null;
-        try {observed=await page.evaluate(inspectPaths,{anchors:handle??{},claims:paths});}
-        finally {await handle?.dispose();}
+        if(paths.some(c=>c.path.at(-1).startsWith('@bound'))) {
+          observed=await inspectBindings(page,original.anchors,paths);
+        } else {
+          const handle=original.anchors?await page.evaluateHandle(original.anchors):null;
+          try {observed=await page.evaluate(inspectPaths,{anchors:handle??{},claims:paths});}
+          finally {await handle?.dispose();}
+        }
         wall=ms(start);
       }
       return original.action(page,cycle);
@@ -57,7 +62,8 @@ export async function paired({before,fixed,claims,folder,repeats=3,mode='baselin
   assert(['baseline','heap'].includes(mode));
   const out=directory(folder,'check-');
   const inputs={format:'holder-check/1',tool:buildInfo(),claims,mode,repeats,chrome:intake.chrome,
-    verifier:digest(join(import.meta.dirname,'paths.mjs')),driver:digest(import.meta.filename)};
+    verifier:digest(join(import.meta.dirname,'paths.mjs')),bindingReader:digest(join(import.meta.dirname,'bound.mjs')),
+    driver:digest(import.meta.filename)};
   save(join(out,'plan.json'),inputs);
   const rows=[],profiles=new Set(),isolates=new Set();
   for(const instrument of [false,true]) for(let round=1;round<=repeats;round++) {

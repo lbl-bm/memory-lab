@@ -27,7 +27,7 @@ for(const instrument of [false,true]) for(let round=1;round<=3;round++) {
       });
       let strict=true,rejection=null;
       try {verifySession(dir);} catch(e){strict=false;rejection=String(e.message).slice(0,180);}
-      const control=rows.find(row=>row.kind===kind);
+      const control=rows.find(row=>row.kind===kind && row.revision);
       if(control)assert.equal(control.revision,server.hash);
       assert(!profiles.has(r.profile)&&!isolates.has(r.isolate));
       profiles.add(r.profile);isolates.add(r.isolate);
@@ -38,7 +38,13 @@ for(const instrument of [false,true]) for(let round=1;round<=3;round++) {
         checks:observed?reconcile(observed,r.facts):null};
       save(join(out,'row-'+rows.length+'.json'),row);rows.push(row);
       console.log(kind,round,instrument,row.summary.retained,'strict',strict,'console',r.consoleErrors);
+    } catch(e) {
+      const failure={kind,round,instrument,strict:false,reason:String(e.message).split('\n')[0].slice(0,130)};
+      save(join(out,'row-'+rows.length+'.json'),failure);
+      rows.push(failure);
+      console.error(failure);
     } finally {await server.close();}
   }
 }
 save(join(out,'results.json'),{id:'V1',scope:'diagnostic',claims,rows});
+if (rows.some(row=>!row.strict)) process.exitCode=2;

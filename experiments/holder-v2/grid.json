@@ -1,0 +1,117 @@
+{
+  "format": "holder-plan/1",
+  "claims": [
+    {
+      "id": "factory",
+      "anchor": "element:inventory",
+      "path": [
+        "options",
+        "columnApi",
+        "columnModel",
+        "columnFactory",
+        "destroyFunctions",
+        "@items",
+        "@boundArg:0"
+      ],
+      "source": {
+        "file": "community-modules/core/src/ts/columns/columnFactory.ts",
+        "line": 247
+      }
+    },
+    {
+      "id": "stock-visibility",
+      "anchor": "element:inventory",
+      "path": [
+        "options",
+        "columnApi",
+        "columnModel",
+        "primaryColumnsMap",
+        "stock",
+        "eventService",
+        "allSyncListeners",
+        "@get:visibleChanged",
+        "@set",
+        "@boundThis"
+      ],
+      "source": {
+        "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+        "line": 158
+      }
+    },
+    {
+      "id": "inbound-visibility",
+      "anchor": "element:inventory",
+      "path": [
+        "options",
+        "columnApi",
+        "columnModel",
+        "primaryColumnsMap",
+        "inbound",
+        "eventService",
+        "allSyncListeners",
+        "@get:visibleChanged",
+        "@set",
+        "@boundThis"
+      ],
+      "source": {
+        "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+        "line": 158
+      }
+    },
+    {
+      "id": "total-visibility",
+      "anchor": "element:inventory",
+      "path": [
+        "options",
+        "columnApi",
+        "columnModel",
+        "primaryColumnsMap",
+        "total",
+        "eventService",
+        "allSyncListeners",
+        "@get:visibleChanged",
+        "@set",
+        "@boundThis"
+      ],
+      "source": {
+        "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+        "line": 158
+      }
+    },
+    {
+      "id": "name-visibility",
+      "anchor": "element:inventory",
+      "path": [
+        "options",
+        "columnApi",
+        "columnModel",
+        "primaryColumnsMap",
+        "name",
+        "eventService",
+        "allSyncListeners",
+        "@get:visibleChanged",
+        "@set",
+        "@boundThis"
+      ],
+      "source": {
+        "file": "community-modules/core/src/ts/entities/providedColumnGroup.ts",
+        "line": 158
+      }
+    },
+    {
+      "id": "active-column-tree",
+      "anchor": "element:inventory",
+      "path": [
+        "options",
+        "columnApi",
+        "columnModel",
+        "primaryColumnTree",
+        "@items"
+      ],
+      "source": {
+        "file": "community-modules/core/src/ts/columns/columnModel.ts",
+        "line": 317
+      }
+    }
+  ]
+}

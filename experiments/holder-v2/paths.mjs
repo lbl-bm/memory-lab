@@ -8,11 +8,13 @@ export function freezePlan(plan,oldRoot) {
   assert(Array.isArray(plan.claims) && plan.claims.length>=2 && plan.claims.length<=8);
   const tags=new Set(), paths=new Set();
   return plan.claims.map(({id,anchor,path,source})=>{
-    for(const name of [id,anchor]) assert.match(name,/^[\w-]{1,60}$/);
+    assert.match(id,/^[\w-]{1,60}$/);
+    assert.match(anchor,/^(?:element:)?[\w-]{1,60}$/);
     assert(!tags.has(id));tags.add(id);
     assert(Array.isArray(path) && path.length>=1 && path.length<=16);
     for(const key of path) {
-      assert.match(key,/^(?:@(base|items|keys|values|set|props)|[\w$.-]{1,100})$/);
+      assert.match(key,/^(?:@(base|items|keys|values|set|props|get:[\w.-]{1,100}|boundThis|boundArg:\d{1,2})|[\w$.-]{1,100})$/);
+      if(key.startsWith('@bound'))assert.equal(key,path.at(-1));
       assert(!/^(?:__ml|__proto__$|constructor$|prototype$)/.test(key));
     }
     const k=JSON.stringify([anchor,path]);
@@ -28,8 +30,9 @@ export function freezePlan(plan,oldRoot) {
 
 // Serialized into the renderer. Operate synchronously, after the final sample.
 // Do not return a JS object from the application or enumerate arbitrary key names in the result.
-export function inspectPaths({anchors,claims,refs=globalThis.__mlRouteRefs}) {
+export function inspectPaths({anchors,claims,refs=globalThis.__mlRouteRefs,collect=false}) {
   const values=refs.map(ref=>ref.deref());
+  const pending=[];
   const rows=[];
   const object=x=>x!==null && (typeof x==='object'||typeof x==='function');
   const own=(obj,key)=>{
@@ -57,7 +60,16 @@ export function inspectPaths({anchors,claims,refs=globalThis.__mlRouteRefs}) {
       }
       const step=path[depth];
       visited.add(x);
-      if(step==='@base') visit(Object.getPrototypeOf(x),depth+1,positions);
+      if(step.startsWith('@bound')) {
+        if(!collect || typeof x!=='function')throw Error('unsupported');
+        if(pending.length>=160)throw Error('limit');
+        pending.push({id,fn:x,step,positions});
+      }
+      else if(step.startsWith('@get:')) {
+        const key=step.slice(5);
+        if(Map.prototype.has.call(x,key))visit(Map.prototype.get.call(x,key),depth+1,positions);
+      }
+      else if(step==='@base') visit(Object.getPrototypeOf(x),depth+1,positions);
       else if(step[0]!=='@') visit(own(x,step),depth+1,positions);
       else {
         const each=(value,i)=>visit(value,depth+1,[...positions,i]);
@@ -84,7 +96,8 @@ export function inspectPaths({anchors,claims,refs=globalThis.__mlRouteRefs}) {
       visited.delete(x);
     }
     try {
-      const origin=anchor==='window'?globalThis:own(anchors,anchor);
+      const origin=anchor==='window'?globalThis:anchor.startsWith('element:')?
+        document.getElementById(anchor.slice(8)):own(anchors,anchor);
       if(!object(origin)) throw Error('unavailable-anchor');
       visit(origin,0,[]);
     } catch(e) {
@@ -93,7 +106,8 @@ export function inspectPaths({anchors,claims,refs=globalThis.__mlRouteRefs}) {
     }
     rows.push({id,problem,visits,matches:problem?[]:matches});
   }
-  return {alive:values.map(object),rows,elapsedMs:performance.now()-start};
+  const report={alive:values.map(object),rows,elapsedMs:performance.now()-start};
+  return collect?{report,pending,values}:report;
 }
 
 export function reconcile(observed,facts) {
