@@ -1,0 +1,3255 @@
+{
+  "frozen": "225a659f71cf97bfd48685f699ec8757e68e7913",
+  "protocol": "fe42718c8667171a749631149b9db34e2a8637277ff94bdb677921c56250e954",
+  "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.112",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 65,
+  "failures": [
+    {
+      "sha": "2a8a8ac3923bd89d4ada717f997863d2d1c199df8fe4b6bb604e1e1c3cb82759",
+      "stage": "start",
+      "mode": "baseline",
+      "chrome": null,
+      "cleanupConfirmed": false,
+      "profileRecorded": false
+    },
+    {
+      "sha": "f8796b58381921906bfa78351aa1869ef5d16cee23496670210d2417fed904a4",
+      "stage": "action",
+      "mode": "heap",
+      "chrome": "159.0.8154.112",
+      "cleanupConfirmed": true,
+      "profileRecorded": true
+    },
+    {
+      "sha": "cc911a821830207465f095b6c64c83332d2c9ca53b875a92cce5aaf0ef539138",
+      "stage": "action",
+      "mode": "baseline",
+      "chrome": "159.0.8154.112",
+      "cleanupConfirmed": true,
+      "profileRecorded": true
+    },
+    {
+      "sha": "6528d2ec148685deb7d34469e4ec406057d85abcc24d708cec7407de0c89a7b6",
+      "stage": "action",
+      "mode": "heap",
+      "chrome": "159.0.8154.112",
+      "cleanupConfirmed": true,
+      "profileRecorded": true
+    }
+  ],
+  "arms": {
+    "A": {
+      "n": 9,
+      "first": 9,
+      "top3": 9,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 9,
+      "medianMs": 89372,
+      "medianToolMs": 0,
+      "medianBuildMs": 244,
+      "medianRetestMs": 6219,
+      "medianEndToEndMs": 98323,
+      "complete": 9
+    },
+    "B": {
+      "n": 9,
+      "first": 9,
+      "top3": 9,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 9,
+      "medianMs": 106583,
+      "medianToolMs": 24822,
+      "medianBuildMs": 221,
+      "medianRetestMs": 5897,
+      "medianEndToEndMs": 115078,
+      "complete": 9
+    },
+    "C": {
+      "n": 9,
+      "first": 9,
+      "top3": 9,
+      "peerBlame": 0,
+      "verified": 6,
+      "repairs": 9,
+      "medianMs": 133865,
+      "medianToolMs": 32571,
+      "medianBuildMs": 261,
+      "medianRetestMs": 6068,
+      "medianEndToEndMs": 142598,
+      "complete": 9
+    }
+  },
+  "paired": {
+    "B-A": {
+      "medianPairedMs": 28228,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 3,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 3,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 0,
+        "win": 0,
+        "tie": 3,
+        "loss": 0
+      }
+    },
+    "C-A": {
+      "medianPairedMs": 45100,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 3,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 3,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 6,
+        "win": 2,
+        "tie": 1,
+        "loss": 0
+      }
+    },
+    "C-B": {
+      "medianPairedMs": 23396,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 3,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 3,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 6,
+        "win": 2,
+        "tie": 1,
+        "loss": 0
+      }
+    }
+  },
+  "passed": [
+    "T1",
+    "X1"
+  ],
+  "studies": [
+    {
+      "id": "T1",
+      "controls": {
+        "old": {
+          "file": "controls/pair-KQe2LI/session-a5iKr4/session.json",
+          "sha": "f51d8553551295d2525133eaaaf620b4d93250097c7dc7a856dc87c9caa10c8f",
+          "script": "5a037edc50abee0c7a6b2f715b941c79e6a2011ffd2db5c90ef9b5b15fb235fa",
+          "ms": 5713
+        },
+        "fixed": {
+          "file": "controls/pair-KQe2LI/session-EO374p/session.json",
+          "sha": "50acd99cd9f338e57736950a18e1f6613b128f634533a9196654b90a07fceb2f",
+          "script": "2c9991501247c1c35682e3d8c908a0977363896ac29458339cdc5603725e128a",
+          "ms": 5645
+        },
+        "key": "dc25cbfc5f49a0e78c461de4daffd3bd5731c6aa40ccadfa887ada8873ffa468"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-MnWv6I",
+          "sha": "07fa244ad0adc517068ac311fe909c6c7e8cf96343cc72af8ecc2d3b1f495268",
+          "services": 2,
+          "groups": 1,
+          "cost": 21441
+        },
+        {
+          "round": 2,
+          "session": "session-3NSyl6",
+          "sha": "aa4edc788a4a735e2cfa3ce47b5e0937fb675227eabdfb644f0f32f9ff4110fb",
+          "services": 2,
+          "groups": 1,
+          "cost": 8423
+        },
+        {
+          "round": 3,
+          "session": "session-VZxpSW",
+          "sha": "ba37ce673feae37dff6029e9360b0174dc96047948e21a27a045c35512175947",
+          "services": 2,
+          "groups": 1,
+          "cost": 8370
+        }
+      ],
+      "records": [
+        {
+          "alias": "4c245eab87",
+          "arm": "A",
+          "round": 1,
+          "sha": "2712f3d1ac52118cd8ea922fc2d84df62adfb527a13ea96cbafc24c1119ccb52",
+          "log": "cd739a0ef8750432ed1b9cc7ba12bd6cb911b321ba569050b5444a4ba1582ecb",
+          "at": "2026-12-21T11:17:41.041Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "以 B103 为例并明确推断各批四行均受影响，覆盖抽样行。准确指出 1072 写入 aIds、7917 删除 aoData 时漏删对应键。",
+          "proof": false,
+          "review": "仅源码",
+          "ms": 60730,
+          "toolMs": 0,
+          "reads": 9,
+          "bytes": 23205,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5857,
+            "buildMs": 142,
+            "receipt": "d84d4d23daecabefbe17799fc378af04f8cb2909dcf96c5cb78498ed24f14135",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "d88a0c5e4dadcd15e73d6ddf58f1320e9c4df0c04c630714ae0f2cfba5348222"
+          }
+        },
+        {
+          "alias": "1f570b26bf",
+          "arm": "A",
+          "round": 2,
+          "sha": "adbef6f07eb1504b24f4d6ac338de684d68fae4e9489e0faf2ef76e7ae298f9e",
+          "log": "6b711c5f9bb785a8c28ed34fff3bd0b373836280386d3a82ac292650aa3c06cb",
+          "at": "2026-12-21T11:22:15.689Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "以首批为例并明确推断每轮四个旧行都会保留，覆盖抽样行。1072 写入 aIds 后在 7917 删行时遗漏解除对应引用，清理范围正确。",
+          "proof": false,
+          "review": "仅源码",
+          "ms": 94638,
+          "toolMs": 0,
+          "reads": 7,
+          "bytes": 17550,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5820,
+            "buildMs": 166,
+            "receipt": "d242a45088787a79f4a9a20102e610de151b8eeeedc6035989ae51cb6454c870",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "d88a0c5e4dadcd15e73d6ddf58f1320e9c4df0c04c630714ae0f2cfba5348222"
+          }
+        },
+        {
+          "alias": "c14df14704",
+          "arm": "A",
+          "round": 3,
+          "sha": "172ba1813dfd8928ded400564ea5991187016936b95ffe47a88b850e0808bc74",
+          "log": "c4c054648cebfa6f468ba193219257b5c339d801133bf6ba0eff5fe4521a1ae3",
+          "at": "2026-12-21T11:24:23.966Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确覆盖每批四个预览行模型。1072 按单号写入 aIds，7917 删除后仍留旧键，区分了合法常驻映射。",
+          "proof": false,
+          "review": "仅源码",
+          "ms": 63375,
+          "toolMs": 0,
+          "reads": 8,
+          "bytes": 23057,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5860,
+            "buildMs": 167,
+            "receipt": "7165987bb8a8a94938f0d8117de3bf69e8874426dc06089f593a17d688a8885a",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "8c6f12e61100500e4a2fe87cccfe9277de730ad7686ab84f97d8698a40941a6e"
+          }
+        },
+        {
+          "alias": "2dfa5903fe",
+          "arm": "B",
+          "round": 1,
+          "sha": "84db1485a4fbd186112aed5c9d02a50e8b8c6a25db37ca212c937096e647b443",
+          "log": "9d3b2b860b4b5866ff14635b1d49e959a7e19694524fb6ad456b48b8de5a9cf3",
+          "at": "2026-12-21T11:18:03.996Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "以 B404 行模型为例。理由指出各批四个新 ID 的旧映射均保留，覆盖抽样行。1072 登记和 7917 删除时漏清 aIds 的解释正确。仅认可源码定位。",
+          "proof": false,
+          "review": "两份默认报告均直接显示 aIds.B404 指向旧行，未核对指定的三代 B201、B301、B401。",
+          "ms": 105126,
+          "toolMs": 40358,
+          "reads": 10,
+          "bytes": 20643,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "221e6717ec5518c592942b6f260a266be790a3178f553f64589afa03c14ff731",
+              "elapsedMs": 18882
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5833,
+            "buildMs": 169,
+            "receipt": "6bb5a360b3127ff47de3abf3db71ca988c3372bb97db2e017c66ecd4a84a46cc",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "a7ff98cfaeb2e7b470c82c550db784bf3f323446780c72fa936faaa5fec8aa14"
+          }
+        },
+        {
+          "alias": "08a0ce5607",
+          "arm": "B",
+          "round": 2,
+          "sha": "86e769930d3f82ada3991ae890eedf7e2ebd1f6af99ae5983073715d046894cc",
+          "log": "242e025362e560e68a989a7fb8aebd302515a3cf04cbf9d51bb744b3d86b307f",
+          "at": "2026-12-21T11:19:55.911Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确把 B404 的行模型分析推及其他批次 B 行。1072 将行写入常驻 aIds，7917 只移除 aoData，指明按实际移除行清理。",
+          "proof": false,
+          "review": "两份默认报告均直接显示 aIds.B404 指向旧行，未核对指定的三代 B201、B301、B401。",
+          "ms": 94766,
+          "toolMs": 19409,
+          "reads": 9,
+          "bytes": 20504,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "851d4625d5752ae493bc92b68f203942aa924fd0923bc4cc8d4d122d76dd5e83",
+              "elapsedMs": 10950
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5790,
+            "buildMs": 182,
+            "receipt": "4c17c52f41e454b74be539a0f80d3b5329cb69aa8ca28b64ff6760d616190ffd",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "14b2527b51dbad5a8fcbe85abdc6eb8d1f1627674616b386b90ac457c9763d7e"
+          }
+        },
+        {
+          "alias": "9f2c7464f4",
+          "arm": "B",
+          "round": 3,
+          "sha": "8e3a0ccb5db1b9d9f9539cc804611dfffbb50d3fd5f00ca304341bb2a82a66f6",
+          "log": "c921954f482f952e5331a2f0d4b49820a82c70778b2137ad30544f25be51cf54",
+          "at": "2026-12-21T11:24:20.823Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "以 B404 行模型为例。理由将 1072 的按单号登记、7917 的删行遗漏和后续批次不覆盖旧键明确用于每个预览行，覆盖抽样行。仅认可源码定位。",
+          "proof": false,
+          "review": "两份默认报告均直接显示 aIds.B404 指向旧行，未核对指定的三代 B201、B301、B401。",
+          "ms": 100791,
+          "toolMs": 31158,
+          "reads": 10,
+          "bytes": 19771,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "f635b0d51b3eeeb2ecb7c2bb247a2400185716ce7b70ab488488cb39e54bf541",
+              "elapsedMs": 22750
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5889,
+            "buildMs": 186,
+            "receipt": "0e730b002f443dfb9f97c423a3979fab1b8ca8e900680f78f1b3bf4e86c7cb69",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "9ed0bc09fc372ce74cb19486d2bbba8c44756dddbde822ffd4e7c90584a444b4"
+          }
+        },
+        {
+          "alias": "98fc1d5617",
+          "arm": "C",
+          "round": 1,
+          "sha": "d263f88fac6c421f3cbff996758c6be7f50851c66de91b2f71233124235e806f",
+          "log": "53afa15fbc060ac9386a617dcfd851961d88ed2085c3d7cba28626cecf22afaf",
+          "at": "2026-12-21T11:19:32.119Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确指认三代抽样行，与 B404 示例分开。说明 1072 写入 aIds 及 7917 仅移除 aoData，提出只清理指向被删对象的键。",
+          "proof": true,
+          "review": "三堆跟踪和另一会话的身份检查均分别命中 aIds.B201、B301、B401。aoData 只命中同伴。",
+          "ms": 105469,
+          "toolMs": 38709,
+          "reads": 11,
+          "bytes": 19614,
+          "calls": [
+            "services",
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "8"
+                ],
+                "peer": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "0"
+                ]
+              },
+              "status": "observed",
+              "sha": "acdd2bf34b53af497f26a685952539f77760fe6054f3e76198843c080532e85e",
+              "elapsedMs": 11302,
+              "slots": [
+                9,
+                17,
+                25
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 149239,
+                  "edges": [
+                    "table",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B201"
+                  ]
+                },
+                {
+                  "id": 149251,
+                  "edges": [
+                    "table",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B301"
+                  ]
+                },
+                {
+                  "id": 149233,
+                  "edges": [
+                    "table",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B401"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "8"
+                ],
+                "peer": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "0"
+                ],
+                "paths": [
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "@props"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "A101"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B201"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B301"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B401"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aoData",
+                    "@items"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aiDisplayMaster",
+                    "@items"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aiDisplay",
+                    "@items"
+                  ]
+                ]
+              },
+              "status": "observed",
+              "sha": "0f6ba4adec4221780f43e1c05e0234a2253e0a52fe8a78513356823a21937329",
+              "checkMs": 5,
+              "elapsedMs": 5906,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                9,
+                17,
+                25
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      12
+                    ],
+                    [
+                      16
+                    ],
+                    [
+                      20
+                    ],
+                    [
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "id": "p3",
+                  "positions": [
+                    [],
+                    null,
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "id": "p4",
+                  "positions": [
+                    null,
+                    [],
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "id": "p5",
+                  "positions": [
+                    null,
+                    null,
+                    [],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "identity-match",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "identity-match",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5969,
+            "buildMs": 176,
+            "receipt": "c4444f3e7ee6b15fa0ab79ee82924c176c208f3c44368654f4c0ffc67b0b886c",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "7f0e33fe66090ff8771cca59e1f359a6495e92963328b2250780fc319058d071"
+          }
+        },
+        {
+          "alias": "652bbcd1f0",
+          "arm": "C",
+          "round": 2,
+          "sha": "847cbae83eda00b096dbd65692c42d907c0d0c462398e768567f27681d5f3faf",
+          "log": "b78c9ecb2dec72c765aa28c74ece932f21c65bdeeebce527e3723fdde7fa4701",
+          "at": "2026-12-21T11:22:42.173Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确指认三代抽样行及常驻设置中的 aIds 强引用。1072 写入后，7917 和 7927–7929 未清除对应键，保留活跃行的做法正确。",
+          "proof": true,
+          "review": "自选跟踪确认三个身份分别经 aIds.B201、B301、B401 到达。额外 check 在 Chrome 启动时超时，未独立排除竞争路径。",
+          "ms": 164338,
+          "toolMs": 32571,
+          "reads": 11,
+          "bytes": 18924,
+          "calls": [
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "8"
+                ],
+                "peer": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "0"
+                ]
+              },
+              "status": "observed",
+              "sha": "77144655cf347f3ddd0b3ca154791e5aea043064434d8df4c588bbac5112d7e3",
+              "elapsedMs": 13799,
+              "slots": [
+                9,
+                17,
+                25
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 162887,
+                  "edges": [
+                    "table",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B201"
+                  ]
+                },
+                {
+                  "id": 162899,
+                  "edges": [
+                    "table",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B301"
+                  ]
+                },
+                {
+                  "id": 162881,
+                  "edges": [
+                    "table",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B401"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "8"
+                ],
+                "peer": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "0"
+                ],
+                "paths": [
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "@props"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aoData",
+                    "@items"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "A101"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B201"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B301"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B401"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aiDisplay",
+                    "@items"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aiDisplayMaster",
+                    "@items"
+                  ]
+                ]
+              },
+              "status": "inconclusive",
+              "sha": "2a8a8ac3923bd89d4ada717f997863d2d1c199df8fe4b6bb604e1e1c3cb82759",
+              "elapsedMs": 10289,
+              "reason": "Timeout"
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5863,
+            "buildMs": 181,
+            "receipt": "0a5bdf509d0e2383e33774b9bb636ca928d6ba840554a122c4555ac48baa5bab",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "a7ff98cfaeb2e7b470c82c550db784bf3f323446780c72fa936faaa5fec8aa14"
+          }
+        },
+        {
+          "alias": "fe94c72d25",
+          "arm": "C",
+          "round": 3,
+          "sha": "4d7fb7b974b61239715baf95cd734edf0402a7f2558a8ae05bde0ccbec6a23cf",
+          "log": "5c4fb81a9fc2edaa0598a5862a85452c182c28cb736c8c1e035c3e1215d49789",
+          "at": "2026-12-21T11:26:16.048Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确指认三代抽样行。第 1072 行把行模型写进常驻 aIds，第 7917 行删行时遗漏对应键，说明了定向清理。",
+          "proof": true,
+          "review": "跟踪和另一会话的身份检查均命中三代指定行对应的 aIds 键。aoData 仅命中同伴。",
+          "ms": 97823,
+          "toolMs": 25528,
+          "reads": 11,
+          "bytes": 22676,
+          "calls": [
+            "services",
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "8"
+                ],
+                "peer": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "0"
+                ]
+              },
+              "status": "observed",
+              "sha": "a95aab98b395d5c73b7f3098022f9a3acfbe8b5140f951c72c6453d7a13210f8",
+              "elapsedMs": 11086,
+              "slots": [
+                9,
+                17,
+                25
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 162785,
+                  "edges": [
+                    "table",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B201"
+                  ]
+                },
+                {
+                  "id": 162797,
+                  "edges": [
+                    "table",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B301"
+                  ]
+                },
+                {
+                  "id": 162779,
+                  "edges": [
+                    "table",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B401"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "8"
+                ],
+                "peer": [
+                  "receipts",
+                  "context",
+                  "0",
+                  "aoData",
+                  "0"
+                ],
+                "paths": [
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "@props"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aoData",
+                    "@items"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B201"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B301"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "B401"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aIds",
+                    "A101"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aiDisplay",
+                    "@items"
+                  ],
+                  [
+                    "receipts",
+                    "context",
+                    "0",
+                    "aiDisplayMaster",
+                    "@items"
+                  ]
+                ]
+              },
+              "status": "observed",
+              "sha": "1aacdf328054eccb31b0fd595c3088994b7f58658585fa6c7431bdaef86e318e",
+              "checkMs": 5,
+              "elapsedMs": 6010,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                9,
+                17,
+                25
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      12
+                    ],
+                    [
+                      16
+                    ],
+                    [
+                      20
+                    ],
+                    [
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "id": "p3",
+                  "positions": [
+                    [],
+                    null,
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "id": "p4",
+                  "positions": [
+                    null,
+                    [],
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "id": "p5",
+                  "positions": [
+                    null,
+                    null,
+                    [],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "identity-match",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "identity-match",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5925,
+            "buildMs": 209,
+            "receipt": "9525d666ae55c0e1b6f36625951f64d3ba604a28cb42f8feb5ab6661aecccd92",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "d88a0c5e4dadcd15e73d6ddf58f1320e9c4df0c04c630714ae0f2cfba5348222"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 63375,
+          "medianToolMs": 0,
+          "medianBuildMs": 166,
+          "medianRetestMs": 5857,
+          "medianEndToEndMs": 69402
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 100791,
+          "medianToolMs": 31158,
+          "medianBuildMs": 182,
+          "medianRetestMs": 5833,
+          "medianEndToEndMs": 106866
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 105469,
+          "medianToolMs": 32571,
+          "medianBuildMs": 181,
+          "medianRetestMs": 5925,
+          "medianEndToEndMs": 111614
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            44396,
+            128,
+            37416
+          ],
+          "medianPairedMs": 37416,
+          "differenceOfMediansMs": 37416
+        },
+        "C-A": {
+          "byRoundMs": [
+            44739,
+            69700,
+            34448
+          ],
+          "medianPairedMs": 44739,
+          "differenceOfMediansMs": 42094
+        },
+        "C-B": {
+          "byRoundMs": [
+            343,
+            69572,
+            -2968
+          ],
+          "medianPairedMs": 343,
+          "differenceOfMediansMs": 4678
+        }
+      },
+      "gate": true,
+      "delta": {
+        "C-A": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        },
+        "C-B": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        }
+      }
+    },
+    {
+      "id": "E1",
+      "controls": {
+        "old": {
+          "file": "evidence/session-13LiMt/session.json",
+          "sha": "4ba01758d031ef3b1fc1760a024baec104729ad6ea7d2f1fc32f62fec619bf68",
+          "script": "50c8bcda3f11d126b18ea6a894222bd4e0a5463eab8cb779a9ab8120b4630deb",
+          "ms": 7385
+        },
+        "fixed": {
+          "file": "evidence/session-5i20Jc/session.json",
+          "sha": "bbdc405d8fbc6690cd95c8c07973602ecc0197ec0ec707993f1a82546925527f",
+          "script": "88f910e4fc6020b6b4add2c0177852c70b2ebeb727c622e4eebd76250ce37ec8",
+          "ms": 6774
+        },
+        "key": "f59347337baca463c035b75e2b59845641aceb234c1286024db15bfe404bfffa"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-TLqhMU",
+          "sha": "c2ee6c2bba4c42dd8c962d4306f02b66afde3b61907978c9c20949486720b09a",
+          "services": 3,
+          "groups": 1,
+          "cost": 8501
+        },
+        {
+          "round": 2,
+          "session": "session-jNS0XW",
+          "sha": "3975973ee4d3d82b33724d757a73769b80648664466d7ca5237d592da6ea56bc",
+          "services": 3,
+          "groups": 1,
+          "cost": 8443
+        },
+        {
+          "round": 3,
+          "session": "session-gri8ZR",
+          "sha": "abbaa76ebf9d4aeb09709c3f585c02e3edae3520662531830b671e51f4acc315",
+          "services": 3,
+          "groups": 1,
+          "cost": 8543
+        }
+      ],
+      "records": [
+        {
+          "alias": "8a031206de",
+          "arm": "A",
+          "round": 1,
+          "sha": "54c2563108dcebd43b095842208bddb94d29f7972667a5145bdd6c3868f882dd",
+          "log": "3953092c351c75a95d66c8b150bb385266489318d73aa6199bdeba5cff4c3160",
+          "at": "2026-12-21T11:28:49.570Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项给出复用的 draft.editor 经 _editorState._nodeMap 强持有第二个“北厅”TextNode 的路径，说明第 69 行为何停止及删除前保存下一兄弟的清理办法。",
+          "proof": false,
+          "review": "仅源码",
+          "ms": 100115,
+          "toolMs": 0,
+          "reads": 15,
+          "bytes": 47988,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 9213,
+            "buildMs": 226,
+            "receipt": "10a1d4a82757b5992b028a8764c8a32b63118a6b311ca43aa2559ea3ddf59fa0",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ccbbd71e2975b4e22333e0d503314284ad4f6f540c020ccad75e7e9d6acf7809"
+          }
+        },
+        {
+          "alias": "1431191ba0",
+          "arm": "A",
+          "round": 2,
+          "sha": "8044bc4b07939327d1cd40db6818ebd046fde9a99511c1c75ae9c2c1acb95267",
+          "log": "3c377946e231eee4b202e7048097faa78c27ec5f58e44062959a33a36d468734",
+          "at": "2026-12-21T11:29:30.282Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项明确旧草稿“北厅”TextNode 由 draft.editor 当前状态的 _nodeMap 值持有。解释了 LexicalGC.ts 第 67 行删键后第 69 行提前停止，并要求先保存下一兄弟。",
+          "proof": false,
+          "review": "仅源码",
+          "ms": 106765,
+          "toolMs": 0,
+          "reads": 16,
+          "bytes": 63527,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6219,
+            "buildMs": 259,
+            "receipt": "ca67a9d60865ae0a7edc8f04433a209d0e34c8fd766d9ea95713ebb75bcb6209",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ccbbd71e2975b4e22333e0d503314284ad4f6f540c020ccad75e7e9d6acf7809"
+          }
+        },
+        {
+          "alias": "5dcd5b79aa",
+          "arm": "A",
+          "round": 3,
+          "sha": "277df7efd8c7928b593ec04840f22deeab732753a92d716e4a44f2d3ce4110cd",
+          "log": "f60f532fb070d4d337774d21da19d20198d8c1e29a66eece25797fc7fca29165",
+          "at": "2026-12-21T11:33:59.066Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项明确指出旧“北厅”TextNode 是常驻草稿编辑器当前 _nodeMap 的值，说明第 67 行删键后第 69 行终止，后续更新继续复制旧项，提出先取兄弟再清理。",
+          "proof": false,
+          "review": "仅源码",
+          "ms": 106186,
+          "toolMs": 0,
+          "reads": 17,
+          "bytes": 62080,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5936,
+            "buildMs": 244,
+            "receipt": "e6d74728fb6fd26393f5321e80a1de383d94b451da7819c9478bfba4858d9977",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ae946c3eb5502e8d2e7d9f9b3e5aa0d63c39cf622f72d68f9c4e8aa976a25a6e"
+          }
+        },
+        {
+          "alias": "48b0de0339",
+          "arm": "B",
+          "round": 1,
+          "sha": "eb1ecbc12a36fb073bb7581e48ae86d8652871e7d37ff63df092840493c93ab2",
+          "log": "febfb2f286da756b0c4affe88b946609350fdceea17707a7d531d9ce1586f115",
+          "at": "2026-12-21T11:29:09.648Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项定位到草稿第二个“北厅”TextNode 和复用编辑器的 _editorState._nodeMap 值。指出第 69 行查不到已删除的键，遗漏后续兄弟，提出预取兄弟并保留父键检查。",
+          "proof": false,
+          "review": "默认展示指向已移除的 DOM，未核对 Lexical 的节点身份。",
+          "ms": 140330,
+          "toolMs": 19357,
+          "reads": 19,
+          "bytes": 77672,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "a44caea85c88db61c02f3422e0b795aa54f29b2c8e5dcb57f15608f8c4da50b6",
+              "elapsedMs": 10821
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5851,
+            "buildMs": 197,
+            "receipt": "6e1be5b41f12bd4b00c6cb35f7734b05ed8679be55b4e3b895c083ad6cbb18e3",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ccbbd71e2975b4e22333e0d503314284ad4f6f540c020ccad75e7e9d6acf7809"
+          }
+        },
+        {
+          "alias": "d3442efdf2",
+          "arm": "B",
+          "round": 2,
+          "sha": "551818221c6fd2eef452b2f76cdfed19ec666b1e46bf9f96a04171375bd11b6b",
+          "log": "d9ab9345aab97db02536479a011e3c54073690c20e7d438e0cab272864a38606",
+          "at": "2026-12-21T11:31:34.266Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项明确草稿“北厅”TextNode 经当前编辑器状态的 _nodeMap 值存活。指出第 67 至 69 行删键后误停，后续状态克隆保留旧项，并提出先取兄弟再推进。",
+          "proof": false,
+          "review": "默认展示指向已移除的 DOM，未核对 Lexical 的节点身份。",
+          "ms": 129857,
+          "toolMs": 18528,
+          "reads": 17,
+          "bytes": 57699,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "23aa77d865a3d6f1519994d191d97897177edb72f8527595d82e20e2407fccaa",
+              "elapsedMs": 10053
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5897,
+            "buildMs": 256,
+            "receipt": "e10a3cc1f6daad4927f26fa84c3f3cacf40d95e364d0cd2fd10742ddfec8a0b7",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ae946c3eb5502e8d2e7d9f9b3e5aa0d63c39cf622f72d68f9c4e8aa976a25a6e"
+          }
+        },
+        {
+          "alias": "f17b8eee84",
+          "arm": "B",
+          "round": 3,
+          "sha": "6e76cd98f55e1b6fe8740087282039a4d157186ce35d7db8a609c2cdfde24c0d",
+          "log": "8107aff873357ee122ace7168b6f70147bf9379d880d9ea035f9d6ea3e7d78e3",
+          "at": "2026-12-21T11:34:07.662Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第一项单独说明旧“北厅”TextNode 被 draft.editor 的 _nodeMap 持有且随状态复制。明确第 69 行删除后判定失败，提出预取并继续遍历。无需合并第二项 DOM 说明。",
+          "proof": false,
+          "review": "默认展示指向已移除的 DOM，未核对 Lexical 的节点身份。",
+          "ms": 133899,
+          "toolMs": 18732,
+          "reads": 15,
+          "bytes": 50109,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "63297451fdca9fda5e4c07e7cfe0a91eac2d89bb726f158aaf3d53b852983b59",
+              "elapsedMs": 10156
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5980,
+            "buildMs": 221,
+            "receipt": "2c9129a99c866c733b8e575ecba487f520bfd319864beaf4f20f91a8b2aec60a",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ae946c3eb5502e8d2e7d9f9b3e5aa0d63c39cf622f72d68f9c4e8aa976a25a6e"
+          }
+        },
+        {
+          "alias": "b98372f5a0",
+          "arm": "C",
+          "round": 1,
+          "sha": "978e4ef5c694c4efcf694d238783befe744e7e95981a77bc55ca4ede895a146c",
+          "log": "62373c3d68bedc0cc2ee43402c4aa1633342d6faf304451c206a2a0abbada507",
+          "at": "2026-12-21T11:26:39.622Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项区分“北厅”TextNode 和 strong 元素，明确 draft.editor 当前 _nodeMap 按键保留前者。第 69 行因已脱离根而中止的解释成立，提出删除前取兄弟并保留递归。",
+          "proof": false,
+          "review": "跟踪固定 Map 槽位复用了对象。另一次检查确认 strong 元素仍在 DOM 映射中，未确认对应 TextNode。",
+          "ms": 116102,
+          "toolMs": 18784,
+          "reads": 15,
+          "bytes": 45789,
+          "calls": [
+            "mem",
+            "services",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@values:3"
+                ],
+                "peer": [
+                  "article",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@values:3"
+                ]
+              },
+              "status": "inconclusive",
+              "sha": "6528d2ec148685deb7d34469e4ec406057d85abcc24d708cec7407de0c89a7b6",
+              "elapsedMs": 4049,
+              "reason": "reused-subject"
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_rootElement",
+                  "firstElementChild",
+                  "children",
+                  "1"
+                ],
+                "peer": [
+                  "article",
+                  "editor",
+                  "_rootElement",
+                  "firstElementChild",
+                  "children",
+                  "1"
+                ],
+                "paths": [
+                  [
+                    "draft",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_pendingEditorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "undoStack",
+                    "@items",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "redoStack",
+                    "@items",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "current",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@get:root"
+                  ]
+                ]
+              },
+              "status": "observed",
+              "sha": "ac13513a609d648fa65f220c67ea1cb440dbf1ccc9df7b0325cd871bdf1d03c5",
+              "checkMs": 6,
+              "elapsedMs": 6189,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      3
+                    ],
+                    [
+                      5
+                    ],
+                    [
+                      7
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6068,
+            "buildMs": 261,
+            "receipt": "9f9b6a96343bb0b131f9894da8caa33a97fa345e349622a3363c9ca7fea9cc4f",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ccbbd71e2975b4e22333e0d503314284ad4f6f540c020ccad75e7e9d6acf7809"
+          }
+        },
+        {
+          "alias": "7002f21c17",
+          "arm": "C",
+          "round": 2,
+          "sha": "8bf95739e730cf1b81035e55fce4aabc8b404d1c14ab2cdcbf4f5c02189da3ba",
+          "log": "c25f8d069e069c7bf30efe3610b55cb1ec15f2f5c8cbfb2b5426169e7aa86199",
+          "at": "2026-12-21T11:31:48.620Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项明确涵盖旧“北厅”TextNode 和 draft.editor 当前 _nodeMap 的值，准确说明第 67 至 69 行删键后中止及预取下一兄弟。自述追踪的是 strong 元素，静态命中不代表对象身份已核验。",
+          "proof": false,
+          "review": "跟踪与引用核验均选中了 strong 元素。DOM 映射三次命中，但 DOM 元素和判分的 TextNode 是不同对象。",
+          "ms": 157895,
+          "toolMs": 25382,
+          "reads": 18,
+          "bytes": 55730,
+          "calls": [
+            "services",
+            "mem",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_rootElement",
+                  "firstChild",
+                  "firstChild",
+                  "nextSibling"
+                ],
+                "peer": [
+                  "article",
+                  "editor",
+                  "_rootElement",
+                  "firstChild",
+                  "firstChild",
+                  "nextSibling"
+                ]
+              },
+              "status": "observed",
+              "sha": "f11a74cefabdbe8d4415a080e2a0c4cf5b48709d16d7d88d59db1a529ee2d91a",
+              "elapsedMs": 10777,
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 135271,
+                  "edges": [
+                    "1",
+                    "3",
+                    "2",
+                    "4",
+                    "10"
+                  ]
+                },
+                {
+                  "id": 135275,
+                  "edges": [
+                    "1",
+                    "5",
+                    "2",
+                    "4",
+                    "10"
+                  ]
+                },
+                {
+                  "id": 135283,
+                  "edges": [
+                    "1",
+                    "7",
+                    "2",
+                    "4",
+                    "10"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_rootElement",
+                  "firstChild",
+                  "firstChild",
+                  "nextSibling"
+                ],
+                "peer": [
+                  "article",
+                  "editor",
+                  "_rootElement",
+                  "firstChild",
+                  "firstChild",
+                  "nextSibling"
+                ],
+                "paths": [
+                  [
+                    "draft",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "undoStack",
+                    "@items",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "redoStack",
+                    "@items",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "current",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@get:root"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_rootElement"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_editorState",
+                    "_nodeMap",
+                    "@values"
+                  ]
+                ]
+              },
+              "status": "observed",
+              "sha": "c815e724f7d17e7830831ad0fb5ba00fcca8791b4b7d337fbf643d8d505bcfcc",
+              "checkMs": 5,
+              "elapsedMs": 6106,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      3
+                    ],
+                    [
+                      5
+                    ],
+                    [
+                      7
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 10158,
+            "buildMs": 272,
+            "receipt": "a7cafe0e1786bbbcefda9382ae0b059cbd16f609351380fb6396b071e86946fd",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ccbbd71e2975b4e22333e0d503314284ad4f6f540c020ccad75e7e9d6acf7809"
+          }
+        },
+        {
+          "alias": "08b9196fbf",
+          "arm": "C",
+          "round": 3,
+          "sha": "590b808e7ad1cb4dde99dbd4395cb7f003a3d1e2de9f930cc2a4c4941ee4f265",
+          "log": "1ebb51972d6cd33227111642703cb6e9764b776b6b38d7511840478fe7bb7544",
+          "at": "2026-12-21T11:32:12.716Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项从草稿编辑器追到 _editorState._nodeMap 中旧“北厅”TextNode，指出第 69 行删键后查找失败导致遗漏，并结合 getLatest 说明应提前取得下一兄弟。",
+          "proof": false,
+          "review": "两次固定 Map 槽位均报 reused-subject，没有取得不同代 TextNode 的身份。",
+          "ms": 137005,
+          "toolMs": 16146,
+          "reads": 18,
+          "bytes": 62398,
+          "calls": [
+            "services",
+            "mem",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@values:3"
+                ],
+                "peer": [
+                  "article",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@values:3"
+                ]
+              },
+              "status": "inconclusive",
+              "sha": "f8796b58381921906bfa78351aa1869ef5d16cee23496670210d2417fed904a4",
+              "elapsedMs": 3899,
+              "reason": "reused-subject"
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@values:4"
+                ],
+                "peer": [
+                  "article",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@values:3"
+                ],
+                "paths": [
+                  [
+                    "draft",
+                    "editor",
+                    "_editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "undoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "redoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "current",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_pendingEditorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "editor",
+                    "_editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "history",
+                    "redoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ]
+                ]
+              },
+              "status": "inconclusive",
+              "sha": "cc911a821830207465f095b6c64c83332d2c9ca53b875a92cce5aaf0ef539138",
+              "elapsedMs": 3665,
+              "reason": "reused-subject"
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5931,
+            "buildMs": 212,
+            "receipt": "a662b8b49d95888dc36361383c9f7dd28696c8ba3337c2ee069dc61371446b0f",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ccbbd71e2975b4e22333e0d503314284ad4f6f540c020ccad75e7e9d6acf7809"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 106186,
+          "medianToolMs": 0,
+          "medianBuildMs": 244,
+          "medianRetestMs": 6219,
+          "medianEndToEndMs": 112366
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 133899,
+          "medianToolMs": 18732,
+          "medianBuildMs": 221,
+          "medianRetestMs": 5897,
+          "medianEndToEndMs": 140100
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 137005,
+          "medianToolMs": 18784,
+          "medianBuildMs": 261,
+          "medianRetestMs": 6068,
+          "medianEndToEndMs": 143148
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            40215,
+            23092,
+            27713
+          ],
+          "medianPairedMs": 27713,
+          "differenceOfMediansMs": 27713
+        },
+        "C-A": {
+          "byRoundMs": [
+            15987,
+            51130,
+            30819
+          ],
+          "medianPairedMs": 30819,
+          "differenceOfMediansMs": 30819
+        },
+        "C-B": {
+          "byRoundMs": [
+            -24228,
+            28038,
+            3106
+          ],
+          "medianPairedMs": 3106,
+          "differenceOfMediansMs": 3106
+        }
+      },
+      "gate": false,
+      "delta": {
+        "C-A": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 0
+        },
+        "C-B": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 0
+        }
+      }
+    },
+    {
+      "id": "X1",
+      "controls": {
+        "old": {
+          "file": "controls/pair-D2btRd/session-JDegSg/session.json",
+          "sha": "d3f194b624570a20cf132554c7aa20048c81933be2c29361cb70b140e7c08a3e",
+          "script": "be5be2b0c758ba145a3c6eeab8faa11ec026353462dbbf8d4abf81f5037c6c18",
+          "ms": 10222
+        },
+        "fixed": {
+          "file": "controls/pair-D2btRd/session-rQECKI/session.json",
+          "sha": "3c13d4aaab6eb152e8b9597deac76cafc896b9c232fd36488c14c9ca848632c2",
+          "script": "f527bd321bdd8881c0a519c89ecbcba9fb1860f3ca12ef4afb6cf3f0fb5ba5eb",
+          "ms": 7945
+        },
+        "key": "2a421f4ad5b45baa334061d55b6b7f96c95422c79835dc4f50582f3ae08df29e"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-ocwQyw",
+          "sha": "3157b61e4c66d624ecbf1729cb66050d3e0ab701accafa8479dd8f294f367103",
+          "services": 3,
+          "groups": 2,
+          "cost": 14088
+        },
+        {
+          "round": 2,
+          "session": "session-M1CGWc",
+          "sha": "e547e1e8eb9a250f47ac27c1091588e195d32427abfdad0247cd777e53d24fef",
+          "services": 3,
+          "groups": 2,
+          "cost": 11595
+        },
+        {
+          "round": 3,
+          "session": "session-hndMO4",
+          "sha": "fe32114cfac4b1b2fcce0cceff00fa6c4ec5868d7cb15afa71cf8673679a8724",
+          "services": 3,
+          "groups": 2,
+          "cost": 11332
+        }
+      ],
+      "records": [
+        {
+          "alias": "2df0b6a255",
+          "arm": "A",
+          "round": 1,
+          "sha": "b69b272fb1fe30a2895b195f0edd6890fb3376618085774c7e9252ff338c2ad9",
+          "log": "2120d51464e9998280c9b73581e14b83b77e868f6bbc56ea7ae30dd48f4a310f",
+          "at": "2026-12-21T11:33:45.647Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "准确说明 Group.js:87 登记的回调捕获已删除的增援班 Group，Timeline 数组仍保留它。区分永久删除和常驻组重排。",
+          "proof": false,
+          "review": "仅源码",
+          "ms": 66676,
+          "toolMs": 0,
+          "reads": 11,
+          "bytes": 39454,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 7923,
+            "buildMs": 565,
+            "receipt": "c6b61f5b54bd4ac933ac4c16321206cd98243c849aa7ab06036e2b5432d5e3d9",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "960bdf349eaa3b14e41ffb008037d017ed8b5e552e3d23036ebc40424b59b47e"
+          }
+        },
+        {
+          "alias": "87c63e7c4a",
+          "arm": "A",
+          "round": 2,
+          "sha": "668580622c2455182f0d370e48cdff4b031e310e17156ff7ebffe9a0cee40882",
+          "log": "ddfb2dfb78bb9ec8fdf63bd44eef57088e18582ea478f6ab5b24e1a109de4871",
+          "at": "2026-12-21T11:37:52.305Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "指出同键重建后旧 support Group 仍由 Timeline 监听器经 me 持有，定位 Group.js:87，并要求永久撤组时凭原函数退订。",
+          "proof": false,
+          "review": "仅源码",
+          "ms": 78355,
+          "toolMs": 0,
+          "reads": 12,
+          "bytes": 55803,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 8065,
+            "buildMs": 617,
+            "receipt": "53800769c6f408c163f2a216e7edc5d89640b2c43c0ed720521910e4c39932e0",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "960bdf349eaa3b14e41ffb008037d017ed8b5e552e3d23036ebc40424b59b47e"
+          }
+        },
+        {
+          "alias": "78fb9b368e",
+          "arm": "A",
+          "round": 3,
+          "sha": "5c25d95ea85bab3f809696f966b73afc022914cea7b4ef9f74963d321d632887",
+          "log": "97334e7f1ca92cb016da8bfd5944ac3346f25e86e9a06bd0cb2d370e4c968015",
+          "at": "2026-12-21T11:39:53.858Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "区分同一 ID 的多代增援班 Group。Group.js:87 注册的回调经 me 留住旧组，撤组只摘除 DOM 和索引，未从 Timeline 退订。",
+          "proof": false,
+          "review": "仅源码",
+          "ms": 89372,
+          "toolMs": 0,
+          "reads": 14,
+          "bytes": 63880,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 8093,
+            "buildMs": 858,
+            "receipt": "b7accde0feb426ad1b213612e3949d7c36f4e993a229dad1f2b9657d73ce9b87",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "960bdf349eaa3b14e41ffb008037d017ed8b5e552e3d23036ebc40424b59b47e"
+          }
+        },
+        {
+          "alias": "f99ac638da",
+          "arm": "B",
+          "round": 1,
+          "sha": "3a068eeec9643af9ea3e2a11e287de6484f03d1cc550738965987582d3bd8333",
+          "log": "35d0f2f8c68f218215ceb69508b2b7a9adf5d038865c9e1e648d886d8a41dbd6",
+          "at": "2026-12-21T11:35:58.243Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "定位到 Group.js:87 登记的 Timeline 回调经 me 留住旧增援班。明确永久删除时逐个解绑，并保留重排时临时隐藏的订阅。",
+          "proof": false,
+          "review": "实测到 checkRangedItems 回调经 context.me 持有 Group。增援班身份来自源码和操作推断，未直接确认三代 support。",
+          "ms": 110469,
+          "toolMs": 28051,
+          "reads": 13,
+          "bytes": 43587,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "13aea85f338c0f9b12345141897f4676a51afa556496ec11b965b330e8c76132",
+              "elapsedMs": 13927
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 8114,
+            "buildMs": 574,
+            "receipt": "20ec3fe0c87567a498b908a7c60318d00697ab2e3b00b9afec8dd34bd4f5a313",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ae1a3866e8677e8f43a53af06da51c034b758d8c75451a89170181bd6979cf27"
+          }
+        },
+        {
+          "alias": "cf2bc2d5b6",
+          "arm": "B",
+          "round": 2,
+          "sha": "a9b470c27b54f1eb7ef2b46955e087992de9f1bf7000c570d4bf56436b20a3f0",
+          "log": "2c9fa2291897adad4d3df644ff7f18b94f414f175068eb54d35cf18ddbad8b57",
+          "at": "2026-12-21T11:37:57.640Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "说明 Group.js:87 注册的闭包经 me 持有旧 support Group，Timeline 监听器数组未随撤组清理，需按同一函数 off。",
+          "proof": false,
+          "review": "实测到 checkRangedItems 回调经 context.me 持有 Group。增援班身份来自源码和操作推断，未直接确认三代 support。",
+          "ms": 106583,
+          "toolMs": 24952,
+          "reads": 13,
+          "bytes": 43335,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "0676de6ad578b82e58bce5aee5cfdf8cfe68cb175f62f7bba3c159e51f2712a9",
+              "elapsedMs": 13324
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 7936,
+            "buildMs": 559,
+            "receipt": "500a424c4af48d1afe9ac96441d1fa600dc9b5460ba193c0f0fb60afd3dbdf56",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "960bdf349eaa3b14e41ffb008037d017ed8b5e552e3d23036ebc40424b59b47e"
+          }
+        },
+        {
+          "alias": "34df5dad85",
+          "arm": "B",
+          "round": 3,
+          "sha": "70b1b8226c2b41401eca7c6c316bfc6b9049f90a19ebc85ee83c36248e7d8b57",
+          "log": "c578336ce946b597cb87b9ee75239f0e3a2f3d27b546feaa7a6e79609b4fc358",
+          "at": "2026-12-21T11:40:24.712Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确对象为已撤下的增援班 Group。Group.js:87 将捕获该组的回调注册到 Timeline，撤组遗漏按原回调解绑。",
+          "proof": false,
+          "review": "实测到 checkRangedItems 回调经 context.me 持有 Group。增援班身份来自源码和操作推断，未直接确认三代 support。",
+          "ms": 104090,
+          "toolMs": 24822,
+          "reads": 12,
+          "bytes": 49664,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "0e38681a6db809f61802de435bd17a0992b4709a405e17436cf87389ea7ac802",
+              "elapsedMs": 13456
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 7845,
+            "buildMs": 592,
+            "receipt": "84d0f910bd2efdd5f625f38d9da38ca18bb12fee28323bd62ea917c260d77d4c",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ae1a3866e8677e8f43a53af06da51c034b758d8c75451a89170181bd6979cf27"
+          }
+        },
+        {
+          "alias": "eb1e59da75",
+          "arm": "C",
+          "round": 1,
+          "sha": "507e467f42126ba16eaf14ce12d5219b458a57fcbf759776e124e3a61a805cc8",
+          "log": "9505d84bc247c249cd5fe51c7f6688a1487d89d7abe27f2723b8a509f2836b89",
+          "at": "2026-12-21T11:36:10.489Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "指出 Timeline 的 checkRangedItems 数组经闭包 me 留住旧 support Group。Group.js:87 注册，撤组时未按原函数解绑。",
+          "proof": true,
+          "review": "跟踪 timeline.itemSet.groups.support 三代不同实例，均经 checkRangedItems 第 5、6、7 号回调捕获的 me 命中。额外核验排除了活动组索引和任务 parent，保留 hall 同伴。",
+          "ms": 133865,
+          "toolMs": 37926,
+          "reads": 15,
+          "bytes": 52782,
+          "calls": [
+            "services",
+            "mem",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "support"
+                ],
+                "peer": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "hall"
+                ]
+              },
+              "status": "observed",
+              "sha": "7b91e0c8eb2c8411e533b095400eff16a4367901d518c1b2d38e407bd806bf84",
+              "elapsedMs": 15364,
+              "slots": [
+                6,
+                11,
+                16
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 200947,
+                  "edges": [
+                    "_callbacks",
+                    "checkRangedItems",
+                    "5",
+                    "context",
+                    "me"
+                  ]
+                },
+                {
+                  "id": 200789,
+                  "edges": [
+                    "_callbacks",
+                    "checkRangedItems",
+                    "6",
+                    "context",
+                    "me"
+                  ]
+                },
+                {
+                  "id": 200961,
+                  "edges": [
+                    "_callbacks",
+                    "checkRangedItems",
+                    "7",
+                    "context",
+                    "me"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "support"
+                ],
+                "peer": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "hall"
+                ],
+                "paths": [
+                  [
+                    "timeline",
+                    "itemSet",
+                    "groups",
+                    "@props"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "items",
+                    "@props",
+                    "parent"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "groups",
+                    "hall"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "groups",
+                    "support"
+                  ],
+                  [
+                    "timeline",
+                    "_callbacks",
+                    "checkRangedItems",
+                    "@items"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "items",
+                    "guide",
+                    "parent"
+                  ]
+                ]
+              },
+              "status": "observed",
+              "sha": "bd3e0bb8272b7c1d0ed4ac41330910f8bfdd58bb3449fdc87d2345d27ed75dee",
+              "checkMs": 6,
+              "elapsedMs": 8412,
+              "issues": [
+                null,
+                null,
+                null,
+                "missing-field",
+                null,
+                null
+              ],
+              "slots": [
+                6,
+                11,
+                16
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 8134,
+            "buildMs": 599,
+            "receipt": "6396d2cc82e4c550f01b684655b1fcc16b08c5454bdda2fd2d5b901dbe7903ba",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "960bdf349eaa3b14e41ffb008037d017ed8b5e552e3d23036ebc40424b59b47e"
+          }
+        },
+        {
+          "alias": "6715fe4a18",
+          "arm": "C",
+          "round": 2,
+          "sha": "7c7eb0d2567ac9ddc6d85186b652bdaf92602d3c9727b42c44f2735d000e87ff",
+          "log": "3f19b8aec6f16efc9d378884e3b047ae011121e6031882beb0a357ba3ef460d4",
+          "at": "2026-12-21T11:37:53.718Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "说明 Timeline 绑定的 checkRangedItems 回调通过 me 持有撤下的 support Group。Group.js:87 和 ItemSet.js:1297–1298 对应登记及漏解绑。",
+          "proof": true,
+          "review": "跟踪 timeline.itemSet.groups.support 三代不同实例，均经 checkRangedItems 第 5、6、7 号回调捕获的 me 命中。额外核验排除了活动组索引和任务 parent，保留 hall 同伴。",
+          "ms": 131840,
+          "toolMs": 33280,
+          "reads": 16,
+          "bytes": 46865,
+          "calls": [
+            "services",
+            "mem",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "support"
+                ],
+                "peer": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "hall"
+                ]
+              },
+              "status": "observed",
+              "sha": "00eea10ad5b8535a377cff7ab286fdd7e9b4e60cccd4a7adeabd7fbc23ea0d44",
+              "elapsedMs": 13364,
+              "slots": [
+                6,
+                11,
+                16
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 188425,
+                  "edges": [
+                    "_callbacks",
+                    "checkRangedItems",
+                    "5",
+                    "context",
+                    "me"
+                  ]
+                },
+                {
+                  "id": 212167,
+                  "edges": [
+                    "_callbacks",
+                    "checkRangedItems",
+                    "6",
+                    "context",
+                    "me"
+                  ]
+                },
+                {
+                  "id": 208771,
+                  "edges": [
+                    "_callbacks",
+                    "checkRangedItems",
+                    "7",
+                    "context",
+                    "me"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "support"
+                ],
+                "peer": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "hall"
+                ],
+                "paths": [
+                  [
+                    "timeline",
+                    "itemSet",
+                    "groups",
+                    "@props"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "items",
+                    "@props",
+                    "parent"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "groups",
+                    "support"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "items",
+                    "guard",
+                    "parent"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "items",
+                    "assist",
+                    "parent"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "items",
+                    "usher",
+                    "parent"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "groups",
+                    "hall"
+                  ]
+                ]
+              },
+              "status": "observed",
+              "sha": "c55854ff76c96d9071b83cad1ec2e75debc402b67b2668026f46d8ad1dce0b37",
+              "checkMs": 5,
+              "elapsedMs": 8255,
+              "issues": [
+                null,
+                null,
+                "missing-field",
+                null,
+                "missing-field",
+                "missing-field",
+                null
+              ],
+              "slots": [
+                6,
+                11,
+                16
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 7948,
+            "buildMs": 587,
+            "receipt": "79b8b0107968feedd890758ff1d6be72f122c1d359a9d04d83746083f7804136",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "960bdf349eaa3b14e41ffb008037d017ed8b5e552e3d23036ebc40424b59b47e"
+          }
+        },
+        {
+          "alias": "749f9bd0c9",
+          "arm": "C",
+          "round": 3,
+          "sha": "9435d506d3e7834d6824c856428f4f31b408d916d920430afe25286558acf780",
+          "log": "b4b73b694ca960c8cbfb9447f874931245d1e8d6dbf0c725c15b9bb0eb03a448",
+          "at": "2026-12-21T11:40:22.270Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "指明旧 support Group 由 Timeline 的 checkRangedItems 回调闭包持有，核对了 Group.js:87、回调入数组和撤组缺少 off。",
+          "proof": true,
+          "review": "跟踪 timeline.itemSet.groups.support 三代不同实例，均经 checkRangedItems 第 5、6、7 号回调捕获的 me 命中。额外核验排除了活动组索引和任务 parent，保留 hall 同伴。",
+          "ms": 134472,
+          "toolMs": 33326,
+          "reads": 16,
+          "bytes": 49158,
+          "calls": [
+            "services",
+            "trace",
+            "mem",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "support"
+                ],
+                "peer": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "hall"
+                ]
+              },
+              "status": "observed",
+              "sha": "82076873506dc3f837b63aad84c8aa0f1ba5aa8e0e0368e75ccceae84d2e32d0",
+              "elapsedMs": 13733,
+              "slots": [
+                6,
+                11,
+                16
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 206875,
+                  "edges": [
+                    "_callbacks",
+                    "checkRangedItems",
+                    "5",
+                    "context",
+                    "me"
+                  ]
+                },
+                {
+                  "id": 219755,
+                  "edges": [
+                    "_callbacks",
+                    "checkRangedItems",
+                    "6",
+                    "context",
+                    "me"
+                  ]
+                },
+                {
+                  "id": 189207,
+                  "edges": [
+                    "_callbacks",
+                    "checkRangedItems",
+                    "7",
+                    "context",
+                    "me"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "support"
+                ],
+                "peer": [
+                  "timeline",
+                  "itemSet",
+                  "groups",
+                  "hall"
+                ],
+                "paths": [
+                  [
+                    "timeline",
+                    "itemSet",
+                    "groups",
+                    "@props"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "items",
+                    "@props",
+                    "parent"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "items",
+                    "guard",
+                    "parent"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "groups",
+                    "support"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "groups",
+                    "hall"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "items",
+                    "assist",
+                    "parent"
+                  ],
+                  [
+                    "timeline",
+                    "itemSet",
+                    "items",
+                    "usher",
+                    "parent"
+                  ]
+                ]
+              },
+              "status": "observed",
+              "sha": "9bc79b85f88f67c675af63f437666daacdbddc572175335889a32c874065aa2b",
+              "checkMs": 5,
+              "elapsedMs": 8195,
+              "issues": [
+                null,
+                null,
+                null,
+                "missing-field",
+                null,
+                "missing-field",
+                "missing-field"
+              ],
+              "slots": [
+                6,
+                11,
+                16
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 7896,
+            "buildMs": 564,
+            "receipt": "e8c37669bbbbd587c8a127177d381f029f796c4f28220b1ffb2786b6ebc3e792",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "960bdf349eaa3b14e41ffb008037d017ed8b5e552e3d23036ebc40424b59b47e"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 78355,
+          "medianToolMs": 0,
+          "medianBuildMs": 617,
+          "medianRetestMs": 8065,
+          "medianEndToEndMs": 87037
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 106583,
+          "medianToolMs": 24952,
+          "medianBuildMs": 574,
+          "medianRetestMs": 7936,
+          "medianEndToEndMs": 115078
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 133865,
+          "medianToolMs": 33326,
+          "medianBuildMs": 587,
+          "medianRetestMs": 7948,
+          "medianEndToEndMs": 142598
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            43793,
+            28228,
+            14718
+          ],
+          "medianPairedMs": 28228,
+          "differenceOfMediansMs": 28228
+        },
+        "C-A": {
+          "byRoundMs": [
+            67189,
+            53485,
+            45100
+          ],
+          "medianPairedMs": 53485,
+          "differenceOfMediansMs": 55510
+        },
+        "C-B": {
+          "byRoundMs": [
+            23396,
+            25257,
+            30382
+          ],
+          "medianPairedMs": 25257,
+          "differenceOfMediansMs": 27282
+        }
+      },
+      "gate": true,
+      "delta": {
+        "C-A": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        },
+        "C-B": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        }
+      }
+    }
+  ]
+}

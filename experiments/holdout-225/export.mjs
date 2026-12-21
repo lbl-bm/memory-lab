@@ -99,14 +99,23 @@ function study(q){
       if(x?.ok && op!=='again'){
         assert.deepEqual(result.facts,capture.r.facts.filter(t=>t.role!=='warmup'));
         assert.deepEqual(result.checks,x.checks);
-        if(op==='trace')assert.deepEqual(result.paths.map(p=>p.status),
-          result.facts.filter(t=>t.role==='retired').map(t=>capture.r.heap.paths[t.slot].status));
+        if(op==='trace'){
+          const facts=result.facts.filter(t=>t.role==='retired');
+          assert.equal(result.paths.length,facts.length);
+          facts.forEach((t,i)=>{
+            const p=capture.r.heap.paths[t.slot];
+            assert.equal(result.paths[i].status,p.status);
+            assert.equal(result.paths[i].id,p.id);
+            assert.deepEqual(result.paths[i].path,p.path?.map(n=>[n.id,n.name,n.to?.type??null,n.to?.name??null]));
+          });
+        }
       }
       evidence[op]={selection,status:result.status??(x?.ok?'observed':'unavailable'),sha:x?.sha,
         checkMs:x?.checkMs,elapsedMs:x?.elapsedMs,reason:result.reason,issues:result.checks?.map(c=>c.problem),slots:result.facts?.filter(t=>t.role==='retired').map(t=>t.slot),
         matches:result.checks?.filter(c=>c.states.some(s=>s.role==='retired'&&s.positions))
           .map(c=>({id:c.id,positions:c.states.map(s=>s.positions)})),
         paths:result.paths?.map(p=>p.status),
+        observed:result.paths?.map(p=>p.path?{id:p.id,edges:p.path.slice(-6,-1).map(n=>n[3])}:null),
         states:result.checks?.map(c=>c.states.map(s=>s.status))};
     }
     const {rank,peerBlame,why}=votes[alias],{proof,review}=audit[alias];

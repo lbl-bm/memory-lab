@@ -2,8 +2,44 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {combine,evaluate} from '../experiments/holdout-225/score.mjs';
 import {budget,ticket,question,here} from '../experiments/holdout-225/lib.mjs';
-import {read} from '../toolbox/lib.mjs';
+import {read,digest} from '../toolbox/lib.mjs';
 import {join} from 'node:path';
+
+test('every published case uses the frozen rubric and has one record per arm per round',()=>{
+  const r=read(join(here,'results.json'));
+  assert.equal(r.protocol,digest(join(here,'protocol.md')));
+  assert.deepEqual(r.budget,budget);
+  assert.equal(r.tool,read(join(here,'../oss-three/results.json')).tool.digest);
+  assert.deepEqual(r.studies.map(s=>s.id).sort(),['E1','T1','X1']);
+  const answers=new Set(),sessions=[];
+  for(const q of r.studies){
+    assert.equal(q.controls.key,digest(join(here,'fixtures',q.id,'private/key.json')));
+    sessions.push(q.controls.old.sha,q.controls.fixed.sha,...q.groups.map(g=>g.sha));
+    for(const x of q.records){
+      assert(!answers.has(x.sha));
+      answers.add(x.sha);
+      assert(x.reads<=budget.reads&&x.bytes<=budget.bytes);
+      assert.equal(x.within,x.ms<=budget.seconds*1000);
+      if(x.repair.receipt)sessions.push(x.repair.receipt);
+      if(x.repair.status==='released'){
+        assert(x.repair.peer&&x.repair.reopen==='checked'&&x.repair.retained===0);
+      }
+      for(const e of Object.values(x.evidence))if(e.sha)sessions.push(e.sha);
+      if(x.proof){
+        const {trace,check}=x.evidence;
+        assert(check?.states?.some(p=>p.slice(0,3).every(s=>s==='identity-match'))||
+          trace?.paths?.every(s=>s==='observed-path'));
+      }
+    }
+    const {arms,deltas,gate,delta}=q;
+    assert.deepEqual(evaluate(q.records),{arms,deltas,gate,delta});
+  }
+  const {arms,paired,passed}=r;
+  assert.deepEqual(combine(r.studies),{arms,paired,passed});
+  assert.equal(answers.size,27);
+  assert.equal(sessions.length,r.sessions+r.failures.length);
+  assert.equal(new Set(sessions).size,sessions.length);
+});
 
 function study(id,n){
   const records=budget.arms.flatMap((arm,i)=>[1,2,3].map(round=>{
