@@ -1,0 +1,11 @@
+body {margin:0;background:#f5f7fa;color:#213d50;font:16px/1.45 system-ui,sans-serif}
+main {max-width:1040px;margin:48px auto}
+h1 {font-size:25px}
+nav {display:flex;gap:8px;margin:20px 0}
+button {padding:6px 14px;border:1px solid #b8c6d2;border-radius:5px;background:white;font:inherit;color:inherit}
+button:enabled {cursor:pointer}
+button:disabled {background:#e9eff6;color:#5c7486}
+#schedule {background:white}
+.vis-item.vis-range {background:#d9f2f2;border-color:#489896;color:#173b43}
+.vis-item.vis-selected {background:#ffe2a1;border-color:#c28c25}
+output {display:block;margin-top:14px}

@@ -1,0 +1,135 @@
+import assert from 'node:assert/strict';
+import {join,dirname} from 'node:path';
+import {existsSync} from 'node:fs';
+import {read,save,digest,files,buildInfo} from '../../toolbox/lib.mjs';
+import {verifySession,compare} from '../../toolbox/review.mjs';
+import {policy} from '../../toolbox/run.mjs';
+import {text,checksum} from '../agent-blind/study.mjs';
+import {here,budget,frozen,question,ticket,verifyFreeze} from './lib.mjs';
+import {evaluate,combine} from './score.mjs';
+
+const profiles=new Set(),isolates=new Set(),tool=buildInfo().digest;
+const failures=[];
+function session(dir,sha){
+  const file=join(dir,'session.json');
+  assert.equal(digest(file),sha);
+  const r=read(file);
+  assert.equal(r.tool.digest,tool);
+  assert.deepEqual(r.policy,policy);
+  assert(!existsSync(join(dir,'scratch')));
+  if(r.status!=='completed'){
+    failures.push({sha,stage:r.stage,mode:r.mode,chrome:r.chrome??null,
+      cleanupConfirmed:r.temporaryProfileRemoved,profileRecorded:!!r.profile});
+    return r;
+  }
+  assert.equal(r.chrome,budget.chrome);
+  assert(r.sandbox&&r.temporaryProfileRemoved);
+  assert(r.profile&&r.isolate&&!profiles.has(r.profile)&&!isolates.has(r.isolate));
+  profiles.add(r.profile);isolates.add(r.isolate);
+  verifySession(dir);
+  return r;
+}
+function receipt(dir){
+  const x=read(join(dir,'outcome.json')),r=session(join(dir,x.session),x.sha);
+  assert.equal(x.ok,r.status==='completed');
+  assert.equal(x.strict,x.ok);
+  return {x,r};
+}
+
+function study(q){
+  const base=question(q),grade=join(base,'grade'),pub=join(base,'public');
+  const index=read(join(grade,'index.json')),votes=read(join(grade,'votes.json')),audit=read(join(grade,'audit.json'));
+  const source=join(base,'sources.json'),adm=read(join(base,'admission.json'));
+  assert.deepEqual(Object.values(index).map(m=>m.id).sort(),read(join(base,'deck.json')).sort());
+  assert.equal(read(source).sha,checksum(files(pub).map(f=>[f,digest(join(pub,f))])));
+  assert.equal(adm.key,digest(join(here,'fixtures',q,'private/key.json')));
+  const control=side=>session(dirname(join(base,'private',adm[side].file)),adm[side].sha);
+  const before=control('old'),fixed=control('fixed');
+  assert.deepEqual(compare(before,fixed).reasons,[]);
+  function assess(alias){
+    const dir=join(base,'assess',alias),s=read(join(dir,'score.json'));
+    assert.equal(s.sha,index[alias].sha);
+    if(s.receipt){
+      const r=session(join(dir,s.session),s.receipt);
+      if(['released','retained'].includes(s.status)){
+        const {after,reasons}=compare(before,r);
+        assert.equal(s.retained,after.retained);
+        assert.deepEqual(s.reasons,reasons);
+        assert.equal(s.status==='released',!reasons.length);
+      }
+    }else assert(!['released','retained'].includes(s.status));
+    const {status,ms,buildMs,receipt,retained,peer,reopen,script}=s;
+    return {status,ms,buildMs,receipt,retained,peer,reopen,script};
+  }
+  const groups=[],records=[];
+  for(const [alias,{id,sha}] of Object.entries(index)){
+    const dir=ticket(id),m=read(join(dir,'meta.json')),a=read(join(dir,'answer.json'));
+    assert.equal(sha,digest(join(dir,'answer.json')));
+    assert.equal(a.log,digest(join(dir,'reads.jsonl')));
+    const log=text(join(dir,'reads.jsonl')).trim().split('\n').map(s=>JSON.parse(s));
+    const {arm,round,prepay}=m;
+    assert.equal(m.q,q);
+    const bytes=log.reduce((n,r)=>n+r.bytes,0);
+    assert.equal(a.within,a.ms<=budget.seconds*1000);
+    assert.equal(m.source,digest(join(base,'sources.json')));
+    assert(Math.abs(a.ms-(a.at-log[0].at+prepay))<1000);
+    assert(log.length<=budget.reads&&bytes<=budget.bytes&&a.bytes<=budget.submission);
+    if(!groups[round-1]){
+      const {x,r}=receipt(join(base,'runs',m.prefetch));
+      assert(x.ok&&r.project.scriptHash===before.project.scriptHash&&!r.facts.length);
+      groups[round-1]={round,session:x.session,sha:x.sha,services:x.catalog.length,groups:r.heap.defaultGroups,
+        cost:r.project.preparationMs+r.browserMs+r.heap.defaultMs};
+    }
+    const g=groups[round-1];
+    assert.equal(g.session,m.session);
+    assert.equal(g.sha,m.receipt);
+    assert.equal(prepay,arm==='A'?0:g.cost);
+    const tools=log.filter(row=>['mem','again','services','trace','check'].includes(row.op));
+    const calls=tools.map(row=>row.op),toolMs=tools.reduce((n,r)=>n+r.ms,prepay);
+    assert(arm!=='A'||!calls.length);
+    const evidence={};
+    for(const op of new Set(calls.filter(c=>['trace','check','again'].includes(c)))){
+      assert.equal(arm,op==='again'?'B':'C');
+      const folder=join(dir,op),selection=read(join(folder,'selection.json'));
+      assert.deepEqual(selection,tools.find(row=>row.op===op).a);
+      const result=read(join(folder,'result.json'));
+      const capture=existsSync(join(folder,'outcome.json'))?receipt(folder):null;
+      const x=capture?.x;
+      if(x)assert.equal(capture.r.project.scriptHash,before.project.scriptHash);
+      if(x?.ok && op!=='again'){
+        assert.deepEqual(result.facts,capture.r.facts.filter(t=>t.role!=='warmup'));
+        assert.deepEqual(result.checks,x.checks);
+        if(op==='trace')assert.deepEqual(result.paths.map(p=>p.status),
+          result.facts.filter(t=>t.role==='retired').map(t=>capture.r.heap.paths[t.slot].status));
+      }
+      evidence[op]={selection,status:result.status??(x?.ok?'observed':'unavailable'),sha:x?.sha,
+        checkMs:x?.checkMs,elapsedMs:x?.elapsedMs,reason:result.reason,issues:result.checks?.map(c=>c.problem),slots:result.facts?.filter(t=>t.role==='retired').map(t=>t.slot),
+        matches:result.checks?.filter(c=>c.states.some(s=>s.role==='retired'&&s.positions))
+          .map(c=>({id:c.id,positions:c.states.map(s=>s.positions)})),
+        paths:result.paths?.map(p=>p.status),
+        states:result.checks?.map(c=>c.states.map(s=>s.status))};
+    }
+    const {rank,peerBlame,why}=votes[alias],{proof,review}=audit[alias];
+    assert.equal(typeof proof,'boolean');
+    assert.equal(typeof peerBlame,'boolean');
+    assert(rank===null||Number.isInteger(rank)&&rank>0&&rank<=a.answer.top.length);
+    if(proof){
+      assert.equal(arm,'C');
+      const {check,trace}=evidence;
+      const matched=check?.status==='observed' && check.states.some(path=>path.slice(0,3).every(s=>s==='identity-match'));
+      const traced=trace?.status==='observed' && trace.paths.length===3&&trace.paths.every(s=>s==='observed-path');
+      assert(matched||traced);
+    }
+    records.push({alias,arm,round,sha,log:a.log,at:new Date(a.at).toISOString(),within:a.within,rank,
+      peerBlame,why,proof,review,ms:a.ms,toolMs,reads:log.length,bytes,calls,evidence,repair:assess(alias)});
+  }
+  records.sort((a,b)=>a.arm.localeCompare(b.arm)||a.round-b.round);
+  return {id:q,controls:{old:adm.old,fixed:adm.fixed,key:adm.key},groups,records,...evaluate(records)};
+}
+
+verifyFreeze();
+const studies=process.argv.slice(3).map(study);
+const report={frozen,protocol:digest(join(here,'protocol.md')),tool,budget,policy,
+  sessions:profiles.size,failures,...combine(studies),studies};
+save(process.argv[2],report);
+console.log({sessions:report.sessions,arms:report.arms,paired:report.paired,passed:report.passed});

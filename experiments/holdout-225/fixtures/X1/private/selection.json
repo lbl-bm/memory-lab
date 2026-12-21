@@ -1,0 +1,20 @@
+{
+  "id": "X1",
+  "search": "GitHub commits about ordinary visualization memory fixes, including visjs, Flot, G2, Vega, ECharts. Prefer a previously unused library with a specific released object, multiple owners, deterministic UI, and an upstream fix with adjacent revisions. Group removal avoids wholesale data replacement and timed animation.",
+  "selection": "In priority order, stop at the first reproducible upstream UI case with no errors, the same functional peer, old 3/3 retained and fixed 0/3 retained via unmodified Standard toolbox. No use of locator or tool scores.",
+  "frozenAt": "2026-12-21T11:18:19.5302318Z",
+  "attemptOrder": [
+    {
+      "old": "db87dfc4f8077cfc852390aa6b6eaea388697e98",
+      "repo": "visjs/vis-timeline",
+      "subject": "The timeline Group rendered for an extra shift, removed with its items. Other shifts remain editable in the same Timeline. Use DataSet add/remove only, no setGroups swaps.",
+      "fixed": "c1d4f4e5e150432114a466642aa2ff8cb78e16c1"
+    },
+    {
+      "old": "first parent",
+      "repo": "flot/flot",
+      "subject": "Plot replaced on a reused interactive canvas, with a second live chart.",
+      "fixed": "4a102a423b55b002fdbba2c214ff24f9d42a92cb"
+    }
+  ]
+}

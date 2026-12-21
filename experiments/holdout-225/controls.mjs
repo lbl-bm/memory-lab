@@ -12,6 +12,8 @@ for(const q of process.argv.slice(2)){
   assert.equal(data.key,digest(join(here,'fixtures',q,'private/key.json')));
   const candidates=files(priv).filter(f=>f.endsWith('/session.json')&&!f.startsWith('fixed-app/'));
   const fresh=!candidates.length;
+  const key=read(join(priv,'key.json'));
+  const official=key.admission?.receipts??key.preflight;
   for(const side of ['old','fixed']){
     const p=await prepare(project(join(priv,side+'.json')),false);
     if(fresh){
@@ -21,6 +23,7 @@ for(const q of process.argv.slice(2)){
     }
     for(const file of candidates){
       const f=join(priv,file),s=read(f);
+      if(!fresh&&digest(f)!==official[side].sha256)continue;
       if(s.status!=='completed'||s.mode!=='baseline'||s.project?.scenarioHash!==p.details.scenarioHash||
           s.project.scriptHash!==p.details.scriptHash || s.project.inputHash!==p.details.inputHash) continue;
       const r=verifySession(dirname(f));
