@@ -7,17 +7,23 @@ import {compare,verifySession,summary} from '../../toolbox/review.mjs';
 import {freezePlan,inspectPaths,reconcile} from './paths.mjs';
 
 const intake=read(join(import.meta.dirname,'intake.json'));
-export async function checkSession(p,claims,parent,mode='baseline') {
+export async function capture(p,claims,parent,mode='baseline',onConsole) {
   assert.equal(process.versions.node,intake.node);
   const prepared=await prepare(p,false);
   const original=prepared.scenario;
   assert(original.subject && original.peer,'Requires explicit identity and peer');
   let observed,wall;
+  if(onConsole) {
+    prepared.scenario={...original,async setup(page){
+      page.on('console',onConsole);
+      return original.setup(page);
+    }};
+  }
   if (claims) {
     const paths=claims.map(({id,anchor,path})=>({id,anchor,path}));
     // The last action is reopen. At this point the normal runner has already
     // finalized all weak observations and disposed of its CDP handles.
-    prepared.scenario={...original,async action(page,cycle){
+    prepared.scenario={...prepared.scenario,async action(page,cycle){
       if (cycle===policy.cycles+1) {
         const start=performance.now();
         const handle=original.anchors?await page.evaluateHandle(original.anchors):null;
@@ -30,6 +36,11 @@ export async function checkSession(p,claims,parent,mode='baseline') {
   }
   const {dir,report}=await runSession(prepared,mode,parent,intake.chrome);
   if (report.status!=='completed') throw Error([report.stage,report.error,dir].join(' '));
+  return {dir,report,wall,observed};
+}
+
+export async function checkSession(p,claims,parent,mode='baseline') {
+  const {dir,observed,wall}=await capture(p,claims,parent,mode);
   const r=verifySession(dir);
   const outcome={session:basename(dir),sha256:digest(join(dir,'session.json')),script:r.project.scriptHash,
     policy:r.policy,profile:r.profile,isolate:r.isolate,summary:summary(r),elapsedMs:r.elapsedMs};

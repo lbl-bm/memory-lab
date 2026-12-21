@@ -1,0 +1,57 @@
+{
+  "format": "holder-plan/1",
+  "claims": [
+    {
+      "id": "history-dispose-keys",
+      "anchor": "history",
+      "path": [
+        "editorHistoryListeners",
+        "_store",
+        "@keys"
+      ],
+      "source": {
+        "file": "vs/workbench/services/history/browser/historyService.ts",
+        "line": 2189
+      }
+    },
+    {
+      "id": "recent-entries",
+      "anchor": "history",
+      "path": [
+        "history",
+        "@items"
+      ],
+      "source": {
+        "file": "vs/workbench/services/history/browser/historyService.ts",
+        "line": 896
+      }
+    },
+    {
+      "id": "navigation-scope",
+      "anchor": "history",
+      "path": [
+        "editorScopedNavigationStacks",
+        "@values",
+        "@keys"
+      ],
+      "source": {
+        "file": "vs/workbench/services/history/browser/historyService.ts",
+        "line": 367
+      }
+    },
+    {
+      "id": "editor-group-index",
+      "anchor": "editor",
+      "path": [
+        "editorsObserver",
+        "keyMap",
+        "@values",
+        "@keys"
+      ],
+      "source": {
+        "file": "vs/workbench/browser/parts/editor/editorsObserver.ts",
+        "line": 305
+      }
+    }
+  ]
+}
