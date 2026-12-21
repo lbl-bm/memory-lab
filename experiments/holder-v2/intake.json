@@ -1,0 +1,73 @@
+{
+  "version": "holder-v2/1",
+  "baseline": "cba69c430f0e9d54f9ced6ac46b05e927643387e",
+  "mode": "Standard",
+  "chrome": "159.0.8154.112",
+  "node": "24.13.0",
+  "pnpm": "10.15.0",
+  "budget": "../agent-blind/budget.json",
+  "historical": "unchanged",
+  "cases": [
+    {
+      "id": "WX1",
+      "product": "企微智能表格",
+      "stage": "needs-isolated-build",
+      "workflow": "在含关联字段和筛选的测试表中打开子记录，修改草稿，切换视图并取消，返回原筛选。",
+      "competing": [
+        "常驻视图缓存",
+        "临时记录编辑订阅",
+        "异步关联字段结果"
+      ],
+      "peer": "另一行的已打开详情在取消后仍能切换字段，筛选与数据保持不变。",
+      "required": [
+        "隔离测试构建及版本对",
+        "本地种子与可重复等待条件",
+        "旧版源码与可审计身份入口"
+      ]
+    },
+    {
+      "id": "FS1",
+      "product": "飞书多维表格",
+      "stage": "needs-isolated-build",
+      "workflow": "用合成记录打开表格和看板，展开卡片并触发关联字段加载，离开详情后完成加载，再返回表格。",
+      "competing": [
+        "常驻表级索引",
+        "看板卡片订阅",
+        "关闭后交付的异步结果"
+      ],
+      "peer": "同表另一张卡片在切换前后可编辑，保留合法表级缓存。",
+      "required": [
+        "隔离测试构建及版本对",
+        "可控的本地请求完成时点",
+        "旧版源码与可审计身份入口"
+      ]
+    },
+    {
+      "id": "V1",
+      "product": "Code - OSS",
+      "stage": "independent-intake",
+      "requirements": [
+        "使用真实工作台",
+        "分别检查 .nvmrc 和 npm 锁",
+        "排除既有 VS01–03 和 VS-R01"
+      ]
+    },
+    {
+      "id": "G1",
+      "product": "独立开源复杂表格",
+      "stage": "independent-intake",
+      "requirements": [
+        "真实多模块运行代码",
+        "保留正常状态",
+        "不替代 WX1 或 FS1"
+      ]
+    },
+    {
+      "id": "T0",
+      "product": "Tabulator",
+      "stage": "known-control",
+      "reference": "../agent-blind/fixtures/Q3",
+      "score": false
+    }
+  ]
+}
