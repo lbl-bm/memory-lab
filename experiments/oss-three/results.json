@@ -1,0 +1,1169 @@
+{
+  "protocol": "12baa38eb0cb2bc69e3725708edb0fe0ccf22a50d7aa9b3a654ab2317123c88e",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.112",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "old": "9ccad27a28926fc5dedebf2cba812fdbdbff53d4",
+  "fixed": "c41c97899eaafc31571a0835f4be618bdfcc699e",
+  "tool": {
+    "name": "memory-lab-toolbox",
+    "version": "1.0.0",
+    "digest": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+    "commit": "12486a2bdceb51e8bee708df2fb4da6e4014a062",
+    "node": "24.13.0"
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "host": "d72195279907eb0beba8b58a2aeaf3b9d9ea85cf8c3a2fa0dfa2f81e37f94552",
+  "sourceList": "4164d3572970f68ea668db6c57431cb398cc8665d3df12c340bb4b604ab34fd2",
+  "shutdownErrorHashes": [
+    "4d1edbf0866c41d006e1c7d843ab7da0dc4d7704b815310f2d727be026849877"
+  ],
+  "arms": {
+    "A": {
+      "n": 3,
+      "first": 1,
+      "top3": 1,
+      "verified": 0,
+      "peerBlame": 0,
+      "repairs": 1,
+      "medianMs": 141578,
+      "medianToolMs": 0,
+      "medianBuildMs": 7434,
+      "medianRetestMs": 8169,
+      "medianEndToEndMs": 157571
+    },
+    "B": {
+      "n": 3,
+      "first": 2,
+      "top3": 2,
+      "verified": 0,
+      "peerBlame": 0,
+      "repairs": 2,
+      "medianMs": 189020,
+      "medianToolMs": 38311,
+      "medianBuildMs": 7306,
+      "medianRetestMs": 8129,
+      "medianEndToEndMs": 204559
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "verified": 3,
+      "peerBlame": 0,
+      "repairs": 3,
+      "medianMs": 227985,
+      "medianToolMs": 97208,
+      "medianBuildMs": 7754,
+      "medianRetestMs": 8195,
+      "medianEndToEndMs": 243911
+    }
+  },
+  "deltas": {
+    "B-A": {
+      "byRoundMs": [
+        43434,
+        111178,
+        36733
+      ],
+      "medianPairedMs": 43434,
+      "differenceOfMediansMs": 47442
+    },
+    "C-A": {
+      "byRoundMs": [
+        85540,
+        87286,
+        79688
+      ],
+      "medianPairedMs": 85540,
+      "differenceOfMediansMs": 86407
+    },
+    "C-B": {
+      "byRoundMs": [
+        42106,
+        -23892,
+        42955
+      ],
+      "medianPairedMs": 42106,
+      "differenceOfMediansMs": 38965
+    }
+  },
+  "gate": true,
+  "controls": {
+    "old": {
+      "status": "observed",
+      "ms": 8480,
+      "retired": [
+        true,
+        true,
+        true
+      ],
+      "peer": true,
+      "reopen": "checked",
+      "strict": false,
+      "script": "06cd19b7c122d1b0390e6ab8ae86da46e091cb9ba46571b550f7375844f8f477",
+      "receipt": "8712cb97e02267c76319f8deb5c7dc6681f02ab89d47f1264990201b94f17aef"
+    },
+    "official": {
+      "status": "observed",
+      "ms": 7971,
+      "retired": [
+        false,
+        false,
+        false
+      ],
+      "peer": true,
+      "reopen": "checked",
+      "strict": false,
+      "script": "92043edf52a5cb6e16fe867fbd3f2b121dfc8e0840fb55c7c0e72e652406b664",
+      "receipt": "0ffbb0144901bdbd9d6b205003003db39a39d0dfe48cc62db241bec0d170fa01"
+    }
+  },
+  "groups": [
+    {
+      "round": 1,
+      "session": "session-qYQtbp",
+      "sha": "2618109b95abd729c4f41979771a5fd4622bedaa25a84a52604c480af75606de",
+      "services": 406,
+      "groups": 3,
+      "cost": 38308
+    },
+    {
+      "round": 2,
+      "session": "session-q8axLA",
+      "sha": "57e2221903aa148b608d61f6f085e2051e706f452e45d84edfe34a2efba044c9",
+      "services": 406,
+      "groups": 2,
+      "cost": 34353
+    },
+    {
+      "round": 3,
+      "session": "session-G33dv7",
+      "sha": "2d181c6faca24c676d7048afb2325a0744f317c6245feadd7bedbc34ca25c0f0",
+      "services": 406,
+      "groups": 3,
+      "cost": 33411
+    }
+  ],
+  "records": [
+    {
+      "alias": "cffca14cb2",
+      "arm": "A",
+      "round": 1,
+      "sha": "f37ce6d4a0eec7dcf3864551c99a92891650cf6ee8a1981c49b1f51e4a507834",
+      "log": "a3b0fc5f5054a5aeeb1aa1b75a05504c69578a0234d6e081f446be30807cff74",
+      "at": "2026-12-21T10:48:01.419Z",
+      "within": true,
+      "rank": null,
+      "peerBlame": false,
+      "why": "唯一候选追踪 TextFileEditorModel 及文本模型。fileEditorInput.ts 第 375、481 行针对模型引用的获取与归还，textFileEditorModelManager.ts 第 537 行按资源缓存模型。这一并发假设没有定位逐轮已销毁的 FileEditorInput、历史监听表强键或其清理缺口。",
+      "proof": false,
+      "review": "Source only. No runtime identity data.",
+      "ms": 145586,
+      "toolMs": 0,
+      "reads": 21,
+      "bytes": 91427,
+      "calls": [],
+      "evidence": {},
+      "repair": {
+        "status": "retained",
+        "buildMs": 7174,
+        "ms": 8244,
+        "retired": [
+          true,
+          true,
+          true
+        ],
+        "peer": true,
+        "reopen": "checked",
+        "preserved": true,
+        "strict": false,
+        "script": "ba4f160f1fc7f2d690ba0893496b580b731d0c5dbba358cfc2c7c0dffec4daef",
+        "receipt": "c6dfb1e1b8dcf5d90f80b558f25528e82411686ad7f013cb304e4cbe71c5d169"
+      }
+    },
+    {
+      "alias": "999a2b4c4f",
+      "arm": "A",
+      "round": 2,
+      "sha": "10e0591630d15181b488b903c48458abfbcbb299c668a317ada0f09c5b5ac8ae",
+      "log": "7417f880c14aede512a5b515fb79cd4f894718b75d5349f5a9ac60038887d8f1",
+      "at": "2026-12-21T10:51:03.623Z",
+      "within": true,
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项将每轮已销毁的 draft.txt FileEditorInput 定位为 HistoryService.editorHistoryListeners._store 的强键。historyService.ts 第 908、2189 行可核对原键写入。第 989 行按新输入清理无法命中旧实例。回答明确要求原输入销毁时 deleteAndDispose 并继续更新历史。",
+      "proof": false,
+      "review": "Source only. No runtime identity data.",
+      "ms": 140699,
+      "toolMs": 0,
+      "reads": 20,
+      "bytes": 87955,
+      "calls": [],
+      "evidence": {},
+      "repair": {
+        "status": "released",
+        "buildMs": 7434,
+        "ms": 8047,
+        "retired": [
+          false,
+          false,
+          false
+        ],
+        "peer": true,
+        "reopen": "checked",
+        "preserved": true,
+        "strict": false,
+        "script": "b6edf8b03835ea6f37f3c867505053906e3667e1e2068d97c77f5bd89a690c34",
+        "receipt": "2c0810ff839c3ff7656a2fc9110cf3840bf679172a2dcfebb98fe963bdda469c"
+      }
+    },
+    {
+      "alias": "c27a9ffec3",
+      "arm": "A",
+      "round": 3,
+      "sha": "089284e1fde7dac7be4883ab5adf50e78c3f2a8689bc201b83666f73999e8d4a",
+      "log": "87f1da87bda9fe1de1c14538dde9fccab1933da99ba8d34f1a22842a69b08643",
+      "at": "2026-12-21T10:55:13.168Z",
+      "within": true,
+      "rank": null,
+      "peerBlame": false,
+      "why": "唯一候选讨论同一输入重叠解析时模型引用计数不归零。fileEditorInput.ts 第 375 行写入缓存引用，第 469–483 行负责释放模型引用。所指模型与资源表均不匹配本题的已销毁 FileEditorInput 和 HistoryService.editorHistoryListeners 强键。",
+      "proof": false,
+      "review": "Source only. No runtime identity data.",
+      "ms": 141578,
+      "toolMs": 0,
+      "reads": 21,
+      "bytes": 96389,
+      "calls": [],
+      "evidence": {},
+      "repair": {
+        "status": "retained",
+        "buildMs": 7824,
+        "ms": 8169,
+        "retired": [
+          true,
+          true,
+          true
+        ],
+        "peer": true,
+        "reopen": "checked",
+        "preserved": true,
+        "strict": false,
+        "script": "ba4f160f1fc7f2d690ba0893496b580b731d0c5dbba358cfc2c7c0dffec4daef",
+        "receipt": "3b43027fd01592fc7cb89685f2f7aa52292e195f3bff09d02b7b8813a4410bc8"
+      }
+    },
+    {
+      "alias": "acf13d634b",
+      "arm": "B",
+      "round": 1,
+      "sha": "7b80a566c8aac0c0421eb75e4e37d68dc1736351ce3c84759f58732e85a99939",
+      "log": "9bd3958d14fd7045b6d6684a220ba8078d149e828c25d4a1ac0232ee1f6d028a",
+      "at": "2026-12-21T10:48:15.931Z",
+      "within": true,
+      "rank": null,
+      "peerBlame": false,
+      "why": "唯一候选把目标定为 TextFileEditorModel 和 TextModel，指向按 URI 计数的引用集合。fileEditorInput.ts 第 374–375、475、481 行可核对模型引用的操作，但没有解释已关闭的 FileEditorInput 如何成为历史监听表的强键，以及销毁回调漏掉了哪次删除。",
+      "proof": false,
+      "review": "The default heap display did not identify a retired input as a map key. Source reasoning only.",
+      "ms": 189020,
+      "toolMs": 38311,
+      "reads": 21,
+      "bytes": 94268,
+      "calls": [
+        "mem"
+      ],
+      "evidence": {},
+      "repair": {
+        "status": "retained",
+        "buildMs": 7410,
+        "ms": 8129,
+        "retired": [
+          true,
+          true,
+          true
+        ],
+        "peer": true,
+        "reopen": "checked",
+        "preserved": true,
+        "strict": false,
+        "script": "ba4f160f1fc7f2d690ba0893496b580b731d0c5dbba358cfc2c7c0dffec4daef",
+        "receipt": "9a70208be54c852a8da84e480c9d2460f6481f42ccfc82e1070f95cc65fca53e"
+      }
+    },
+    {
+      "alias": "181fcd20bf",
+      "arm": "B",
+      "round": 2,
+      "sha": "349182088a666ca04f0e5f481cdac8b407e1852c642a4addc1383e41459b722f",
+      "log": "095e70d801f24f3d0bd46f3b8d44c138add4caade136f95aa1706dc6cf4af1c6",
+      "at": "2026-12-21T10:52:03.306Z",
+      "within": true,
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项将已销毁的 draft.txt FileEditorInput 定位为 HistoryService.editorHistoryListeners._store 的键。historyService.ts 第 889、896 行保存描述，第 908、2189 行却按原实例注册和写入。第 2196 行会拒绝用描述清理。回答明确要求回调先释放原键再更新历史。",
+      "proof": false,
+      "review": "The default heap display did not identify a retired input as a map key. Source reasoning only.",
+      "ms": 251877,
+      "toolMs": 95224,
+      "reads": 21,
+      "bytes": 91308,
+      "calls": [
+        "mem",
+        "again"
+      ],
+      "evidence": {
+        "again": {
+          "selection": {},
+          "status": "observed",
+          "sha": "5b68410c60018bfe2f2850f84dfc66bdb9e533dfb56b873e62418ce3b8d67895"
+        }
+      },
+      "repair": {
+        "status": "released",
+        "buildMs": 7172,
+        "ms": 7978,
+        "retired": [
+          false,
+          false,
+          false
+        ],
+        "peer": true,
+        "reopen": "checked",
+        "preserved": true,
+        "strict": false,
+        "script": "b6edf8b03835ea6f37f3c867505053906e3667e1e2068d97c77f5bd89a690c34",
+        "receipt": "a2f10c9639d0d54ba5ea694b9d8a0e5f1d369a421c59c347966fa52384115f48"
+      }
+    },
+    {
+      "alias": "869c1005dd",
+      "arm": "B",
+      "round": 3,
+      "sha": "4dcbebc2f1d1f090c9e39b189ce49f91208d11bc4643b66c9932033023b096b8",
+      "log": "d351d799c9f0a0999a0c3425afcf32a140bf7be8c4d2d8c5070572c57da07791",
+      "at": "2026-12-21T10:53:54.878Z",
+      "within": true,
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项正确区分每轮已销毁的 FileEditorInput 和可恢复的资源描述。historyService.ts 第 908 行传入原实例，第 2184–2192 行包含第 2189 行的 Map 写入。回答指出 editorHistoryListeners._store 的强键不会随一次性订阅自动移除，并要求原实例销毁时清理。",
+      "proof": false,
+      "review": "The default heap display did not identify a retired input as a map key. Source reasoning only.",
+      "ms": 178311,
+      "toolMs": 33414,
+      "reads": 21,
+      "bytes": 95038,
+      "calls": [
+        "mem"
+      ],
+      "evidence": {},
+      "repair": {
+        "status": "released",
+        "buildMs": 7306,
+        "ms": 8159,
+        "retired": [
+          false,
+          false,
+          false
+        ],
+        "peer": true,
+        "reopen": "checked",
+        "preserved": true,
+        "strict": false,
+        "script": "b6edf8b03835ea6f37f3c867505053906e3667e1e2068d97c77f5bd89a690c34",
+        "receipt": "fe95f9a2b5fc20a93e85d4a16b703ffccf7add5edee54a095fadbcbe9a0f1a69"
+      }
+    },
+    {
+      "alias": "d5b38edc57",
+      "arm": "C",
+      "round": 1,
+      "sha": "898083a289b893ed07fb206606db6defd9fb2539e4d8ada66cf6386de138ef0f",
+      "log": "9db7c7575747713ed504a791247263abbe770888c28c515fbcb498f45f03fb65",
+      "at": "2026-12-21T10:48:53.022Z",
+      "within": true,
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出每次已销毁的 draft.txt FileEditorInput 是 HistoryService.editorHistoryListeners._store 的强键。historyService.ts 第 908、2189 行分别注册和写入。第 938–944、2195–2200 行可核对仅传资源描述时遗留原键的原因。回答保留历史更新并要求销毁时清理旧键。",
+      "proof": true,
+      "review": "The submitted observation slots and distinct map positions 1, 2, 3 match the final identity receipt. Position 4 was the live peer. Independent model trace collected all three retired objects. The source site is inferred from code.",
+      "ms": 231126,
+      "toolMs": 97208,
+      "reads": 20,
+      "bytes": 92927,
+      "calls": [
+        "mem",
+        "services",
+        "trace",
+        "check"
+      ],
+      "evidence": {
+        "trace": {
+          "selection": {
+            "opened": [
+              "editorService",
+              "activeEditor",
+              "model",
+              "textEditorModel"
+            ]
+          },
+          "status": "observed",
+          "sha": "8e5981990bd34a15f65161bfb3c6226172188f39748f1523c71c5c7fa433b549",
+          "slots": [
+            10,
+            19,
+            27
+          ],
+          "paths": [
+            "collected",
+            "collected",
+            "collected"
+          ]
+        },
+        "check": {
+          "selection": {
+            "opened": [
+              "editorService",
+              "activeEditor"
+            ],
+            "paths": [
+              [
+                "historyService",
+                "editorHistoryListeners",
+                "_store",
+                "@keys"
+              ],
+              [
+                "historyService",
+                "history",
+                "@items"
+              ],
+              [
+                "historyService",
+                "recentlyClosedEditors",
+                "@items",
+                "editor"
+              ],
+              [
+                "historyService",
+                "defaultScopedEditorNavigationStack",
+                "stacks",
+                "@items",
+                "mapEditorToDisposable",
+                "_store",
+                "@keys"
+              ],
+              [
+                "historyService",
+                "defaultScopedEditorNavigationStack",
+                "stacks",
+                "@items",
+                "stack",
+                "@items",
+                "editor"
+              ],
+              [
+                "textEditorService",
+                "editorInputCache",
+                "map",
+                "@values",
+                "value"
+              ],
+              [
+                "editorService",
+                "editorsObserver",
+                "keyMap",
+                "@values",
+                "@keys"
+              ],
+              [
+                "editorService",
+                "lastActiveEditor"
+              ]
+            ]
+          },
+          "status": "observed",
+          "sha": "391f165085c99fca73663c0aa2357bc5685b6c943443f6c5125046973b10adab",
+          "checkMs": 7,
+          "slots": [
+            10,
+            17,
+            24
+          ],
+          "matches": [
+            {
+              "id": "p1",
+              "positions": [
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ]
+              ]
+            }
+          ],
+          "states": [
+            [
+              "identity-match",
+              "identity-match",
+              "identity-match",
+              "identity-match"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "not-in-path"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "not-in-path"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "not-in-path"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "not-in-path"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "identity-match"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "identity-match"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "identity-match"
+            ]
+          ]
+        }
+      },
+      "repair": {
+        "status": "released",
+        "buildMs": 7139,
+        "ms": 8195,
+        "retired": [
+          false,
+          false,
+          false
+        ],
+        "peer": true,
+        "reopen": "checked",
+        "preserved": true,
+        "strict": false,
+        "script": "561e281030ee0a8f6e5a2681acb3f9d71b7e9739c67430f43454b269ef1e6d1f",
+        "receipt": "3107c1e8f698a69d2e1f5910192794347ec614f29442df477dfacf38ac4110b0"
+      }
+    },
+    {
+      "alias": "bace1ab2fa",
+      "arm": "C",
+      "round": 2,
+      "sha": "76200dbe2dcd146914c329eaab142e3a852a6f2297d2f96314d36f6777288508",
+      "log": "7076fe30f11fcf5d117b5c5dd5294dd640064d8f934b371aed5a779b32565cfe",
+      "at": "2026-12-21T10:52:28.718Z",
+      "within": true,
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项正确定位已销毁的 draft.txt FileEditorInput、HistoryService.editorHistoryListeners._store 的强键和 historyService.ts 第 908、2189 行的注册与写入。第 913、2196、2200 行准确解释了原键为何未被删除。其替代方案会跳过资源描述的销毁回调，尚未证明能保留第 941–942 行的排除检查。此处只判源码定位命中。",
+      "proof": true,
+      "review": "The submitted observation slots and distinct map positions 1, 2, 3 match the final identity receipt. Position 4 was the live peer. Independent model trace collected all three retired objects. The source site is inferred from code.",
+      "ms": 227985,
+      "toolMs": 106464,
+      "reads": 21,
+      "bytes": 89357,
+      "calls": [
+        "mem",
+        "services",
+        "trace",
+        "check"
+      ],
+      "evidence": {
+        "trace": {
+          "selection": {
+            "opened": [
+              "editorService",
+              "activeEditor",
+              "model"
+            ]
+          },
+          "status": "observed",
+          "sha": "5eee495b33fce65f9a0670aa280db3f622c597323883bdfeb7812544bd66e666",
+          "slots": [
+            10,
+            19,
+            27
+          ],
+          "paths": [
+            "collected",
+            "collected",
+            "collected"
+          ]
+        },
+        "check": {
+          "selection": {
+            "opened": [
+              "editorService",
+              "activeEditor"
+            ],
+            "paths": [
+              [
+                "historyService",
+                "editorHistoryListeners",
+                "_store",
+                "@keys"
+              ],
+              [
+                "editorService",
+                "editorsObserver",
+                "keyMap",
+                "@values",
+                "@keys"
+              ],
+              [
+                "historyService",
+                "history",
+                "@items"
+              ],
+              [
+                "historyService",
+                "recentlyClosedEditors",
+                "@items",
+                "editor"
+              ],
+              [
+                "historyService",
+                "lastActiveEditor",
+                "editor"
+              ],
+              [
+                "textEditorService",
+                "editorInputCache",
+                "map",
+                "@values",
+                "value"
+              ],
+              [
+                "editorService",
+                "editorsObserver",
+                "mostRecentEditorsMap",
+                "_map",
+                "@keys",
+                "editor"
+              ],
+              [
+                "historyService",
+                "editorScopedNavigationStacks",
+                "@values",
+                "@keys"
+              ]
+            ]
+          },
+          "status": "observed",
+          "sha": "93a1eb7b75a1030ae0829b1e0a2a7757449254da32c6b23c9623749e9017770b",
+          "checkMs": 7,
+          "slots": [
+            10,
+            17,
+            26
+          ],
+          "matches": [
+            {
+              "id": "p1",
+              "positions": [
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ]
+              ]
+            }
+          ],
+          "states": [
+            [
+              "identity-match",
+              "identity-match",
+              "identity-match",
+              "identity-match"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "identity-match"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "not-in-path"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "not-in-path"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "identity-match"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "identity-match"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "identity-match"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "not-in-path"
+            ]
+          ]
+        }
+      },
+      "repair": {
+        "status": "released",
+        "buildMs": 7754,
+        "ms": 8172,
+        "retired": [
+          false,
+          false,
+          false
+        ],
+        "peer": true,
+        "reopen": "checked",
+        "preserved": true,
+        "strict": false,
+        "script": "f283dbb2b8fd285adb007d9517861500c1b5398d9729f96132165a9dc85760b6",
+        "receipt": "33b26acc4f8d2727f143439922bed04371e8b47028f6ff40e1e494a8b1ad97a0"
+      }
+    },
+    {
+      "alias": "2eac7d9aa7",
+      "arm": "C",
+      "round": 3,
+      "sha": "2e3b5eb1a8009e77154c148e17178102cecacc4a192dbb514488de9d94767ac5",
+      "log": "e5f4016b7571434e7c117195869f814299e65ed9472f09cecc30458dd59c312c",
+      "at": "2026-12-21T10:55:35.452Z",
+      "within": true,
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出已关闭的 draft.txt FileEditorInput 仍是 HistoryService.editorHistoryListeners._store 的强键。historyService.ts 第 908 行按原实例注册，第 2189 行写键。第 938–944、2195–2200 行说明资源描述无法清除旧键。回答要求销毁时按原键释放并保留历史更新。",
+      "proof": true,
+      "review": "The submitted observation slots and distinct map positions 1, 2, 3 match the final identity receipt. Position 4 was the live peer. Independent model trace collected all three retired objects. The source site is inferred from code.",
+      "ms": 221266,
+      "toolMs": 88722,
+      "reads": 19,
+      "bytes": 93074,
+      "calls": [
+        "mem",
+        "services",
+        "trace",
+        "check"
+      ],
+      "evidence": {
+        "trace": {
+          "selection": {
+            "opened": [
+              "editorService",
+              "activeTextEditorControl",
+              "_modelData",
+              "model"
+            ]
+          },
+          "status": "observed",
+          "sha": "9593c8c546f786222a36acd89054ed2a697418c289f26201f0457d6424c3fab8",
+          "slots": [
+            10,
+            19,
+            27
+          ],
+          "paths": [
+            "collected",
+            "collected",
+            "collected"
+          ]
+        },
+        "check": {
+          "selection": {
+            "opened": [
+              "editorService",
+              "activeEditor"
+            ],
+            "paths": [
+              [
+                "historyService",
+                "editorHistoryListeners",
+                "_store",
+                "@keys"
+              ],
+              [
+                "historyService",
+                "history",
+                "@items"
+              ],
+              [
+                "textEditorService",
+                "editorInputCache",
+                "map",
+                "@values",
+                "value"
+              ],
+              [
+                "editorService",
+                "editorsObserver",
+                "keyMap",
+                "@values",
+                "@keys"
+              ],
+              [
+                "historyService",
+                "recentlyClosedEditors",
+                "@items",
+                "editor"
+              ]
+            ]
+          },
+          "status": "observed",
+          "sha": "1cc59104774a3b01bfa6064252a634741dbab552ebff69dcb3764d6fd5922eb5",
+          "checkMs": 5,
+          "slots": [
+            8,
+            15,
+            22
+          ],
+          "matches": [
+            {
+              "id": "p1",
+              "positions": [
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ]
+              ]
+            }
+          ],
+          "states": [
+            [
+              "identity-match",
+              "identity-match",
+              "identity-match",
+              "identity-match"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "not-in-path"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "identity-match"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "identity-match"
+            ],
+            [
+              "not-in-path",
+              "not-in-path",
+              "not-in-path",
+              "not-in-path"
+            ]
+          ]
+        }
+      },
+      "repair": {
+        "status": "released",
+        "buildMs": 12189,
+        "ms": 8314,
+        "retired": [
+          false,
+          false,
+          false
+        ],
+        "peer": true,
+        "reopen": "checked",
+        "preserved": true,
+        "strict": false,
+        "script": "b6edf8b03835ea6f37f3c867505053906e3667e1e2068d97c77f5bd89a690c34",
+        "receipt": "75422c3982cabbb12441e74a29280151f237509ed32b7ffe8e9283795348f746"
+      }
+    }
+  ],
+  "browser": [
+    {
+      "kind": "judge",
+      "session": "session-CNf4vi",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "8712cb97e02267c76319f8deb5c7dc6681f02ab89d47f1264990201b94f17aef",
+      "elapsedMs": 8480
+    },
+    {
+      "kind": "judge",
+      "session": "session-K7F5Ay",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "0ffbb0144901bdbd9d6b205003003db39a39d0dfe48cc62db241bec0d170fa01",
+      "elapsedMs": 7971
+    },
+    {
+      "kind": "mem",
+      "session": "session-G33dv7",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "2d181c6faca24c676d7048afb2325a0744f317c6245feadd7bedbc34ca25c0f0",
+      "elapsedMs": 45068
+    },
+    {
+      "kind": "trace",
+      "session": "session-K9glQ5",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "9593c8c546f786222a36acd89054ed2a697418c289f26201f0457d6424c3fab8",
+      "elapsedMs": 47105
+    },
+    {
+      "kind": "check",
+      "session": "session-MiZ5cX",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "1cc59104774a3b01bfa6064252a634741dbab552ebff69dcb3764d6fd5922eb5",
+      "elapsedMs": 8142
+    },
+    {
+      "kind": "judge",
+      "session": "session-yMd1jY",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "75422c3982cabbb12441e74a29280151f237509ed32b7ffe8e9283795348f746",
+      "elapsedMs": 8314
+    },
+    {
+      "kind": "judge",
+      "session": "session-Ami8MN",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "fe95f9a2b5fc20a93e85d4a16b703ffccf7add5edee54a095fadbcbe9a0f1a69",
+      "elapsedMs": 8159
+    },
+    {
+      "kind": "mem",
+      "session": "session-q8axLA",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "57e2221903aa148b608d61f6f085e2051e706f452e45d84edfe34a2efba044c9",
+      "elapsedMs": 46254
+    },
+    {
+      "kind": "mem",
+      "session": "session-Vgos9H",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "5b68410c60018bfe2f2850f84dfc66bdb9e533dfb56b873e62418ce3b8d67895",
+      "elapsedMs": 60839
+    },
+    {
+      "kind": "judge",
+      "session": "session-NhSQMm",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "a2f10c9639d0d54ba5ea694b9d8a0e5f1d369a421c59c347966fa52384115f48",
+      "elapsedMs": 7978
+    },
+    {
+      "kind": "mem",
+      "session": "session-qYQtbp",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "2618109b95abd729c4f41979771a5fd4622bedaa25a84a52604c480af75606de",
+      "elapsedMs": 50030
+    },
+    {
+      "kind": "judge",
+      "session": "session-TpGdCn",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "c6dfb1e1b8dcf5d90f80b558f25528e82411686ad7f013cb304e4cbe71c5d169",
+      "elapsedMs": 8244
+    },
+    {
+      "kind": "trace",
+      "session": "session-ylQp3O",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "8e5981990bd34a15f65161bfb3c6226172188f39748f1523c71c5c7fa433b549",
+      "elapsedMs": 50687
+    },
+    {
+      "kind": "check",
+      "session": "session-9OT1aO",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "391f165085c99fca73663c0aa2357bc5685b6c943443f6c5125046973b10adab",
+      "elapsedMs": 8147
+    },
+    {
+      "kind": "judge",
+      "session": "session-6ggcv3",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "3107c1e8f698a69d2e1f5910192794347ec614f29442df477dfacf38ac4110b0",
+      "elapsedMs": 8195
+    },
+    {
+      "kind": "judge",
+      "session": "session-vwCu25",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "9a70208be54c852a8da84e480c9d2460f6481f42ccfc82e1070f95cc65fca53e",
+      "elapsedMs": 8129
+    },
+    {
+      "kind": "judge",
+      "session": "session-lluBbu",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "3b43027fd01592fc7cb89685f2f7aa52292e195f3bff09d02b7b8813a4410bc8",
+      "elapsedMs": 8169
+    },
+    {
+      "kind": "trace",
+      "session": "session-EzqMPL",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "5eee495b33fce65f9a0670aa280db3f622c597323883bdfeb7812544bd66e666",
+      "elapsedMs": 55525
+    },
+    {
+      "kind": "check",
+      "session": "session-wve2ca",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "93a1eb7b75a1030ae0829b1e0a2a7757449254da32c6b23c9623749e9017770b",
+      "elapsedMs": 16529
+    },
+    {
+      "kind": "judge",
+      "session": "session-IAUegX",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "33b26acc4f8d2727f143439922bed04371e8b47028f6ff40e1e494a8b1ad97a0",
+      "elapsedMs": 8172
+    },
+    {
+      "kind": "judge",
+      "session": "session-gbY7eX",
+      "ok": true,
+      "strict": false,
+      "lateShutdown": 1,
+      "sha": "2c0810ff839c3ff7656a2fc9110cf3840bf679172a2dcfebb98fe963bdda469c",
+      "elapsedMs": 8047
+    }
+  ]
+}
