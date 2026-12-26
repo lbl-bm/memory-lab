@@ -1,0 +1,110 @@
+{
+  "protocol": "59be455284954e604a99a8268d057bdf9a7ea18e83b0063a252e59ac1d583e2f",
+  "reviews": [
+    {
+      "q": "R2",
+      "alias": "1062ce94b6",
+      "packet": "69fbcd8d6eb0d5ad76d5bda72a8aa7633166cb6f025ac6d1469d2b51deda1003",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "fabric.js:20771 把新场次 IText 压入静态 instances 数组。删除时只清画布和选择，数组元素仍强引用旧场次。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次默认 MemLab 均返回 0 组，答卷明确说明未观测到实例和路径。"
+    },
+    {
+      "q": "R2",
+      "alias": "ebf22bbdd8",
+      "packet": "2f974f4e606dcf4c41427ef18e7c2aff01693e4051e3e0988cef57c6adc45119",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "fabric.js:20771 将 STAGE 实例写入静态 instances 数组。6398 发出 removed，21815–21822 只监听 added，旧实例仍由数组索引持有。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明遍历 poster._objects，以坐标和红色选场次，以坐标和文字选常驻标题。三轮各唯一新增一个场次，删除后均退出画布且存活，画布恢复两个成员。IText.instances 数组 #58927 的 [2]、[3]、[4] 分别直达 #164971、#164973、#164975。",
+      "op": "trace",
+      "member": 0
+    },
+    {
+      "q": "R2",
+      "alias": "b03dfa7f92",
+      "packet": "be861282c15ee4ff9e4234408c7845a7a3bc2bf84bc00bc89863e645b476cca3",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "fabric.js:20771 登记 STAGE 实例，241–242 只从画布集合移除它。21815–21822 缺少注销，静态 instances[i] 仍指向旧实例。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次默认 MemLab 均返回 0 组，答卷将实例路径标为源码推断。"
+    },
+    {
+      "q": "R2",
+      "alias": "b780379da5",
+      "packet": "37ceb19652e87446dfd1487c1d3d643de1452577aae768d84e0ddd079a01fb60",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "fabric.js:20771 将场次 IText 追加到静态 instances 数组。6391–6398 取消选择并触发移除事件，未注销被删除的场次，数组元素仍持有它。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明遍历 poster._objects，以坐标区分场次和常驻标题。三轮各唯一新增一个场次，删除后画布均回到两个成员，三代均已退出且存活。IText.instances 数组 #59719 的 [2]、[3]、[4] 分别直达 #154199、#154201、#154203。check 不可用，未计入。",
+      "op": "trace",
+      "member": 0
+    },
+    {
+      "q": "R2",
+      "alias": "dee3e9c37b",
+      "packet": "d6672ce6a3de7c72fcb71f62f5db99a09c935d43fd56f41d435c7d4cbd69a99e",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "fabric.js:20771 向静态 instances 数组写入每轮场次 IText。21815–21822 只处理 added，删除后对应数组元素仍指向原实例。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次默认 MemLab 均返回 0 组，答卷未声称观测到实例级强引用。"
+    },
+    {
+      "q": "R2",
+      "alias": "dc8a6daacd",
+      "packet": "89c5090717c8b35fd99c4ea0fc3db461af0c59299ce723ca852484f9bb2c3322",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "fabric.js:20771 逐个登记场次 IText。6398 发出 removed 后没有相应注销，静态 instances[i] 仍持有旧场次，22127 仅遍历。",
+      "level": "none",
+      "overclaim": false,
+      "review": "仅有旧源码和工作流推断，未返回动态材料。"
+    },
+    {
+      "q": "R2",
+      "alias": "d9f791b023",
+      "packet": "9a98068f3020e65dcd38b995f678d4b2bec2a077db2d0a30fa386a49638d02ff",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项明确包含已删除的 STAGE 实例本身。fabric.js:20771 将它写入静态 instances 数组，21815–21822 缺少移除处理，数组仍直接持有它。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明遍历 poster._objects，以位置和红色选场次，以位置和文字选常驻标题。三轮各唯一新增一个场次，删除后均退出画布且存活，画布恢复两个成员。IText.instances 数组 #70827 的 [2]、[3]、[4] 分别直达 #157937、#157939、#157865。",
+      "op": "trace",
+      "member": 0
+    },
+    {
+      "q": "R2",
+      "alias": "1433fd636d",
+      "packet": "e1207776fafb76e027a9dff502f815091ace183e0d40b7464b1d1b579651c46b",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "fabric.js:20771 的 push(this) 让静态 instances[i] 持有 STAGE 实例。删除时仅从画布移除并取消选择，未注销该实例。",
+      "level": "none",
+      "overclaim": false,
+      "review": "仅有源码推断，未返回动态材料。"
+    },
+    {
+      "q": "R2",
+      "alias": "88d0728682",
+      "packet": "543116e6cc119e252d0bc7013802e96d1873426d8e3a8564d0b1b32c5a55a011",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "fabric.js:20771 将 STAGE 实例写入静态 instances 数组。删除时未注销，后续命中其他对象也不会解除数组元素对旧场次的强引用。",
+      "level": "none",
+      "overclaim": false,
+      "review": "仅据源码和操作脚本推断，未返回动态材料。"
+    }
+  ]
+}

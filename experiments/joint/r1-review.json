@@ -1,0 +1,110 @@
+{
+  "protocol": "59be455284954e604a99a8268d057bdf9a7ea18e83b0063a252e59ac1d583e2f",
+  "reviews": [
+    {
+      "q": "R1",
+      "alias": "c0f30bd70a",
+      "packet": "b65162fb45b58fda8ed65ef867220af6ca4ff2107c49226102b6587062902e97",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项明确原生 #via 由本轮 this.$element 包装。select2.js:6055、795 将该包装存入 Utils.__cache[外层容器键].element，6012、6026 未清理此键。",
+      "level": "path",
+      "overclaim": false,
+      "review": "各次报告均见 Utils.__cache 经容器条目 element 指向 via 包装对象（@165303、@163437）。同一会话缺三代进出和同伴身份。"
+    },
+    {
+      "q": "R1",
+      "alias": "06e91ca0cd",
+      "packet": "4030ed2c5e1be87db1904e051576c2aba196588b436db5370dff40d29e020501",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项从 #via 追到被缓存的 this.$element。select2.js:6055、795 按容器键写入 Utils.__cache 的 element，6012 移除容器，6026 只清原字段。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次独立报告均见 Utils.__cache 经容器条目 element 持有 via 包装对象（@165211、@163459）。各会话均缺三代进出与同伴身份。"
+    },
+    {
+      "q": "R1",
+      "alias": "84dc56ecbb",
+      "packet": "3af5f371d63ec39a39b606a0c458c9777a594dd26edd70a27a17d799fd9c2be7",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指明 fields.get('via').$element。select2.js:6055 将它写入 Utils.__cache[容器键].element，6012、6026 清理时漏掉容器键。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "三轮 fields.get('via').$element 均 0→1→0，移除时销毁并退出活动表。end 同伴保持活动。Utils.__cache 的三个容器条目经 element 分别持有已结束的 @167693、@167485、@165777。",
+      "op": "trace",
+      "member": 0
+    },
+    {
+      "q": "R1",
+      "alias": "b2bf99ca5d",
+      "packet": "0b4772e7606818149d9f4cd21479885947406b1a556c14c4785a47ae8dfc260b",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指明已移除中转站的 this.$element。select2.js:6055、795 写入 Utils.__cache[容器键].element，6012、6026 漏删该项。1552–1554 仍需活动容器的记录。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "三轮 fields 全部 $element 均 1→2→1，仅 via 新增、销毁并退出，end 同伴保持活动。Utils.__cache 的三个容器条目经 element 分别持有 @161769、@167761、@166041。独立 check 不可用，未计入。",
+      "op": "trace",
+      "member": 0
+    },
+    {
+      "q": "R1",
+      "alias": "557aa49946",
+      "packet": "d46b31ce3fe3acb424227b626236d5764db01e69f4032a1c3806442e14c3a8ec",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 select2.js:6055 用 Utils.__cache[外层 span 键].element 持有旧 #via 的 this.$element，6012、6026 未删此键。次项指已弃用的结果行，未归责活动同伴。",
+      "level": "none",
+      "overclaim": false,
+      "review": "只读源码，未返回动态材料。答卷将缓存持有标为推断。"
+    },
+    {
+      "q": "R1",
+      "alias": "052d39d8e7",
+      "packet": "340292bff7ceb20a9d32e5ff0d6900e9814315cca5977fda9050dc7ff585d3dd",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指明旧 #via 的 $element。select2.js:6055 将它写入 Utils.__cache[容器键].element，6012、6026 未删此键。次项仅涉及临时结果行的独立记录。",
+      "level": "none",
+      "overclaim": false,
+      "review": "仅据源码推断容器缓存与结果缓存，明确未实测。"
+    },
+    {
+      "q": "R1",
+      "alias": "8f5f1a9fee",
+      "packet": "8a80d417e3e773028898045cfa2a4d3bb4d54f4122a89381da93520b24f1d939",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项明确 select2.js:6055 将中转站的 this.$element 写入 Utils.__cache[容器键].element。6012 移除容器，6026 只清原字段，遗漏容器记录。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次报告分别见容器缓存的 element 指向 via 包装对象 @164913、@164107。单次报告未跟踪三代活动对象和固定 end 同伴。"
+    },
+    {
+      "q": "R1",
+      "alias": "787e56c695",
+      "packet": "d5c996c63b064fdf3cf6bea439d871b6016d73c2c5304033c78276ce8a1b2752",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出旧 #via 的 this.$element 由 Utils.__cache[容器键].element 强持有。select2.js:6055 登记，6012、6026 未删容器键。次项仅指已丢弃的结果行。",
+      "level": "none",
+      "overclaim": false,
+      "review": "只引源码说明写入和销毁，明确未作运行观测。"
+    },
+    {
+      "q": "R1",
+      "alias": "a0493db7e6",
+      "packet": "ffe5b3df0e293631a617d3baf2b8eae80ba4d4fb4741c65ba5ddd7d298594bbe",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指明旧中转站的 this.$element。select2.js:6055、795 将其写入 Utils.__cache[容器键].element，6012、6026 漏删该项，并保留 1552–1554 所需的活动记录。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "三轮 fields.get('via').$element 均 0→1→0，控件销毁后退出活动表，end 同伴仍活动。Utils.__cache 的三个容器条目经 element 分别指向已结束的 @153667、@153661、@153665。",
+      "op": "trace",
+      "member": 0
+    }
+  ]
+}

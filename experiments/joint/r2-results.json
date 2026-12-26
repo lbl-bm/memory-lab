@@ -1,0 +1,1860 @@
+{
+  "frozen": null,
+  "protocol": "59be455284954e604a99a8268d057bdf9a7ea18e83b0063a252e59ac1d583e2f",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 21,
+  "failures": [],
+  "arms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 99972,
+      "medianToolMs": 0,
+      "medianBuildMs": 118,
+      "medianRetestMs": 5652,
+      "medianEndToEndMs": 105812,
+      "complete": 3
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 2,
+      "medianMs": 143473,
+      "medianToolMs": 19406,
+      "medianBuildMs": 146,
+      "medianRetestMs": 5648,
+      "medianEndToEndMs": 143897,
+      "complete": 2
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 3,
+      "repairs": 3,
+      "medianMs": 138679,
+      "medianToolMs": 25363,
+      "medianBuildMs": 127,
+      "medianRetestMs": 5624,
+      "medianEndToEndMs": 144464,
+      "complete": 3
+    }
+  },
+  "paired": {
+    "B-A": {
+      "medianPairedMs": 33062,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": -1,
+        "win": 0,
+        "tie": 0,
+        "loss": 1
+      },
+      "verified": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      }
+    },
+    "C-A": {
+      "medianPairedMs": 39008,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    },
+    "C-B": {
+      "medianPairedMs": 4624,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 1,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    }
+  },
+  "passed": [
+    "R2"
+  ],
+  "studies": [
+    {
+      "id": "R2",
+      "version": {
+        "commit": "b3ba6ee1f4da18b9edfb1b8d2293bc2c6123be8b",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "c73d8cb23dbbe2ded495d72acca05a0f2e926e1467c30949661587c69ff19c08",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "dirty": false
+      },
+      "controls": {
+        "old": {
+          "file": "controls/old-NZTdQx/session-r3UcZf/session.json",
+          "sha": "291474cfc940b7c1d9abf5104735227dcf12beb07ecfdde33a0bd7e33f9f99f6",
+          "script": "a8689a6046029b518c81811553d1cc4963b146057ae2152bf154618efb030560",
+          "ms": 5570
+        },
+        "fixed": {
+          "file": "controls/fixed-vQgfNr/session-46vgme/session.json",
+          "sha": "a13453c755d786adebf3a84fbd21d61e1313060617cd000ec4e037f5ee0ea3d7",
+          "script": "e21c21ef3966e6fb15f80674ee9d9218c43387149cd3bcf9515c15cc0e67193d",
+          "ms": 5615
+        },
+        "key": "a7b95a0c0df498a07c968653459806b478049b260648461c81514a3ac91b081d"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-CFnTe2",
+          "sha": "6a020f845894970510a43d1e78a4529769cc5be9453843a63aa070c4b92e551d",
+          "services": 1,
+          "groups": 0,
+          "cost": 8203
+        },
+        {
+          "round": 2,
+          "session": "session-cprGL5",
+          "sha": "82106451e0a695106f1420317e18453a69702077afeaf6f8ec30ee89b3c1ad70",
+          "services": 1,
+          "groups": 0,
+          "cost": 7936
+        },
+        {
+          "round": 3,
+          "session": "session-HI0rRO",
+          "sha": "22f64d6f639f5c9e7f80390131a4849845a1298a42b7853cbfb76dfe95e11cf2",
+          "services": 1,
+          "groups": 0,
+          "cost": 8826
+        }
+      ],
+      "records": [
+        {
+          "alias": "1433fd636d",
+          "arm": "A",
+          "round": 1,
+          "sha": "408856fe94cfd5a4b5839ea61c38089d9f8a88641a8ece67fe863651c2612de0",
+          "log": "9a2daf9ae56544155589c73440050d50222cb118f47509d51a325835667b85cc",
+          "at": "2026-12-26T18:42:21.174Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "fabric.js:20771 的 push(this) 让静态 instances[i] 持有 STAGE 实例。删除时仅从画布移除并取消选择，未注销该实例。",
+          "proof": false,
+          "review": "仅有源码推断，未返回动态材料。",
+          "judged": false,
+          "ms": 115763,
+          "toolMs": 0,
+          "reads": 16,
+          "bytes": 59559,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5653,
+            "buildMs": 118,
+            "receipt": "6b3c2f546b226fbc226e5751b1cc8cb4fb9944613487c330937309888fb4e7ab",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "79c410a256fd33d479e425cada5b6125703727b7798057f16c04f56f4b1ee5ab"
+          }
+        },
+        {
+          "alias": "dc8a6daacd",
+          "arm": "A",
+          "round": 2,
+          "sha": "ce341cfdb3b596ee65279e0984dd94e4117f913e682e5796d3d32602edc2da61",
+          "log": "d64c9edb37c847c6a23f7e72eb85743997849a27e9650a8ec0a1b603d583ba83",
+          "at": "2026-12-26T18:45:38.724Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "fabric.js:20771 逐个登记场次 IText。6398 发出 removed 后没有相应注销，静态 instances[i] 仍持有旧场次，22127 仅遍历。",
+          "proof": false,
+          "review": "仅有旧源码和工作流推断，未返回动态材料。",
+          "judged": false,
+          "ms": 99972,
+          "toolMs": 0,
+          "reads": 15,
+          "bytes": 40951,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5652,
+            "buildMs": 188,
+            "receipt": "a6d9c8198b864f8821ce8d4e53259f5594d09933b94556a882b99e16cd66ba77",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "93402dffb1836fb8e539b01cb00b23bd94b86385b6031cca84b0c5785de99177"
+          }
+        },
+        {
+          "alias": "88d0728682",
+          "arm": "A",
+          "round": 3,
+          "sha": "45f3246240c639495d6b4b7cbce2cdb66a52ff283363629d2e7304ac5d2bccb1",
+          "log": "0bf3b08fcd2127b5230f446c60f9540f27cfe41735e8020a5908b1ee910f64c9",
+          "at": "2026-12-26T18:49:32.180Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "fabric.js:20771 将 STAGE 实例写入静态 instances 数组。删除时未注销，后续命中其他对象也不会解除数组元素对旧场次的强引用。",
+          "proof": false,
+          "review": "仅据源码和操作脚本推断，未返回动态材料。",
+          "judged": false,
+          "ms": 99671,
+          "toolMs": 0,
+          "reads": 15,
+          "bytes": 49282,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5648,
+            "buildMs": 117,
+            "receipt": "405b8b8f170cc6cf6aa0943bac3a4e8a2807f70fa2ef16c6e46727019979685a",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "93402dffb1836fb8e539b01cb00b23bd94b86385b6031cca84b0c5785de99177"
+          }
+        },
+        {
+          "alias": "dee3e9c37b",
+          "arm": "B",
+          "round": 1,
+          "sha": "529e124885d6813ec11a757a5d110444ed5546bd77b7c83cd87b2244f8c5015d",
+          "log": "3d40c51eae84f91b44b4c60737a8fdf7546c08c95f352b2d37c43ed396f45a14",
+          "at": "2026-12-26T18:42:09.111Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "fabric.js:20771 向静态 instances 数组写入每轮场次 IText。21815–21822 只处理 added，删除后对应数组元素仍指向原实例。",
+          "proof": false,
+          "review": "两次默认 MemLab 均返回 0 组，答卷未声称观测到实例级强引用。",
+          "judged": false,
+          "ms": 143545,
+          "toolMs": 18836,
+          "reads": 19,
+          "bytes": 51946,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "sha": "c33374923de3e918096b7cb1b62e2a297fe081a466b6368f9a097b6f270d6fb5",
+              "elapsedMs": 10379,
+              "status": "observed"
+            }
+          },
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "b03dfa7f92",
+          "arm": "B",
+          "round": 2,
+          "sha": "4ea389a7d55c02df27f7463952eef9f9f8ba4399d07405f334dbc4e88be9b5d7",
+          "log": "d5645f090352d9212be4a75ab0b3314b8877785b4e5db525f7b93c9560528403",
+          "at": "2026-12-26T18:45:10.615Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "fabric.js:20771 登记 STAGE 实例，241–242 只从画布集合移除它。21815–21822 缺少注销，静态 instances[i] 仍指向旧实例。",
+          "proof": false,
+          "review": "两次默认 MemLab 均返回 0 组，答卷将实例路径标为源码推断。",
+          "judged": false,
+          "ms": 143473,
+          "toolMs": 19406,
+          "reads": 20,
+          "bytes": 35385,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "sha": "16ee2f470e86af35ed478fc2dcd2ab4f7b1f1a42c25d206ef6e5a4f448bfd682",
+              "elapsedMs": 11104,
+              "status": "observed"
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5622,
+            "buildMs": 120,
+            "receipt": "a0ee7afa1b66049bb5a58825ee370e040c22b797a623860b1784a00705092fa3",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "2d347957c70a1d0ddd74d7b9cd7d41d707f59b1ca08c671acfed6b31dae08cbb"
+          }
+        },
+        {
+          "alias": "1062ce94b6",
+          "arm": "B",
+          "round": 3,
+          "sha": "22ac8a5ca5e6d6fd312bf88e6cd59710beb7b159328377af94b4ee3632ba0070",
+          "log": "11712bbdab69994230ee81af4095554a5a0f62575473c80a4be6fdfa1c25a63d",
+          "at": "2026-12-26T18:50:02.918Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "fabric.js:20771 把新场次 IText 压入静态 instances 数组。删除时只清画布和选择，数组元素仍强引用旧场次。",
+          "proof": false,
+          "review": "两次默认 MemLab 均返回 0 组，答卷明确说明未观测到实例和路径。",
+          "judged": false,
+          "ms": 132733,
+          "toolMs": 19825,
+          "reads": 17,
+          "bytes": 46348,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "sha": "9eb0efb25e4fb8d5c7b70646edf02b3f8f32128c258f16f8a5d804a7e92e83d0",
+              "elapsedMs": 10756,
+              "status": "observed"
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5674,
+            "buildMs": 172,
+            "receipt": "16577c46391feafd46f4d6ff27ee827dcf35d8d6266b6ca61c76aa4e44dacc3b",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "93402dffb1836fb8e539b01cb00b23bd94b86385b6031cca84b0c5785de99177"
+          }
+        },
+        {
+          "alias": "ebf22bbdd8",
+          "arm": "C",
+          "round": 1,
+          "sha": "447477888042c4096e189f8f3a9db16acb4bbccdd904f66fa99f50fcd01104ff",
+          "log": "2500a0a1c00b2bf0626b55853126d63636c2e41926f6c9177fb01ebf76d2471c",
+          "at": "2026-12-26T18:41:27.500Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "fabric.js:20771 将 STAGE 实例写入静态 instances 数组。6398 发出 removed，21815–21822 只监听 added，旧实例仍由数组索引持有。",
+          "proof": true,
+          "review": "主声明遍历 poster._objects，以坐标和红色选场次，以坐标和文字选常驻标题。三轮各唯一新增一个场次，删除后均退出画布且存活，画布恢复两个成员。IText.instances 数组 #58927 的 [2]、[3]、[4] 分别直达 #164971、#164973、#164975。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 128203,
+          "toolMs": 25363,
+          "reads": 15,
+          "bytes": 43930,
+          "calls": [
+            "mem",
+            "check",
+            "trace"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "left": 80,
+                  "fill": "#b63c25"
+                },
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peerWhere": {
+                  "top": 62,
+                  "text": "RIVER FEST",
+                  "left": 80
+                },
+                "paths": [
+                  [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "@base",
+                    "constructor",
+                    "instances",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "relatedTarget"
+                  ],
+                  [
+                    "poster",
+                    "_hoveredTarget"
+                  ],
+                  [
+                    "poster",
+                    "_activeObject"
+                  ],
+                  [
+                    "poster",
+                    "_objects",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "_currentTransform",
+                    "target"
+                  ],
+                  [
+                    "poster",
+                    "_activeGroup",
+                    "_objects",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "_lastRenderedObjectWithControlsAboveOverlay"
+                  ]
+                ]
+              },
+              "sha": "5d1c43a653319803864762ff4664d477d0360167ac8001f164135a31f5d59386",
+              "checkMs": 5,
+              "elapsedMs": 6292,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                2,
+                3,
+                4
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                "unsupported-field",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "missing-field"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ]
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "left": 80,
+                  "fill": "#b63c25"
+                },
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peerWhere": {
+                  "top": 62,
+                  "text": "RIVER FEST",
+                  "left": 80
+                }
+              },
+              "sha": "1f2ae4797c3247934d6406171bccf00ea1248caf6a3b2b1ff2475733678f2a1b",
+              "elapsedMs": 10417,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                2,
+                3,
+                4
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 164971,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "2"
+                  ]
+                },
+                {
+                  "id": 164973,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "3"
+                  ]
+                },
+                {
+                  "id": 164975,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "4"
+                  ]
+                }
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5624,
+            "buildMs": 127,
+            "receipt": "b234c1ec9b77b1379abbc014b616369684cfc94a436d5259b1b4c5ab0fb4f296",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "70dc39966d7acec43936e9a76c11cc3f3348739d38b4de0f2d75ee7b66f44523"
+          }
+        },
+        {
+          "alias": "b780379da5",
+          "arm": "C",
+          "round": 2,
+          "sha": "0be808eee085392692f37af4957961bac1f031d85f06cee9e2572dabb4618768",
+          "log": "79173ad6a3ca1d11fbcce77353df9497634d48499ac889063c72c5e36f9125db",
+          "at": "2026-12-26T18:45:06.038Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "fabric.js:20771 将场次 IText 追加到静态 instances 数组。6391–6398 取消选择并触发移除事件，未注销被删除的场次，数组元素仍持有它。",
+          "proof": true,
+          "review": "主声明遍历 poster._objects，以坐标区分场次和常驻标题。三轮各唯一新增一个场次，删除后画布均回到两个成员，三代均已退出且存活。IText.instances 数组 #59719 的 [2]、[3]、[4] 分别直达 #154199、#154201、#154203。check 不可用，未计入。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 148097,
+          "toolMs": 19496,
+          "reads": 19,
+          "bytes": 39304,
+          "calls": [
+            "check",
+            "services",
+            "trace",
+            "mem"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "left": 80
+                },
+                "peerWhere": {
+                  "top": 62,
+                  "left": 80
+                },
+                "also": {
+                  "opened": [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "originalState"
+                  ],
+                  "peer": [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "originalState"
+                  ],
+                  "where": {
+                    "top": 170,
+                    "left": 80
+                  },
+                  "peerWhere": {
+                    "top": 62,
+                    "left": 80
+                  },
+                  "paths": [
+                    [
+                      "poster",
+                      "_objects",
+                      "@items",
+                      "@base",
+                      "constructor",
+                      "instances",
+                      "@items",
+                      "originalState"
+                    ],
+                    [
+                      "poster",
+                      "_objects",
+                      "@items",
+                      "originalState"
+                    ]
+                  ]
+                },
+                "link": [
+                  "originalState"
+                ],
+                "paths": [
+                  [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "@base",
+                    "constructor",
+                    "instances",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "_activeObject"
+                  ],
+                  [
+                    "poster",
+                    "_hoveredTarget"
+                  ],
+                  [
+                    "poster",
+                    "relatedTarget"
+                  ],
+                  [
+                    "poster",
+                    "lastRenderedObjectWithControlsAboveOverlay"
+                  ],
+                  [
+                    "poster",
+                    "_objects",
+                    "@items"
+                  ]
+                ]
+              },
+              "status": "inconclusive",
+              "reason": "input or runtime failure"
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "left": 80
+                },
+                "peerWhere": {
+                  "top": 62,
+                  "left": 80
+                },
+                "also": {
+                  "opened": [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "originalState"
+                  ],
+                  "peer": [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "originalState"
+                  ],
+                  "where": {
+                    "top": 170,
+                    "left": 80
+                  },
+                  "peerWhere": {
+                    "top": 62,
+                    "left": 80
+                  }
+                },
+                "link": [
+                  "originalState"
+                ]
+              },
+              "sha": "c5c8f613399090f1777a440ccb4dd998931685b1eb842c42fc73ebc824f4bb99",
+              "elapsedMs": 10963,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                6,
+                8
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 154199,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "2"
+                  ]
+                },
+                {
+                  "id": 154201,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "3"
+                  ]
+                },
+                {
+                  "id": 154203,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "4"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  5,
+                  7,
+                  9
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 175339,
+                    "edges": [
+                      "fabric2",
+                      "IText",
+                      "instances",
+                      "2",
+                      "originalState"
+                    ]
+                  },
+                  {
+                    "id": 173971,
+                    "edges": [
+                      "fabric2",
+                      "IText",
+                      "instances",
+                      "3",
+                      "originalState"
+                    ]
+                  },
+                  {
+                    "id": 175223,
+                    "edges": [
+                      "fabric2",
+                      "IText",
+                      "instances",
+                      "4",
+                      "originalState"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5607,
+            "buildMs": 196,
+            "receipt": "ad34ebb30cc0a44fa4c8d3059a83ba25abfa165d949c93175afd7873a1c454b6",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "2863e1065dc9be7c47cf42e92b2ead0f4db3d10162f7638620534925f7afd1ed"
+          }
+        },
+        {
+          "alias": "d9f791b023",
+          "arm": "C",
+          "round": 3,
+          "sha": "5489a22f523c3f023d9e7b44323bdfc4222dedabc9fd4ed99bbc3e7019757bf0",
+          "log": "9cffd14e717e8b237d8f2485b74f493fc248bddddced568fc616a58e0970c9d2",
+          "at": "2026-12-26T18:49:56.787Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项明确包含已删除的 STAGE 实例本身。fabric.js:20771 将它写入静态 instances 数组，21815–21822 缺少移除处理，数组仍直接持有它。",
+          "proof": true,
+          "review": "主声明遍历 poster._objects，以位置和红色选场次，以位置和文字选常驻标题。三轮各唯一新增一个场次，删除后均退出画布且存活，画布恢复两个成员。IText.instances 数组 #70827 的 [2]、[3]、[4] 分别直达 #157937、#157939、#157865。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 138679,
+          "toolMs": 25439,
+          "reads": 18,
+          "bytes": 34173,
+          "calls": [
+            "check",
+            "trace",
+            "mem"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "left": 80,
+                  "fill": "#b63c25"
+                },
+                "peerWhere": {
+                  "top": 62,
+                  "text": "RIVER FEST"
+                },
+                "also": {
+                  "opened": [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "originalState"
+                  ],
+                  "peer": [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "originalState"
+                  ],
+                  "where": {
+                    "top": 170,
+                    "left": 80,
+                    "fontSize": 36
+                  },
+                  "peerWhere": {
+                    "top": 62,
+                    "text": "RIVER FEST"
+                  }
+                },
+                "link": [
+                  "originalState"
+                ],
+                "paths": [
+                  [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "@base",
+                    "constructor",
+                    "instances",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "@base",
+                    "constructor",
+                    "instances",
+                    "@items",
+                    "originalState"
+                  ],
+                  [
+                    "poster",
+                    "_objects",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "originalState"
+                  ],
+                  [
+                    "poster",
+                    "_activeObject"
+                  ],
+                  [
+                    "poster",
+                    "_hoveredTarget"
+                  ],
+                  [
+                    "poster",
+                    "_currentTransform",
+                    "target"
+                  ],
+                  [
+                    "poster",
+                    "lastRenderedObjectWithControlsAboveOverlay"
+                  ]
+                ]
+              },
+              "sha": "bd0ce19e5ee83b690fb5ccbe36625915e67c7374532782bbad89a586bba62c5f",
+              "checkMs": 5,
+              "elapsedMs": 5940,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                6,
+                8
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                "unsupported-field",
+                "unsupported-field",
+                null,
+                null,
+                null,
+                null,
+                null,
+                "missing-field"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  5,
+                  7,
+                  9
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  "unsupported-field",
+                  "unsupported-field",
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  "missing-field"
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "left": 80,
+                  "fill": "#b63c25"
+                },
+                "peerWhere": {
+                  "top": 62,
+                  "text": "RIVER FEST"
+                },
+                "also": {
+                  "opened": [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "originalState"
+                  ],
+                  "peer": [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "originalState"
+                  ],
+                  "where": {
+                    "top": 170,
+                    "left": 80,
+                    "fontSize": 36
+                  },
+                  "peerWhere": {
+                    "top": 62,
+                    "text": "RIVER FEST"
+                  }
+                },
+                "link": [
+                  "originalState"
+                ]
+              },
+              "sha": "f839a5a342e9e065c2ccafc4310fd3f2ca7c49a0d62888d8712bbbc4a5bb5650",
+              "elapsedMs": 10273,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                6,
+                8
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 157937,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "2"
+                  ]
+                },
+                {
+                  "id": 157939,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "3"
+                  ]
+                },
+                {
+                  "id": 157865,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "4"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 2,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 2,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  5,
+                  7,
+                  9
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 172645,
+                    "edges": [
+                      "fabric2",
+                      "IText",
+                      "instances",
+                      "2",
+                      "originalState"
+                    ]
+                  },
+                  {
+                    "id": 172643,
+                    "edges": [
+                      "fabric2",
+                      "IText",
+                      "instances",
+                      "3",
+                      "originalState"
+                    ]
+                  },
+                  {
+                    "id": 172647,
+                    "edges": [
+                      "fabric2",
+                      "IText",
+                      "instances",
+                      "4",
+                      "originalState"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5667,
+            "buildMs": 118,
+            "receipt": "f448391d8a5a3cac0336824a6d26da4fa3cce34f66d3c15739d6f27d62c67b54",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "1a84a47ea4600f93642c8338f3353f0b6e7fd53c2a96f4098806e7336707c0d5"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 99972,
+          "medianToolMs": 0,
+          "medianBuildMs": 118,
+          "medianRetestMs": 5652,
+          "medianEndToEndMs": 105812
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 2,
+          "medianMs": 143473,
+          "medianToolMs": 19406,
+          "medianBuildMs": 146,
+          "medianRetestMs": 5648,
+          "medianEndToEndMs": 143897
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 138679,
+          "medianToolMs": 25363,
+          "medianBuildMs": 127,
+          "medianRetestMs": 5624,
+          "medianEndToEndMs": 144464
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            27782,
+            43501,
+            33062
+          ],
+          "medianPairedMs": 33062,
+          "differenceOfMediansMs": 43501
+        },
+        "C-A": {
+          "byRoundMs": [
+            12440,
+            48125,
+            39008
+          ],
+          "medianPairedMs": 39008,
+          "differenceOfMediansMs": 38707
+        },
+        "C-B": {
+          "byRoundMs": [
+            -15342,
+            4624,
+            5946
+          ],
+          "medianPairedMs": 4624,
+          "differenceOfMediansMs": -4794
+        }
+      },
+      "gate": true,
+      "delta": {
+        "C-A": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        },
+        "C-B": {
+          "top3": 0,
+          "repairs": 1,
+          "verified": 3
+        }
+      }
+    }
+  ]
+}

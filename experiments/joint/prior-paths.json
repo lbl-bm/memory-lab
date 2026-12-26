@@ -1,0 +1,452 @@
+{
+  "scored": false,
+  "rows": [
+    {
+      "id": "W1-2",
+      "original": "09554b612ab18c6c089335ce3d08742704346b7514f4420e3cb782c78c2f0575",
+      "receipt": "0048a073e5c226490ecace41482e4fd7689dc9c946f282ca5a7d34aa3f04dddb",
+      "ms": 6641,
+      "checks": [
+        {
+          "id": "p1",
+          "problem": "missing-field",
+          "visits": 11,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p2",
+          "problem": "cycle",
+          "visits": 12,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p3",
+          "problem": null,
+          "visits": 3,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "p4",
+          "problem": null,
+          "visits": 4,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "p5",
+          "problem": "missing-field",
+          "visits": 10,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p6",
+          "problem": "cycle",
+          "visits": 12,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p7",
+          "problem": "missing-field",
+          "visits": 11,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p8",
+          "problem": null,
+          "visits": 4,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W1-3",
+      "original": "09554b612ab18c6c089335ce3d08742704346b7514f4420e3cb782c78c2f0575",
+      "receipt": "1292f407fefc44c93b63f3b25293489193db35b7df7cff7407e6d2aa3d515f27",
+      "ms": 6444,
+      "checks": [
+        {
+          "id": "p1",
+          "problem": "missing-field",
+          "visits": 6,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p2",
+          "problem": "missing-field",
+          "visits": 6,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p3",
+          "problem": "missing-field",
+          "visits": 6,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p4",
+          "problem": null,
+          "visits": 4,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "p5",
+          "problem": null,
+          "visits": 5,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "p6",
+          "problem": null,
+          "visits": 5,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "p7",
+          "problem": null,
+          "visits": 1,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "p8",
+          "problem": null,
+          "visits": 4,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2-1",
+      "original": "5011d1e2decaabd17b5e958b4276f23a730beea007337b274945d737c47fe279",
+      "receipt": "d5ab8815f310bf7bd0da2e992fabb13f9414070dc2e9e5ffa7ea6c5fb0b230f1",
+      "ms": 5851,
+      "checks": [
+        {
+          "id": "p1",
+          "problem": "unsupported-field",
+          "visits": 0,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p2",
+          "problem": null,
+          "visits": 4,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "p3",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "p4",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "p5",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "p6",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "p7",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2-2",
+      "original": "5011d1e2decaabd17b5e958b4276f23a730beea007337b274945d737c47fe279",
+      "receipt": "9c2925a36d42941e2caf8d2610f475b39037f24ba17e921b102d2ecd32a8de1e",
+      "ms": 5809,
+      "checks": [
+        {
+          "id": "p1",
+          "problem": "unsupported-field",
+          "visits": 0,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p2",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "p3",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "p4",
+          "problem": null,
+          "visits": 4,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "p5",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "p6",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "p7",
+          "problem": "missing-field",
+          "visits": 1,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p8",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2-3",
+      "original": "5011d1e2decaabd17b5e958b4276f23a730beea007337b274945d737c47fe279",
+      "receipt": "b63296f7ac9c902957f6168dfcbf6cd188e5fe0ae0d37640d17f2acfd6d5ac2f",
+      "ms": 5740,
+      "checks": [
+        {
+          "id": "p1",
+          "problem": "unsupported-field",
+          "visits": 0,
+          "states": [
+            "inconclusive",
+            "inconclusive",
+            "inconclusive",
+            "inconclusive"
+          ]
+        },
+        {
+          "id": "p2",
+          "problem": null,
+          "visits": 4,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "p3",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "p4",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "p5",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "p6",
+          "problem": null,
+          "visits": 2,
+          "states": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        }
+      ]
+    }
+  ]
+}
