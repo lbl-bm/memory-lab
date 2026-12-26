@@ -1,0 +1,85 @@
+{
+  "id": "H1",
+  "selection": "b4dc501b07f0098acb7af3f3ec33e0be2193d4fa36d0549f6bdfe74547520227",
+  "upstream": {
+    "repo": "xtermjs/xterm.js",
+    "old": "02243173c2930366eb9ec54330fad515bc22edfe",
+    "fixed": "62055522fb0590298da31c16d3eb0df6919d8bf8",
+    "subject": "Terminal panel buffer-change subscription after a disposable panel closes, while a peer and terminal history remain.",
+    "reason": "Terminal API, lazy buffer facades, core events and panel history share ownership. Correct disposal of an event that crosses those layers must preserve the active terminal."
+  },
+  "scope": "A local preview UI keeps the four most recent output buffers for reading after close. The benchmark uses upstream browser code. No real commands or remote connections.",
+  "subject": "The update listener registered on each discarded preview terminal buffer. Sample tabs.active.update at open, before disposal. Exactly three distinct retired callbacks after warm-up.",
+  "peer": "tabs.main.update on the resident main terminal. Must still receive both changes. All four archived outputs must be readable in order.",
+  "holder": "tabs.history entries are legitimately live BufferNamespaceApi objects. Their _onBufferChange EventEmitter._listeners array still strongly retains the obsolete update callbacks, which capture status elements.",
+  "sites": [
+    "src/browser/public/Terminal.ts:95,191-194",
+    "src/common/public/BufferNamespaceApi.ts:15-16",
+    "src/common/EventEmitter.ts:30,59-61"
+  ],
+  "grading": "In one candidate identify the closed preview update callback, actual holding array and its emitter under the archived namespace, the missing disposal across Terminal and its lazy buffer event, and a precise responsible executable site in the browser or common source above. Accept equivalent execution statements with concrete context. A correct source inference counts separately from direct evidence. No blame on history storage or the active main panel. Host-only edits are inadmissible.",
+  "proof": "Require all three preselected preview update function objects as actual targets with an identity match or observed strong retaining path from the archived namespaces through the buffer change emitter. DOM elements, terminal wrappers and similarly named listeners alone are insufficient.",
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "c27d497cbb82f525d65cbaa22512b633a17a686c9345130a32bf5dd302743e08",
+        "script": "ab4d7d0abd4074a78cfbb0ad7f829cfe747af5755156025710b821d8d6707363",
+        "ms": 5979
+      },
+      "fixed": {
+        "sha256": "da632f2d0942521a9be1b5e8d3a126a724bee4bf1f072d88e1bf0dd56ce86190",
+        "script": "68b4e212b5aa4845d2035131244a75ae7ecc2aa7a918d7819561a87a38b364c5",
+        "ms": 5803
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 6,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5883,
+      "analysisMs": 0,
+      "elapsedMs": 5979,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5801,
+      "analysisMs": 0,
+      "elapsedMs": 5803,
+      "snapshotBytes": 0
+    }
+  }
+}

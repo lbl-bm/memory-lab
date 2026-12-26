@@ -1,0 +1,26 @@
+{
+  "case": "E1 Lexical 已知校准，单列",
+  "source": "lexical-evIRoE/results.json",
+  "resultsSha256": "a5c049f1e61881786d2b80308aaa02ef70474b47bf89c4a8e2a2a9b730672f58",
+  "audit": "逐份重算 session.json 的 SHA-256，12/12 同时符合 checksums.json 和 results.json。Chrome 159.0.8154.113，12 个不同 profile 和 isolate。工具、策略、场景、业务基线哈希及操作序列一致，同版本脚本哈希一致。6/6 组旧修配对无异常。每轮每版本的原始基线和附加观察共 6/6 对，业务及对象存活结果一致。",
+  "retiredAliveAfterClose": {
+    "plain": { "old": "9/9", "fixed": "0/9" },
+    "check": { "old": "9/9", "fixed": "0/9" }
+  },
+  "business": "同伴存活、同伴检查及重开检查各通过 12/12。每个会话的三代目标均已结束使用，预热不计入三代。",
+  "slots": {
+    "basis": "按 _nodeMap.values() 从 0 编号。每版 3 个附加观察会话，每次依次记录预热和正式三代。重复指该会话同一槽位曾见过同一对象，含预热历史。",
+    "old": {
+      "positionsPerSession": [3, 5, 7, 9],
+      "3": { "hit": "0/9", "reused": "3/9", "hitIncludingWarmup": "3/12", "reusedIncludingWarmup": "3/12" },
+      "4": { "hit": "0/9", "reused": "3/9", "hitIncludingWarmup": "0/12", "reusedIncludingWarmup": "3/12" }
+    },
+    "fixed": {
+      "positionsPerSession": [3, 3, 3, 3],
+      "3": { "hit": "9/9", "reused": "0/9", "hitIncludingWarmup": "12/12", "reusedIncludingWarmup": "0/12" },
+      "4": { "hit": "0/9", "reused": "0/9", "hitIncludingWarmup": "0/12", "reusedIncludingWarmup": "0/12" }
+    }
+  },
+  "identity": "重开前，旧版 9/9 个目标在 draft.editor._editorState._nodeMap 值中按身份匹配，article 同伴路径和 draft 的 _keyToDOMMap 均未匹配这些目标。修复版 9/9 个目标已回收。同伴 6/6 只匹配 article 的状态 Map。打开时含预热共 24/24 次，按键查到的 DOM 与 #draft strong 相等，且与模型对象不同。两版均出现存活的脱离文档的 p 元素，不能据此判断模型存活。",
+  "limits": "旧版两槽均在每次会话的第三代重复，记录未标明重复了哪次对象。固定槽无法证明三代目标身份。visits 和 checks 只存于汇总，状态数组按三代目标及同伴解读，未附逐项标签或原始身份记录，无法仅靠回执重建。未复跑，未独立重建脚本或证明唯一持有路径。"
+}

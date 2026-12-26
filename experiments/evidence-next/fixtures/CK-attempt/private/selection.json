@@ -1,0 +1,22 @@
+{
+  "id": "H1",
+  "frozenAt": "2026-12-26T09:50:36.3317368Z",
+  "selection": "First viable pair in order. Before any experiment outputs: require adjacent public commits, a concrete removed instance and surviving peer, operational UI, 1 warmup + 3 formal closings with old retained 3/3 and fixed retained 0/3, peer and reopen verified under Standard. No probe, heap, or agent results in selection. Preserve unsuccessful setup and admission attempts.",
+  "search": "GitHub commit search for memory leak in ajaxorg/ace, tinymce/tinymce, quilljs/quill, ckeditor/ckeditor5, ProseMirror/prosemirror-view, ueberdosis/tiptap, ianstormtaylor/slate, xtermjs/xterm.js, jupyterlab/lumino, golden-layout/golden-layout, cytoscape/cytoscape.js, xyflow/xyflow, jointjs/joint and bpmn-io/diagram-js. Exclude previously tested libraries and single-slot or generic cleanup fixes. Prefer multi-module editing with live legitimate caches.",
+  "attemptOrder": [
+    {
+      "repo": "ckeditor/ckeditor5",
+      "old": "74ca40a0245693d5cf733683ddc18cdbbceead64",
+      "fixed": "ed6d11e759a0e09b33cdecf52697ccb00e6fe47f",
+      "subject": "Temporary paragraph's editing-view element removed from a resident document. Retain a sibling paragraph across edits and removals.",
+      "reason": "Editor model, operation history and graveyard, downcast mapper and its position cache, renderer and event registries compete as owners. The mapper has weak indices while cross-object subscription bookkeeping can keep removed view elements strong. A loaded and actively edited document must remain usable."
+    },
+    {
+      "repo": "xtermjs/xterm.js",
+      "old": "02243173c2930366eb9ec54330fad515bc22edfe",
+      "fixed": "62055522fb0590298da31c16d3eb0df6919d8bf8",
+      "subject": "Terminal panel buffer-change subscription after a disposable panel closes, while a peer and terminal history remain.",
+      "reason": "Terminal API, lazy buffer facades, core events and panel history share ownership. Correct disposal of an event that crosses those layers must preserve the active terminal."
+    }
+  ]
+}

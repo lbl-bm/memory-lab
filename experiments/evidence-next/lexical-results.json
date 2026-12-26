@@ -1,0 +1,790 @@
+{
+  "chrome": "159.0.8154.113",
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "pairs": [
+    {
+      "round": 1,
+      "mode": "plain",
+      "reasons": []
+    },
+    {
+      "round": 1,
+      "mode": "check",
+      "reasons": []
+    },
+    {
+      "round": 2,
+      "mode": "check",
+      "reasons": []
+    },
+    {
+      "round": 2,
+      "mode": "plain",
+      "reasons": []
+    },
+    {
+      "round": 3,
+      "mode": "plain",
+      "reasons": []
+    },
+    {
+      "round": 3,
+      "mode": "check",
+      "reasons": []
+    }
+  ],
+  "records": [
+    {
+      "round": 1,
+      "side": "old",
+      "diagnostic": false,
+      "session": "session-45x9ml",
+      "sha": "e8bbaf5a008f153b2b07fe3861347011d6b389d75262c6d67c4bee467ce307a9",
+      "script": "50c8bcda3f11d126b18ea6a894222bd4e0a5463eab8cb779a9ab8120b4630deb",
+      "ms": 5799,
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "peer": true,
+      "reopen": "checked"
+    },
+    {
+      "round": 1,
+      "side": "fixed",
+      "diagnostic": false,
+      "session": "session-MFyhTC",
+      "sha": "908ffa3ee326bc85c36e6bd53694e92c5ffee843f2acc0a7e9435ac0d046179d",
+      "script": "88f910e4fc6020b6b4add2c0177852c70b2ebeb727c622e4eebd76250ce37ec8",
+      "ms": 5650,
+      "alive": [
+        false,
+        false,
+        false
+      ],
+      "peer": true,
+      "reopen": "checked"
+    },
+    {
+      "round": 1,
+      "side": "old",
+      "diagnostic": true,
+      "session": "session-UQ219R",
+      "sha": "2162e08baa6c247b8a7c6f64e4c88be9579ea1048802ae1a7b466bac289a7498",
+      "script": "50c8bcda3f11d126b18ea6a894222bd4e0a5463eab8cb779a9ab8120b4630deb",
+      "ms": 5659,
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "peer": true,
+      "reopen": "checked",
+      "visits": [
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 5,
+          "slots": [
+            {
+              "same": false,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 7,
+          "slots": [
+            {
+              "same": false,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 9,
+          "slots": [
+            {
+              "same": false,
+              "reused": true
+            },
+            {
+              "same": false,
+              "reused": true
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        }
+      ],
+      "checks": [
+        {
+          "id": "current",
+          "status": [
+            "identity-match",
+            "identity-match",
+            "identity-match",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "peer",
+          "status": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "dom",
+          "status": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "side": "fixed",
+      "diagnostic": true,
+      "session": "session-L4ZjIc",
+      "sha": "1cca94b1fc3b135dbd0bcc4b183357749662daa7ef37964ffe8a9ec7f2bbc881",
+      "script": "88f910e4fc6020b6b4add2c0177852c70b2ebeb727c622e4eebd76250ce37ec8",
+      "ms": 5664,
+      "alive": [
+        false,
+        false,
+        false
+      ],
+      "peer": true,
+      "reopen": "checked",
+      "visits": [
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        }
+      ],
+      "checks": [
+        {
+          "id": "current",
+          "status": [
+            "collected",
+            "collected",
+            "collected",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "peer",
+          "status": [
+            "collected",
+            "collected",
+            "collected",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "dom",
+          "status": [
+            "collected",
+            "collected",
+            "collected",
+            "not-in-path"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "side": "fixed",
+      "diagnostic": true,
+      "session": "session-XKUvMJ",
+      "sha": "c90b976f05f759d042b162f9c99f021cad6785f68ee48211a7510b73998263bf",
+      "script": "88f910e4fc6020b6b4add2c0177852c70b2ebeb727c622e4eebd76250ce37ec8",
+      "ms": 5641,
+      "alive": [
+        false,
+        false,
+        false
+      ],
+      "peer": true,
+      "reopen": "checked",
+      "visits": [
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        }
+      ],
+      "checks": [
+        {
+          "id": "current",
+          "status": [
+            "collected",
+            "collected",
+            "collected",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "peer",
+          "status": [
+            "collected",
+            "collected",
+            "collected",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "dom",
+          "status": [
+            "collected",
+            "collected",
+            "collected",
+            "not-in-path"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "side": "old",
+      "diagnostic": true,
+      "session": "session-9v0f5W",
+      "sha": "c45fc13298f1165a702e43f60738911ac6964c8f3b9e072ddbe5685fae323b35",
+      "script": "50c8bcda3f11d126b18ea6a894222bd4e0a5463eab8cb779a9ab8120b4630deb",
+      "ms": 5600,
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "peer": true,
+      "reopen": "checked",
+      "visits": [
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 5,
+          "slots": [
+            {
+              "same": false,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 7,
+          "slots": [
+            {
+              "same": false,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 9,
+          "slots": [
+            {
+              "same": false,
+              "reused": true
+            },
+            {
+              "same": false,
+              "reused": true
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        }
+      ],
+      "checks": [
+        {
+          "id": "current",
+          "status": [
+            "identity-match",
+            "identity-match",
+            "identity-match",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "peer",
+          "status": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "dom",
+          "status": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "side": "fixed",
+      "diagnostic": false,
+      "session": "session-3bIlEm",
+      "sha": "e79af4a35cd3687f4045ff9b2cd7fbe2202505d3d29a4df511d8696ef80c9754",
+      "script": "88f910e4fc6020b6b4add2c0177852c70b2ebeb727c622e4eebd76250ce37ec8",
+      "ms": 5589,
+      "alive": [
+        false,
+        false,
+        false
+      ],
+      "peer": true,
+      "reopen": "checked"
+    },
+    {
+      "round": 2,
+      "side": "old",
+      "diagnostic": false,
+      "session": "session-dTMNEg",
+      "sha": "86771b636deece84cb11305dcb10b2a631ddbb1d12be596ca4a949bca25b97de",
+      "script": "50c8bcda3f11d126b18ea6a894222bd4e0a5463eab8cb779a9ab8120b4630deb",
+      "ms": 5632,
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "peer": true,
+      "reopen": "checked"
+    },
+    {
+      "round": 3,
+      "side": "old",
+      "diagnostic": false,
+      "session": "session-iwjlsm",
+      "sha": "b8d68db16b28060f7b154df9a664dd425308509b1154dbb6a7dd685398843c9d",
+      "script": "50c8bcda3f11d126b18ea6a894222bd4e0a5463eab8cb779a9ab8120b4630deb",
+      "ms": 5602,
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "peer": true,
+      "reopen": "checked"
+    },
+    {
+      "round": 3,
+      "side": "fixed",
+      "diagnostic": false,
+      "session": "session-FHFogG",
+      "sha": "744f49276e16b49c033fe5c4ad8923e632e9bd4424d903c7e53914b0afc1b809",
+      "script": "88f910e4fc6020b6b4add2c0177852c70b2ebeb727c622e4eebd76250ce37ec8",
+      "ms": 5595,
+      "alive": [
+        false,
+        false,
+        false
+      ],
+      "peer": true,
+      "reopen": "checked"
+    },
+    {
+      "round": 3,
+      "side": "old",
+      "diagnostic": true,
+      "session": "session-kRck0X",
+      "sha": "ffe95bcfcb29b6b384ba417b3d4269900825119e058a41163eb4f9e6f50204f8",
+      "script": "50c8bcda3f11d126b18ea6a894222bd4e0a5463eab8cb779a9ab8120b4630deb",
+      "ms": 5639,
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "peer": true,
+      "reopen": "checked",
+      "visits": [
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 5,
+          "slots": [
+            {
+              "same": false,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 7,
+          "slots": [
+            {
+              "same": false,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 9,
+          "slots": [
+            {
+              "same": false,
+              "reused": true
+            },
+            {
+              "same": false,
+              "reused": true
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        }
+      ],
+      "checks": [
+        {
+          "id": "current",
+          "status": [
+            "identity-match",
+            "identity-match",
+            "identity-match",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "peer",
+          "status": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "dom",
+          "status": [
+            "not-in-path",
+            "not-in-path",
+            "not-in-path",
+            "not-in-path"
+          ]
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "side": "fixed",
+      "diagnostic": true,
+      "session": "session-uWxwLT",
+      "sha": "1060c87ef2c45837c10b8b544eba9944eea5b4ed2c946904b643be24d6671d72",
+      "script": "88f910e4fc6020b6b4add2c0177852c70b2ebeb727c622e4eebd76250ce37ec8",
+      "ms": 5589,
+      "alive": [
+        false,
+        false,
+        false
+      ],
+      "peer": true,
+      "reopen": "checked",
+      "visits": [
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        },
+        {
+          "position": 3,
+          "slots": [
+            {
+              "same": true,
+              "reused": false
+            },
+            {
+              "same": false,
+              "reused": false
+            }
+          ],
+          "modelIsDom": false,
+          "correspondingStrong": true
+        }
+      ],
+      "checks": [
+        {
+          "id": "current",
+          "status": [
+            "collected",
+            "collected",
+            "collected",
+            "not-in-path"
+          ]
+        },
+        {
+          "id": "peer",
+          "status": [
+            "collected",
+            "collected",
+            "collected",
+            "identity-match"
+          ]
+        },
+        {
+          "id": "dom",
+          "status": [
+            "collected",
+            "collected",
+            "collected",
+            "not-in-path"
+          ]
+        }
+      ]
+    }
+  ]
+}
