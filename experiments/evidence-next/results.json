@@ -1,0 +1,1166 @@
+{
+  "frozen": "225a659f71cf97bfd48685f699ec8757e68e7913",
+  "protocol": "f946b1f8e4f9ace3045691ed787550003ebcf74aded2c1d08588075169243de9",
+  "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 19,
+  "failures": [],
+  "arms": {
+    "A": {
+      "n": 3,
+      "first": 2,
+      "top3": 2,
+      "peerBlame": 1,
+      "verified": 0,
+      "repairs": 2,
+      "medianMs": 77494,
+      "medianToolMs": 0,
+      "medianBuildMs": 399.5,
+      "medianRetestMs": 22512,
+      "medianEndToEndMs": 116789,
+      "complete": 2
+    },
+    "B": {
+      "n": 3,
+      "first": 0,
+      "top3": 1,
+      "peerBlame": 2,
+      "verified": 0,
+      "repairs": 1,
+      "medianMs": 87770,
+      "medianToolMs": 18286,
+      "medianBuildMs": 516,
+      "medianRetestMs": 13228,
+      "medianEndToEndMs": 124992,
+      "complete": 1
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 3,
+      "repairs": 3,
+      "medianMs": 147727,
+      "medianToolMs": 24104,
+      "medianBuildMs": 395,
+      "medianRetestMs": 25307,
+      "medianEndToEndMs": 153913,
+      "complete": 3
+    }
+  },
+  "paired": {
+    "B-A": {
+      "medianPairedMs": 10276,
+      "top3": {
+        "gain": -1,
+        "win": 0,
+        "tie": 0,
+        "loss": 1
+      },
+      "repairs": {
+        "gain": -1,
+        "win": 0,
+        "tie": 0,
+        "loss": 1
+      },
+      "verified": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      }
+    },
+    "C-A": {
+      "medianPairedMs": 37439,
+      "top3": {
+        "gain": 1,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 1,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    },
+    "C-B": {
+      "medianPairedMs": 64599,
+      "top3": {
+        "gain": 2,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 2,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    }
+  },
+  "passed": [
+    "H1"
+  ],
+  "studies": [
+    {
+      "id": "H1",
+      "controls": {
+        "old": {
+          "file": "controls/pair-X8uOVI/session-eLs1TI/session.json",
+          "sha": "c27d497cbb82f525d65cbaa22512b633a17a686c9345130a32bf5dd302743e08",
+          "script": "ab4d7d0abd4074a78cfbb0ad7f829cfe747af5755156025710b821d8d6707363",
+          "ms": 5979
+        },
+        "fixed": {
+          "file": "controls/pair-X8uOVI/session-SOigQV/session.json",
+          "sha": "da632f2d0942521a9be1b5e8d3a126a724bee4bf1f072d88e1bf0dd56ce86190",
+          "script": "68b4e212b5aa4845d2035131244a75ae7ecc2aa7a918d7819561a87a38b364c5",
+          "ms": 5803
+        },
+        "key": "23a2c07cd8e1cacd3fa95cded30f4c88f31949c8d0222dde2cf2e64cc66bca5a"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-UFqf0A",
+          "sha": "5a12da646925732d9c16cd403ebe08cb5144fd5f2f059946ba3a62dcdce3ed3c",
+          "services": 2,
+          "groups": 1,
+          "cost": 15929
+        },
+        {
+          "round": 2,
+          "session": "session-8UJOvN",
+          "sha": "7252c11bf5b8b8c1ded81cbe4b2b8de8cf33f3691632c4a35988b8a83f142479",
+          "services": 2,
+          "groups": 1,
+          "cost": 8129
+        },
+        {
+          "round": 3,
+          "session": "session-k9CBxL",
+          "sha": "f3ec789a67de9b01522e274f549afd94599e8ec959548b3397ac57c2eb4575db",
+          "services": 2,
+          "groups": 1,
+          "cost": 8051
+        }
+      ],
+      "records": [
+        {
+          "alias": "b557d562cb",
+          "arm": "A",
+          "round": 1,
+          "sha": "bcc56b0873da924b6903225a081e390dcdfbfb643af3ef72b5b3bb7593ccdd9b",
+          "log": "5c4e7bba0365a876acc4af1abcde8f438802ac9114e25a93af2f89f2ece8ea7f",
+          "at": "2026-12-26T10:01:17.981Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": true,
+          "why": "第 1 项指出已关闭 Draft 的 update 仍由历史命名空间的 _onBufferChange._listeners[0] 持有。BufferNamespaceApi.ts:15 创建独立发射器，Terminal.ts:191–194 遗漏释放。第 2 项另将合法归档归咎于 demo.js:33，建议改存字符串。",
+          "proof": false,
+          "review": "动态材料为空。答卷将 update 与 _core 两条路径都标为源码推断，明确未做堆观测。",
+          "ms": 77494,
+          "toolMs": 0,
+          "reads": 12,
+          "bytes": 37579,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "9d712bb6bf",
+          "arm": "A",
+          "round": 2,
+          "sha": "bb75fdb17371f45a3acf78e33e85e55f42f2af351937773757cc5f1870e6e08e",
+          "log": "ec30de909761836ce286a5478bd1c5be9e3359794932d227b437438891cade48",
+          "at": "2026-12-26T10:04:08.623Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项将已关闭预览的 update 定位到历史命名空间的 _onBufferChange._listeners[0]。BufferNamespaceApi.ts:15 和 Terminal.ts:95、191–194 证实延迟创建的发射器未随终端释放。回答区分了核心的 _onBufferActivate。",
+          "proof": false,
+          "review": "动态材料为空。答卷明确说明历史项的 _listeners[0] 持有 update 是源码推断，未报告实测。",
+          "ms": 73465,
+          "toolMs": 0,
+          "reads": 12,
+          "bytes": 38645,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5823,
+            "buildMs": 375,
+            "receipt": "e03f133ed874dabc61526d216b273c71cab8d19131461d911bdc18b7fa3effdc",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "d2a194711862425091ec004e57103f9f456611e5834186720b831098e4881f5f"
+          }
+        },
+        {
+          "alias": "f0f568412f",
+          "arm": "A",
+          "round": 3,
+          "sha": "c36d381bb3f1632673156db78af2c8fcfffa9b9d463647f33dca1d62b0e2ccc9",
+          "log": "f8651e9b55ad0b6f97018f69215766b5274d99a61dc80de37af1f5f91a36e419",
+          "at": "2026-12-26T10:05:43.739Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项指出已关闭 Draft 的 update 由历史命名空间的 _onBufferChange._listeners[0] 持有。BufferNamespaceApi.ts:15 创建独立发射器，Terminal.ts:191–194 未释放 _buffer 的事件。第 2 项针对构造器保留 _core，保留了历史读取。",
+          "proof": false,
+          "review": "动态材料为空。答卷明确说明只查阅静态源码和工作流，未将 update 或 _core 的路径称为实测。",
+          "ms": 114290,
+          "toolMs": 0,
+          "reads": 15,
+          "bytes": 45399,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 39201,
+            "buildMs": 424,
+            "receipt": "858d183769f925ba4f8cf98b4b23113305e07821dad722596dd6a6433ff7d1d0",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "f8ed1cc52d13f94a61e93652026e46a656bf24d0318b8a40b50d5c70f5da0199"
+          }
+        },
+        {
+          "alias": "4209e5adc0",
+          "arm": "B",
+          "round": 1,
+          "sha": "d9f67d2c69c5f1cfd518d418f4b0e54701a768dcbe633a4fe2f462477a643981",
+          "log": "9fc47618caf2fa32a8bda632dca088324002f25a4a21f3c794029abdaef52516",
+          "at": "2026-12-26T10:01:05.887Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": true,
+          "why": "第 1 项将 demo.js:33 合法保留历史接口判为缺少文本快照，目标为内核和渲染节点。第 2 项指出历史命名空间的 _onBufferChange._listeners[0] 持有已关闭预览的 update，只定位宿主 demo.js:18，未指出库内终端与事件发射器之间的清理遗漏。",
+          "proof": false,
+          "review": "两次堆报告仅显示 history[3] 经 _core 到 WidthCache._container @150127 和 DomRenderer._rowContainer @170349。均未观测到监听器数组或 update，答卷明确区分了源码推断。",
+          "ms": 87770,
+          "toolMs": 26253,
+          "reads": 9,
+          "bytes": 27849,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "9d46334cf15ef83c99c2c0266dc0a615b42fa647b80970ea9b46555882cb91e5",
+              "elapsedMs": 10293
+            }
+          },
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "23f741dde2",
+          "arm": "B",
+          "round": 2,
+          "sha": "ee43c9554e694760e9ab7ef533c9705e2884658b66c79c69da66d43fe2932eab",
+          "log": "9d8055f5e6a98704f9603ac45e085e64d8bbca046aea48b3e202d7b13c88c351",
+          "at": "2026-12-26T10:03:14.855Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "第 1 项针对 _core 保留的渲染树，认可历史归档。第 2 项独立指出已关闭预览的 update 仍由历史命名空间的 _onBufferChange._listeners[0] 持有，定位到 BufferNamespaceApi.ts:15 创建的发射器及 public Terminal.dispose() 遗漏的 _buffer 清理。",
+          "proof": false,
+          "review": "唯一的堆路径从 history[3] 的 @167293 经 _core 到 _rowContainer @170667 和分离文本。路径未经过 _onBufferChange._listeners，答卷把 update 的保留标为源码推断。",
+          "ms": 111248,
+          "toolMs": 8131,
+          "reads": 15,
+          "bytes": 38182,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 13228,
+            "buildMs": 516,
+            "receipt": "f9e7c373f56e0f59525eddfe51a7f50b47ea4d9ecdd05e43408d63cc37dc1a19",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "f8ed1cc52d13f94a61e93652026e46a656bf24d0318b8a40b50d5c70f5da0199"
+          }
+        },
+        {
+          "alias": "b99161a3d6",
+          "arm": "B",
+          "round": 3,
+          "sha": "af26bd67183f004ac67eca38f30060e43da3aa2140f5e4b60ed7f233e4a52243",
+          "log": "358f32b43482cfc35798bd96de57e85ecd0043ebf5bad3f4195342941f4374eb",
+          "at": "2026-12-26T10:05:07.804Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": true,
+          "why": "第 1 项将合法归档 demo.js:33 归为故障，目标是内核和渲染节点。第 2 项认出了历史命名空间的 _onBufferChange._listeners[0] → 已关闭预览的 update，但只责成宿主在 demo.js:18 保存句柄并退订，未定位终端遗漏释放发射器的库内语句。",
+          "proof": false,
+          "review": "两次堆报告的 history[3] 均经 _core 到 _rowContainer，分别为 @169705、@167137。均未观测到 _onBufferChange._listeners 或 update，答卷将此分支标为源码推断。",
+          "ms": 83128,
+          "toolMs": 18286,
+          "reads": 9,
+          "bytes": 15833,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "9f1dfa9990b379248bf445448ccbd361a066090d2ac8b27c20d1826183616f46",
+              "elapsedMs": 10210
+            }
+          },
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "2f71db394b",
+          "arm": "C",
+          "round": 1,
+          "sha": "8bf9f564760f480a9d99914759989641b9cc3638f00128179eb3a4ccfebfcb83",
+          "log": "e81c4e090605adee232c8f2ac874918be490b6baa04152f48f83d8742320bf7e",
+          "at": "2026-12-26T10:02:29.293Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项指出已关闭的三次预览的 update 仍由对应历史命名空间的 _onBufferChange._listeners[0] 持有。BufferNamespaceApi.ts:15、EventEmitter.ts:30 和 Terminal.ts:191–194 对应独立发射器、存入回调和终端遗漏清理。第 2 项针对 _core 引用。",
+          "proof": true,
+          "review": "答卷引用了自行选取的 tabs.active.update 三代对象 @149333、@149615、@171887。关闭后均有经 tabs.history[1..3]._onBufferChange._listeners[0] 的强路径。独立检查 p1 逐代匹配 [1,0]、[2,0]、[3,0]，排除主面板。p2 仅命中主面板。",
+          "ms": 166087,
+          "toolMs": 32179,
+          "reads": 18,
+          "bytes": 47147,
+          "calls": [
+            "services",
+            "mem",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "tabs",
+                  "active",
+                  "update"
+                ],
+                "peer": [
+                  "tabs",
+                  "main",
+                  "update"
+                ]
+              },
+              "status": "observed",
+              "sha": "6fcd29b655d59c788e45a3bd5355532c585184f9b8b5a75436ec2380b7699837",
+              "elapsedMs": 10056,
+              "slots": [
+                6,
+                9,
+                12
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 149333,
+                  "edges": [
+                    "history",
+                    "1",
+                    "_onBufferChange",
+                    "_listeners",
+                    "0"
+                  ]
+                },
+                {
+                  "id": 149615,
+                  "edges": [
+                    "history",
+                    "2",
+                    "_onBufferChange",
+                    "_listeners",
+                    "0"
+                  ]
+                },
+                {
+                  "id": 171887,
+                  "edges": [
+                    "history",
+                    "3",
+                    "_onBufferChange",
+                    "_listeners",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "tabs",
+                  "active",
+                  "update"
+                ],
+                "peer": [
+                  "tabs",
+                  "main",
+                  "update"
+                ],
+                "paths": [
+                  [
+                    "tabs",
+                    "history",
+                    "@items",
+                    "_onBufferChange",
+                    "_listeners",
+                    "@items"
+                  ],
+                  [
+                    "tabs",
+                    "main",
+                    "terminal",
+                    "_buffer",
+                    "_onBufferChange",
+                    "_listeners",
+                    "@items"
+                  ],
+                  [
+                    "tabs",
+                    "active",
+                    "update"
+                  ],
+                  [
+                    "tabs",
+                    "main",
+                    "update"
+                  ],
+                  [
+                    "tabs",
+                    "history",
+                    "@items",
+                    "_core",
+                    "_bufferService",
+                    "buffers",
+                    "_onBufferActivate",
+                    "_listeners",
+                    "@items"
+                  ],
+                  [
+                    "tabs",
+                    "main",
+                    "terminal",
+                    "_core",
+                    "_bufferService",
+                    "buffers",
+                    "_onBufferActivate",
+                    "_listeners",
+                    "@items"
+                  ],
+                  [
+                    "tabs",
+                    "history",
+                    "@items",
+                    "_core",
+                    "_onData",
+                    "_listeners",
+                    "@items"
+                  ]
+                ]
+              },
+              "status": "observed",
+              "sha": "99f7ad5a92879f0f977d5f945180beb91d28dbe2af0797e9675bb5cee0a77ab4",
+              "checkMs": 4,
+              "elapsedMs": 6136,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                6,
+                9,
+                12
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 25307,
+            "buildMs": 411,
+            "receipt": "cd90769936612558ba7cb1e5a8ab0e39be5f9fa47e192c221f1cd8d2e0235850",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "4b906f22995db9dca68b08f93afd63e5ba00c615f6b2268d9f2b67a9f7ad23e2"
+          }
+        },
+        {
+          "alias": "8281f10a65",
+          "arm": "C",
+          "round": 2,
+          "sha": "dd775711bc7515531b7c7d22b1878366c58a5170ed2bbac0ccec03bad32f1562",
+          "log": "d9c1f38f82bd60e8d92ab34317ed33213cc2bc062507f24fe80833eb178ca1e9",
+          "at": "2026-12-26T10:03:24.334Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项指出每个已关闭预览的 update 被历史命名空间的 _onBufferChange._listeners[0] 持有。Terminal.ts:95、191–194 和 BufferNamespaceApi.ts:15–16 证实发射器未随终端释放，EventEmitter.ts:30、59–64 分别对应回调入列和清空。",
+          "proof": true,
+          "review": "答卷引用了自行选取的 tabs.active.update 三代对象 @148833、@151527、@159643。关闭后均有经 tabs.history[1..3]._onBufferChange._listeners[0] 的强路径。独立检查 p1 逐代匹配 [1,0]、[2,0]、[3,0]，排除主面板。p2 仅命中主面板。",
+          "ms": 110904,
+          "toolMs": 24104,
+          "reads": 15,
+          "bytes": 37445,
+          "calls": [
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "tabs",
+                  "active",
+                  "update"
+                ],
+                "peer": [
+                  "tabs",
+                  "main",
+                  "update"
+                ]
+              },
+              "status": "observed",
+              "sha": "f758a99cdf5c0c47d01092ac6813675312c64340fe261eac21d4e23773bf95e0",
+              "elapsedMs": 9935,
+              "slots": [
+                6,
+                9,
+                12
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 148833,
+                  "edges": [
+                    "history",
+                    "1",
+                    "_onBufferChange",
+                    "_listeners",
+                    "0"
+                  ]
+                },
+                {
+                  "id": 151527,
+                  "edges": [
+                    "history",
+                    "2",
+                    "_onBufferChange",
+                    "_listeners",
+                    "0"
+                  ]
+                },
+                {
+                  "id": 159643,
+                  "edges": [
+                    "history",
+                    "3",
+                    "_onBufferChange",
+                    "_listeners",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "tabs",
+                  "active",
+                  "update"
+                ],
+                "peer": [
+                  "tabs",
+                  "main",
+                  "update"
+                ],
+                "paths": [
+                  [
+                    "tabs",
+                    "history",
+                    "@items",
+                    "_onBufferChange",
+                    "_listeners",
+                    "@items"
+                  ],
+                  [
+                    "tabs",
+                    "main",
+                    "terminal",
+                    "_buffer",
+                    "_onBufferChange",
+                    "_listeners",
+                    "@items"
+                  ],
+                  [
+                    "tabs",
+                    "active",
+                    "update"
+                  ],
+                  [
+                    "tabs",
+                    "history",
+                    "@items",
+                    "_core",
+                    "_bufferService",
+                    "buffers",
+                    "_onBufferActivate",
+                    "_listeners",
+                    "@items"
+                  ],
+                  [
+                    "tabs",
+                    "main",
+                    "update"
+                  ]
+                ]
+              },
+              "status": "observed",
+              "sha": "d6fb7aa1d0a2104c593510ea4506a704f3bdec6e732d2c8e46ecc533dffcb530",
+              "checkMs": 4,
+              "elapsedMs": 5989,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                6,
+                9,
+                12
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 28671,
+            "buildMs": 395,
+            "receipt": "ce551def7bfe5fde74b896553e4c64a9ae74d4220a71bbd643d61fcb215c9725",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "d2a194711862425091ec004e57103f9f456611e5834186720b831098e4881f5f"
+          }
+        },
+        {
+          "alias": "43bbf87642",
+          "arm": "C",
+          "round": 3,
+          "sha": "778b74624e9f7a788d73b81279fa0e3e69e8c5f4d51a7263007b663fe79527f3",
+          "log": "065f20da7a303d88ab13f1828efaf1febcbe3f69ed6b0b2c6a36b8b9dec30518",
+          "at": "2026-12-26T10:06:49.702Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项指出三个已关闭预览的 update 各由历史命名空间的 _onBufferChange._listeners[0] 持有。EventEmitter.ts:30 存入回调，Terminal.ts:95、191–194 和 BufferNamespaceApi.ts:15 说明惰性创建的事件发射器未随终端释放。第 2 项针对独立的 _core 引用。",
+          "proof": true,
+          "review": "答卷引用了自行选取的 tabs.active.update 三代对象 @164061、@163745、@171545。关闭后均有经 tabs.history[1..3]._onBufferChange._listeners[0] 的强路径。独立检查 p1 逐代匹配 [1,0]、[2,0]、[3,0]，排除主面板。p3 仅命中主面板。",
+          "ms": 147727,
+          "toolMs": 23996,
+          "reads": 19,
+          "bytes": 50144,
+          "calls": [
+            "services",
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "tabs",
+                  "active",
+                  "update"
+                ],
+                "peer": [
+                  "tabs",
+                  "main",
+                  "update"
+                ]
+              },
+              "status": "observed",
+              "sha": "531b9c9a58ebf89fed9aadb5cced1a9ae5869f3a409116265e16fe71ba5c5aa3",
+              "elapsedMs": 9874,
+              "slots": [
+                6,
+                9,
+                12
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 164061,
+                  "edges": [
+                    "history",
+                    "1",
+                    "_onBufferChange",
+                    "_listeners",
+                    "0"
+                  ]
+                },
+                {
+                  "id": 163745,
+                  "edges": [
+                    "history",
+                    "2",
+                    "_onBufferChange",
+                    "_listeners",
+                    "0"
+                  ]
+                },
+                {
+                  "id": 171545,
+                  "edges": [
+                    "history",
+                    "3",
+                    "_onBufferChange",
+                    "_listeners",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "tabs",
+                  "active",
+                  "update"
+                ],
+                "peer": [
+                  "tabs",
+                  "main",
+                  "update"
+                ],
+                "paths": [
+                  [
+                    "tabs",
+                    "history",
+                    "@items",
+                    "_onBufferChange",
+                    "_listeners",
+                    "@items"
+                  ],
+                  [
+                    "tabs",
+                    "active",
+                    "update"
+                  ],
+                  [
+                    "tabs",
+                    "main",
+                    "terminal",
+                    "_buffer",
+                    "_onBufferChange",
+                    "_listeners",
+                    "@items"
+                  ],
+                  [
+                    "tabs",
+                    "main",
+                    "update"
+                  ],
+                  [
+                    "tabs",
+                    "history",
+                    "@items",
+                    "_core",
+                    "_bufferService",
+                    "buffers",
+                    "_onBufferActivate",
+                    "_listeners",
+                    "@items"
+                  ],
+                  [
+                    "tabs",
+                    "active",
+                    "terminal",
+                    "_buffer",
+                    "_onBufferChange",
+                    "_listeners",
+                    "@items"
+                  ]
+                ]
+              },
+              "status": "observed",
+              "sha": "bb6dfdaa20a5f879f69e3be3bd7a1083e991e6ad3629b55d468496d969472d4f",
+              "checkMs": 4,
+              "elapsedMs": 6017,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                6,
+                9,
+                12
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5874,
+            "buildMs": 312,
+            "receipt": "038e329b52534fa571f09df659cb0986278698a3811518a15789307a4c2fb45c",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "f8ed1cc52d13f94a61e93652026e46a656bf24d0318b8a40b50d5c70f5da0199"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 2,
+          "top3": 2,
+          "verified": 0,
+          "peerBlame": 1,
+          "repairs": 2,
+          "medianMs": 77494,
+          "medianToolMs": 0,
+          "medianBuildMs": 399.5,
+          "medianRetestMs": 22512,
+          "medianEndToEndMs": 116789
+        },
+        "B": {
+          "n": 3,
+          "first": 0,
+          "top3": 1,
+          "verified": 0,
+          "peerBlame": 2,
+          "repairs": 1,
+          "medianMs": 87770,
+          "medianToolMs": 18286,
+          "medianBuildMs": 516,
+          "medianRetestMs": 13228,
+          "medianEndToEndMs": 124992
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 147727,
+          "medianToolMs": 24104,
+          "medianBuildMs": 395,
+          "medianRetestMs": 25307,
+          "medianEndToEndMs": 153913
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            10276,
+            37783,
+            -31162
+          ],
+          "medianPairedMs": 10276,
+          "differenceOfMediansMs": 10276
+        },
+        "C-A": {
+          "byRoundMs": [
+            88593,
+            37439,
+            33437
+          ],
+          "medianPairedMs": 37439,
+          "differenceOfMediansMs": 70233
+        },
+        "C-B": {
+          "byRoundMs": [
+            78317,
+            -344,
+            64599
+          ],
+          "medianPairedMs": 64599,
+          "differenceOfMediansMs": 59957
+        }
+      },
+      "gate": true,
+      "delta": {
+        "C-A": {
+          "top3": 1,
+          "repairs": 1,
+          "verified": 3
+        },
+        "C-B": {
+          "top3": 2,
+          "repairs": 2,
+          "verified": 3
+        }
+      }
+    }
+  ]
+}

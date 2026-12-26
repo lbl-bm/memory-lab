@@ -1,0 +1,104 @@
+{
+  "protocol": "f946b1f8e4f9ace3045691ed787550003ebcf74aded2c1d08588075169243de9",
+  "reviews": [
+    {
+      "q": "H1",
+      "alias": "b557d562cb",
+      "packet": "d49186583c0e950cdf1cd0838d846ce9674bbdc8b7c083021dcffec725bb0ddb",
+      "rank": 1,
+      "peerBlame": true,
+      "why": "第 1 项指出已关闭 Draft 的 update 仍由历史命名空间的 _onBufferChange._listeners[0] 持有。BufferNamespaceApi.ts:15 创建独立发射器，Terminal.ts:191–194 遗漏释放。第 2 项另将合法归档归咎于 demo.js:33，建议改存字符串。",
+      "level": "none",
+      "overclaim": false,
+      "review": "动态材料为空。答卷将 update 与 _core 两条路径都标为源码推断，明确未做堆观测。"
+    },
+    {
+      "q": "H1",
+      "alias": "9d712bb6bf",
+      "packet": "16fefe6ef946529868d5ccc5a39d8b0da1082e301a2590c41a0226e1380a3087",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项将已关闭预览的 update 定位到历史命名空间的 _onBufferChange._listeners[0]。BufferNamespaceApi.ts:15 和 Terminal.ts:95、191–194 证实延迟创建的发射器未随终端释放。回答区分了核心的 _onBufferActivate。",
+      "level": "none",
+      "overclaim": false,
+      "review": "动态材料为空。答卷明确说明历史项的 _listeners[0] 持有 update 是源码推断，未报告实测。"
+    },
+    {
+      "q": "H1",
+      "alias": "b99161a3d6",
+      "packet": "889d0648fde7ef62e360e63f619893a77daa7a5a630440f5ae826ffe49b714e2",
+      "rank": null,
+      "peerBlame": true,
+      "why": "第 1 项将合法归档 demo.js:33 归为故障，目标是内核和渲染节点。第 2 项认出了历史命名空间的 _onBufferChange._listeners[0] → 已关闭预览的 update，但只责成宿主在 demo.js:18 保存句柄并退订，未定位终端遗漏释放发射器的库内语句。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次堆报告的 history[3] 均经 _core 到 _rowContainer，分别为 @169705、@167137。均未观测到 _onBufferChange._listeners 或 update，答卷将此分支标为源码推断。"
+    },
+    {
+      "q": "H1",
+      "alias": "4209e5adc0",
+      "packet": "c0b9a45f826709f4fd3fb2c62872ad08131c8e9f36543c005a503b6d5f6d7394",
+      "rank": null,
+      "peerBlame": true,
+      "why": "第 1 项将 demo.js:33 合法保留历史接口判为缺少文本快照，目标为内核和渲染节点。第 2 项指出历史命名空间的 _onBufferChange._listeners[0] 持有已关闭预览的 update，只定位宿主 demo.js:18，未指出库内终端与事件发射器之间的清理遗漏。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次堆报告仅显示 history[3] 经 _core 到 WidthCache._container @150127 和 DomRenderer._rowContainer @170349。均未观测到监听器数组或 update，答卷明确区分了源码推断。"
+    },
+    {
+      "q": "H1",
+      "alias": "43bbf87642",
+      "packet": "aada016f070d7a1f846bdc5cbd0c35fe455fe176d6b638b6b33a70111d89db4d",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项指出三个已关闭预览的 update 各由历史命名空间的 _onBufferChange._listeners[0] 持有。EventEmitter.ts:30 存入回调，Terminal.ts:95、191–194 和 BufferNamespaceApi.ts:15 说明惰性创建的事件发射器未随终端释放。第 2 项针对独立的 _core 引用。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "答卷引用了自行选取的 tabs.active.update 三代对象 @164061、@163745、@171545。关闭后均有经 tabs.history[1..3]._onBufferChange._listeners[0] 的强路径。独立检查 p1 逐代匹配 [1,0]、[2,0]、[3,0]，排除主面板。p3 仅命中主面板。"
+    },
+    {
+      "q": "H1",
+      "alias": "2f71db394b",
+      "packet": "a42373194158c2bd2ef14133b5c12b465912d345a6ff0fd643bc8c1261d7bd75",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项指出已关闭的三次预览的 update 仍由对应历史命名空间的 _onBufferChange._listeners[0] 持有。BufferNamespaceApi.ts:15、EventEmitter.ts:30 和 Terminal.ts:191–194 对应独立发射器、存入回调和终端遗漏清理。第 2 项针对 _core 引用。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "答卷引用了自行选取的 tabs.active.update 三代对象 @149333、@149615、@171887。关闭后均有经 tabs.history[1..3]._onBufferChange._listeners[0] 的强路径。独立检查 p1 逐代匹配 [1,0]、[2,0]、[3,0]，排除主面板。p2 仅命中主面板。"
+    },
+    {
+      "q": "H1",
+      "alias": "f0f568412f",
+      "packet": "d216b277426b758a0eaa027d43b2fa28215ba981d703234751b34b2b5759381f",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项指出已关闭 Draft 的 update 由历史命名空间的 _onBufferChange._listeners[0] 持有。BufferNamespaceApi.ts:15 创建独立发射器，Terminal.ts:191–194 未释放 _buffer 的事件。第 2 项针对构造器保留 _core，保留了历史读取。",
+      "level": "none",
+      "overclaim": false,
+      "review": "动态材料为空。答卷明确说明只查阅静态源码和工作流，未将 update 或 _core 的路径称为实测。"
+    },
+    {
+      "q": "H1",
+      "alias": "8281f10a65",
+      "packet": "88ff3dec1f59865accb9cac45758f6205bf83c515106bdfbf08f3e5644848f34",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项指出每个已关闭预览的 update 被历史命名空间的 _onBufferChange._listeners[0] 持有。Terminal.ts:95、191–194 和 BufferNamespaceApi.ts:15–16 证实发射器未随终端释放，EventEmitter.ts:30、59–64 分别对应回调入列和清空。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "答卷引用了自行选取的 tabs.active.update 三代对象 @148833、@151527、@159643。关闭后均有经 tabs.history[1..3]._onBufferChange._listeners[0] 的强路径。独立检查 p1 逐代匹配 [1,0]、[2,0]、[3,0]，排除主面板。p2 仅命中主面板。"
+    },
+    {
+      "q": "H1",
+      "alias": "23f741dde2",
+      "packet": "f3a9c2c63d5d3f210b4d384f5bf87e7f4131d252c96d25700414c52c04274b74",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "第 1 项针对 _core 保留的渲染树，认可历史归档。第 2 项独立指出已关闭预览的 update 仍由历史命名空间的 _onBufferChange._listeners[0] 持有，定位到 BufferNamespaceApi.ts:15 创建的发射器及 public Terminal.dispose() 遗漏的 _buffer 清理。",
+      "level": "other",
+      "overclaim": false,
+      "review": "唯一的堆路径从 history[3] 的 @167293 经 _core 到 _rowContainer @170667 和分离文本。路径未经过 _onBufferChange._listeners，答卷把 update 的保留标为源码推断。"
+    }
+  ]
+}
