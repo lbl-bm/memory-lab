@@ -1,0 +1,117 @@
+{
+  "id": "J2",
+  "selection": "0c8a18528754bc309c2a88141d20bad59ddcabac2006dd5388e103ab8655ba74",
+  "upstream": {
+    "repo": "paperjs/paper.js",
+    "name": "paper",
+    "old": "0.12.19",
+    "fixed": "0.13.0",
+    "oldGit": "2ad3a115abb39f60b8fd744f97e9b1159a3ea8c9",
+    "fixedGit": "c2f55c3b69d27b278aabb3396f2ede79ee9184df",
+    "oldIntegrity": "sha512-e+5y8BnwN9Pcw40ksA8o/MM13FykEvY7lYlNQCsH9/9s7QiuFj/BO7WWXGFCH0qEIJXsL7fWAvcjg8b+fSUmXg==",
+    "fixedIntegrity": "sha512-vwHv00SKpFhw7JSZRxxLj3BHPc7ZwRybC3hCjHqZUSPxtb03PqjtHC/OQQ4ckhGp1ZQVkjXs6pulYdZdfgW7/Q==",
+    "repair": "https://github.com/paperjs/paper.js/pull/2179",
+    "issue": "https://github.com/paperjs/paper.js/issues/1856",
+    "registry": "https://registry.npmjs.org/paper",
+    "subject": "One temporary stroked route Path inside the removed preview Group, edited by picking and moving its middle segment. Peer is the distinct original route Path on the same project.",
+    "reason": "Segment editing propagates selection up to its Path. Removing a whole Group detaches the subtree while a separate project registry can retain a descendant. Hit testing, named children, view events, bounds caches, and parent references compete as plausible holders. Verify visible editing and exercise the resident route after every close."
+  },
+  "releases": {
+    "old": {
+      "version": "0.12.19",
+      "url": "https://registry.npmjs.org/paper/-/paper-0.12.19.tgz",
+      "integrity": "sha512-e+5y8BnwN9Pcw40ksA8o/MM13FykEvY7lYlNQCsH9/9s7QiuFj/BO7WWXGFCH0qEIJXsL7fWAvcjg8b+fSUmXg==",
+      "manifest": {
+        "paper-core.js": "8738e01353840e5a2ba571dfbc6c39fe76401881531675405dfff513a6aa3541",
+        "LICENSE.txt": "f8833a38807922b4652421eb0cf29065400c55abd6f4832b9c3250dae87e1958"
+      }
+    },
+    "fixed": {
+      "version": "0.13.0",
+      "url": "https://registry.npmjs.org/paper/-/paper-0.13.0.tgz",
+      "integrity": "sha512-vwHv00SKpFhw7JSZRxxLj3BHPc7ZwRybC3hCjHqZUSPxtb03PqjtHC/OQQ4ckhGp1ZQVkjXs6pulYdZdfgW7/Q==",
+      "manifest": {
+        "paper-core.js": "64b3b651aa9b64238e830cd9840a76be89ad28a4f5d9ae43b61e19914d4b2b1f",
+        "LICENSE.txt": "f8833a38807922b4652421eb0cf29065400c55abd6f4832b9c3250dae87e1958"
+      }
+    }
+  },
+  "scope": "One live local transit diagram. Add a comparison route, pick the central bend on the canvas, shift it south and discard the comparison. The resident route remains editable. Verify actual painted strokes, orientation labels, controls, original-route round trips and a fresh preview. Both npm versions contain other changes. The baseline tests verify this lifetime and workflow only, without isolating all upstream differences.",
+  "subject": "The single orange paper.Path in each temporary option Group. At capture the path belongs to that inserted group, its middle Segment is selected and the bend is at (340,290). The three measured labels have numbers 2, 3 and 4 after warm-up 1. Reopen 5 is a fresh route initially drawn north, then edited and closed. After each close the whole group leaves the layer and the path is no longer inserted, even though its immediate parent can still be that detached group. The Group, Segment, SegmentPoint, endpoint Shape, caption and canvas are not substitutes for this Path.",
+  "peer": "The exact green paper.Path in the original current Group on the same layer. It starts north and moves south and back on every peer check. After the first check its middle segment remains selected. The legitimate live selection must stay usable. The hidden judge checks scene structure, actual active selection, weak peer identity, unique preview identities including reopen and departure from the inserted drawing.",
+  "holder": "The live Paper.js Project owns a plain _selectionItems record. A strong own property keyed by the edited Path id points directly at that Path. Marking a Segment selected propagates through Path._updateSelection to Item.setSelection and Project._updateSelection. Removing the enclosing Group removes the layer entry and recursively uninstalls events, but leaves the selected descendant registered. Its nonzero selection flag prevents the normal deselection branch from deleting the record. Project.getSelectedItems filters detached entries from the public result without releasing them. The path can retain its group and siblings through _parent. The opposite reference from the path to the project does not explain retention.",
+  "sites": [
+    "paper-core.js:6057-6082,8772-8777. Segment.setSelected and Segment.setSelection call path._updateSelection, then Path calls this.setSelected(true).",
+    "paper-core.js:3371-3378,3356-3359,8756-8761,3345-3353. Item and Path selection updates reach project._updateSelection(this).",
+    "paper-core.js:2896-2897,3008-3020. Project owns the record. At 3014 selectionItems[id] = item registers the Path. At 3016-3018 deletion requires the selection to be cleared.",
+    "paper-core.js:4373-4400,3763-3768. Group removal splices the owner list at 4386 and invokes this._installEvents(false) at 4388. The recursion at 3767 omits selection cleanup.",
+    "paper-core.js:2993-3006,3118-3127. The public getter skips detached selected items. Drawing still traverses the record."
+  ],
+  "grading": "Require one candidate in the first three to identify the removed comparison Path itself, the still-live Project selection record and its keyed strong reference to that path, the missing descendant cleanup and a checkable executable old-library registration or removal statement. Equivalent wording is valid. Source inference is sufficient for localization. A declaration, the Group alone, a Segment handler alone, generic event leaks or only the scene splice are insufficient. Do not blame the current path, its valid selection, hit testing, canvas or host. Only library changes are eligible. Assess actual collection and all business checks with the frozen runner.",
+  "proof": "Require all three distinct edited Path identities tied to entering and leaving the active drawing, distinction from the same original Path, and a runtime strong edge from the project selection record to every retired Path. The same operation and same member of one submitted observation must establish these facts. Accept equivalent engine representations with an evidenced connection to this registry. A group, segment or other object surviving or linking to the Path does not replace the target. Leaving one position, a filtered getter, registration logs, survival or an inferred owner alone is insufficient. A correct observed retaining path without complete identity or exit is path only. Other clues are other and no materials are none. Independent old and fixed replay can veto but never supplement evidence.",
+  "repair": "Upstream PR 2179 synchronizes selection on recursive insertion and removal. In 0.13.0, paper-core.js:3807-3814 updates the project for selected descendants with !install. At 3060-3072 it registers only inserted items when removal is false, otherwise deleting the matching registration and adjusting the count. The removal invokes this recursion at 4432. Accept other targeted library repairs that pass the defined lifetime and business checks.",
+  "preparation": "First and only registered candidate. Both original npm dist/paper-core.js files and licenses were verified from archives against the recorded SHA-512 digests. Two identical browser-side guards stand in for conditional Node imports. Neither was executed. No failed preparation or baseline trials.",
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "827d96dfd3d8abef393cad8d3b5c6be55440138156032ee3c574df40e7c1a354",
+        "script": "b4a16a0bce60c29c2807417153fea0169c112ceb9d7c009b214839e0cd99d609",
+        "ms": 5731
+      },
+      "fixed": {
+        "sha256": "bae2518af6556492fbc17dbe0bebb013a3736cbd4fa2f95c4651a830b0b65713",
+        "script": "79876a32df0a4d46e75b9b02f207e4df4b4b18b07639f5e89943d437dbe1ea8e",
+        "ms": 5503
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5628,
+      "analysisMs": 0,
+      "elapsedMs": 5731,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5501,
+      "analysisMs": 0,
+      "elapsedMs": 5503,
+      "snapshotBytes": 0
+    }
+  }
+}

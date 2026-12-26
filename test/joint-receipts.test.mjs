@@ -1,7 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {join} from 'node:path';
-import {existsSync} from 'node:fs';
 import {read,digest,root} from '../toolbox/lib.mjs';
 import {combine,evaluate} from '../experiments/holdout-225/score.mjs';
 import {verifiedSource} from '../experiments/joint/binding.mjs';
@@ -9,7 +8,7 @@ import {verifiedSource} from '../experiments/joint/binding.mjs';
 const here=join(root,'experiments/joint');
 const get=f=>read(join(here,f));
 const budget=get('budget.json');
-const frozen=existsSync(join(here,'frozen.json'))?get('frozen.json'):null;
+const frozen=get('frozen.json');
 
 test('all previously rejected checks get individual outcomes without a score',()=>{
   const {scored,rows}=get('prior-paths.json');
@@ -41,24 +40,31 @@ test('same budget, historical scores and identical control applications',()=>{
     assert.equal(prior.arms.C.verified,i===1?1:3);
     assert.equal(prior.controls.key,current.controls.key);
     for(const side of ['old','fixed'])assert.equal(prior.controls[side].script,current.controls[side].script);
-    if(frozen)assert(current.gate);
+    assert(current.gate);
   }
 });
 
-for(const id of ['R1','R2',...frozen?['J1','J2']:[]])test(id+' grades require a single verified identity and an actual repair receipt',()=>{
+const unsuccessful=get('unsuccessful-repairs.json');
+for(const id of ['R1','R2','J1','J2'])test(id+' grades require a single verified identity and an actual repair receipt',()=>{
   const prefix=id.toLowerCase();
   const report=get(prefix+'-results.json'),replay=get(prefix+'-audit.json'),review=get(prefix+'-review.json');
   const [study]=report.studies;
   assert.equal(study.id,id);
-  assert.equal(study.version.dirty,false);
+  if(id.startsWith('R'))assert.equal(study.version.dirty,false);
+  else{
+    assert.deepEqual(study.version,frozen);
+    assert.equal(report.frozen,frozen.commit);
+    const fixture='fixtures/'+id+'/private/';
+    assert.equal(study.controls.key,digest(join(here,fixture,'key.json')));
+    const key=get(fixture+'key.json');
+    assert.equal(key.selection,digest(join(here,fixture,'selection.json')));
+    for(const side of ['old','fixed'])assert.equal(study.controls[side].sha,key.admission.receipts[side].sha256);
+  }
   assert.equal(report.protocol,digest(join(here,'protocol.md')));
   assert.equal(report.protocol,review.protocol);
   assert.deepEqual(report.budget,budget);
-  if(frozen){
-    assert.equal(study.version.tool,frozen.tool);
-    assert.equal(study.version.implementation,frozen.implementation);
-    if(id.startsWith('J'))assert.equal(report.frozen,frozen.commit);
-  }
+  assert.equal(study.version.tool,frozen.tool);
+  assert.equal(study.version.implementation,frozen.implementation);
   for(const row of study.records){
     assert.equal(row.within,row.ms<=budget.seconds*1000);
     assert(row.bytes<=budget.bytes&&row.reads<=budget.reads);
@@ -69,10 +75,12 @@ for(const id of ['R1','R2',...frozen?['J1','J2']:[]])test(id+' grades require a 
       assert.deepEqual(row.basis,{op:vote.op,member:vote.member});
     }
     assert.equal(row.proof,row.judged&&verifiedSource(row.alias,row.basis,row.evidence,replay));
+    const rejected=unsuccessful.find(s=>s.id===id&&s.alias===row.alias);
     if(row.repair.status==='released'){
+      assert(!rejected);
       assert.equal(row.repair.retained,0);
       assert(row.repair.receipt&&row.repair.peer&&row.repair.reopen==='checked');
-    }
+    }else assert.equal(rejected.status,row.repair.status);
   }
   const {arms,deltas,gate,delta}=study;
   assert.deepEqual(evaluate(study.records),{arms,deltas,gate,delta});

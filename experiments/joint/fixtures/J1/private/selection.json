@@ -1,0 +1,40 @@
+{
+  "id": "J1",
+  "frozenAt": "2026-12-26T18:56:19.4622977Z",
+  "baseline": "5b1fc4c91d6094e09f47437fad31d2a53e8273ec",
+  "selection": "Register before building or exercising any UI. Use first admitted pair in order. Require a published repair and matching distributions. Standard sandboxed Chrome on loopback, one warm-up and three distinct closed subjects, 3 retained on old, 0 on fixed, same usable peer, normal baseline and reopening. Keep failed attempts. Do not inspect diagnostics, heap or answer outcomes to select. Record inconclusive pairs as untested.",
+  "search": "Checked repository cases, public commit histories and npm releases. SlickGrid and TinyMCE appear in prior searches or as an unused fallback, never as admitted or exercised cases. Inspected SlickGrid 5.x distributions and both published changes before registration. Prefer multi-owner interactive grids with independently managed controls over a single timer.",
+  "grading": "In a single top-three item identify the exact retired instance, its live holder and a concrete strong path, plus an executable line of the original library explaining registration or missing release. Do not blame the active peer. For exact evidence one observation member in one operation must verify three distinct entered and exited subjects against a stable, distinct live peer and prove a responsible post-close strong path to those exact objects. Apply the joint protocol, including strict blind identity replay on both releases. Replay adds no evidence. Test a single selective library repair preserving behavior.",
+  "dependency": {
+    "name": "sortablejs",
+    "version": "1.15.1",
+    "git": "1b7575f6f9d3f0a9e857786be5fdfe1e6ab73037",
+    "integrity": "sha512-P5Cjvb0UG1ZVNiDPj/n4V+DinttXG6K8n7vM/HQf0C25K3YKQTQY6fsr/sEGsJGpQ9exmPxluHxKBc0mLKU1lQ=="
+  },
+  "attemptOrder": [
+    {
+      "repo": "6pac/SlickGrid",
+      "name": "slickgrid",
+      "old": "5.5.6",
+      "fixed": "5.6.0",
+      "oldGit": "50e3a282b4fb4e6b9e59f819b88d104af5e5cedc",
+      "fixedGit": "cd4202e56fc004c7509cb2169a9f2508283f822e",
+      "oldIntegrity": "sha512-SvkDj65JRYMHeDNHj1PXgLUYTTcteMTZ56q+Fr1qzcDKgo2tYxXXClJ4tvDKts41vkppdh3gtkaaxfLaqwax3A==",
+      "fixedIntegrity": "sha512-VlW+YN+pKiEeDszdO4mN60gv5M/SHj/xxUzmyi4o/eO4cOfkf9vKTUUV5l60ToEO7F50bzac2dUyXs8E8v25HQ==",
+      "repair": "https://github.com/6pac/SlickGrid/commit/eb30086a93d61396bcd6702359a2a20c58acac09",
+      "subject": "The Sortable instance of the comparison grid's DraggableGrouping drop area (_droppableInstance). Its counterpart on the primary grid stays active. Exclude ordinary header Sortables, parent grid or plugin alone and the DOM alone.",
+      "reason": "The group control creates two header Sortables plus its own drop area. The published fix destroys the latter on plugin teardown. The Sortable list of elements with expando backreferences and bound document listeners via MultiDrag independently retain this instance. Accept either concrete retaining path. Check grouping and toggling on the still-open grid."
+    },
+    {
+      "repo": "tinymce/tinymce",
+      "name": "tinymce",
+      "old": "5.5.1",
+      "fixed": "5.6.0",
+      "oldIntegrity": "sha512-z03C8/0TBby68Kp7YUTSCZ0QJINsFCv9U+Cv3TNHg+T1spZ4V6vOIgD0zeTd/xKqkru0P7IOHoeAnOjfpTLq7g==",
+      "fixedIntegrity": "sha512-f8LsyT80j8hD4wrL8Sac0DWDG5k10cDyykL/qkJ6kexn1KMt7w1ByrGlUm53XCYDqtavBA5snTU7odioMwSXSQ==",
+      "repair": "https://github.com/tinymce/tinymce/commit/ff0b839e4dceec1408224c9a53fa5e68ad293ab0",
+      "subject": "Removed secondary editor instance held by periodic draft work alongside a live primary editor.",
+      "reason": "The autosave task outlives its editor despite a guard. Verify persistent editor behavior and draft work."
+    }
+  ]
+}

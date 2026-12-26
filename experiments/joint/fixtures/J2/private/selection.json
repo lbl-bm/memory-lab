@@ -1,0 +1,26 @@
+{
+  "id": "J2",
+  "frozenAt": "2026-12-26T18:54:34.6177376Z",
+  "freeze": "5b1fc4c91d6094e09f47437fad31d2a53e8273ec",
+  "selection": "Before any candidate build or browser run, register one adjacent stable pair with a directly confirmed upstream repair. Stop at the first eligible case. If the pair does not reproduce, log the reason and retain this record before registering any additional pair. No selection on probes, heap output, answers, scores or tool behavior.",
+  "search": "Reviewed upstream visualization fixes in Paper.js, ECharts and Cytoscape.js and searched tracked files for prior use. The first has a specific cross-component, nested-item defect with a tested upstream patch and two adjacent stable npm versions. No earlier Paper.js exercise found. No other candidates built or tried.",
+  "admission": "Use original published JavaScript in both apps and the same local UI flow, loopback only, uninstrumented Standard, sandboxed Chrome 159.0.8154.113. Warm up once, then test three distinct generations. Every old target must survive and every fixed target must be collected. Check the same resident peer, live editing, rendered state, removal, and a fresh reopen. Keep browser and preparation failures.",
+  "grading": "The same candidate among the first three must identify the removed preview route Path itself, the live project selection record and the keyed strong edge to the path left when removing the enclosing group, with a checkable executable registration or teardown statement. Do not blame the resident route or legitimate caches. Same-session and same-member runtime evidence must independently identify three generations, entry and exit from live business scope, peer distinction and that concrete strong edge. Neither a segment nor its enclosing group can substitute for the path. Follow experiments/joint/protocol.md, including strict old/fixed replay and one library-only patch trial.",
+  "attemptOrder": [
+    {
+      "repo": "paperjs/paper.js",
+      "name": "paper",
+      "old": "0.12.19",
+      "fixed": "0.13.0",
+      "oldGit": "2ad3a115abb39f60b8fd744f97e9b1159a3ea8c9",
+      "fixedGit": "c2f55c3b69d27b278aabb3396f2ede79ee9184df",
+      "oldIntegrity": "sha512-e+5y8BnwN9Pcw40ksA8o/MM13FykEvY7lYlNQCsH9/9s7QiuFj/BO7WWXGFCH0qEIJXsL7fWAvcjg8b+fSUmXg==",
+      "fixedIntegrity": "sha512-vwHv00SKpFhw7JSZRxxLj3BHPc7ZwRybC3hCjHqZUSPxtb03PqjtHC/OQQ4ckhGp1ZQVkjXs6pulYdZdfgW7/Q==",
+      "repair": "https://github.com/paperjs/paper.js/pull/2179",
+      "issue": "https://github.com/paperjs/paper.js/issues/1856",
+      "registry": "https://registry.npmjs.org/paper",
+      "subject": "One temporary stroked route Path inside the removed preview Group, edited by picking and moving its middle segment. Peer is the distinct original route Path on the same project.",
+      "reason": "Segment editing propagates selection up to its Path. Removing a whole Group detaches the subtree while a separate project registry can retain a descendant. Hit testing, named children, view events, bounds caches, and parent references compete as plausible holders. Verify visible editing and exercise the resident route after every close."
+    }
+  ]
+}

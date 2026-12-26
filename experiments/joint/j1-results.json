@@ -1,0 +1,2295 @@
+{
+  "frozen": "5b1fc4c91d6094e09f47437fad31d2a53e8273ec",
+  "protocol": "59be455284954e604a99a8268d057bdf9a7ea18e83b0063a252e59ac1d583e2f",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 22,
+  "failures": [],
+  "arms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 96666,
+      "medianToolMs": 0,
+      "medianBuildMs": 205,
+      "medianRetestMs": 5846,
+      "medianEndToEndMs": 102717,
+      "complete": 3
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 89649,
+      "medianToolMs": 19689,
+      "medianBuildMs": 234,
+      "medianRetestMs": 5820,
+      "medianEndToEndMs": 95706,
+      "complete": 3
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 3,
+      "repairs": 3,
+      "medianMs": 135906,
+      "medianToolMs": 26018,
+      "medianBuildMs": 216,
+      "medianRetestMs": 5783,
+      "medianEndToEndMs": 141926,
+      "complete": 3
+    }
+  },
+  "paired": {
+    "B-A": {
+      "medianPairedMs": 2230,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      }
+    },
+    "C-A": {
+      "medianPairedMs": 46609,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    },
+    "C-B": {
+      "medianPairedMs": 44379,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    }
+  },
+  "passed": [
+    "J1"
+  ],
+  "studies": [
+    {
+      "id": "J1",
+      "version": {
+        "commit": "5b1fc4c91d6094e09f47437fad31d2a53e8273ec",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "c73d8cb23dbbe2ded495d72acca05a0f2e926e1467c30949661587c69ff19c08",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "cbc61cab178f2a7db33103128b35d8e3d7f2741a",
+          "experiments/evidence-next/regrade.mjs": "bc1aaf7d8d7d32bd1f0f371711de74f1ec394ee5",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "9bb037492845461ab51038193a0e58b4d79c542a",
+          "experiments/holdout-225/blind.mjs": "412878bbd755a695e891d60a9de092af80b98577",
+          "experiments/holdout-225/controls.mjs": "d4448920e51d30ab68b1d66fd8d42556b48a41b4",
+          "experiments/holdout-225/desk.mjs": "8a8f2ba1ee67bd88c36162f33c7e90c5b285213b",
+          "experiments/holdout-225/export.mjs": "15d3a05053d60533e5225118b10cc3f3379d6d8c",
+          "experiments/holdout-225/lib.mjs": "3561679a14cb195f3f83516697d93a7a310b81d4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "d6820087169b22541af0f62734702b650b1632eb",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "0d6de96375866986a980cda71713fc6dd407c1f5",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "f4577e2a8b2203db65c5e166d3229cd7bd750d73",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "controls/pair-YBLy9I/session-KfUb0l/session.json",
+          "sha": "27d4b5280a26b69e21f294ea3466ed24e63ac1359db207cd4d9bc4c2ac7d96b9",
+          "script": "b4c940fa5abc9187eb18760d768c3cf64f04b214b04fcbe519d8be441d34397d",
+          "ms": 5860
+        },
+        "fixed": {
+          "file": "controls/pair-YBLy9I/session-jJIIeP/session.json",
+          "sha": "98ed2652f2d7a1913288d1c5ae81e0a3d259b672e9aab31eb044017e5dec995e",
+          "script": "5799a7e209de29e8ba0caf9d89dfcaf104b0ae9362dd3bacefc3f3573373a35d",
+          "ms": 5817
+        },
+        "key": "1d6c1d73d2a05c2cb3639f8b4dc27a0c8050201a540b5adac990088ad90d2837"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-C2Zok6",
+          "sha": "ffc606dfceec55bf4b0f8af7ed7ac673e1bb288488ba24906cc25a8e42d184d9",
+          "services": 1,
+          "groups": 3,
+          "cost": 8564
+        },
+        {
+          "round": 2,
+          "session": "session-iqz9Kv",
+          "sha": "6b7db19f35b14145db587ce2baaaf01be0e9ad0abb6f7b35074fbf3d501394b5",
+          "services": 1,
+          "groups": 3,
+          "cost": 8610
+        },
+        {
+          "round": 3,
+          "session": "session-N25GG8",
+          "sha": "47e0b788097a0391b06e818b1cf8cb756c84f271c62ff6a6ffe098ae393e0594",
+          "services": 1,
+          "groups": 3,
+          "cost": 8247
+        }
+      ],
+      "records": [
+        {
+          "alias": "87757f3fc0",
+          "arm": "A",
+          "round": 1,
+          "sha": "5867341e824b4a3c169561013f4f35c1388b9ff4630cfa44c7e9c4d863944ce3",
+          "log": "5a76c57d6af704de533dd4dadf8ab993f3e20165da3eb90a0d91efe39a23e760",
+          "at": "2026-12-26T19:07:27.833Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "sortables 经昨日面板的 expando、document 经绑定的 MultiDrag.sortable 分别持有昨日投放区实例（Sortable.js:1169、1090、2807–2808、752）。slick.draggablegrouping.js:130、134 只销毁表头。",
+          "proof": false,
+          "review": "无动态返回。答卷仅据源码推断投放区持有路径，明确未实测存活数量。",
+          "judged": false,
+          "ms": 97437,
+          "toolMs": 0,
+          "reads": 15,
+          "bytes": 47653,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5894,
+            "buildMs": 198,
+            "receipt": "f2b1703f526a7fa932954cb353397728acb5275f365812d7b9334567d471b297",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "556314c5db6da327cc18af246a37cfcdd7986bad0f155bf5549ab5c445cedce7"
+          }
+        },
+        {
+          "alias": "ba704fb9d0",
+          "arm": "A",
+          "round": 2,
+          "sha": "86960972ca0d92908aaa17f27e6fa66040907a02fee507de2a193b3721e2d231",
+          "log": "2e9307ddc7bbf830fbd6963b14615ea73786ea698a95493440ae394f65365dcb",
+          "at": "2026-12-26T19:10:33.961Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "昨日投放区实例可从 sortables 经面板和 expando 到达，也可从 document 经绑定的 MultiDrag.sortable 到达（Sortable.js:1169、1090、2807–2808、752）。slick.draggablegrouping.js:130、134 漏调该实例的 destroy。",
+          "proof": false,
+          "review": "无动态返回。答卷将持有路径标为源码推断，未声称复验。",
+          "judged": false,
+          "ms": 82911,
+          "toolMs": 0,
+          "reads": 14,
+          "bytes": 51791,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5786,
+            "buildMs": 211,
+            "receipt": "efed2ac71d04491fef8415a85bedfb2c2bb95870e915377284615037f59af164",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "5c2210dc61060dea676595bde752309d8ab870717f5d33323efa4f3ce294cece"
+          }
+        },
+        {
+          "alias": "3a5f62e347",
+          "arm": "A",
+          "round": 3,
+          "sha": "3bc5d2bfbfcbffc6c62f3a0ac8dbaf7caed948930959ee94fd42836bcc1fc9cd",
+          "log": "836b8a772653308abcb9d5929f0cf8065bc448f3bfe2d531f345823ad87efcd1",
+          "at": "2026-12-26T19:11:28.297Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "昨日投放区的 expando 指向 sortables 所登记面板对应的 Sortable，document 也经 MultiDrag.sortable 持有它（Sortable.js:1090、1169、2807–2808、752）。slick.draggablegrouping.js:130、134 漏销毁第 142 行的实例。",
+          "proof": false,
+          "review": "无动态返回。答卷将注册数组和 MultiDrag 两条路径标为源码推断。",
+          "judged": false,
+          "ms": 96666,
+          "toolMs": 0,
+          "reads": 16,
+          "bytes": 60316,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5846,
+            "buildMs": 205,
+            "receipt": "6e21192ca5bf8bde363fb2b06932fd3a6e1e08e0cfd7f87467971e5707786c62",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ff1392c6e6aa5c6d154e597c39aa5a033e407e99d39208b1b2210c64bea52d82"
+          }
+        },
+        {
+          "alias": "cfa21ef3b6",
+          "arm": "B",
+          "round": 1,
+          "sha": "77a48d78f03694db902ec60d6878ec2be4d11251aad4a8d79e5aa0c141fdadf2",
+          "log": "56301e47df95fd354ab4b764931d721eec1ab88e86cecbc7bfdb9bd3c1e4492e",
+          "at": "2026-12-26T19:07:07.933Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "slick.draggablegrouping.js:142 创建昨日投放区实例，第 130、134 行漏销毁。已写明 sortables 登记面板，面板以 expando 引用该实例（Sortable.js:1169、1090）。旧表头仅被连带保留。",
+          "proof": false,
+          "review": "两次默认报告均显示 sortables[3] 经脱离文档的投放区持有 Sortable。表头编号支持区分两表，缺三代进出和同伴身份记录。",
+          "judged": false,
+          "ms": 99667,
+          "toolMs": 20566,
+          "reads": 12,
+          "bytes": 43377,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "sha": "11567f325aa64b827c58982df9ddd40fe6d0d2702a12c81b73a5f94a924a127b",
+              "elapsedMs": 11270,
+              "status": "observed"
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5820,
+            "buildMs": 205,
+            "receipt": "5a103609f2ab547cdc13d721af8e4f45a25962760bbfbcf922c82bebad255f91",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "5c2210dc61060dea676595bde752309d8ab870717f5d33323efa4f3ce294cece"
+          }
+        },
+        {
+          "alias": "3af752fc4d",
+          "arm": "B",
+          "round": 2,
+          "sha": "adeb3a589449f6d968475f30e020e7acc1539028ae10e0d7bad0bae4f279fca4",
+          "log": "46651f0be85a5aa98bd1b2140d97348ebbf2b9fc254afb2b3085d750f3ced50d",
+          "at": "2026-12-26T19:09:26.924Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "昨日投放区的 Sortable 由 sortables 经面板和 expando 持有（Sortable.js:1169、1090）。slick.draggablegrouping.js:130、134 遗漏第 142 行创建的实例。表头只出现在下游。",
+          "proof": false,
+          "review": "两次默认报告均显示 sortables[3] 通过脱离文档的投放区持有 Sortable。昨日表归属靠表头编号推断，缺三代进出和同伴身份记录。",
+          "judged": false,
+          "ms": 89649,
+          "toolMs": 19689,
+          "reads": 12,
+          "bytes": 44862,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "sha": "8c631d6e2f417e12cfefb0b0904f4d4f037955a1445d576a38e777e905939895",
+              "elapsedMs": 10420,
+              "status": "observed"
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5823,
+            "buildMs": 234,
+            "receipt": "4daa7b207b12a18f88d6f74738c3bf3ea36431ac13fab62ea4437f10ebb7fca7",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ff1392c6e6aa5c6d154e597c39aa5a033e407e99d39208b1b2210c64bea52d82"
+          }
+        },
+        {
+          "alias": "f010b4a210",
+          "arm": "B",
+          "round": 3,
+          "sha": "0714f7e765da3b37d3a8553c2deac19d9e23cd18e18b5f75f14ca72da6d06d7d",
+          "log": "240b9e1a8497fa06a1ffd2777adac3b0f58b4e535ac8fb63263368ec18f4737a",
+          "at": "2026-12-26T19:12:20.249Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "sortables 经昨日投放区的 expando 持有 _droppableInstance（Sortable.js:1169、1090）。slick.draggablegrouping.js:130、134 只销毁表头。左表头是下游对象。",
+          "proof": false,
+          "review": "两次默认报告均显示 sortables[3] 经脱离文档的投放区持有 Sortable。关闭流程和表头编号仅支持推断，缺三代进出和同伴身份记录。",
+          "judged": false,
+          "ms": 85443,
+          "toolMs": 19414,
+          "reads": 11,
+          "bytes": 34962,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "sha": "fef3f533ce28be8a38318eea3d5f7eff9f1afea0ba80d0001106d15835e4ad46",
+              "elapsedMs": 10558,
+              "status": "observed"
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5800,
+            "buildMs": 252,
+            "receipt": "8202fe9c4e87415744e279da12bcda8af133dcab1d4d5f69dc0a7e05758dc293",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "a1c5407a2b722498524c53f98e22c0294a96645929f4575f0829007f4fca0260"
+          }
+        },
+        {
+          "alias": "7b3d199154",
+          "arm": "C",
+          "round": 1,
+          "sha": "5f3a31d18547bfd7707fac3babe6a4c45e84fe7b486fe4134b425791d5029015",
+          "log": "3ce0131056d2ef93cf7dab37d3278b1fa6c447c8a934689f8f2c23fd334c5f9b",
+          "at": "2026-12-26T19:07:40.845Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "昨日投放区节点仍在 sortables 中，节点的 expando 引用 _droppableInstance（Sortable.js:1169、1090）。slick.draggablegrouping.js:130、134 未销毁投放区实例。",
+          "proof": true,
+          "review": "副声明按昨日表投放区选中三代 _droppableInstance，关表后插件注销、面板脱离，今日同伴仍在。sortables[2–4] 经各面板的 expando 分别持有 149045、161149、158969。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 1
+          },
+          "ms": 144046,
+          "toolMs": 26769,
+          "reads": 17,
+          "bytes": 64581,
+          "calls": [
+            "services",
+            "mem",
+            "check",
+            "trace"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "sheets",
+                  "@get:yesterday",
+                  "plugins",
+                  "@items"
+                ],
+                "peer": [
+                  "sheets",
+                  "@get:today",
+                  "plugins",
+                  "@items"
+                ],
+                "where": {
+                  "pluginName": "DraggableGrouping"
+                },
+                "peerWhere": {
+                  "pluginName": "DraggableGrouping"
+                },
+                "also": {
+                  "opened": [
+                    "sheets",
+                    "@get:yesterday",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance"
+                  ],
+                  "peer": [
+                    "sheets",
+                    "@get:today",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance"
+                  ],
+                  "witness": [
+                    "options"
+                  ],
+                  "where": {
+                    "draggable": ".slick-dropped-grouping"
+                  },
+                  "peerWhere": {
+                    "draggable": ".slick-dropped-grouping"
+                  }
+                },
+                "link": [
+                  "_droppableInstance"
+                ],
+                "paths": [
+                  [
+                    "sheets",
+                    "@get:today",
+                    "plugins",
+                    "@items"
+                  ],
+                  [
+                    "sheets",
+                    "@get:today",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_sortableLeftInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_sortableRightInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "_bindingEventService",
+                    "_boundedEvents",
+                    "@items",
+                    "element",
+                    "@props"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_dropzoneElm",
+                    "@props"
+                  ]
+                ]
+              },
+              "sha": "bad633e03ac78e763da316b0a73c51087da497eabcff7b1473bd447d4ed4cd26",
+              "checkMs": 5,
+              "elapsedMs": 5928,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                "missing-field",
+                null,
+                "missing-field",
+                "missing-field",
+                "missing-field",
+                "not-record",
+                "not-record"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  "missing-field",
+                  null,
+                  "missing-field",
+                  "missing-field",
+                  "missing-field",
+                  "not-record",
+                  "not-record"
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "sheets",
+                  "@get:yesterday",
+                  "plugins",
+                  "@items"
+                ],
+                "peer": [
+                  "sheets",
+                  "@get:today",
+                  "plugins",
+                  "@items"
+                ],
+                "where": {
+                  "pluginName": "DraggableGrouping"
+                },
+                "peerWhere": {
+                  "pluginName": "DraggableGrouping"
+                },
+                "also": {
+                  "opened": [
+                    "sheets",
+                    "@get:yesterday",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance"
+                  ],
+                  "peer": [
+                    "sheets",
+                    "@get:today",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance"
+                  ],
+                  "witness": [
+                    "options"
+                  ],
+                  "where": {
+                    "draggable": ".slick-dropped-grouping"
+                  },
+                  "peerWhere": {
+                    "draggable": ".slick-dropped-grouping"
+                  }
+                },
+                "link": [
+                  "_droppableInstance"
+                ],
+                "paths": [
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "0",
+                    "_droppableInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "0",
+                    "_sortableLeftInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "0",
+                    "_sortableRightInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "sortableSideLeftInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "sortableSideRightInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "0",
+                    "_grid",
+                    "plugins",
+                    "@items"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "0",
+                    "_grid",
+                    "plugins",
+                    "0",
+                    "_droppableInstance"
+                  ]
+                ]
+              },
+              "sha": "a9684e6a8c81a24483e421d00210db9d00e2b2f4aeaa7b1d75b3f9f242d12d2e",
+              "elapsedMs": 11052,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 161147,
+                  "edges": [
+                    "Sortable1798311993771",
+                    "options",
+                    "onAdd",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 161145,
+                  "edges": [
+                    "Sortable1798311993771",
+                    "options",
+                    "onAdd",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 158931,
+                  "edges": [
+                    "Sortable1798311993771",
+                    "options",
+                    "onAdd",
+                    "context",
+                    "this"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 149045,
+                    "edges": [
+                      "Sortable",
+                      "context",
+                      "sortables",
+                      "2",
+                      "Sortable1798311993771"
+                    ]
+                  },
+                  {
+                    "id": 161149,
+                    "edges": [
+                      "Sortable",
+                      "context",
+                      "sortables",
+                      "3",
+                      "Sortable1798311993771"
+                    ]
+                  },
+                  {
+                    "id": 158969,
+                    "edges": [
+                      "Sortable",
+                      "context",
+                      "sortables",
+                      "4",
+                      "Sortable1798311993771"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5783,
+            "buildMs": 195,
+            "receipt": "32f29e23b6b59ebdd5a28c6edaa4e01b2e885affc81ea444d1da3a1bb98d1d2c",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "556314c5db6da327cc18af246a37cfcdd7986bad0f155bf5549ab5c445cedce7"
+          }
+        },
+        {
+          "alias": "f2ab05c0fa",
+          "arm": "C",
+          "round": 2,
+          "sha": "246cbbee5c1e22e8716e1240e304cf545a5c27bf5698f91a2dd59dae2ae19589",
+          "log": "9dcf862b029961357c2813195b47ad38d8f60ee21327863826b412fd667bf501",
+          "at": "2026-12-26T19:10:33.340Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "昨日表关闭后，sortables 仍经投放区及 expando 持有该表的 Sortable（Sortable.js:1169、1090）。slick.draggablegrouping.js:130、134 漏销毁第 142 行的 _droppableInstance。",
+          "proof": true,
+          "review": "昨日表每轮新建一个 _droppableInstance，关表后插件注销、面板脱离，今日同伴仍在。sortables[2–4] 经各面板的 expando 分别持有 151655、152685、160187。独立 check 失败，未计入。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 135906,
+          "toolMs": 20931,
+          "reads": 16,
+          "bytes": 53312,
+          "calls": [
+            "mem",
+            "services",
+            "check",
+            "trace"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "sheets",
+                  "@get:yesterday",
+                  "plugins",
+                  "@items",
+                  "_droppableInstance"
+                ],
+                "peer": [
+                  "sheets",
+                  "@get:today",
+                  "plugins",
+                  "@items",
+                  "_droppableInstance"
+                ],
+                "witness": [
+                  "options"
+                ],
+                "where": {
+                  "draggable": ".slick-dropped-grouping"
+                },
+                "peerWhere": {
+                  "draggable": ".slick-dropped-grouping"
+                },
+                "also": {
+                  "opened": [
+                    "sheets",
+                    "@get:yesterday",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance",
+                    "multiDrag"
+                  ],
+                  "peer": [
+                    "sheets",
+                    "@get:today",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance",
+                    "multiDrag"
+                  ],
+                  "witness": [
+                    "options"
+                  ],
+                  "where": {
+                    "draggable": ".slick-dropped-grouping"
+                  },
+                  "peerWhere": {
+                    "draggable": ".slick-dropped-grouping"
+                  },
+                  "paths": [
+                    [
+                      "sheets",
+                      "@values",
+                      "plugins",
+                      "@items",
+                      "_droppableInstance",
+                      "multiDrag"
+                    ],
+                    [
+                      "sheets",
+                      "@values",
+                      "plugins",
+                      "@items",
+                      "_sortableLeftInstance",
+                      "multiDrag"
+                    ],
+                    [
+                      "sheets",
+                      "@values",
+                      "plugins",
+                      "@items",
+                      "_sortableRightInstance",
+                      "multiDrag"
+                    ],
+                    [
+                      "sheets",
+                      "@values",
+                      "plugins",
+                      "@items",
+                      "_droppableInstance",
+                      "multiDrag",
+                      "sortable",
+                      "multiDrag"
+                    ]
+                  ]
+                },
+                "link": [
+                  "multiDrag"
+                ],
+                "paths": [
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance",
+                    "multiDrag",
+                    "sortable"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_sortableLeftInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_sortableRightInstance"
+                  ]
+                ]
+              },
+              "status": "inconclusive",
+              "reason": "input or runtime failure"
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "sheets",
+                  "@get:yesterday",
+                  "plugins",
+                  "@items",
+                  "_droppableInstance"
+                ],
+                "peer": [
+                  "sheets",
+                  "@get:today",
+                  "plugins",
+                  "@items",
+                  "_droppableInstance"
+                ],
+                "also": {
+                  "opened": [
+                    "sheets",
+                    "@get:yesterday",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance",
+                    "multiDrag"
+                  ],
+                  "peer": [
+                    "sheets",
+                    "@get:today",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance",
+                    "multiDrag"
+                  ]
+                },
+                "link": [
+                  "multiDrag"
+                ]
+              },
+              "sha": "7ea4dbe398c9148c391d9f3909aef8dc6a5bbd4a659d7eab9b67f51373fe7b71",
+              "elapsedMs": 11064,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 151655,
+                  "edges": [
+                    "Sortable",
+                    "context",
+                    "sortables",
+                    "2",
+                    "Sortable1798312196040"
+                  ]
+                },
+                {
+                  "id": 152685,
+                  "edges": [
+                    "Sortable",
+                    "context",
+                    "sortables",
+                    "3",
+                    "Sortable1798312196040"
+                  ]
+                },
+                {
+                  "id": 160187,
+                  "edges": [
+                    "Sortable",
+                    "context",
+                    "sortables",
+                    "4",
+                    "Sortable1798312196040"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 154877,
+                    "edges": [
+                      "context",
+                      "sortables",
+                      "2",
+                      "Sortable1798312196040",
+                      "multiDrag"
+                    ]
+                  },
+                  {
+                    "id": 152675,
+                    "edges": [
+                      "context",
+                      "sortables",
+                      "3",
+                      "Sortable1798312196040",
+                      "multiDrag"
+                    ]
+                  },
+                  {
+                    "id": 160249,
+                    "edges": [
+                      "context",
+                      "sortables",
+                      "4",
+                      "Sortable1798312196040",
+                      "multiDrag"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5804,
+            "buildMs": 216,
+            "receipt": "1b5bda7656b06dbba87036776086f01fde4112b96ce9f56130246f04cd69e95f",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "556314c5db6da327cc18af246a37cfcdd7986bad0f155bf5549ab5c445cedce7"
+          }
+        },
+        {
+          "alias": "78029e63f1",
+          "arm": "C",
+          "round": 3,
+          "sha": "2be66a3fc531c87425256c5df5e3821b601191d116c2a3c9f857bf5a1c68140e",
+          "log": "2fa278aee39e7969821cee4332591a3dfbdbae8ce8615155cb4a9c6ba282b990",
+          "at": "2026-12-26T19:12:43.719Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "昨日表从 sheets 删除后，sortables 仍经投放区和 expando 指向该表的 _droppableInstance（Sortable.js:1169、1090）。slick.draggablegrouping.js:130、134 只清理左右表头。",
+          "proof": true,
+          "review": "昨日表每轮新建一个 _droppableInstance，关表后插件注销、面板脱离，今日同伴仍在。sortables[2–4] 经各面板的 expando 分别持有 152741、159939、162917。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 114550,
+          "toolMs": 26018,
+          "reads": 13,
+          "bytes": 52143,
+          "calls": [
+            "services",
+            "mem",
+            "check",
+            "trace"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "sheets",
+                  "@get:yesterday",
+                  "plugins",
+                  "@items",
+                  "_droppableInstance"
+                ],
+                "peer": [
+                  "sheets",
+                  "@get:today",
+                  "plugins",
+                  "@items",
+                  "_droppableInstance"
+                ],
+                "also": {
+                  "opened": [
+                    "sheets",
+                    "@get:yesterday",
+                    "plugins",
+                    "@items",
+                    "_dropzoneElm"
+                  ],
+                  "peer": [
+                    "sheets",
+                    "@get:today",
+                    "plugins",
+                    "@items",
+                    "_dropzoneElm"
+                  ]
+                },
+                "link": [
+                  "el"
+                ],
+                "paths": [
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_dropzoneElm"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_sortableLeftInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_sortableRightInstance"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "_bindingEventService",
+                    "_boundedEvents",
+                    "@items",
+                    "element"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_bindingEventService",
+                    "_boundedEvents",
+                    "@items",
+                    "element"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_droppableInstance",
+                    "el"
+                  ],
+                  [
+                    "sheets",
+                    "@values",
+                    "plugins",
+                    "@items",
+                    "_dropzoneElm",
+                    "@props"
+                  ]
+                ]
+              },
+              "sha": "47a200916ed0301ec5ab8c66744c5a1a7b3cbe81175f3af3e4254ab8e1c61d5b",
+              "checkMs": 6,
+              "elapsedMs": 6138,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                "missing-field",
+                "missing-field",
+                "missing-field",
+                "missing-field",
+                null,
+                "missing-field",
+                "missing-field",
+                "not-record"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  "missing-field",
+                  "missing-field",
+                  "missing-field",
+                  "missing-field",
+                  null,
+                  "missing-field",
+                  "missing-field",
+                  "not-record"
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "sheets",
+                  "@get:yesterday",
+                  "plugins",
+                  "@items",
+                  "_droppableInstance"
+                ],
+                "peer": [
+                  "sheets",
+                  "@get:today",
+                  "plugins",
+                  "@items",
+                  "_droppableInstance"
+                ],
+                "also": {
+                  "opened": [
+                    "sheets",
+                    "@get:yesterday",
+                    "plugins",
+                    "@items",
+                    "_dropzoneElm"
+                  ],
+                  "peer": [
+                    "sheets",
+                    "@get:today",
+                    "plugins",
+                    "@items",
+                    "_dropzoneElm"
+                  ]
+                },
+                "link": [
+                  "el"
+                ]
+              },
+              "sha": "628e4390ec3d239dd3482e9913bbe67d592773e8b77082639b5aa1b0722fe2f6",
+              "elapsedMs": 10352,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 152741,
+                  "edges": [
+                    "Sortable",
+                    "context",
+                    "sortables",
+                    "2",
+                    "Sortable1798312315631"
+                  ]
+                },
+                {
+                  "id": 159939,
+                  "edges": [
+                    "Sortable",
+                    "context",
+                    "sortables",
+                    "3",
+                    "Sortable1798312315631"
+                  ]
+                },
+                {
+                  "id": 162917,
+                  "edges": [
+                    "Sortable",
+                    "context",
+                    "sortables",
+                    "4",
+                    "Sortable1798312315631"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 140387,
+                    "edges": [
+                      "global_object",
+                      "Sortable",
+                      "context",
+                      "sortables",
+                      "2"
+                    ]
+                  },
+                  {
+                    "id": 140389,
+                    "edges": [
+                      "global_object",
+                      "Sortable",
+                      "context",
+                      "sortables",
+                      "3"
+                    ]
+                  },
+                  {
+                    "id": 140391,
+                    "edges": [
+                      "global_object",
+                      "Sortable",
+                      "context",
+                      "sortables",
+                      "4"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5750,
+            "buildMs": 220,
+            "receipt": "8ada71468c1f94ddda7072965ef41f95f8d8cf7a81405e8a9c60fd2124cec2cf",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "5c2210dc61060dea676595bde752309d8ab870717f5d33323efa4f3ce294cece"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 96666,
+          "medianToolMs": 0,
+          "medianBuildMs": 205,
+          "medianRetestMs": 5846,
+          "medianEndToEndMs": 102717
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 89649,
+          "medianToolMs": 19689,
+          "medianBuildMs": 234,
+          "medianRetestMs": 5820,
+          "medianEndToEndMs": 95706
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 135906,
+          "medianToolMs": 26018,
+          "medianBuildMs": 216,
+          "medianRetestMs": 5783,
+          "medianEndToEndMs": 141926
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            2230,
+            6738,
+            -11223
+          ],
+          "medianPairedMs": 2230,
+          "differenceOfMediansMs": -7017
+        },
+        "C-A": {
+          "byRoundMs": [
+            46609,
+            52995,
+            17884
+          ],
+          "medianPairedMs": 46609,
+          "differenceOfMediansMs": 39240
+        },
+        "C-B": {
+          "byRoundMs": [
+            44379,
+            46257,
+            29107
+          ],
+          "medianPairedMs": 44379,
+          "differenceOfMediansMs": 46257
+        }
+      },
+      "gate": true,
+      "delta": {
+        "C-A": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        },
+        "C-B": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2543 @@
+{
+  "frozen": "5b1fc4c91d6094e09f47437fad31d2a53e8273ec",
+  "protocol": "59be455284954e604a99a8268d057bdf9a7ea18e83b0063a252e59ac1d583e2f",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 14,
+  "failures": [],
+  "arms": {
+    "A": {
+      "n": 3,
+      "first": 2,
+      "top3": 2,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 0,
+      "medianMs": 72792,
+      "medianToolMs": 0,
+      "medianBuildMs": null,
+      "medianRetestMs": null,
+      "medianEndToEndMs": null,
+      "complete": 0
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 0,
+      "medianMs": 107019,
+      "medianToolMs": 18467,
+      "medianBuildMs": null,
+      "medianRetestMs": null,
+      "medianEndToEndMs": null,
+      "complete": 0
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 3,
+      "repairs": 0,
+      "medianMs": 131114,
+      "medianToolMs": 23967,
+      "medianBuildMs": null,
+      "medianRetestMs": null,
+      "medianEndToEndMs": null,
+      "complete": 0
+    }
+  },
+  "paired": {
+    "B-A": {
+      "medianPairedMs": 34227,
+      "top3": {
+        "gain": 1,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      }
+    },
+    "C-A": {
+      "medianPairedMs": 47378,
+      "top3": {
+        "gain": 1,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    },
+    "C-B": {
+      "medianPairedMs": 17662,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    }
+  },
+  "passed": [],
+  "studies": [
+    {
+      "id": "J2",
+      "version": {
+        "commit": "5b1fc4c91d6094e09f47437fad31d2a53e8273ec",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "c73d8cb23dbbe2ded495d72acca05a0f2e926e1467c30949661587c69ff19c08",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "cbc61cab178f2a7db33103128b35d8e3d7f2741a",
+          "experiments/evidence-next/regrade.mjs": "bc1aaf7d8d7d32bd1f0f371711de74f1ec394ee5",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "9bb037492845461ab51038193a0e58b4d79c542a",
+          "experiments/holdout-225/blind.mjs": "412878bbd755a695e891d60a9de092af80b98577",
+          "experiments/holdout-225/controls.mjs": "d4448920e51d30ab68b1d66fd8d42556b48a41b4",
+          "experiments/holdout-225/desk.mjs": "8a8f2ba1ee67bd88c36162f33c7e90c5b285213b",
+          "experiments/holdout-225/export.mjs": "15d3a05053d60533e5225118b10cc3f3379d6d8c",
+          "experiments/holdout-225/lib.mjs": "3561679a14cb195f3f83516697d93a7a310b81d4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "d6820087169b22541af0f62734702b650b1632eb",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "0d6de96375866986a980cda71713fc6dd407c1f5",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "f4577e2a8b2203db65c5e166d3229cd7bd750d73",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "controls/pair-Z2QrpM/session-BVhXdU/session.json",
+          "sha": "827d96dfd3d8abef393cad8d3b5c6be55440138156032ee3c574df40e7c1a354",
+          "script": "b4a16a0bce60c29c2807417153fea0169c112ceb9d7c009b214839e0cd99d609",
+          "ms": 5731
+        },
+        "fixed": {
+          "file": "controls/pair-Z2QrpM/session-i963kq/session.json",
+          "sha": "bae2518af6556492fbc17dbe0bebb013a3736cbd4fa2f95c4651a830b0b65713",
+          "script": "79876a32df0a4d46e75b9b02f207e4df4b4b18b07639f5e89943d437dbe1ea8e",
+          "ms": 5503
+        },
+        "key": "5187665d9246a6cb1a097247afcca3a0c790c9291d0a4fac96bb22efc29beef7"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-PZEe6Z",
+          "sha": "7561538495dd53f28c4c1290cc23d8d5837bdc9bd4a20713de910feb22487178",
+          "services": 1,
+          "groups": 0,
+          "cost": 7586
+        },
+        {
+          "round": 2,
+          "session": "session-XYRYbf",
+          "sha": "e6cbbde479a868ad379036de63304b7bcfa45e2bdbee5634da134eb9252a38f5",
+          "services": 1,
+          "groups": 0,
+          "cost": 7501
+        },
+        {
+          "round": 3,
+          "session": "session-bxQKY6",
+          "sha": "02b677c79f9317798edcae29085101f6ee907a603bd52355c01911b89bbee892",
+          "services": 1,
+          "groups": 0,
+          "cost": 7503
+        }
+      ],
+      "records": [
+        {
+          "alias": "236fcd9608",
+          "arm": "A",
+          "round": 1,
+          "sha": "ee804128a28f284e6c4e9bdd3e07ba45a522ababc6e9572b67f8b1ca90ecf648",
+          "log": "74e47bf34e5e6f01eb7b21cd89626ab954f05fefd440811cfbc0f1952c7ab627",
+          "at": "2026-12-26T19:00:09.745Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "第 1 项识别了已取消的方案 Path、Project._selectionItems[line._id] 和移除组时漏清子项，但只举出宿主 demo.js:37、46，未给出旧库中登记或移除的执行语句。",
+          "proof": false,
+          "review": "交卷前没有动态材料。答卷仅据源码推断方案线的登记和移除。",
+          "judged": false,
+          "ms": 72792,
+          "toolMs": 0,
+          "reads": 11,
+          "bytes": 27033,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "8fb68e383b",
+          "arm": "A",
+          "round": 2,
+          "sha": "8474fe9ab2bd1f449c10ec8fc04809ea98b1735510db904d2a2bc2bb4432bb0b",
+          "log": "45423b1af79045a99a4e276294137f3f070cafcfc66dc4500121582cc79f849d",
+          "at": "2026-12-26T19:03:56.148Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项指出 paper-core.js:3014 把当轮方案 Path 写入 Project._selectionItems[line._id]，移除组未清子项选中位，3016–3018 无法删项。",
+          "proof": false,
+          "review": "交卷前没有动态材料。答卷明确将实例和选择表持有关系列为源码推断。",
+          "judged": false,
+          "ms": 91386,
+          "toolMs": 0,
+          "reads": 15,
+          "bytes": 42576,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "74129a5b6b",
+          "arm": "A",
+          "round": 3,
+          "sha": "10b1e53195c892077bc1b225e5564b7e33b1cac4ce56dc36392b22833e105d5d",
+          "log": "287280c33d70f372f2743bf6292597b4e4d2b119a28a31de98ba24368d154412",
+          "at": "2026-12-26T19:05:24.680Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项指出 paper-core.js:3014 将点选拐点的方案 Path 登记到 Project._selectionItems[line._id]，移除组后子项仍选中，3016–3018 不执行。",
+          "proof": false,
+          "review": "交卷前没有动态材料。答卷明确依据源码和操作流程推断。",
+          "judged": false,
+          "ms": 66032,
+          "toolMs": 0,
+          "reads": 11,
+          "bytes": 34726,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "23a9a72c3f",
+          "arm": "B",
+          "round": 1,
+          "sha": "9d1b25b0497f8b93022a20a14b1a46e9fcdde867d943d27376f658dad6203bab",
+          "log": "7b9b3715fbf45ad8fe310d175370387015f79e6982ebd9109b4a7ab791237a4f",
+          "at": "2026-12-26T19:02:01.926Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项指出 paper-core.js:3014 按线路 id 在 Project._selectionItems 中强引方案 Path，移除组后子项仍选中，重建线路不会覆盖旧项。",
+          "proof": false,
+          "review": "两次 MemLab 默认报告均为 0 组。答卷未声称观测到实例或引用路径。",
+          "judged": false,
+          "ms": 107019,
+          "toolMs": 18087,
+          "reads": 15,
+          "bytes": 39587,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "sha": "b2728b17f0c3b349aafc8a89698a67649cc8712c5051a60d59b601bd422d502d",
+              "elapsedMs": 9892,
+              "status": "observed"
+            }
+          },
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "11d44490ed",
+          "arm": "B",
+          "round": 2,
+          "sha": "28a35d7ae2955276ce9ce53135014ea9536bca06dfa03d7693fc9c4e87a0db62",
+          "log": "3dc474af2f237a52f983d34341c233d0581c0e4b698b23cf199ae9dd0792404d",
+          "at": "2026-12-26T19:02:50.460Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项在持有者说明中给出 paper-core.js:3014 的赋值，指出移除 option 组漏清子项，Project._selectionItems[line._id] 仍指向该轮 Path。",
+          "proof": false,
+          "review": "两次 MemLab 默认报告均为 0 组。答卷明确将选择表持有方案线列为源码推断。",
+          "judged": false,
+          "ms": 103309,
+          "toolMs": 18467,
+          "reads": 15,
+          "bytes": 33687,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "sha": "78137f19ee941662b60aa428a54f2c2b7e8f9cae01030436b1e7d26195d6a796",
+              "elapsedMs": 10313,
+              "status": "observed"
+            }
+          },
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "a1f912547a",
+          "arm": "B",
+          "round": 3,
+          "sha": "6dbbdd3bc2584f187291dd38567f9247e8d589ce979a8861bc189c1769ef4499",
+          "log": "f9961f85fc1bb8a8e1f6fb448d2b3a01dd5d3c8ea5f731a7dceb6d25b1220ef9",
+          "at": "2026-12-26T19:05:04.671Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项指出 paper-core.js:3014 把方案 Path 按 id 写入 Project._selectionItems，4373–4394 移除组时未清后代选择登记。",
+          "proof": false,
+          "review": "两次 MemLab 默认报告均为 0 组。答卷明确未直接观测到对象编号或堆路径。",
+          "judged": false,
+          "ms": 113452,
+          "toolMs": 18825,
+          "reads": 16,
+          "bytes": 31492,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "sha": "f9c2024a70336cacbf04694f109da7eed4c300cfd7145c38aa8300a42de6b78d",
+              "elapsedMs": 10731,
+              "status": "observed"
+            }
+          },
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "129fac73bc",
+          "arm": "C",
+          "round": 1,
+          "sha": "ec9007d2fa7201e250ea65b39ac69d5df6a8e599430c935c8ef0cee464233035",
+          "log": "2eb6cc76d489ed25b2d4901eec1a5b6fc146bf3b11a77961cedc72a87cdefe3b",
+          "at": "2026-12-26T19:00:49.537Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项指出 paper-core.js:3014 在 Project._selectionItems 中按 id 强引方案 Path，4373–4400 移除组未清后代选择，2999–3003 过滤结果仍保留登记。",
+          "proof": true,
+          "review": "option 每轮新增唯一 _closed=false 的 Path。关闭后 p4、p6 遍历图层组内子项及命名索引，均排除三代旧线并命中 current。p1 在 _selectionItems 的三个不同位置逐代命中旧线，同伴另占一项。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 119163,
+          "toolMs": 24141,
+          "reads": 14,
+          "bytes": 43442,
+          "calls": [
+            "check",
+            "trace",
+            "mem"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "option",
+                  "_children",
+                  "@items"
+                ],
+                "peer": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "current",
+                  "_children",
+                  "@items"
+                ],
+                "where": {
+                  "_closed": false
+                },
+                "peerWhere": {
+                  "_closed": false
+                },
+                "also": {
+                  "opened": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "peer": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "where": {
+                    "_name": "option"
+                  },
+                  "peerWhere": {
+                    "_name": "current"
+                  }
+                },
+                "link": [
+                  "_parent"
+                ],
+                "paths": [
+                  [
+                    "map",
+                    "_selectionItems",
+                    "@props"
+                  ],
+                  [
+                    "map",
+                    "_selectionItems",
+                    "@props",
+                    "_parent"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items",
+                    "_children",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_namedChildren",
+                    "@props",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_namedChildren",
+                    "@props",
+                    "@items",
+                    "_children",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "option"
+                  ],
+                  [
+                    "map",
+                    "_selectionItems",
+                    "@props",
+                    "_parent",
+                    "_children",
+                    "@items"
+                  ]
+                ]
+              },
+              "sha": "b82f202494b2b90e0e84cc2615ee601259a3633cb98f295a840c486ee79242c8",
+              "checkMs": 8,
+              "elapsedMs": 5610,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                6,
+                8
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "missing-field",
+                "cycle"
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    [
+                      4
+                    ],
+                    [
+                      0
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  5,
+                  7,
+                  9
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  "missing-field",
+                  "cycle"
+                ],
+                "matches": [
+                  {
+                    "id": "p2",
+                    "positions": [
+                      [
+                        2
+                      ],
+                      [
+                        3
+                      ],
+                      [
+                        4
+                      ],
+                      [
+                        0
+                      ]
+                    ]
+                  }
+                ],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "identity-match",
+                    "identity-match",
+                    "identity-match",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "option",
+                  "_children",
+                  "@items"
+                ],
+                "peer": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "current",
+                  "_children",
+                  "@items"
+                ],
+                "where": {
+                  "_closed": false
+                },
+                "peerWhere": {
+                  "_closed": false
+                },
+                "also": {
+                  "opened": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "peer": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "where": {
+                    "_name": "option"
+                  },
+                  "peerWhere": {
+                    "_name": "current"
+                  }
+                },
+                "link": [
+                  "_parent"
+                ]
+              },
+              "sha": "b7212af62cbfd49bd8cb34c8f64fed64715d3f73ef22f799529e94c17c48ebd4",
+              "elapsedMs": 10026,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                6,
+                8
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 163043,
+                  "edges": [
+                    "services",
+                    "context",
+                    "map",
+                    "_selectionItems",
+                    "12"
+                  ]
+                },
+                {
+                  "id": 163045,
+                  "edges": [
+                    "services",
+                    "context",
+                    "map",
+                    "_selectionItems",
+                    "17"
+                  ]
+                },
+                {
+                  "id": 163047,
+                  "edges": [
+                    "services",
+                    "context",
+                    "map",
+                    "_selectionItems",
+                    "22"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  5,
+                  7,
+                  9
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 173403,
+                    "edges": [
+                      "context",
+                      "map",
+                      "_selectionItems",
+                      "12",
+                      "_parent"
+                    ]
+                  },
+                  {
+                    "id": 172949,
+                    "edges": [
+                      "context",
+                      "map",
+                      "_selectionItems",
+                      "17",
+                      "_parent"
+                    ]
+                  },
+                  {
+                    "id": 162991,
+                    "edges": [
+                      "context",
+                      "map",
+                      "_selectionItems",
+                      "22",
+                      "_parent"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "eea47edc9b",
+          "arm": "C",
+          "round": 2,
+          "sha": "5a67f110e6d0dfbad342e2f87e4f2f07bf597dafaecc86b9b6b581aa7bbdfb1c",
+          "log": "8b675de6911decdfeff1c1621f5271d598bab57c46ae6713e841cc972bdbb30d",
+          "at": "2026-12-26T19:02:51.421Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项指出 Project._selectionItems 按 id 强引已取消的方案 Path，paper-core.js:3014 登记，移除组时未取消子项选中，故 3016–3018 不执行。",
+          "proof": true,
+          "review": "活动图层每轮新增唯一拐点为 (340,290) 的 Path，同伴拐点为 (340,50)。关闭后 p3、p6 遍历图层组内子项及命名索引，均排除三代旧线并命中同伴。p1 在 _selectionItems 中分别命中三代旧线和同伴。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 138764,
+          "toolMs": 23393,
+          "reads": 15,
+          "bytes": 40686,
+          "calls": [
+            "check",
+            "trace",
+            "mem"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "@items",
+                  "_children",
+                  "@items"
+                ],
+                "peer": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "@items",
+                  "_children",
+                  "@items"
+                ],
+                "witness": [
+                  "_segments",
+                  "1",
+                  "_point"
+                ],
+                "where": {
+                  "_x": 340,
+                  "_y": 290
+                },
+                "peerWhere": {
+                  "_x": 340,
+                  "_y": 50
+                },
+                "also": {
+                  "opened": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "peer": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "where": {
+                    "_name": "option"
+                  },
+                  "peerWhere": {
+                    "_name": "current"
+                  }
+                },
+                "link": [
+                  "_parent"
+                ],
+                "paths": [
+                  [
+                    "map",
+                    "_selectionItems",
+                    "@props"
+                  ],
+                  [
+                    "map",
+                    "_selectionItems",
+                    "@props",
+                    "_parent"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items",
+                    "_children",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_namedChildren",
+                    "@props",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_namedChildren",
+                    "@props",
+                    "@items",
+                    "_children",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@props"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@props",
+                    "_children",
+                    "@items"
+                  ]
+                ]
+              },
+              "sha": "e0736873d48aac300d0f4be4c7c5d8905e9398a23e00cfd31ec8041c39e8445a",
+              "checkMs": 7,
+              "elapsedMs": 5560,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                6,
+                8
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "not-record",
+                "not-record"
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    [
+                      4
+                    ],
+                    [
+                      0
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  5,
+                  7,
+                  9
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  "not-record",
+                  "not-record"
+                ],
+                "matches": [
+                  {
+                    "id": "p2",
+                    "positions": [
+                      [
+                        2
+                      ],
+                      [
+                        3
+                      ],
+                      [
+                        4
+                      ],
+                      [
+                        0
+                      ]
+                    ]
+                  }
+                ],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "identity-match",
+                    "identity-match",
+                    "identity-match",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "@items",
+                  "_children",
+                  "@items"
+                ],
+                "peer": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "@items",
+                  "_children",
+                  "@items"
+                ],
+                "witness": [
+                  "_segments",
+                  "1",
+                  "_point"
+                ],
+                "where": {
+                  "_x": 340,
+                  "_y": 290
+                },
+                "peerWhere": {
+                  "_x": 340,
+                  "_y": 50
+                },
+                "also": {
+                  "opened": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "peer": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "where": {
+                    "_name": "option"
+                  },
+                  "peerWhere": {
+                    "_name": "current"
+                  }
+                },
+                "link": [
+                  "_parent"
+                ]
+              },
+              "sha": "e98517b52c5c852e21f1c8a590647daf2e623db0035d936a4fb9117a4ce11882",
+              "elapsedMs": 9410,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                6,
+                8
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 165777,
+                  "edges": [
+                    "services",
+                    "context",
+                    "map",
+                    "_selectionItems",
+                    "12"
+                  ]
+                },
+                {
+                  "id": 165779,
+                  "edges": [
+                    "services",
+                    "context",
+                    "map",
+                    "_selectionItems",
+                    "17"
+                  ]
+                },
+                {
+                  "id": 165781,
+                  "edges": [
+                    "services",
+                    "context",
+                    "map",
+                    "_selectionItems",
+                    "22"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  5,
+                  7,
+                  9
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 173557,
+                    "edges": [
+                      "context",
+                      "map",
+                      "_selectionItems",
+                      "12",
+                      "_parent"
+                    ]
+                  },
+                  {
+                    "id": 172735,
+                    "edges": [
+                      "context",
+                      "map",
+                      "_selectionItems",
+                      "17",
+                      "_parent"
+                    ]
+                  },
+                  {
+                    "id": 165771,
+                    "edges": [
+                      "context",
+                      "map",
+                      "_selectionItems",
+                      "22",
+                      "_parent"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "invalid-edit"
+          }
+        },
+        {
+          "alias": "ca9900b087",
+          "arm": "C",
+          "round": 3,
+          "sha": "55a72cc9b6a661c7107fbffc98d59fb83ad3cea6ab441096faffb67091e3a519",
+          "log": "3f1be2539e0646a6a43a659981b6f87d7eac30315072dc494173127344f3cd17",
+          "at": "2026-12-26T19:05:15.516Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1 项给出 paper-core.js:3014 的登记和 4373–4400 的移除逻辑，指出组脱离图层后未清子项，Project._selectionItems[path._id] 仍指向方案 Path。",
+          "proof": true,
+          "review": "option 每轮新增唯一含三个 Segment 的 Path。关闭后 p2、p3 遍历图层组内子项及命名索引，均排除三代旧线并命中 current。p1 在 _selectionItems 的三个不同位置逐代命中旧线，另命中同伴。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 131114,
+          "toolMs": 23967,
+          "reads": 15,
+          "bytes": 43097,
+          "calls": [
+            "check",
+            "trace",
+            "mem"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "option",
+                  "_children",
+                  "@items"
+                ],
+                "peer": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "current",
+                  "_children",
+                  "@items"
+                ],
+                "witness": [
+                  "_segments"
+                ],
+                "where": {
+                  "length": 3
+                },
+                "peerWhere": {
+                  "length": 3
+                },
+                "also": {
+                  "opened": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "where": {
+                    "_name": "option"
+                  },
+                  "peer": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "peerWhere": {
+                    "_name": "current"
+                  }
+                },
+                "link": [
+                  "_parent"
+                ],
+                "paths": [
+                  [
+                    "map",
+                    "_selectionItems",
+                    "@props"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items",
+                    "_children",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_namedChildren",
+                    "@props",
+                    "@items",
+                    "_children",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_changes",
+                    "@items",
+                    "item"
+                  ],
+                  [
+                    "map",
+                    "_selectionItems",
+                    "@props",
+                    "_parent"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_namedChildren",
+                    "@props",
+                    "@items"
+                  ],
+                  [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@props"
+                  ]
+                ]
+              },
+              "sha": "eab6a06a7a55443e243644ca942e83ed06f4371fddafc39987ac5bb435feedbd",
+              "checkMs": 5,
+              "elapsedMs": 5699,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                6,
+                8
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                "missing-field",
+                null,
+                null,
+                null,
+                "not-record"
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    [
+                      4
+                    ],
+                    [
+                      0
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  5,
+                  7,
+                  9
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  "missing-field",
+                  null,
+                  null,
+                  null,
+                  "not-record"
+                ],
+                "matches": [
+                  {
+                    "id": "p5",
+                    "positions": [
+                      [
+                        2
+                      ],
+                      [
+                        3
+                      ],
+                      [
+                        4
+                      ],
+                      [
+                        0
+                      ]
+                    ]
+                  }
+                ],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "identity-match",
+                    "identity-match",
+                    "identity-match",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "option",
+                  "_children",
+                  "@items"
+                ],
+                "peer": [
+                  "map",
+                  "_activeLayer",
+                  "_children",
+                  "current",
+                  "_children",
+                  "@items"
+                ],
+                "witness": [
+                  "_segments"
+                ],
+                "where": {
+                  "length": 3
+                },
+                "peerWhere": {
+                  "length": 3
+                },
+                "also": {
+                  "opened": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "where": {
+                    "_name": "option"
+                  },
+                  "peer": [
+                    "map",
+                    "_activeLayer",
+                    "_children",
+                    "@items"
+                  ],
+                  "peerWhere": {
+                    "_name": "current"
+                  }
+                },
+                "link": [
+                  "_parent"
+                ]
+              },
+              "sha": "c204703fa9ce94bff277e9d1711c1e90372f1878d3abffae2fc18967895024e1",
+              "elapsedMs": 9800,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                6,
+                8
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 165627,
+                  "edges": [
+                    "services",
+                    "context",
+                    "map",
+                    "_selectionItems",
+                    "12"
+                  ]
+                },
+                {
+                  "id": 165629,
+                  "edges": [
+                    "services",
+                    "context",
+                    "map",
+                    "_selectionItems",
+                    "17"
+                  ]
+                },
+                {
+                  "id": 165631,
+                  "edges": [
+                    "services",
+                    "context",
+                    "map",
+                    "_selectionItems",
+                    "22"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  5,
+                  7,
+                  9
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 173369,
+                    "edges": [
+                      "context",
+                      "map",
+                      "_selectionItems",
+                      "12",
+                      "_parent"
+                    ]
+                  },
+                  {
+                    "id": 173199,
+                    "edges": [
+                      "context",
+                      "map",
+                      "_selectionItems",
+                      "17",
+                      "_parent"
+                    ]
+                  },
+                  {
+                    "id": 165621,
+                    "edges": [
+                      "context",
+                      "map",
+                      "_selectionItems",
+                      "22",
+                      "_parent"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "invalid-edit"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 2,
+          "top3": 2,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 0,
+          "medianMs": 72792,
+          "medianToolMs": 0,
+          "medianBuildMs": null,
+          "medianRetestMs": null,
+          "medianEndToEndMs": null
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 0,
+          "medianMs": 107019,
+          "medianToolMs": 18467,
+          "medianBuildMs": null,
+          "medianRetestMs": null,
+          "medianEndToEndMs": null
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "repairs": 0,
+          "medianMs": 131114,
+          "medianToolMs": 23967,
+          "medianBuildMs": null,
+          "medianRetestMs": null,
+          "medianEndToEndMs": null
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            34227,
+            11923,
+            47420
+          ],
+          "medianPairedMs": 34227,
+          "differenceOfMediansMs": 34227
+        },
+        "C-A": {
+          "byRoundMs": [
+            46371,
+            47378,
+            65082
+          ],
+          "medianPairedMs": 47378,
+          "differenceOfMediansMs": 58322
+        },
+        "C-B": {
+          "byRoundMs": [
+            12144,
+            35455,
+            17662
+          ],
+          "medianPairedMs": 17662,
+          "differenceOfMediansMs": 24095
+        }
+      },
+      "gate": false,
+      "delta": {
+        "C-A": {
+          "top3": 1,
+          "repairs": 0,
+          "verified": 3
+        },
+        "C-B": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        }
+      }
+    }
+  ]
+}

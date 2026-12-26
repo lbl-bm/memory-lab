@@ -1,0 +1,793 @@
+{
+  "q": "J1",
+  "chrome": "159.0.8154.113",
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "scope": "independent post-seal replay only",
+  "groups": [
+    {
+      "specSha": "baf29f3a689c7ad9c7c24209583cb37b1d7e4f1e854351a46e809d7fc1d8d358",
+      "sources": [
+        {
+          "alias": "78029e63f1",
+          "op": "check",
+          "sha": "47a200916ed0301ec5ab8c66744c5a1a7b3cbe81175f3af3e4254ab8e1c61d5b",
+          "member": 0
+        },
+        {
+          "alias": "78029e63f1",
+          "op": "trace",
+          "sha": "628e4390ec3d239dd3482e9913bbe67d592773e8b77082639b5aa1b0722fe2f6",
+          "member": 0
+        },
+        {
+          "alias": "f2ab05c0fa",
+          "op": "trace",
+          "sha": "7ea4dbe398c9148c391d9f3909aef8dc6a5bbd4a659d7eab9b67f51373fe7b71",
+          "member": 0
+        }
+      ],
+      "reasons": [],
+      "old": {
+        "opened": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "peer": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "operation": [
+          {
+            "round": 0,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 1,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 2,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 3,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          }
+        ],
+        "script": "b4c940fa5abc9187eb18760d768c3cf64f04b214b04fcbe519d8be441d34397d",
+        "session": "session-ucYlNz",
+        "sha": "7b7c4db4e0ca39bc0f8c6855df76507e50269d2401f8b2fc2fc3bb728e178836",
+        "ms": 5954,
+        "stage": "complete",
+        "cleanup": true,
+        "alive": [
+          true,
+          true,
+          true
+        ],
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "sameBusiness": true,
+        "same": true
+      },
+      "fixed": {
+        "opened": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "peer": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "operation": [
+          {
+            "round": 0,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 1,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 2,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 3,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          }
+        ],
+        "script": "5799a7e209de29e8ba0caf9d89dfcaf104b0ae9362dd3bacefc3f3573373a35d",
+        "session": "session-4agm3K",
+        "sha": "dd8f942df5b89eaeb8fbc6bcbe82c6b97b3aaa1065c4c24064478ef3262f4b9a",
+        "ms": 5989,
+        "stage": "complete",
+        "cleanup": true,
+        "alive": [
+          false,
+          false,
+          false
+        ],
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "sameBusiness": true,
+        "same": true
+      },
+      "verified": true
+    },
+    {
+      "specSha": "424f672478d0a6af9a5815959ca9c6f77cd2d520290de8bbc7212bacce6f65ba",
+      "sources": [
+        {
+          "alias": "78029e63f1",
+          "op": "check",
+          "sha": "47a200916ed0301ec5ab8c66744c5a1a7b3cbe81175f3af3e4254ab8e1c61d5b",
+          "member": 1
+        },
+        {
+          "alias": "78029e63f1",
+          "op": "trace",
+          "sha": "628e4390ec3d239dd3482e9913bbe67d592773e8b77082639b5aa1b0722fe2f6",
+          "member": 1
+        }
+      ],
+      "reasons": [
+        "old-identity-mismatch",
+        "fixed-identity-mismatch"
+      ],
+      "old": {
+        "opened": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "peer": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "operation": [
+          {
+            "round": 0,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 1,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 2,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 3,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          }
+        ],
+        "script": "b4c940fa5abc9187eb18760d768c3cf64f04b214b04fcbe519d8be441d34397d",
+        "session": "session-8ov8J4",
+        "sha": "7d768813473c456797cb3144caa6252788726f6ca563bf7dae20ca70e0eb3cfb",
+        "ms": 5970,
+        "stage": "complete",
+        "cleanup": true,
+        "alive": [
+          true,
+          true,
+          true
+        ],
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "sameBusiness": true,
+        "same": false
+      },
+      "fixed": {
+        "opened": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "peer": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "operation": [
+          {
+            "round": 0,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 1,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 2,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 3,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          }
+        ],
+        "script": "5799a7e209de29e8ba0caf9d89dfcaf104b0ae9362dd3bacefc3f3573373a35d",
+        "session": "session-zz9sly",
+        "sha": "f5bb7d083541b63b5341d6292862e6bfb3482c31c7e2e8ae4e73473630ccc675",
+        "ms": 5950,
+        "stage": "complete",
+        "cleanup": true,
+        "alive": [
+          false,
+          false,
+          false
+        ],
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "sameBusiness": true,
+        "same": false
+      },
+      "verified": false
+    },
+    {
+      "specSha": "75ae434f31c966b6dcaf8c169e703ffeaee4a38fed7e855a67efd5948d418ce0",
+      "sources": [
+        {
+          "alias": "7b3d199154",
+          "op": "check",
+          "sha": "bad633e03ac78e763da316b0a73c51087da497eabcff7b1473bd447d4ed4cd26",
+          "member": 0
+        },
+        {
+          "alias": "7b3d199154",
+          "op": "trace",
+          "sha": "a9684e6a8c81a24483e421d00210db9d00e2b2f4aeaa7b1d75b3f9f242d12d2e",
+          "member": 0
+        }
+      ],
+      "reasons": [
+        "old-identity-mismatch",
+        "fixed-identity-mismatch"
+      ],
+      "old": {
+        "opened": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "peer": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "operation": [
+          {
+            "round": 0,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 1,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 2,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 3,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          }
+        ],
+        "script": "b4c940fa5abc9187eb18760d768c3cf64f04b214b04fcbe519d8be441d34397d",
+        "session": "session-KhOlc3",
+        "sha": "d5c2949cfbbc7847d99f2039f751d0ec450cc989428a1681aae97af710ac161f",
+        "ms": 5994,
+        "stage": "complete",
+        "cleanup": true,
+        "alive": [
+          true,
+          true,
+          true
+        ],
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "sameBusiness": true,
+        "same": false
+      },
+      "fixed": {
+        "opened": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "peer": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "operation": [
+          {
+            "round": 0,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 1,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 2,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 3,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          }
+        ],
+        "script": "5799a7e209de29e8ba0caf9d89dfcaf104b0ae9362dd3bacefc3f3573373a35d",
+        "session": "session-MnnMm2",
+        "sha": "1c20d64061036b7626e0ab60e27ad7a1098449265ab1b92539bc1eedf7885155",
+        "ms": 5914,
+        "stage": "complete",
+        "cleanup": true,
+        "alive": [
+          false,
+          false,
+          false
+        ],
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "sameBusiness": true,
+        "same": false
+      },
+      "verified": false
+    },
+    {
+      "specSha": "4f5df4b835f4d58071b973732d7e06bde5fb973ca3e9dfc55395cd566f49d641",
+      "sources": [
+        {
+          "alias": "7b3d199154",
+          "op": "check",
+          "sha": "bad633e03ac78e763da316b0a73c51087da497eabcff7b1473bd447d4ed4cd26",
+          "member": 1
+        },
+        {
+          "alias": "7b3d199154",
+          "op": "trace",
+          "sha": "a9684e6a8c81a24483e421d00210db9d00e2b2f4aeaa7b1d75b3f9f242d12d2e",
+          "member": 1
+        }
+      ],
+      "reasons": [],
+      "old": {
+        "opened": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "peer": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "operation": [
+          {
+            "round": 0,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 1,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 2,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 3,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          }
+        ],
+        "script": "b4c940fa5abc9187eb18760d768c3cf64f04b214b04fcbe519d8be441d34397d",
+        "session": "session-UwCXb0",
+        "sha": "b58d86bcb6c28aaf95088bac3423a4957958ad588e9d827cac27110ab05875a5",
+        "ms": 5927,
+        "stage": "complete",
+        "cleanup": true,
+        "alive": [
+          true,
+          true,
+          true
+        ],
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "sameBusiness": true,
+        "same": true
+      },
+      "fixed": {
+        "opened": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "peer": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "operation": [
+          {
+            "round": 0,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 1,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 2,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 3,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          }
+        ],
+        "script": "5799a7e209de29e8ba0caf9d89dfcaf104b0ae9362dd3bacefc3f3573373a35d",
+        "session": "session-RtrgzT",
+        "sha": "ed76d200bcd7ef9b6fd47ba6887267c197067be851421702378035d927a29642",
+        "ms": 5983,
+        "stage": "complete",
+        "cleanup": true,
+        "alive": [
+          false,
+          false,
+          false
+        ],
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "sameBusiness": true,
+        "same": true
+      },
+      "verified": true
+    },
+    {
+      "specSha": "cf52f9d8c2bd1ec2e802de118ab3b2f861045b5a5b6915cd5d8771f75ea51855",
+      "sources": [
+        {
+          "alias": "f2ab05c0fa",
+          "op": "trace",
+          "sha": "7ea4dbe398c9148c391d9f3909aef8dc6a5bbd4a659d7eab9b67f51373fe7b71",
+          "member": 1
+        }
+      ],
+      "reasons": [
+        "old-identity-mismatch",
+        "fixed-identity-mismatch"
+      ],
+      "old": {
+        "opened": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "peer": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "operation": [
+          {
+            "round": 0,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 1,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 2,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 3,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          }
+        ],
+        "script": "b4c940fa5abc9187eb18760d768c3cf64f04b214b04fcbe519d8be441d34397d",
+        "session": "session-mwU2F3",
+        "sha": "6f9729a7c9ce8e58113e4e5a87a0d094c84dde82f5a2ffd3a61f12cc0e0680b0",
+        "ms": 5860,
+        "stage": "complete",
+        "cleanup": true,
+        "alive": [
+          true,
+          true,
+          true
+        ],
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "sameBusiness": true,
+        "same": false
+      },
+      "fixed": {
+        "opened": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "peer": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "operation": [
+          {
+            "round": 0,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 1,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 2,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          },
+          {
+            "round": 3,
+            "before": 0,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 0,
+            "exit": "left-scope"
+          }
+        ],
+        "script": "5799a7e209de29e8ba0caf9d89dfcaf104b0ae9362dd3bacefc3f3573373a35d",
+        "session": "session-7yJ4RZ",
+        "sha": "ee5766cb6f3bb3846078bbeac65fe14b0a5822b3bedfaaad9e7ee696de0ade6d",
+        "ms": 6821,
+        "stage": "complete",
+        "cleanup": true,
+        "alive": [
+          false,
+          false,
+          false
+        ],
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "sameBusiness": true,
+        "same": false
+      },
+      "verified": false
+    }
+  ],
+  "skipped": [
+    {
+      "alias": "f2ab05c0fa",
+      "op": "check",
+      "reason": "no-successful-receipt"
+    }
+  ]
+}

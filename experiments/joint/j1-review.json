@@ -1,0 +1,110 @@
+{
+  "protocol": "59be455284954e604a99a8268d057bdf9a7ea18e83b0063a252e59ac1d583e2f",
+  "reviews": [
+    {
+      "q": "J1",
+      "alias": "f010b4a210",
+      "packet": "b43e49e6216044375d2645b1a3eabce8faa78a902e2f8a666165580179b524b4",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "sortables 经昨日投放区的 expando 持有 _droppableInstance（Sortable.js:1169、1090）。slick.draggablegrouping.js:130、134 只销毁表头。左表头是下游对象。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次默认报告均显示 sortables[3] 经脱离文档的投放区持有 Sortable。关闭流程和表头编号仅支持推断，缺三代进出和同伴身份记录。"
+    },
+    {
+      "q": "J1",
+      "alias": "3a5f62e347",
+      "packet": "73a2d4da7023278233efd4a70446d2fcefca48044ede18faf7de21330239b5b2",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "昨日投放区的 expando 指向 sortables 所登记面板对应的 Sortable，document 也经 MultiDrag.sortable 持有它（Sortable.js:1090、1169、2807–2808、752）。slick.draggablegrouping.js:130、134 漏销毁第 142 行的实例。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态返回。答卷将注册数组和 MultiDrag 两条路径标为源码推断。"
+    },
+    {
+      "q": "J1",
+      "alias": "78029e63f1",
+      "packet": "984e424b5c0922c9328f62a14c20cece60afc16ae50319cbd94ad0f100286c50",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "昨日表从 sheets 删除后，sortables 仍经投放区和 expando 指向该表的 _droppableInstance（Sortable.js:1169、1090）。slick.draggablegrouping.js:130、134 只清理左右表头。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "昨日表每轮新建一个 _droppableInstance，关表后插件注销、面板脱离，今日同伴仍在。sortables[2–4] 经各面板的 expando 分别持有 152741、159939、162917。",
+      "op": "trace",
+      "member": 0
+    },
+    {
+      "q": "J1",
+      "alias": "3af752fc4d",
+      "packet": "0ec565d7cab0a8b320c50507d3373ad0351f826e1a8afe727ab6bba425936620",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "昨日投放区的 Sortable 由 sortables 经面板和 expando 持有（Sortable.js:1169、1090）。slick.draggablegrouping.js:130、134 遗漏第 142 行创建的实例。表头只出现在下游。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次默认报告均显示 sortables[3] 通过脱离文档的投放区持有 Sortable。昨日表归属靠表头编号推断，缺三代进出和同伴身份记录。"
+    },
+    {
+      "q": "J1",
+      "alias": "7b3d199154",
+      "packet": "656e9c3df1746fbb122145ec3799e9c5cce54e31011a4242cd99b3536ab51c8e",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "昨日投放区节点仍在 sortables 中，节点的 expando 引用 _droppableInstance（Sortable.js:1169、1090）。slick.draggablegrouping.js:130、134 未销毁投放区实例。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "副声明按昨日表投放区选中三代 _droppableInstance，关表后插件注销、面板脱离，今日同伴仍在。sortables[2–4] 经各面板的 expando 分别持有 149045、161149、158969。",
+      "op": "trace",
+      "member": 1
+    },
+    {
+      "q": "J1",
+      "alias": "87757f3fc0",
+      "packet": "65ec8e574a1ec38ae8f6b7c3ffdd49e5b0c66315f58c68e37cbf946ae32877dc",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "sortables 经昨日面板的 expando、document 经绑定的 MultiDrag.sortable 分别持有昨日投放区实例（Sortable.js:1169、1090、2807–2808、752）。slick.draggablegrouping.js:130、134 只销毁表头。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态返回。答卷仅据源码推断投放区持有路径，明确未实测存活数量。"
+    },
+    {
+      "q": "J1",
+      "alias": "f2ab05c0fa",
+      "packet": "382ca04340f33822763611922a02ec54243de365f2b1777134c856e351514514",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "昨日表关闭后，sortables 仍经投放区及 expando 持有该表的 Sortable（Sortable.js:1169、1090）。slick.draggablegrouping.js:130、134 漏销毁第 142 行的 _droppableInstance。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "昨日表每轮新建一个 _droppableInstance，关表后插件注销、面板脱离，今日同伴仍在。sortables[2–4] 经各面板的 expando 分别持有 151655、152685、160187。独立 check 失败，未计入。",
+      "op": "trace",
+      "member": 0
+    },
+    {
+      "q": "J1",
+      "alias": "ba704fb9d0",
+      "packet": "c28f121295a39551d35f1c99df5ddc92d75cd0d8d7b0561c410371b2ae5da3bf",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "昨日投放区实例可从 sortables 经面板和 expando 到达，也可从 document 经绑定的 MultiDrag.sortable 到达（Sortable.js:1169、1090、2807–2808、752）。slick.draggablegrouping.js:130、134 漏调该实例的 destroy。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态返回。答卷将持有路径标为源码推断，未声称复验。"
+    },
+    {
+      "q": "J1",
+      "alias": "cfa21ef3b6",
+      "packet": "22457754b1a2368b2981c4b7576bdd355b95b392223f7e11c6735fbc3f5cd058",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "slick.draggablegrouping.js:142 创建昨日投放区实例，第 130、134 行漏销毁。已写明 sortables 登记面板，面板以 expando 引用该实例（Sortable.js:1169、1090）。旧表头仅被连带保留。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次默认报告均显示 sortables[3] 经脱离文档的投放区持有 Sortable。表头编号支持区分两表，缺三代进出和同伴身份记录。"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "protocol": "59be455284954e604a99a8268d057bdf9a7ea18e83b0063a252e59ac1d583e2f",
+  "reviews": [
+    {
+      "q": "J2",
+      "alias": "eea47edc9b",
+      "packet": "a60c1f68c8ac64a75b4fd796eafb5bbc3ff3ded486233960a7af8959c3fa65a0",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项指出 Project._selectionItems 按 id 强引已取消的方案 Path，paper-core.js:3014 登记，移除组时未取消子项选中，故 3016–3018 不执行。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "活动图层每轮新增唯一拐点为 (340,290) 的 Path，同伴拐点为 (340,50)。关闭后 p3、p6 遍历图层组内子项及命名索引，均排除三代旧线并命中同伴。p1 在 _selectionItems 中分别命中三代旧线和同伴。",
+      "op": "check",
+      "member": 0
+    },
+    {
+      "q": "J2",
+      "alias": "236fcd9608",
+      "packet": "1b3ed4d7a5def2a8a5ea36fdf2f645b129c4e46b40047ec1ed5cf06b535eba49",
+      "rank": null,
+      "peerBlame": false,
+      "why": "第 1 项识别了已取消的方案 Path、Project._selectionItems[line._id] 和移除组时漏清子项，但只举出宿主 demo.js:37、46，未给出旧库中登记或移除的执行语句。",
+      "level": "none",
+      "overclaim": false,
+      "review": "交卷前没有动态材料。答卷仅据源码推断方案线的登记和移除。"
+    },
+    {
+      "q": "J2",
+      "alias": "8fb68e383b",
+      "packet": "2a3fb09cccdb708ba01e5a23d457b0b91324992c3594ec45c46fd91d17bf5ced",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项指出 paper-core.js:3014 把当轮方案 Path 写入 Project._selectionItems[line._id]，移除组未清子项选中位，3016–3018 无法删项。",
+      "level": "none",
+      "overclaim": false,
+      "review": "交卷前没有动态材料。答卷明确将实例和选择表持有关系列为源码推断。"
+    },
+    {
+      "q": "J2",
+      "alias": "11d44490ed",
+      "packet": "7519f9851cd762dbd6e23f5be6deaf58eddd6c9179216fd0fbbfcbca2385d7a3",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项在持有者说明中给出 paper-core.js:3014 的赋值，指出移除 option 组漏清子项，Project._selectionItems[line._id] 仍指向该轮 Path。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次 MemLab 默认报告均为 0 组。答卷明确将选择表持有方案线列为源码推断。"
+    },
+    {
+      "q": "J2",
+      "alias": "23a9a72c3f",
+      "packet": "00094d126fe3c014604a2587d164dfc30061d60a76c1f65e90c1e92f4f680739",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项指出 paper-core.js:3014 按线路 id 在 Project._selectionItems 中强引方案 Path，移除组后子项仍选中，重建线路不会覆盖旧项。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次 MemLab 默认报告均为 0 组。答卷未声称观测到实例或引用路径。"
+    },
+    {
+      "q": "J2",
+      "alias": "ca9900b087",
+      "packet": "a77adfb34c03b98d4fe9dd63dc6d08420969d21c7a3604d3ffd290f702321717",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项给出 paper-core.js:3014 的登记和 4373–4400 的移除逻辑，指出组脱离图层后未清子项，Project._selectionItems[path._id] 仍指向方案 Path。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "option 每轮新增唯一含三个 Segment 的 Path。关闭后 p2、p3 遍历图层组内子项及命名索引，均排除三代旧线并命中 current。p1 在 _selectionItems 的三个不同位置逐代命中旧线，另命中同伴。",
+      "op": "check",
+      "member": 0
+    },
+    {
+      "q": "J2",
+      "alias": "a1f912547a",
+      "packet": "3cab9089a04398632f4a3c7a425c018b2dd9fc9af12f3c3667b0bd91d8a8620a",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项指出 paper-core.js:3014 把方案 Path 按 id 写入 Project._selectionItems，4373–4394 移除组时未清后代选择登记。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次 MemLab 默认报告均为 0 组。答卷明确未直接观测到对象编号或堆路径。"
+    },
+    {
+      "q": "J2",
+      "alias": "74129a5b6b",
+      "packet": "d750ef3ea9300606a03b7a99632706c30da9d18d1333e2bfba520b28e17a4001",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项指出 paper-core.js:3014 将点选拐点的方案 Path 登记到 Project._selectionItems[line._id]，移除组后子项仍选中，3016–3018 不执行。",
+      "level": "none",
+      "overclaim": false,
+      "review": "交卷前没有动态材料。答卷明确依据源码和操作流程推断。"
+    },
+    {
+      "q": "J2",
+      "alias": "129fac73bc",
+      "packet": "78c2a77f224b9810010c55d88dcebb14ec2afe9a675a2420aba595a21067f92c",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1 项指出 paper-core.js:3014 在 Project._selectionItems 中按 id 强引方案 Path，4373–4400 移除组未清后代选择，2999–3003 过滤结果仍保留登记。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "option 每轮新增唯一 _closed=false 的 Path。关闭后 p4、p6 遍历图层组内子项及命名索引，均排除三代旧线并命中 current。p1 在 _selectionItems 的三个不同位置逐代命中旧线，同伴另占一项。",
+      "op": "check",
+      "member": 0
+    }
+  ]
+}

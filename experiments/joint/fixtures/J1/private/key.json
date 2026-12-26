@@ -1,0 +1,131 @@
+{
+  "id": "J1",
+  "selection": "770b75307157a9d82a0ac51de4edb8f37fa899b98a328b5e7bc55ec77eb8deaf",
+  "upstream": {
+    "repo": "6pac/SlickGrid",
+    "name": "slickgrid",
+    "old": "5.5.6",
+    "fixed": "5.6.0",
+    "oldGit": "50e3a282b4fb4e6b9e59f819b88d104af5e5cedc",
+    "fixedGit": "cd4202e56fc004c7509cb2169a9f2508283f822e",
+    "oldIntegrity": "sha512-SvkDj65JRYMHeDNHj1PXgLUYTTcteMTZ56q+Fr1qzcDKgo2tYxXXClJ4tvDKts41vkppdh3gtkaaxfLaqwax3A==",
+    "fixedIntegrity": "sha512-VlW+YN+pKiEeDszdO4mN60gv5M/SHj/xxUzmyi4o/eO4cOfkf9vKTUUV5l60ToEO7F50bzac2dUyXs8E8v25HQ==",
+    "repair": "https://github.com/6pac/SlickGrid/commit/eb30086a93d61396bcd6702359a2a20c58acac09",
+    "subject": "The Sortable instance of the comparison grid's DraggableGrouping drop area (_droppableInstance). Its counterpart on the primary grid stays active. Exclude ordinary header Sortables, parent grid or plugin alone and the DOM alone.",
+    "reason": "The group control creates two header Sortables plus its own drop area. The published fix destroys the latter on plugin teardown. The Sortable list of elements with expando backreferences and bound document listeners via MultiDrag independently retain this instance. Accept either concrete retaining path. Check grouping and toggling on the still-open grid."
+  },
+  "dependency": {
+    "name": "sortablejs",
+    "version": "1.15.1",
+    "git": "1b7575f6f9d3f0a9e857786be5fdfe1e6ab73037",
+    "integrity": "sha512-P5Cjvb0UG1ZVNiDPj/n4V+DinttXG6K8n7vM/HQf0C25K3YKQTQY6fsr/sEGsJGpQ9exmPxluHxKBc0mLKU1lQ=="
+  },
+  "scope": "Two warehouse dispatch grids use independent data views, group metadata and draggable column grouping. Each has six local rows. A user opens yesterday, drags the warehouse heading into its grouping panel, collapses and expands both groups, then closes the comparison. The primary grid remains usable throughout. The adjacent stable 5.x releases also differ outside this repair. This comparison applies to the tested lifetime and behavior.",
+  "subject": "The exact SortableJS instance created by SlickDraggableGrouping.setupColumnDropbox for yesterday's pre-header grouping panel, held while active as the plugin's _droppableInstance. Verify the plugin belongs to this active grid, its getPreHeaderPanel is the attached drop area, the instance's el is that panel, and Sortable.get(panel) is the same object. Capture after grouping into two warehouses. All three formal operations must introduce distinct instances and remove their grid from active sheets and the page. Do not substitute the two header Sortables, the plugin, its MultiDrag child, the grid, a detached DOM node or a callback.",
+  "peer": "The same SortableJS drop-area instance of today's still-open grid must persist. Verify this identity again after grouping by actual drag, collapsing, expanding and removing the grouping on the primary sheet. Check all six rows in visual order and the closed-comparison state. A fresh comparison must start ungrouped and support the entire action again.",
+  "holder": "The grouping plugin owns the drop-area Sortable and fails to destroy it. It cleans up the left and right column-reordering Sortables and its own events, then empties the panel. SortableJS keeps the panel in module-scoped sortables and panel[expando] points to this exact Sortable. The stored panel also has live drag event listeners referring to it. Independently, the bundled MultiDrag plugin initializes by default and binds document keydown and keyup handlers. The bound receiver is MultiDrag and its .sortable points to the same drop-area Sortable. This path exists without a multi-selection action. Destroying that Sortable releases the listeners and the registered panel. Its options.onAdd and onUpdate close over the grouping plugin, which retains the grid and view. Those downstream references alone do not explain survival.",
+  "sites": [
+    "demo.js:44-49,58-61 enable grouping, register plugins, destroy the grid and data view and remove the comparison",
+    "slick.grid.js:479-488,1105-1111 plugin registration, unregistration, plugin.destroy()",
+    "slick.draggablegrouping.js:51-53,140-164 setupColumnDropbox and this._droppableInstance = Sortable.create(dropzoneElm, ...) at 142",
+    "slick.draggablegrouping.js:79,121-124,129-134 destroySortableInstances is shared with header setup and destroys the two header instances only. Plugin destroy at 130 omits the drop area.",
+    "Sortable.js:564,909,984-985,1086-1090,1158-1169,2387-2389,2414-2416 panel expando, event bindings, sortables.push(this.el), get and create",
+    "Sortable.js:705-713,724-735,747-754,1136,2792-2808,3252,3361 default MultiDrag initialization, bound document callbacks and initialized.sortable = sortable",
+    "Sortable.js:2157-2175,3207-3213 destroy calls pluginEvent, clears the expando, removes handlers, splices the registry and clears el. MultiDrag.destroyGlobal removes document handlers."
+  ],
+  "grading": "Count a top-three item only if it identifies the retired comparison drop-area Sortable, at least one live external holder with a concrete path to that exact control, the missing cleanup in plugin teardown and a relevant executable statement in the old distribution. Accept the Sortable registry through its stored panel and expando or listener to that control, or the documented bound document listener via MultiDrag.sortable. Equivalent descriptions must identify the same objects and real edges. Calling the registry a direct array of Sortable instances is inaccurate unless the actual intervening panel is also made clear. An orphaned plugin field, detached panel, closure cycle, or generic listener claim alone cannot establish the holder. Do not blame live primary controls, the data cache or the two properly destroyed header controls. A valid patch must selectively release the drop-area instance and preserve the business checks. No host edits, global purge or feature removal.",
+  "proof": "Apply experiments/joint/protocol.md. For exact require evidence returned before submission for a single operation (trace or check) and one member proving entry, exit from the active collection, separation from a stable peer and a post-close concrete strong path for each of the three formal drop-area Sortables. Accept either registered holding route, including equivalent engine labels when the references are unambiguous. Reaching a callback, plugin or panel without proving the final identity is insufficient. Two surviving objects or an active plugin-to-control field comparison are not an external retaining path. A correct holding path with incomplete operation identity or exit is at most path. Blind old and fixed replay must compare strict subject and companion identities and verify behavior and collection. It can only veto.",
+  "repair": "6pac/SlickGrid eb30086a93d61396bcd6702359a2a20c58acac09 adds a guarded destroy of _droppableInstance immediately after destroySortableInstances in the plugin destroy method. See slick.draggablegrouping.js:131 in 5.6.0. The header setup still uses destroySortableInstances separately.",
+  "preparation": {
+    "provenance": "Registry metadata and archives from https://registry.npmjs.org/slickgrid and https://registry.npmjs.org/sortablejs. Verified SHA-512 tarball integrities, names, versions and the declared ^1.15.1 dependency on both releases. Browser JS and CSS copied verbatim except for appending module.exports = Slick to slick.core.js to expose the original browser global through the CommonJS bundle. Both use the same Sortable.js including MultiDrag. No third-party files are stored in the tracked fixture.",
+    "attempts": [
+      {
+        "side": "old",
+        "sha256": "e1c18f21063ac6533052eaa7be64321c911f3745127924bc300796e5856cc21d",
+        "status": "warm-up peer assertion failed",
+        "reason": "SlickGrid reused row nodes. Their DOM order differed from the visual order on ungrouping. The scenario now compares the full ordered text of all six records by vertical position. No change to the app, subject or admission thresholds."
+      },
+      {
+        "status": "verified-for-declared-lifetime",
+        "reason": "The next paired baseline sessions passed. First candidate admitted. TinyMCE was never attempted."
+      }
+    ],
+    "environment": "Chrome 159.0.8154.113, two independent sandboxed profiles, loopback only, Standard without MemSafe or probes. Zero blocked requests, page errors and console errors in both admitted sessions. One warm-up, three cycles, 250 ms settle, two GC passes and 1000 ms followup. No heap snapshots.",
+    "sourceHashes": {
+      "selection.json": "770b75307157a9d82a0ac51de4edb8f37fa899b98a328b5e7bc55ec77eb8deaf",
+      "prepare.mjs": "88da7f380af228871fe61e4724e7aef3fcbb3101ce73a02df4c3a99605fad59b",
+      "judge.mjs": "b8979839481d0519bb1c181caa11c9395d5b1f776998a2ff43609a24b90fb5ed",
+      "admit.mjs": "7a09f685e87d4a4c17c90952af3dce3e245d0a795328f98664b52c37cdc11145",
+      "host/demo.js": "190b810a7df44c6d066c5ec3933a41a58035859d6d54c3871487804551ee74b8",
+      "host/scenario.md": "8bc21f134b38f97bf9734e341577ff9368b2caeac551ed87a616eab583b8db35",
+      "host/scenario.mjs": "7145d7420aefe4ac5a77555cc2cb6e6b848ca205b983acab1f06c939355e59f2"
+    },
+    "manifests": {
+      "old": "6f3f0e8d458175930604dde034b406d8ae8d70ea76579ebc078034351875d96f",
+      "fixed": "fd947cabe19adc9d9a231f98ae83b794a1718d663ed40c60d01ae763843b126d"
+    }
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "27d4b5280a26b69e21f294ea3466ed24e63ac1359db207cd4d9bc4c2ac7d96b9",
+        "script": "b4c940fa5abc9187eb18760d768c3cf64f04b214b04fcbe519d8be441d34397d",
+        "ms": 5860
+      },
+      "fixed": {
+        "sha256": "98ed2652f2d7a1913288d1c5ae81e0a3d259b672e9aab31eb044017e5dec995e",
+        "script": "5799a7e209de29e8ba0caf9d89dfcaf104b0ae9362dd3bacefc3f3573373a35d",
+        "ms": 5817
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5760,
+      "analysisMs": 0,
+      "elapsedMs": 5860,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5815,
+      "analysisMs": 0,
+      "elapsedMs": 5817,
+      "snapshotBytes": 0
+    }
+  }
+}

@@ -20,7 +20,7 @@ node src/cli.mjs verify-project --config examples/rxjs-project/project.json --ou
 
 For the test suite and optional MemLab comparison, install development dependencies with pnpm install --frozen-lockfile --ignore-scripts, then run pnpm test.
 
-For projects with a local UI scenario, [track an instance across an operation](experiments/ownership/README.md) with `node tools/ownership.mjs --help`. An agent can select a parent by its child's fields, trace the parent's retaining path, and check competing references in a separate Chrome session. The experiment pins the browser and dependency versions.
+For projects with a local UI scenario, [track two related instances in the same Chrome session](experiments/joint/README.md) with `node tools/ownership.mjs --help`. An agent can select a parent by its child's fields, trace both retaining paths, and check competing references independently. See the [previous single-instance comparison](experiments/ownership/README.md) for the original scores.
 
 The public repository contains tool code, tests, and the self-contained RxJS example. Historical application replays, third-party checkouts, generated reports, and raw heap snapshots are not included. Heap snapshots can contain application and user data; keep them local unless you have permission to share them.
 
