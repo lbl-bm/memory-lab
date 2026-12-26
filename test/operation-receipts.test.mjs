@@ -13,6 +13,18 @@ test('keep the original Lexical result and the common limits',()=>{
   assert.equal(original.arms.C.verified,0);
   assert.equal(original.arms.C.n,3);
   assert.equal(original.controls.key,get('e1-results.json').studies[0].controls.key);
+  const [study]=get('e1-results.json').studies;
+  const frozen=get('frozen.json');
+  assert.equal(study.version.implementation,frozen.implementation);
+  assert.equal(study.version.tool,frozen.tool);
+  assert.equal(study.version.dirty,false);
+  assert.equal(study.gate,true);
+  for(const row of study.records.filter(r=>r.proof)){
+    for(const e of [row.evidence.check,row.evidence.trace]){
+      assert.deepEqual(e.operation.map(r=>[r.before,r.newInScope,r.after,r.exit]),
+        Array(4).fill([0,1,0,'left-scope']));
+    }
+  }
 });
 
 for(const q of ['E1'])test(q+' separates candidate rankings, observed scope, identity replay and patch results',()=>{

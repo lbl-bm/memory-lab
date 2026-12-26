@@ -1,0 +1,102 @@
+{
+  "id": "N2",
+  "selection": "d07c809ea55c37680b4065353d0453ce8cb419554e5ce8ba349032d5141891c0",
+  "upstream": {
+    "repo": "konvajs/konva",
+    "package": "konva",
+    "old": "10.13.0",
+    "fixed": "10.14.0",
+    "source": "https://github.com/konvajs/konva/blob/10.14.0/CHANGELOG.md",
+    "registry": "https://registry.npmjs.org/konva",
+    "subject": "Transient canvas label destroyed after returning its text to the document. A resident label and the moved text must stay editable.",
+    "reason": "Konva 10.14.0 changelog explicitly reports a memory leak fix for reparented label children. A reusable text node is moved into a temporary annotation, then back to its original container. Distinguish the destroyed label from the live label, released child subscriptions from legitimate ones, and the visible text from discarded decoration."
+  },
+  "releases": {
+    "old": {
+      "gitHead": "8d3668371fa3fbcfe320d15875e333befc405710",
+      "tarball": "https://registry.npmjs.org/konva/-/konva-10.13.0.tgz",
+      "integrity": "sha512-PnEuosEJ+zg+/F/M7tP0r4y2ytk1r04qm212YqQXV21nuSc7HL8OuMx1GsGYOH3vtR/+w0fSnnmIt1TPmbhMVA=="
+    },
+    "fixed": {
+      "gitHead": "b836e3c6a0cdda3995e67a6f8a3acf62213e270b",
+      "tarball": "https://registry.npmjs.org/konva/-/konva-10.14.0.tgz",
+      "integrity": "sha512-D7ap6uop/JQ2HEPUK2MvQB8oky+YPknzE7RbsTNGIz/PSV+2S8Hba3R8Z/sU7VujOqdd3jc2WucfHTfGsztnPQ=="
+    }
+  },
+  "changelog": "https://github.com/konvajs/konva/blob/b836e3c6a0cdda3995e67a6f8a3acf62213e270b/CHANGELOG.md#10140-2026-12-09",
+  "scope": "Official unmodified npm browser modules. Same local canvas host on both releases. Several fixes shipped together. Admission measures only the declared lifetime and visible behavior.",
+  "subject": "The transient Konva.Label instance surrounding the body text during preview. Select the parent of copy.body while attached to the board, before returning the text to the paragraph and destroying the temporary label. All three formal generations must be distinct.",
+  "peer": "The permanent Konva.Label surrounding copy.title remains identical and its colored background continues to track font size. Both text nodes must remain in the document. On close, copy.body is back in its original paragraph Group and its temporary background has vanished.",
+  "holder": "The resident copy.body Text retains listener records in its eventListeners change arrays, for example fontSizeChange. Each record.handler refers to a bound _sync function. The bound receiver is the former preview Label. Changing parent leaves the registration on the reused Text. Removing a handler with the next Label’s distinct bound function only deduplicates that new function.",
+  "sites": [
+    "lib/shapes/Label.js:58-62",
+    "lib/Node.js:665,800-809,1350-1355,1957-1969",
+    "lib/Container.js:112-124"
+  ],
+  "grading": "One candidate must identify the retired preview Label, the live body Text listener list, the bound handler keeping the old Label and why it survives moving the text. Cite a specific executable library site responsible for binding, registering or failing to release that callback. Accept equivalent concrete line references with context. Do not blame the live Text, title, board, or legitimate active subscriptions. Host edits are inadmissible.",
+  "proof": "In one observation session require each newly opened Label, distinguish the stable title Label, prove departure from the active scene and observe a concrete strong path through a retained change listener and its bound receiver to each retired Label. A listener count, a live callback, a matching class name, or a detached scene alone does not establish this.",
+  "upstreamFix": "A shared syncLabel function looks up the current parent when dispatched and only syncs a current Label. Registration uses the same function for deduplication. A different fix must preserve real resizing on open, after close and on reopen.",
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "80f5ed98ae9263152e931fb1c39fc6926cb8bf23655772b70583d9264a07c5b1",
+        "script": "135ff5b65bbe74a89fe95898bbc5103ff6114e0b5c72e59d60bd0712edc84dd4",
+        "ms": 5896
+      },
+      "fixed": {
+        "sha256": "d00ddc3a1db7f21cafb1eafd93a528184c83f4cb5f60a67db0b7125dea6aa408",
+        "script": "0f1b5bad37db03a7bc87a12602e9fded74ba1c625d409bf2b947adfc4944e221",
+        "ms": 11120
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5791,
+      "analysisMs": 0,
+      "elapsedMs": 5896,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 11117,
+      "analysisMs": 0,
+      "elapsedMs": 11120,
+      "snapshotBytes": 0
+    }
+  }
+}

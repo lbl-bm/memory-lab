@@ -1,0 +1,107 @@
+{
+  "id": "N1",
+  "selection": "36a388aa3a27c357a7fc92e2670d6b6bf0724624d46435811ef1b3183237ccde",
+  "upstream": {
+    "repo": "golden-layout/golden-layout",
+    "name": "golden-layout",
+    "old": "1.5.8",
+    "fixed": "1.5.9",
+    "oldGit": "4b1a3477c96cce6876301f62de571a1232454d49",
+    "fixedGit": "03565ed80b82f84eef79c0b9fc74eb803d841fdd",
+    "oldIntegrity": "sha512-vjsRZkdr5Y1w0FR9pLQV3mbus+CAlFGel9qXt20kI/HNHTMXNRpfv/Sb4b9Pe2K6rpjxJgqx8TeGz+7usc2pLw==",
+    "fixedIntegrity": "sha512-iBXDQCXOTgUEQJo96zPbjDoy5bRIk9XW5l+q+pDgLnIyReqaa1aiQctNud4epsskyLt952BG521dew5Z1liSxA==",
+    "repair": "https://github.com/golden-layout/golden-layout/commit/23f8453d87448e9daeaa157843fbb8d1c10e747c",
+    "subject": "The Header instance of each closed temporary stack. A second Header on the resident stack stays operational.",
+    "reason": "Closing a stack removes it from a live workspace. Layout tree, component containers, header buttons and document-level mouse events share references. A fix must preserve the resident stack's tab switching and menu behavior."
+  },
+  "scope": "Local manuscript workspace, one live layout with a resident original and reference group. A new proof group is opened, used and closed in place. Fixed tab order, no popouts. Adjacent npm releases include other changes. These controls verify the specified lifetime and declared behavior only, without isolating all upstream changes.",
+  "subject": "Each closed proof stack’s lm.controls.Header object, captured at open while its annotation tab is active. Three distinct retired headers after a separate warm-up. A stack, Tab, DOM header, callback or component by itself is not the selected Header instance.",
+  "peer": "The original manuscript stack’s same Header throughout. It must still switch between the body and annotations, open the overflow list, and dismiss it by clicking outside after every close. The references pane stays readable. The new proof starts in its body and can close again.",
+  "holder": "The live document’s jQuery private event data. events.mouseup holds handle objects. Their handler is the bound _hideAdditionalTabsDropdown function. Its bound receiver strongly holds the retired Header. The row has already removed that stack. The Header destructor removes its DOM and tabs but never deregisters this particular document listener.",
+  "sites": [
+    "goldenlayout.js:2312,2333",
+    "goldenlayout.js:2486-2494",
+    "goldenlayout.js:113-116,2580-2581",
+    "goldenlayout.js:3072,3078,4309,4432-4434",
+    "jquery.js:4940-4941,4980,4989,5014"
+  ],
+  "grading": "Within one of the first three candidates, require the retired temporary stack Header, the document mouseup handler list, binding of the dropdown hide callback to that Header, and the missing corresponding unsubscription. Require a precise executable Golden Layout registration or teardown statement in context. A plain document-listener guess, stale tab DOM or drag handler alone does not qualify. Do not blame the live layout, active siblings or jQuery for legitimate event storage. A correct library fix must preserve companion menu dismissal, avoid clearing other handlers and preserve the declared workflow. Host-only edits are inadmissible.",
+  "proof": "For full dynamic credit require same-session evidence of all three fresh Header instances entering and leaving the active scope, distinct from the resident peer, and the strong retaining path from document through its jQuery mouseup handler entry to the bound receiver on those exact instances. Accept equivalent engine labels for the same strong references. Static inference, surviving objects, a matched name, anonymous bound functions or detached nodes alone are insufficient. Apply operation-identity replay and grading rules separately from the control results.",
+  "repair": "The published 1.5.9 build stores the bound function at goldenlayout.js:2349, subscribes at 2350 and removes that specific function at 2511. Reordering is off for this fixed-order reading workflow, so no per-tab drag start is needed.",
+  "preparation": {
+    "firstAttempt": {
+      "file": "controls/pair-T8quy9/session-nrOq8J/session.json",
+      "sha256": "38580528cb72c98866e6d4366e0f9208e423b08511e36358121941f4973c575e",
+      "originalHostSha256": "cdc7d2e78ff08280b0daa780ab547531b88ce8672818a9a38eb89e97e0a11b82",
+      "status": "failed",
+      "reason": "Old run completed the UI sequence but failed strict validation with one console error. A local browser diagnostic reproduced “Permissions policy violation: unload is not allowed in this document.” No failed result counted."
+    },
+    "compatibility": "Only host/demo.js:2 maps direct jQuery unload binding to pagehide in both hosts, before initialization. This affects page departure (old goldenlayout.js:1198, fixed:1206), leaves beforeunload and document mouseup unchanged, and does not alter either npm library. Page departure and popouts are outside this task. No browser flags or assertions were relaxed.",
+    "sources": "Both Golden Layout and jQuery JS files are byte-for-byte copies of unminified npm distributions. Tarball SHA-512 integrity and gitHead for both releases are in selection.json. Per-file digests in old.manifest.json and fixed.manifest.json are generated by prepare.mjs.",
+    "warning": "Both distributions produce one esbuild suspicious-boolean-not warning in a separate instanceof expression at goldenlayout.js:3729 (old) or :3826 (fixed). Both admitted sessions have zero browser, console or request errors.",
+    "otherCandidates": "No further pair attempted after the first verified result."
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "fae57d3ec24c8cf3c9e9e9286859a776a37f3fc4e611c38ba7b90fdfa5535bff",
+        "script": "de4ff345c28c8ff6253246ccdc31e31e999ce97fd67371b822a0e506c8edfb54",
+        "ms": 6069
+      },
+      "fixed": {
+        "sha256": "e404caba24403e16de06d4c57c7262b27f856c0c0097ed76b7d132479c57c022",
+        "script": "af7ae320f03ef98e0fe28ef441d679f99edf92511c2caa2cc381545f65bc09a2",
+        "ms": 5942
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5724,
+      "analysisMs": 0,
+      "elapsedMs": 6069,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5940,
+      "analysisMs": 0,
+      "elapsedMs": 5942,
+      "snapshotBytes": 0
+    }
+  }
+}

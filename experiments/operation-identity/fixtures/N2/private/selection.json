@@ -1,0 +1,18 @@
+{
+  "id": "N2",
+  "frozenAt": "2026-12-26T11:52:11.5366300Z",
+  "selection": "First viable real UI pair. Before any browser trial, use adjacent stable published npm versions with an explicit upstream lifecycle fix. Both versions require ordinary canvas editing, a resident peer, one warm-up, three formal closes, old retained 3/3, fixed 0/3, peer behavior and reopen in Standard sandbox Chrome without probes. Preserve failures. No selection on agent, heap or probe results.",
+  "search": "Konva changelog, explicit memory fixes in published stable 10.14.0, checked against the npm registry. Choose the reparenting case because a still editable child is supposed to survive the retired parent and there is a distinct resident label.",
+  "attemptOrder": [
+    {
+      "repo": "konvajs/konva",
+      "package": "konva",
+      "old": "10.13.0",
+      "fixed": "10.14.0",
+      "source": "https://github.com/konvajs/konva/blob/10.14.0/CHANGELOG.md",
+      "registry": "https://registry.npmjs.org/konva",
+      "subject": "Transient canvas label destroyed after returning its text to the document. A resident label and the moved text must stay editable.",
+      "reason": "Konva 10.14.0 changelog explicitly reports a memory leak fix for reparented label children. A reusable text node is moved into a temporary annotation, then back to its original container. Distinguish the destroyed label from the live label, released child subscriptions from legitimate ones, and the visible text from discarded decoration."
+    }
+  ]
+}

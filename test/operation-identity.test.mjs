@@ -52,6 +52,20 @@ test('a surviving member is not evidence of leaving the active scope',t=>{
   assert.throws(()=>watch.pick('opened'),/preexisting-subject/);
 });
 
+test('moving an object out of one slot does not establish exit from the collection',t=>{
+  for(const [step,expected] of [['@items:0','left-scope'],['@items','still-in-scope']]){
+    const {watch,state}=fixture(t,{opened:['work','list',step]});
+    state.list=[{type:'other'}];
+    watch.before();
+    const item={type:'wanted'};
+    state.list.unshift(item);
+    assert.equal(watch.pick('opened'),item);
+    state.list.push(state.list.shift());
+    assert.equal(watch.after().exit,expected);
+    assert(state.list.includes(item));
+  }
+});
+
 test('ambiguous new candidates, a replaced peer and an old object changing type fail closed',t=>{
   const {watch,all,state}=fixture(t);
   const old={type:'other'};

@@ -1,0 +1,39 @@
+{
+  "id": "N1",
+  "frozenAt": "2026-12-26T11:48:57.2707967Z",
+  "selection": "Before any build or runtime check, try the adjacent npm releases in order. Stop at the first available matching published repair with Standard admission, one warm-up, three distinct closed instances retained on old and none on fixed, active peer identity and behavior, normal close and reopen. Preserve failed attempts. No probe, heap, locator answers or diagnostic outcomes in selection.",
+  "search": "Public UI cleanup commits in workspace, editor and tree libraries, cross-checked against npm registry metadata. Prefer an independently closed group inside an operating multi-pane workspace. Exclude single retained slots, already used libraries, and changes with no clearly attributable component.",
+  "dependency": {
+    "name": "jquery",
+    "version": "3.7.1",
+    "integrity": "sha512-m4avr8yL8kmFN8psrbFFFmB/If14iN5o9nw/NgnnM+kybDJpRsAynV2BsfpTYrTRysYUdADVD7CkUUizgkpLfg=="
+  },
+  "attemptOrder": [
+    {
+      "repo": "golden-layout/golden-layout",
+      "name": "golden-layout",
+      "old": "1.5.8",
+      "fixed": "1.5.9",
+      "oldGit": "4b1a3477c96cce6876301f62de571a1232454d49",
+      "fixedGit": "03565ed80b82f84eef79c0b9fc74eb803d841fdd",
+      "oldIntegrity": "sha512-vjsRZkdr5Y1w0FR9pLQV3mbus+CAlFGel9qXt20kI/HNHTMXNRpfv/Sb4b9Pe2K6rpjxJgqx8TeGz+7usc2pLw==",
+      "fixedIntegrity": "sha512-iBXDQCXOTgUEQJo96zPbjDoy5bRIk9XW5l+q+pDgLnIyReqaa1aiQctNud4epsskyLt952BG521dew5Z1liSxA==",
+      "repair": "https://github.com/golden-layout/golden-layout/commit/23f8453d87448e9daeaa157843fbb8d1c10e747c",
+      "subject": "The Header instance of each closed temporary stack. A second Header on the resident stack stays operational.",
+      "reason": "Closing a stack removes it from a live workspace. Layout tree, component containers, header buttons and document-level mouse events share references. A fix must preserve the resident stack's tab switching and menu behavior."
+    },
+    {
+      "repo": "vakata/jstree",
+      "name": "jstree",
+      "old": "3.3.11",
+      "fixed": "3.3.12",
+      "oldGit": "bf16f4f5d1793f9b5871d5649b1578b7212a80cc",
+      "fixedGit": "7a03954015eaea2467956dc05e6be78f4d1a1ff0",
+      "oldIntegrity": "sha512-9ZJKroPjCyjb6JLPuAbBrLJKT6pS1f4m5gkwoEagG5oQWtvzm0IiDsntXTxeFtz7AmqrKfij+gLfF9MgWriNxg==",
+      "fixedIntegrity": "sha512-vHNLWkUr02ZYH7RcIckvhtLUtneWCVEtIKpIp2G9WtRh01ITv18EoNtNQcFG3ozM+oK6wp1Z300gSLXNQWCqGA==",
+      "repair": "https://github.com/vakata/jstree/commit/bf2501afc19f89850b36203ffb9157cfe8519413",
+      "subject": "The context-menu-enabled jsTree instance in a closed secondary browser next to a live primary browser.",
+      "reason": "Check that closing the secondary browser releases its tree while the surviving tree can select nodes and still handle menu open and hide."
+    }
+  ]
+}
