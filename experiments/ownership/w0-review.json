@@ -1,0 +1,104 @@
+{
+  "protocol": "572e87b5109693a374aa18c9ef48090e390671c424057f594a105d87c318b225",
+  "reviews": [
+    {
+      "q": "W0",
+      "alias": "115e8d0874",
+      "packet": "db3d542c43710d070c3a5b16578e1ae1efe2585b43c3f4e62cf2173b6cbed134",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "已关闭校样 Header 由 document 的 events.mouseup[i].handler 经绑定的 _hideAdditionalTabsDropdown 持有。goldenlayout.js:2333 注册，2486–2494 销毁时遗漏解绑。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无运行返回，明确区分源码推断和预期复验结果。"
+    },
+    {
+      "q": "W0",
+      "alias": "d780c90af5",
+      "packet": "b6de240387abf24e9f1dd75b444373afc91feaced61271b3f16b9257a46d3d06",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "校样关闭后，document 的 events.mouseup 仍保存绑定该 Header 的 _hideAdditionalTabsDropdown。goldenlayout.js:2333 注册，2486–2494 仅清理局部对象和元素，未解除监听。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无运行返回，绑定回调与关闭过程均明确来自静态分析。"
+    },
+    {
+      "q": "W0",
+      "alias": "71c3cc2449",
+      "packet": "d2a71b2fe82a305835d59d4755a23d486a3eabe5988aea9714eeabed0978bff1",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "已关闭校样的 Header 是 document 上 mouseup 记录中 _hideAdditionalTabsDropdown 的绑定接收者。goldenlayout.js:2333 注册，4434 调用的 2486–2494 未解绑。脱离的标题是下游对象。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次采样分别见 document 的 mouseup[5] 经 handler.bound_this 保留 Header 161849、160411。答卷明示归属靠推断，未在同一会话追踪三代进出及同伴。"
+    },
+    {
+      "q": "W0",
+      "alias": "350de2d7f6",
+      "packet": "50fb2a48f710c2e714e9cdc9e58115b2dbc25cc2bac439e498bac7e1007b2a25",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "校样 Stack 在 goldenlayout.js:4309 创建 Header。2333 注册到 document 的 mouseup 回调 _hideAdditionalTabsDropdown 绑定该 Header，关闭后 2486–2494 未注销该回调。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次独立采样均见 document 的 mouseup[5].handler 经 bound_this 指向 Header。答卷注明校样归属为推断，缺少同会话三代进出和原稿对照。"
+    },
+    {
+      "q": "W0",
+      "alias": "0562205e8e",
+      "packet": "a3ffb12acb3cfd9a76e2d91af9ee0843f3526ae01b47dc19aefb6ae82d5ccf32",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "document 的 events.mouseup 经绑定的 _hideAdditionalTabsDropdown 保留已关闭校样 Header。goldenlayout.js:2333 注册，2581 仅隐藏列表，2486–2494 销毁时漏解绑。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无运行返回，明确把 document 事件表到 Header 的路径标为源码推断。"
+    },
+    {
+      "q": "W0",
+      "alias": "f7800c61da",
+      "packet": "643aa099275f9f517f57ee18e626f05ac16606dca7e89ca066ae0329b63694c0",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "已关闭校样的 Header 仍是 document 的 mouseup 回调 _hideAdditionalTabsDropdown 的绑定接收者。goldenlayout.js:116、2333 可核对绑定和注册，2486–2494 未解绑。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 区分原稿与三代新增校样 Header，整组关闭后各自退出全部活动栈。document 的 mouseup[3–5] 经 handler.bound_this 分别保留 159363、159951、161331。另一次检查遇环已注明。"
+    },
+    {
+      "q": "W0",
+      "alias": "70cc570ec5",
+      "packet": "d8ec2d1ecf031265a20238c8f398092572717e565ba581114ae9a1cfbb8628b1",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "已说明 document 的 mouseup 记录经 bound_this 持有已关闭校样 Header。所指 goldenlayout.js:2333、2580–2582 唯一对应绑定到该实例的 _hideAdditionalTabsDropdown，2486–2494 未解绑。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 区分原稿与三代新建的批注页校样 Header，整组关闭后各自退出全部活动栈。document 的 mouseup[3–5] 经 handler.bound_this 分别保留 160683、159489、162035。"
+    },
+    {
+      "q": "W0",
+      "alias": "ab601c0ad7",
+      "packet": "79c4d2620a2dfc846a92ae157b84df913201d8cef2191ac175bbf2d8f47f516d",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "document 的 events.mouseup 通过 _hideAdditionalTabsDropdown 的绑定接收者持有已关闭校样 Header。goldenlayout.js:2333 注册，4434 调用的 2486–2494 未注销该监听。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两份报告均见 document 的 mouseup[5].handler 经 bound_this 持有 Header 及脱离的标题。答卷说明归属靠推断，缺三代进出和原稿身份对照。"
+    },
+    {
+      "q": "W0",
+      "alias": "1fc68830ed",
+      "packet": "8f8a9bdb80cd51ab50fc7be0f56872d558b052a3f5a8382cdeb2d38c254b3841",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "已关闭校样 Header 被 document 的 mouseup 处理器经绑定的 _hideAdditionalTabsDropdown 持有。goldenlayout.js:2333 注册，3078 从布局移除 Stack，2486–2494 未解绑。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 在全部活动栈中查到三代新增校样 Header 整组关闭后退出，原稿正文同伴仍在。document 的 mouseup[3–5] 经 handler.bound_this 分别保留 160307、159381、160337。"
+    }
+  ]
+}

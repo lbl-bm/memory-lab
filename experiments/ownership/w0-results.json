@@ -1,0 +1,1562 @@
+{
+  "frozen": null,
+  "protocol": "572e87b5109693a374aa18c9ef48090e390671c424057f594a105d87c318b225",
+  "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 23,
+  "failures": [],
+  "arms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 108330,
+      "medianToolMs": 0,
+      "medianBuildMs": 137,
+      "medianRetestMs": 5602,
+      "medianEndToEndMs": 115652,
+      "complete": 3
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 138188,
+      "medianToolMs": 18099,
+      "medianBuildMs": 130,
+      "medianRetestMs": 5608,
+      "medianEndToEndMs": 143801,
+      "complete": 3
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 3,
+      "repairs": 3,
+      "medianMs": 137691,
+      "medianToolMs": 24266,
+      "medianBuildMs": 124,
+      "medianRetestMs": 5545,
+      "medianEndToEndMs": 143365,
+      "complete": 3
+    }
+  },
+  "paired": {
+    "B-A": {
+      "medianPairedMs": -3840,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      }
+    },
+    "C-A": {
+      "medianPairedMs": 29361,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    },
+    "C-B": {
+      "medianPairedMs": -2933,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    }
+  },
+  "passed": [
+    "W0"
+  ],
+  "studies": [
+    {
+      "id": "W0",
+      "version": {
+        "commit": "ef1ea07052bc534f88fe1ac8a41b7f0dc4e19174",
+        "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+        "implementation": "f5e3fab1b15a9119901716aad87ebee501ceb2b19a1e8bcdc2251d7aed74dc6b",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "dirty": false
+      },
+      "controls": {
+        "old": {
+          "file": "controls/old-0gM4lZ/session-UmNQcJ/session.json",
+          "sha": "ec8860f6cb2ea662241066b1b7aa5752e99fdadbc7986767703b48903a2fc113",
+          "script": "de4ff345c28c8ff6253246ccdc31e31e999ce97fd67371b822a0e506c8edfb54",
+          "ms": 5660
+        },
+        "fixed": {
+          "file": "controls/fixed-lbQL5b/session-2P7Q9P/session.json",
+          "sha": "4a22d92c25c3029948b674e665a809ff8296891831ee439250fdaffbe2c19d6f",
+          "script": "af7ae320f03ef98e0fe28ef441d679f99edf92511c2caa2cc381545f65bc09a2",
+          "ms": 5677
+        },
+        "key": "322c3df8953025de99b1aab032e5a4a08318fca97530df98f629a466e4224389"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-ItywnC",
+          "sha": "283b7fcd6ba39165bf1b75b1ee7fc028566b56212823275827103178009777ee",
+          "services": 2,
+          "groups": 1,
+          "cost": 8090
+        },
+        {
+          "round": 2,
+          "session": "session-P6IWfC",
+          "sha": "1dd4669de433e468881128b0cdc73697f077d8173a737bc4cb6f5d09c321d6c5",
+          "services": 2,
+          "groups": 1,
+          "cost": 7959
+        },
+        {
+          "round": 3,
+          "session": "session-jhKpVW",
+          "sha": "7bc6b4ed1802c0da1bb785477dc1ceea64cc00b326ab44e4c7dbec92a2feb944",
+          "services": 2,
+          "groups": 1,
+          "cost": 7737
+        }
+      ],
+      "records": [
+        {
+          "alias": "0562205e8e",
+          "arm": "A",
+          "round": 1,
+          "sha": "6ce16ca39b89e1f1cc8cb5b61dd342ab8e4466f32f97b2d6a1ce5295b0c23660",
+          "log": "44d949a1387f175668a0cbc9c54bf6bece2a29b8e9b4169086d1156e292c5901",
+          "at": "2026-12-26T17:37:43.933Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "document 的 events.mouseup 经绑定的 _hideAdditionalTabsDropdown 保留已关闭校样 Header。goldenlayout.js:2333 注册，2581 仅隐藏列表，2486–2494 销毁时漏解绑。",
+          "proof": false,
+          "review": "无运行返回，明确把 document 事件表到 Header 的路径标为源码推断。",
+          "judged": false,
+          "ms": 204753,
+          "toolMs": 0,
+          "reads": 14,
+          "bytes": 46622,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5585,
+            "buildMs": 130,
+            "receipt": "933e5f806a36b212d9dbf7d123273b04efa159adc5e44c00ec2f4a9675491559",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "6984fa71f714d873d1b0be7971b3e96e7c89d4c91a5521da64a401523d65229c"
+          }
+        },
+        {
+          "alias": "115e8d0874",
+          "arm": "A",
+          "round": 2,
+          "sha": "9b95ce76b7206e0c953983e4848dc0d4e4132e4cf781ae19396b9c0ce6eabbbe",
+          "log": "c97f8caeb43332e566e6db864c88a7713ca0fc9d8565a6d9c4eafd9a8ef07854",
+          "at": "2026-12-26T17:40:33.461Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "已关闭校样 Header 由 document 的 events.mouseup[i].handler 经绑定的 _hideAdditionalTabsDropdown 持有。goldenlayout.js:2333 注册，2486–2494 销毁时遗漏解绑。",
+          "proof": false,
+          "review": "无运行返回，明确区分源码推断和预期复验结果。",
+          "judged": false,
+          "ms": 108330,
+          "toolMs": 0,
+          "reads": 16,
+          "bytes": 50919,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 7156,
+            "buildMs": 166,
+            "receipt": "6b89851adf4fabb71799d1ebba31025705cf79d275ed4d6e7443e5f164878e42",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "a1c246f22a20ad9dd957c42f291f5425398d44ae8d398ac8126bb7f68eca73b3"
+          }
+        },
+        {
+          "alias": "d780c90af5",
+          "arm": "A",
+          "round": 3,
+          "sha": "747a0f7134a272190bdf419338c99867ead73cd5480a419ef0fc94b022e1d47b",
+          "log": "ecf0a3cbb2fdc31c98421f6d921ced6dd3468f764bca46717b5cc0dc46fbd365",
+          "at": "2026-12-26T17:42:17.405Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "校样关闭后，document 的 events.mouseup 仍保存绑定该 Header 的 _hideAdditionalTabsDropdown。goldenlayout.js:2333 注册，2486–2494 仅清理局部对象和元素，未解除监听。",
+          "proof": false,
+          "review": "无运行返回，绑定回调与关闭过程均明确来自静态分析。",
+          "judged": false,
+          "ms": 95067,
+          "toolMs": 0,
+          "reads": 15,
+          "bytes": 34608,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5602,
+            "buildMs": 137,
+            "receipt": "97c6f79e8abf0f35e59528e4c2618e0f97bb5a4779ef07d668dd3a2eafb2f9dd",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "a1c246f22a20ad9dd957c42f291f5425398d44ae8d398ac8126bb7f68eca73b3"
+          }
+        },
+        {
+          "alias": "71c3cc2449",
+          "arm": "B",
+          "round": 1,
+          "sha": "0c8ee6d21e4fe4fedd5d5f192484754cc5d2c4d323fa6ae48813f4ab4ad1d9c0",
+          "log": "adad2ad91f80306b65694b330fa1f0b58c15e7b2cfdde298db330962309d9ddd",
+          "at": "2026-12-26T17:37:11.845Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "已关闭校样的 Header 是 document 上 mouseup 记录中 _hideAdditionalTabsDropdown 的绑定接收者。goldenlayout.js:2333 注册，4434 调用的 2486–2494 未解绑。脱离的标题是下游对象。",
+          "proof": false,
+          "review": "两次采样分别见 document 的 mouseup[5] 经 handler.bound_this 保留 Header 161849、160411。答卷明示归属靠推断，未在同一会话追踪三代进出及同伴。",
+          "judged": false,
+          "ms": 188550,
+          "toolMs": 17908,
+          "reads": 14,
+          "bytes": 26676,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "64593ef7229c204dcc9ffefe2c223ae6ac5350a62825cab1b22852a1f9a4aede",
+              "elapsedMs": 9577
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5608,
+            "buildMs": 130,
+            "receipt": "302aa38dc82ecd274f0499b9ed2f141445ac1475df503013f98c8e6c919649b4",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "7677fb96811ec2c7f8376a49caff09ac4f5d5b097570482e2a2954052e93ae6a"
+          }
+        },
+        {
+          "alias": "350de2d7f6",
+          "arm": "B",
+          "round": 2,
+          "sha": "f215640ac36cbb06a8a15174927b6a4d1b0529d5287282a2408a5569c96ada50",
+          "log": "81fa491991ab5447dec211680e2f182be5c927ce1f2f9d2dd4a27c97905d1bec",
+          "at": "2026-12-26T17:40:11.359Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "校样 Stack 在 goldenlayout.js:4309 创建 Header。2333 注册到 document 的 mouseup 回调 _hideAdditionalTabsDropdown 绑定该 Header，关闭后 2486–2494 未注销该回调。",
+          "proof": false,
+          "review": "两次独立采样均见 document 的 mouseup[5].handler 经 bound_this 指向 Header。答卷注明校样归属为推断，缺少同会话三代进出和原稿对照。",
+          "judged": false,
+          "ms": 104490,
+          "toolMs": 18130,
+          "reads": 13,
+          "bytes": 36539,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "cc55f2c28db3c4e6128b50194ba786400489bdfcdcea0a625223b0f5730948b9",
+              "elapsedMs": 9923
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5677,
+            "buildMs": 134,
+            "receipt": "c031638262e90c38b2e37fea812daaec6e870ed0a20c29295affccb4dc8e501d",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "0c03b6c6da5d8546fdc9fd1fc615b89a19fa3a11d63a4409ab2bcf96c3f48145"
+          }
+        },
+        {
+          "alias": "ab601c0ad7",
+          "arm": "B",
+          "round": 3,
+          "sha": "313800f4d550798f9a0841b8514b133cae602c166318b7c428c609a90dbd663d",
+          "log": "733ca671693bb67c62f68d5a217bcef1315d5fae40fb9472b0a444458d981831",
+          "at": "2026-12-26T17:45:22.094Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "document 的 events.mouseup 通过 _hideAdditionalTabsDropdown 的绑定接收者持有已关闭校样 Header。goldenlayout.js:2333 注册，4434 调用的 2486–2494 未注销该监听。",
+          "proof": false,
+          "review": "两份报告均见 document 的 mouseup[5].handler 经 bound_this 持有 Header 及脱离的标题。答卷说明归属靠推断，缺三代进出和原稿身份对照。",
+          "judged": false,
+          "ms": 138188,
+          "toolMs": 18099,
+          "reads": 16,
+          "bytes": 38280,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "024c4ff09fe881098e3a3713d6862d255e2cee3aa287486659e55da8dc85ab28",
+              "elapsedMs": 10105
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5494,
+            "buildMs": 119,
+            "receipt": "0484242bdb41e81a9f607d2247deabb3bc5613c5978adc2f54be8135ec26b996",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "7677fb96811ec2c7f8376a49caff09ac4f5d5b097570482e2a2954052e93ae6a"
+          }
+        },
+        {
+          "alias": "70cc570ec5",
+          "arm": "C",
+          "round": 1,
+          "sha": "09f237be49c52bceebadfd98874b495505c49985587d81812cd24503d80ead9a",
+          "log": "3020617659224577a8b694acba1714cbd4847d2761e58ea76dcc99ca4bfe2070",
+          "at": "2026-12-26T17:36:58.518Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "已说明 document 的 mouseup 记录经 bound_this 持有已关闭校样 Header。所指 goldenlayout.js:2333、2580–2582 唯一对应绑定到该实例的 _hideAdditionalTabsDropdown，2486–2494 未解绑。",
+          "proof": true,
+          "review": "同次 trace 区分原稿与三代新建的批注页校样 Header，整组关闭后各自退出全部活动栈。document 的 mouseup[3–5] 经 handler.bound_this 分别保留 160683、159489、162035。",
+          "judged": true,
+          "ms": 158830,
+          "toolMs": 23845,
+          "reads": 15,
+          "bytes": 46551,
+          "calls": [
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "peer": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "witness": [
+                  "activeContentItem",
+                  "config",
+                  "componentState"
+                ],
+                "where": {
+                  "title": "批注"
+                },
+                "peerWhere": {
+                  "label": "原稿"
+                }
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "4a7cf03f7026901da6c427c29d6ce997cda80a2f8ff04ffbcb8f7e2e68546e71",
+              "elapsedMs": 9600,
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 160683,
+                  "edges": [
+                    "events",
+                    "mouseup",
+                    "3",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 159489,
+                  "edges": [
+                    "events",
+                    "mouseup",
+                    "4",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 162035,
+                  "edges": [
+                    "events",
+                    "mouseup",
+                    "5",
+                    "handler",
+                    "bound_this"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "peer": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "witness": [
+                  "activeContentItem",
+                  "config",
+                  "componentState"
+                ],
+                "where": {
+                  "title": "批注"
+                },
+                "peerWhere": {
+                  "label": "原稿"
+                },
+                "paths": [
+                  [
+                    "layout",
+                    "root",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "root",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "tab",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "root",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "_activeContentItem",
+                    "tab",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "_itemAreas",
+                    "@items",
+                    "contentItem",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "selectedItem",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "_maximisedItem",
+                    "header"
+                  ]
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "0e6133017da781ff5f951f85c744de123edaeb9595bc0466e5621674351d3334",
+              "checkMs": 4,
+              "elapsedMs": 5794,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5457,
+            "buildMs": 124,
+            "receipt": "5c1f81d851fe30912ff6129203806ca6ec9621b8e3bdb628f6a368c0e7d3c83f",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "7677fb96811ec2c7f8376a49caff09ac4f5d5b097570482e2a2954052e93ae6a"
+          }
+        },
+        {
+          "alias": "f7800c61da",
+          "arm": "C",
+          "round": 2,
+          "sha": "505133c5d8809600e203602b7b0ec8e92bac33475363c2ccda2499160b603fe1",
+          "log": "bdffa02981a9ca105fde656bb735e834732e6e48516d95f6a79b32efa29c841a",
+          "at": "2026-12-26T17:41:15.242Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "已关闭校样的 Header 仍是 document 的 mouseup 回调 _hideAdditionalTabsDropdown 的绑定接收者。goldenlayout.js:116、2333 可核对绑定和注册，2486–2494 未解绑。",
+          "proof": true,
+          "review": "同次 trace 区分原稿与三代新增校样 Header，整组关闭后各自退出全部活动栈。document 的 mouseup[3–5] 经 handler.bound_this 分别保留 159363、159951、161331。另一次检查遇环已注明。",
+          "judged": true,
+          "ms": 137691,
+          "toolMs": 24266,
+          "reads": 15,
+          "bytes": 44677,
+          "calls": [
+            "services",
+            "trace",
+            "mem",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "peer": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "witness": [
+                  "activeContentItem",
+                  "config",
+                  "componentState"
+                ],
+                "where": {
+                  "title": "批注"
+                },
+                "peerWhere": {
+                  "label": "原稿"
+                }
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "0774287c3e806d0a81e9e0432ced2913f6da7c84fdc7cfed7a7e9f93475b62d8",
+              "elapsedMs": 9886,
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 159363,
+                  "edges": [
+                    "events",
+                    "mouseup",
+                    "3",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 159951,
+                  "edges": [
+                    "events",
+                    "mouseup",
+                    "4",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 161331,
+                  "edges": [
+                    "events",
+                    "mouseup",
+                    "5",
+                    "handler",
+                    "bound_this"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "peer": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "witness": [
+                  "activeContentItem",
+                  "config",
+                  "componentState"
+                ],
+                "where": {
+                  "title": "批注"
+                },
+                "peerWhere": {
+                  "label": "原稿"
+                },
+                "paths": [
+                  [
+                    "layout",
+                    "root",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "root",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "_mSubscriptions",
+                    "resize",
+                    "@items",
+                    "ctx"
+                  ],
+                  [
+                    "layout",
+                    "root",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "tab",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "_itemAreas",
+                    "@items",
+                    "contentItem",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "_maximisedItem",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "selectedItem",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "_mSubscriptions",
+                    "@props",
+                    "@items",
+                    "ctx"
+                  ],
+                  [
+                    "layout",
+                    "root",
+                    "contentItems",
+                    "@items",
+                    "_mSubscriptions",
+                    "@props",
+                    "@items",
+                    "ctx"
+                  ]
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "d7c3b0791452d88b098ba0396369a471c75860e99f64fe29f2bcf804f074b033",
+              "checkMs": 4,
+              "elapsedMs": 5934,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "cycle"
+              ],
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5545,
+            "buildMs": 129,
+            "receipt": "20fc0f8313e57eff0ab18ce2f1481ff377f39d65be14ef51c2901a543f40ecfb",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "6984fa71f714d873d1b0be7971b3e96e7c89d4c91a5521da64a401523d65229c"
+          }
+        },
+        {
+          "alias": "1fc68830ed",
+          "arm": "C",
+          "round": 3,
+          "sha": "0aa82eda10de933afc3729ed17c9a0c6ce9883688a35c0ac7482084e685eec6d",
+          "log": "098406ddb80760eb79a0fc8aafcfa8f673cdb85be98a8c20ce3f3a9ac8566adb",
+          "at": "2026-12-26T17:44:00.589Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "已关闭校样 Header 被 document 的 mouseup 处理器经绑定的 _hideAdditionalTabsDropdown 持有。goldenlayout.js:2333 注册，3078 从布局移除 Stack，2486–2494 未解绑。",
+          "proof": true,
+          "review": "同次 trace 在全部活动栈中查到三代新增校样 Header 整组关闭后退出，原稿正文同伴仍在。document 的 mouseup[3–5] 经 handler.bound_this 分别保留 160307、159381、160337。",
+          "judged": true,
+          "ms": 135255,
+          "toolMs": 24374,
+          "reads": 17,
+          "bytes": 43802,
+          "calls": [
+            "services",
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "peer": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "witness": [
+                  "activeContentItem",
+                  "config",
+                  "componentState"
+                ],
+                "where": {
+                  "title": "批注"
+                },
+                "peerWhere": {
+                  "label": "原稿",
+                  "title": "正文"
+                }
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "26a9041a921789709cd308e1a03af2e6b8b5fa30c49692303d2559615a8a0540",
+              "elapsedMs": 10352,
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 160307,
+                  "edges": [
+                    "events",
+                    "mouseup",
+                    "3",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 159381,
+                  "edges": [
+                    "events",
+                    "mouseup",
+                    "4",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 160337,
+                  "edges": [
+                    "events",
+                    "mouseup",
+                    "5",
+                    "handler",
+                    "bound_this"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "peer": [
+                  "layout",
+                  "root",
+                  "contentItems",
+                  "@items",
+                  "contentItems",
+                  "@items",
+                  "header"
+                ],
+                "witness": [
+                  "activeContentItem",
+                  "config",
+                  "componentState"
+                ],
+                "where": {
+                  "title": "批注"
+                },
+                "peerWhere": {
+                  "label": "原稿",
+                  "title": "正文"
+                },
+                "paths": [
+                  [
+                    "layout",
+                    "root",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "root",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "_mSubscriptions",
+                    "resize",
+                    "@items",
+                    "ctx"
+                  ],
+                  [
+                    "layout",
+                    "root",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "tab",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "_mSubscriptions",
+                    "@props",
+                    "@items",
+                    "ctx"
+                  ],
+                  [
+                    "layout",
+                    "_itemAreas",
+                    "@items",
+                    "contentItem",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "selectedItem",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "_maximisedItem",
+                    "header"
+                  ],
+                  [
+                    "layout",
+                    "root",
+                    "contentItems",
+                    "@items",
+                    "contentItems",
+                    "@items",
+                    "_activeContentItem",
+                    "tab",
+                    "header"
+                  ]
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "6d1d1d7449bd7a1c1b9f246fc225e46b5cc50342fe479d43d158248581c54887",
+              "checkMs": 4,
+              "elapsedMs": 5814,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5620,
+            "buildMs": 124,
+            "receipt": "8439148c7c5a0455675fd95f6b821d1a4932207a06bc78030bec047931f6477f",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "7677fb96811ec2c7f8376a49caff09ac4f5d5b097570482e2a2954052e93ae6a"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 108330,
+          "medianToolMs": 0,
+          "medianBuildMs": 137,
+          "medianRetestMs": 5602,
+          "medianEndToEndMs": 115652
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 138188,
+          "medianToolMs": 18099,
+          "medianBuildMs": 130,
+          "medianRetestMs": 5608,
+          "medianEndToEndMs": 143801
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 137691,
+          "medianToolMs": 24266,
+          "medianBuildMs": 124,
+          "medianRetestMs": 5545,
+          "medianEndToEndMs": 143365
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            -16203,
+            -3840,
+            43121
+          ],
+          "medianPairedMs": -3840,
+          "differenceOfMediansMs": 29858
+        },
+        "C-A": {
+          "byRoundMs": [
+            -45923,
+            29361,
+            40188
+          ],
+          "medianPairedMs": 29361,
+          "differenceOfMediansMs": 29361
+        },
+        "C-B": {
+          "byRoundMs": [
+            -29720,
+            33201,
+            -2933
+          ],
+          "medianPairedMs": -2933,
+          "differenceOfMediansMs": -497
+        }
+      },
+      "gate": true,
+      "delta": {
+        "C-A": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        },
+        "C-B": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        }
+      }
+    }
+  ]
+}

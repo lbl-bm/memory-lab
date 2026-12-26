@@ -27,15 +27,17 @@ test('keep the original Lexical result and the common limits',()=>{
   }
 });
 
-for(const q of ['E1','N1','N2'])test(q+' separates candidate rankings, observed scope, identity replay and patch results',()=>{
-  const file=suffix=>get(q.toLowerCase()+'-'+suffix+'.json');
+for(const q of ['E1','N1','N2','W0'])test(q+' separates candidate rankings, observed scope, identity replay and patch results',()=>{
+  const folder=q.startsWith('W')?join(root,'experiments/ownership'):dir;
+  const load=name=>read(join(folder,name));
+  const file=suffix=>load(q.toLowerCase()+'-'+suffix+'.json');
   const report=file('results'),review=file('review'),replay=file('audit');
   const [study]=report.studies;
   assert.equal(study.id,q);
   assert.equal(replay.q,q);
   assert.deepEqual(replay.policy,report.policy);
   assert.deepEqual(report.budget,budget);
-  assert.equal(report.protocol,digest(join(dir,'protocol.md')));
+  assert.equal(report.protocol,digest(join(folder,'protocol.md')));
   assert.equal(review.protocol,report.protocol);
   assert.equal(new Set(review.reviews.map(r=>r.packet)).size,9);
   assert.equal(new Set(study.records.map(r=>r.alias)).size,9);
@@ -54,10 +56,15 @@ for(const q of ['E1','N1','N2'])test(q+' separates candidate rankings, observed 
       if(!same)assert(g.reasons.includes(side+'-identity-mismatch'));
     }
   }
-  if(q!=='E1'){
-    assert.deepEqual(study.version,get('frozen.json'));
+  if(q==='W0'){
+    const old=get('n1-results.json').studies[0];
+    assert.equal(old.arms.C.verified,0);
+    assert.equal(study.controls.key,old.controls.key);
+    assert.equal(study.version.dirty,false);
+  }else if(q!=='E1'){
+    assert.deepEqual(study.version,load('frozen.json'));
     assert.equal(report.frozen,study.version.commit);
-    assert.equal(study.controls.key,digest(join(dir,'fixtures',q,'private/key.json')));
+    assert.equal(study.controls.key,digest(join(folder,'fixtures',q,'private/key.json')));
   }
   for(const row of study.records){
     const vote=review.reviews.find(v=>v.alias===row.alias);
