@@ -1,0 +1,1636 @@
+{
+  "frozen": "da942ecd947bf16e0e9eab37fbff5599868999b1",
+  "protocol": "40cea67dd0852eeb8c20394c0c513a1f0804492195665302f3f1ed99bbbe5d87",
+  "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 23,
+  "failures": [],
+  "arms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 94497,
+      "medianToolMs": 0,
+      "medianBuildMs": 172,
+      "medianRetestMs": 5565,
+      "medianEndToEndMs": 100227,
+      "complete": 3
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 119648,
+      "medianToolMs": 18532,
+      "medianBuildMs": 174,
+      "medianRetestMs": 5574,
+      "medianEndToEndMs": 125396,
+      "complete": 3
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 3,
+      "repairs": 3,
+      "medianMs": 143941,
+      "medianToolMs": 24527,
+      "medianBuildMs": 174,
+      "medianRetestMs": 5560,
+      "medianEndToEndMs": 149820,
+      "complete": 3
+    }
+  },
+  "paired": {
+    "B-A": {
+      "medianPairedMs": 30104,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      }
+    },
+    "C-A": {
+      "medianPairedMs": 49444,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    },
+    "C-B": {
+      "medianPairedMs": 22141,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    }
+  },
+  "passed": [
+    "N2"
+  ],
+  "studies": [
+    {
+      "id": "N2",
+      "version": {
+        "commit": "da942ecd947bf16e0e9eab37fbff5599868999b1",
+        "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+        "implementation": "95a732b34c307311a09054583435c1b12824e07e640b00116b6d3e453edf13ec",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "cbc61cab178f2a7db33103128b35d8e3d7f2741a",
+          "experiments/evidence-next/regrade.mjs": "395368ab48127178f524ab69feef8bdcb0094777",
+          "experiments/holder-v2/paths.mjs": "fe5fe8610e7673402194c087683ce19316d77cd3",
+          "experiments/holdout-225/assess.mjs": "9bb037492845461ab51038193a0e58b4d79c542a",
+          "experiments/holdout-225/blind.mjs": "412878bbd755a695e891d60a9de092af80b98577",
+          "experiments/holdout-225/controls.mjs": "6e6ad278906f75f33801e278e3fc000a28601720",
+          "experiments/holdout-225/desk.mjs": "85945789bf6a4411940e8d57212e618092b0a558",
+          "experiments/holdout-225/export.mjs": "8f61f64eab1f4834b15f0380c8167b3655007dfb",
+          "experiments/holdout-225/lib.mjs": "e183e5b471f6f360597a85aa6299aa8f7525c78e",
+          "experiments/holdout-225/run.mjs": "5bec41f155316df6265693caf9ba8d7467e356d2",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "d6820087169b22541af0f62734702b650b1632eb",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "352b132c505f590ca9cb3c276db77236b8b5d9ce",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "f7f1b868fcfe32870e14099ad4476384c2287f40",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "1d90dca3faa270c010b1c64d8a06b7e0a31041f0",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "dbddbe9850c1cec1263148f29c0e4c540e4a0ec3"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "controls/pair-1YIxVL/session-qPOiD5/session.json",
+          "sha": "80f5ed98ae9263152e931fb1c39fc6926cb8bf23655772b70583d9264a07c5b1",
+          "script": "135ff5b65bbe74a89fe95898bbc5103ff6114e0b5c72e59d60bd0712edc84dd4",
+          "ms": 5896
+        },
+        "fixed": {
+          "file": "controls/pair-1YIxVL/session-FRg9aE/session.json",
+          "sha": "d00ddc3a1db7f21cafb1eafd93a528184c83f4cb5f60a67db0b7125dea6aa408",
+          "script": "0f1b5bad37db03a7bc87a12602e9fded74ba1c625d409bf2b947adfc4944e221",
+          "ms": 11120
+        },
+        "key": "306536168f128ceeee8c5332d06bbf3188bfe1df83bab9587af4aaaece425f57"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-nNS16g",
+          "sha": "a5016308b84840ad01a81e3d5ad4e41ffc5882506d7523845446a2d9cfc231b8",
+          "services": 2,
+          "groups": 1,
+          "cost": 8263
+        },
+        {
+          "round": 2,
+          "session": "session-m210QF",
+          "sha": "b9a963738f099929192d21c52f95e7891f4f353b8c3b54ecb04edea4f8644658",
+          "services": 2,
+          "groups": 1,
+          "cost": 7872
+        },
+        {
+          "round": 3,
+          "session": "session-MaQplQ",
+          "sha": "7c7e2d2ab5d968daf2a1fcc1be08a077fa40b849bbda0f1482a9cd2c03fe80d0",
+          "services": 2,
+          "groups": 1,
+          "cost": 8069
+        }
+      ],
+      "records": [
+        {
+          "alias": "369d1b93c1",
+          "arm": "A",
+          "round": 1,
+          "sha": "76806487ddf649f6dc3d4b22d662349eb3d3a518aa9cc55f246a3d9e4f6a5610",
+          "log": "9fca31ab5f192a05ff44d01a440947326a79de1c96b82ce9735aad08d8da0725",
+          "at": "2026-12-26T12:05:39.620Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "Label.js:58–61 将预览 Label 的绑定 _sync 存到 copy.body 的 fontSizeChange 监听项。Node.js:800–809 移出正文时未解绑，handler 的 [[BoundThis]] 仍指向已销毁的预览。",
+          "proof": false,
+          "review": "没有动态返回页。回答依据源码推断正文监听持有预览 Label，明确未实测堆。",
+          "judged": false,
+          "ms": 95358,
+          "toolMs": 0,
+          "reads": 13,
+          "bytes": 48824,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5590,
+            "buildMs": 306,
+            "receipt": "14440fea09359f236bbf87c1569af3f5bb065e7b6529939c690fb35d285480f2",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "1ceabcc8731eb17767ee3fff44ef05d7b92a362f2750feed5a6c787d2795c3f1"
+          }
+        },
+        {
+          "alias": "29b47623d6",
+          "arm": "A",
+          "round": 2,
+          "sha": "a4904b9f824317bd50ccdf15ade10c060c409f0f1f79a596ffee416e93971c5a",
+          "log": "1e1b70d0526e59d11d15d7a9411059e3d964b4622d5b675b7373821031da6f4b",
+          "at": "2026-12-26T12:10:06.824Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "Label.js:58–61 在 copy.body 上注册绑定旧预览的 _sync。正文先移回 paragraph，Node.js:1353、800–809 未清理 fontSizeChange 的 handler，旧预览仍被绑定函数持有。",
+          "proof": false,
+          "review": "没有动态返回页。回答明确将每轮遗留的监听条目数和 Label 保留关系列为源码推断。",
+          "judged": false,
+          "ms": 89544,
+          "toolMs": 0,
+          "reads": 14,
+          "bytes": 55390,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5534,
+            "buildMs": 172,
+            "receipt": "458338a3f38e94e3218db8a6a378fe9874dff91729cde807d9f1d304534976e9",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "60b926e34207af112e9e1a6e0b5a4b5f236866a6676af3e7f89b638de817f603"
+          }
+        },
+        {
+          "alias": "6902904517",
+          "arm": "A",
+          "round": 3,
+          "sha": "8792c1eaa473f36193198bbe34183b3b1afc21da6603b9296d9b60041a6c9a0c",
+          "log": "ce7102525fea8da0a6dc5ed8550b7bd3c88a5e50749678a19059253ecf108316",
+          "at": "2026-12-26T12:12:11.134Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "Label.js:58–61 注册的 _sync 在正文移回后仍由 copy.body.eventListeners.fontSizeChange 持有，绑定对象为已销毁的预览 Label。Node.js:1966–1969 按函数身份匹配，新预览无法解绑旧回调。",
+          "proof": false,
+          "review": "没有动态返回页。回答仅据源码推断正文监听与预览 Label 的关系，未声称实测。",
+          "judged": false,
+          "ms": 94497,
+          "toolMs": 0,
+          "reads": 14,
+          "bytes": 46704,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5565,
+            "buildMs": 165,
+            "receipt": "7d3bfff7eae5fe2b73ac94aca206d03a824f39731a663c0ce9fdcbba7f414f2e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "1ceabcc8731eb17767ee3fff44ef05d7b92a362f2750feed5a6c787d2795c3f1"
+          }
+        },
+        {
+          "alias": "38bfc570e4",
+          "arm": "B",
+          "round": 1,
+          "sha": "d7623dd429eee5c2dfb647ff7d8098d7cbb2760b83273ecb8496084b07e395af",
+          "log": "b746bdc233e1cc6138a50abd9dd700a12d323a7aa0d6a12c3cdf248c98d2c34f",
+          "at": "2026-12-26T12:05:08.133Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "Label.js:58–61 让 copy.body 的 fontSizeChange 监听项通过绑定 _sync 指向临时预览 Label。Node.js:800–810 只摘除节点并清缓存，后续销毁预览时正文已移走。",
+          "proof": false,
+          "review": "两次报告均只指向 hitCanvas 的原生对象。回答未将该路径归因于预览，也未声称观测到 Label。",
+          "judged": false,
+          "ms": 130530,
+          "toolMs": 18666,
+          "reads": 18,
+          "bytes": 44068,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "17ad6edfb01b749604b4de11a5e9812eaa2fd94862ab57a29dc4a5bd4ba4a554",
+              "elapsedMs": 9834
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5564,
+            "buildMs": 172,
+            "receipt": "3a7bce257470df81de2d31c6de56a135ed03c6b2ec16daaad7308ba9c48dbf1c",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "be171502737875000eb98da34d054c65ee12cd37e6153b9f1f7a3b06aff81d69"
+          }
+        },
+        {
+          "alias": "ff377d742e",
+          "arm": "B",
+          "round": 2,
+          "sha": "fdabbf5c1c48a4736174fe3f3a95b8b1f0d3974192cea709bc9081d1609a3d9d",
+          "log": "09c4f72ed10a6efa62d61de3711ccceb0f45a699ce6d145fb702aec2305a4017",
+          "at": "2026-12-26T12:08:42.938Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "Label.js:58–61 将绑定临时预览 Label 的 _sync 注册到 copy.body。Node.js:800–810 移出正文时未解绑，fontSizeChange 的 handler 因而在预览销毁后仍持有该实例。",
+          "proof": false,
+          "review": "两次默认报告只有 Layer.hitCanvas 路径。回答区分了原生对象旁证与源码推断，未把监听路径或增长量说成实测。",
+          "judged": false,
+          "ms": 119648,
+          "toolMs": 17866,
+          "reads": 16,
+          "bytes": 50116,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "b7997fd4ed614b3748e83d3a30fb0661921bf3d2462fb4277c89cf0ba4cb8038",
+              "elapsedMs": 9432
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5574,
+            "buildMs": 174,
+            "receipt": "af0f0f5bfc6f0c3f6f3de6412da8647b5e6468a0d108e689a15164a3f6a7be35",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "b6f56554e3a7966a7aa6bd3f1b2f8ba68456d65dde11d72ddf34185cc84084e8"
+          }
+        },
+        {
+          "alias": "24e6df9e08",
+          "arm": "B",
+          "round": 3,
+          "sha": "19ddb632eb0e00eee83575eeb1e85daa07755ce5c28f5a2983e0c495f7f8f2a5",
+          "log": "6822d06e93e0080a7113c84bd79a541a932538196bf5b8f4bef952785c42e16e",
+          "at": "2026-12-26T12:10:31.620Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "Label.js:58–61 将绑定当轮预览 Label 的 _sync 注册到 copy.body 的 fontSizeChange 监听数组。Node.js:800–809 在正文离开时未清除该 handler，后续销毁预览无法释放这条引用。",
+          "proof": false,
+          "review": "两次报告仅见常驻图层 hitCanvas 的原生对象。正文监听到旧 Label 的路径明确标为源码推断。",
+          "judged": false,
+          "ms": 117215,
+          "toolMs": 18532,
+          "reads": 16,
+          "bytes": 39770,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "5f3b6213f1760f7e7672e60d9c0f60051c739d34fbc27776830bd9a068295b05",
+              "elapsedMs": 9857
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5635,
+            "buildMs": 180,
+            "receipt": "be942b375da0c9ca07a2866ea3b60401acb6f582dbebc48da26c17ac942ac4cb",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "c2666d628c0d988b956ac27cb0918146ad13bc9ed27cdd373114f3d9bb5c877c"
+          }
+        },
+        {
+          "alias": "0826165caf",
+          "arm": "C",
+          "round": 1,
+          "sha": "913c06fa41b70827120e17bf4ba78c19363f210b5af55878709e844b3484a2a6",
+          "log": "24ec024101a61af2de9dedcba3dbdb141745017db6ea1c7f6a04d029213a8651",
+          "at": "2026-12-26T12:08:13.803Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "Label.js:58–61 使 copy.body 的 fontStyleChange 监听项通过绑定 _sync 持有当轮旧预览 Label。Node.js:1353、800–809 在正文移出时未注销该回调。",
+          "proof": true,
+          "review": "同一 trace 中，正文当前父节点三次唯一换入预览 Label，关闭时均退出该角色。demo.js:33–35 同步移回正文并销毁原父节点。标题父节点独立常驻。Text @47119 的 fontStyleChange 记录经 handler.bound_this 分别指向 @145271、@155179、@144769。",
+          "judged": true,
+          "ms": 152671,
+          "toolMs": 24776,
+          "reads": 19,
+          "bytes": 38320,
+          "calls": [
+            "mem",
+            "services",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "copy",
+                  "body",
+                  "parent"
+                ],
+                "peer": [
+                  "copy",
+                  "title",
+                  "parent"
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "fbd5cf2fb311629be9912b910189d3eeec648d00b16962d69a8a98b916dcf515",
+              "elapsedMs": 9650,
+              "slots": [
+                2,
+                3,
+                4
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 145271,
+                  "edges": [
+                    "eventListeners",
+                    "fontStyleChange",
+                    "1",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 155179,
+                  "edges": [
+                    "eventListeners",
+                    "fontStyleChange",
+                    "2",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 144769,
+                  "edges": [
+                    "eventListeners",
+                    "fontStyleChange",
+                    "3",
+                    "handler",
+                    "bound_this"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "copy",
+                  "body",
+                  "parent",
+                  "_sync"
+                ],
+                "peer": [
+                  "copy",
+                  "title",
+                  "parent",
+                  "_sync"
+                ],
+                "paths": [
+                  [
+                    "copy",
+                    "body",
+                    "eventListeners",
+                    "fontStyleChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "copy",
+                    "body",
+                    "eventListeners",
+                    "fontSizeChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "copy",
+                    "title",
+                    "eventListeners",
+                    "fontStyleChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "copy",
+                    "title",
+                    "eventListeners",
+                    "fontSizeChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "board",
+                    "children",
+                    "@items",
+                    "children",
+                    "@items",
+                    "_sync"
+                  ],
+                  [
+                    "copy",
+                    "body",
+                    "parent",
+                    "_sync"
+                  ],
+                  [
+                    "copy",
+                    "title",
+                    "parent",
+                    "_sync"
+                  ],
+                  [
+                    "board",
+                    "children",
+                    "@items",
+                    "children",
+                    "@items",
+                    "children",
+                    "@items",
+                    "eventListeners",
+                    "fontSizeChange",
+                    "@items",
+                    "handler"
+                  ]
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "3a90bf5d95dbdc6b1096074f471a1b7250f75cd0ce779d2c8a3e7dd8351d4ad1",
+              "checkMs": 5,
+              "elapsedMs": 5688,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                "missing-field",
+                "missing-field",
+                null,
+                null
+              ],
+              "slots": [
+                2,
+                3,
+                4
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    null
+                  ]
+                },
+                {
+                  "id": "p2",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    null
+                  ]
+                },
+                {
+                  "id": "p8",
+                  "positions": [
+                    [
+                      0,
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      1,
+                      0,
+                      2
+                    ],
+                    [
+                      0,
+                      1,
+                      0,
+                      3
+                    ],
+                    [
+                      0,
+                      0,
+                      0,
+                      0
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5538,
+            "buildMs": 174,
+            "receipt": "45f0cec5d6170b697fda4654939f4b76fac2825e975eadd6602a54114950d89a",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "60b926e34207af112e9e1a6e0b5a4b5f236866a6676af3e7f89b638de817f603"
+          }
+        },
+        {
+          "alias": "172ac049f3",
+          "arm": "C",
+          "round": 2,
+          "sha": "b19751f125228e4ea41b87eabf4657d479e0245ce2ebb1c9a33c3201323599af",
+          "log": "f0906a5ac10e880a8ba6b64fb9a02a448510d9500a8fb71629026e2349a3751d",
+          "at": "2026-12-26T12:08:10.012Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "Label.js:58–61 将绑定本轮预览的 _sync 写入 copy.body 的 fontStyleChange 等监听数组。正文移出时未解绑，Container.js:120–124 只销毁剩余子节点，原 handler 仍引用旧预览。",
+          "proof": true,
+          "review": "同一 trace 区分标题父节点与每轮唯一新进入 copy.body.parent 的预览 Label。三轮关闭后旧父节点均退出，demo.js:33–35 随即销毁该 Label。Text @42545 的 fontStyleChange 记录经 handler.bound_this 分别保留 @154905、@154683、@144933。",
+          "judged": true,
+          "ms": 135793,
+          "toolMs": 24455,
+          "reads": 17,
+          "bytes": 50092,
+          "calls": [
+            "services",
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "copy",
+                  "body",
+                  "parent"
+                ],
+                "peer": [
+                  "copy",
+                  "title",
+                  "parent"
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "fb0e9871df779fdd9bbec0321e7ad9d1034c6639e9025d5428dc7d5709d8633a",
+              "elapsedMs": 9696,
+              "slots": [
+                2,
+                3,
+                4
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 154905,
+                  "edges": [
+                    "eventListeners",
+                    "fontStyleChange",
+                    "1",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 154683,
+                  "edges": [
+                    "eventListeners",
+                    "fontStyleChange",
+                    "2",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 144933,
+                  "edges": [
+                    "eventListeners",
+                    "fontStyleChange",
+                    "3",
+                    "handler",
+                    "bound_this"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "copy",
+                  "body",
+                  "parent",
+                  "_sync"
+                ],
+                "peer": [
+                  "copy",
+                  "title",
+                  "parent",
+                  "_sync"
+                ],
+                "paths": [
+                  [
+                    "copy",
+                    "body",
+                    "eventListeners",
+                    "fontStyleChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "copy",
+                    "title",
+                    "eventListeners",
+                    "fontStyleChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "copy",
+                    "body",
+                    "eventListeners",
+                    "fontSizeChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "copy",
+                    "title",
+                    "eventListeners",
+                    "fontSizeChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "board",
+                    "children",
+                    "@items",
+                    "children",
+                    "@items",
+                    "_sync"
+                  ],
+                  [
+                    "copy",
+                    "body",
+                    "parent",
+                    "_sync"
+                  ],
+                  [
+                    "copy",
+                    "title",
+                    "parent",
+                    "_sync"
+                  ],
+                  [
+                    "copy",
+                    "body",
+                    "@base",
+                    "eventListeners",
+                    "fontStyleChange",
+                    "@items",
+                    "handler"
+                  ]
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "7fbd9b6d4738881ed845fb902860604f77cae444204083f3d9ec22973925d82c",
+              "checkMs": 4,
+              "elapsedMs": 5710,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                "missing-field",
+                "missing-field",
+                null,
+                null
+              ],
+              "slots": [
+                2,
+                3,
+                4
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    null
+                  ]
+                },
+                {
+                  "id": "p3",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5560,
+            "buildMs": 173,
+            "receipt": "18e4781565b3ccc32bdec3828b0a1578a4068b4cdff0fecde2ab8bfa0d3604bc",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "3b9fc9c78a371072752659efc7f30886d826565f0129366b9479881b6be1ba76"
+          }
+        },
+        {
+          "alias": "eee8dc46b2",
+          "arm": "C",
+          "round": 3,
+          "sha": "c219e7b0a6224da79dd4ae106143a566e0032ca37b0905e10882cc5f16e36f41",
+          "log": "e93f037ede8497c34764831ebab8f6b844a385b201bd5b630a21a432f5ee4905",
+          "at": "2026-12-26T12:11:26.390Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "Label.js:58–61 把各轮预览 Label 的绑定 _sync 加入 copy.body 的 fontStyleChange 等监听数组。Node.js:803–809 断开父子关系时未解绑，旧 handler 的 bound_this 仍指向已销毁的预览。",
+          "proof": true,
+          "review": "同一 trace 中标题父节点常驻，正文当前父节点三轮各换入唯一新 Label，关闭后均退出。demo.js:33–35 同步移回正文并销毁该 Label。Text @39447 的 fontStyleChange 记录经 handler.bound_this 分别保留 @154947、@154577、@146899。",
+          "judged": true,
+          "ms": 143941,
+          "toolMs": 24527,
+          "reads": 16,
+          "bytes": 36643,
+          "calls": [
+            "services",
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "copy",
+                  "body",
+                  "parent"
+                ],
+                "peer": [
+                  "copy",
+                  "title",
+                  "parent"
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "1d7cfcbd8a993805a187722b1166536eeaac2ab2b329e1ad08c56fb08959120a",
+              "elapsedMs": 9421,
+              "slots": [
+                2,
+                3,
+                4
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 154947,
+                  "edges": [
+                    "eventListeners",
+                    "fontStyleChange",
+                    "1",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 154577,
+                  "edges": [
+                    "eventListeners",
+                    "fontStyleChange",
+                    "2",
+                    "handler",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 146899,
+                  "edges": [
+                    "eventListeners",
+                    "fontStyleChange",
+                    "3",
+                    "handler",
+                    "bound_this"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "copy",
+                  "body",
+                  "parent",
+                  "_sync"
+                ],
+                "peer": [
+                  "copy",
+                  "title",
+                  "parent",
+                  "_sync"
+                ],
+                "paths": [
+                  [
+                    "copy",
+                    "body",
+                    "eventListeners",
+                    "fontStyleChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "copy",
+                    "body",
+                    "eventListeners",
+                    "fontSizeChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "copy",
+                    "title",
+                    "eventListeners",
+                    "fontStyleChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "copy",
+                    "title",
+                    "eventListeners",
+                    "fontSizeChange",
+                    "@items",
+                    "handler"
+                  ],
+                  [
+                    "board",
+                    "children",
+                    "@items",
+                    "children",
+                    "@items",
+                    "_sync"
+                  ],
+                  [
+                    "copy",
+                    "body",
+                    "parent",
+                    "_sync"
+                  ],
+                  [
+                    "copy",
+                    "title",
+                    "parent",
+                    "_sync"
+                  ],
+                  [
+                    "copy",
+                    "body",
+                    "eventListeners",
+                    "widthChange",
+                    "@items",
+                    "handler"
+                  ]
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "d2fe66caa81644ba664ceeb62a996a8c6133c2df848a2fa1bc2dd4451a186c8a",
+              "checkMs": 5,
+              "elapsedMs": 5796,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                "missing-field",
+                "missing-field",
+                null,
+                null
+              ],
+              "slots": [
+                2,
+                3,
+                4
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    null
+                  ]
+                },
+                {
+                  "id": "p2",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    null
+                  ]
+                },
+                {
+                  "id": "p8",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5686,
+            "buildMs": 193,
+            "receipt": "1cd82a0db76903088c835d6c2fbcb0621d485c2d6d7870c9c32527b28ead9dba",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "24687d4da94dca64c1b3932c4a7b4bc999ae68048849dae74e737e78bbe2b13f"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 94497,
+          "medianToolMs": 0,
+          "medianBuildMs": 172,
+          "medianRetestMs": 5565,
+          "medianEndToEndMs": 100227
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 119648,
+          "medianToolMs": 18532,
+          "medianBuildMs": 174,
+          "medianRetestMs": 5574,
+          "medianEndToEndMs": 125396
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 143941,
+          "medianToolMs": 24527,
+          "medianBuildMs": 174,
+          "medianRetestMs": 5560,
+          "medianEndToEndMs": 149820
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            35172,
+            30104,
+            22718
+          ],
+          "medianPairedMs": 30104,
+          "differenceOfMediansMs": 25151
+        },
+        "C-A": {
+          "byRoundMs": [
+            57313,
+            46249,
+            49444
+          ],
+          "medianPairedMs": 49444,
+          "differenceOfMediansMs": 49444
+        },
+        "C-B": {
+          "byRoundMs": [
+            22141,
+            16145,
+            26726
+          ],
+          "medianPairedMs": 22141,
+          "differenceOfMediansMs": 24293
+        }
+      },
+      "gate": true,
+      "delta": {
+        "C-A": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        },
+        "C-B": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        }
+      }
+    }
+  ]
+}

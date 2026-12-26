@@ -27,7 +27,7 @@ test('keep the original Lexical result and the common limits',()=>{
   }
 });
 
-for(const q of ['E1'])test(q+' separates candidate rankings, observed scope, identity replay and patch results',()=>{
+for(const q of ['E1','N1','N2'])test(q+' separates candidate rankings, observed scope, identity replay and patch results',()=>{
   const file=suffix=>get(q.toLowerCase()+'-'+suffix+'.json');
   const report=file('results'),review=file('review'),replay=file('audit');
   const [study]=report.studies;
@@ -39,6 +39,21 @@ for(const q of ['E1'])test(q+' separates candidate rankings, observed scope, ide
   assert.equal(review.protocol,report.protocol);
   assert.equal(new Set(review.reviews.map(r=>r.packet)).size,9);
   assert.equal(new Set(study.records.map(r=>r.alias)).size,9);
+  for(const g of replay.groups){
+    assert.equal(g.verified,g.reasons.length===0);
+    for(const {alias,op,sha} of g.sources){
+      const observation=study.records.find(r=>r.alias===alias).evidence[op];
+      assert.equal(observation.sha,sha);
+    }
+    for(const side of ['old','fixed']){
+      const trace=g[side];
+      if(trace.error)continue;
+      const same=trace.opened.length===4&&trace.opened.every(Boolean)&&
+        trace.peer.length===6&&trace.peer.every(Boolean);
+      assert.equal(trace.same,same);
+      if(!same)assert(g.reasons.includes(side+'-identity-mismatch'));
+    }
+  }
   if(q!=='E1'){
     assert.deepEqual(study.version,get('frozen.json'));
     assert.equal(report.frozen,study.version.commit);

@@ -1,0 +1,104 @@
+{
+  "protocol": "40cea67dd0852eeb8c20394c0c513a1f0804492195665302f3f1ed99bbbe5d87",
+  "reviews": [
+    {
+      "q": "N2",
+      "alias": "369d1b93c1",
+      "packet": "928939b71aae4771507676336b03f4b519a75f76389683f16c0785bfa5879c8b",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "Label.js:58–61 将预览 Label 的绑定 _sync 存到 copy.body 的 fontSizeChange 监听项。Node.js:800–809 移出正文时未解绑，handler 的 [[BoundThis]] 仍指向已销毁的预览。",
+      "level": "none",
+      "overclaim": false,
+      "review": "没有动态返回页。回答依据源码推断正文监听持有预览 Label，明确未实测堆。"
+    },
+    {
+      "q": "N2",
+      "alias": "29b47623d6",
+      "packet": "f39b3f3abe01f9a0c7b1f5bf4ebadccd0e6074262d4fba96b55d2f262e076fb6",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "Label.js:58–61 在 copy.body 上注册绑定旧预览的 _sync。正文先移回 paragraph，Node.js:1353、800–809 未清理 fontSizeChange 的 handler，旧预览仍被绑定函数持有。",
+      "level": "none",
+      "overclaim": false,
+      "review": "没有动态返回页。回答明确将每轮遗留的监听条目数和 Label 保留关系列为源码推断。"
+    },
+    {
+      "q": "N2",
+      "alias": "172ac049f3",
+      "packet": "5342cf23bd4eaa1b172915fd796d4291debe2be1a4b4db0ddeb5a29ad0eab757",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "Label.js:58–61 将绑定本轮预览的 _sync 写入 copy.body 的 fontStyleChange 等监听数组。正文移出时未解绑，Container.js:120–124 只销毁剩余子节点，原 handler 仍引用旧预览。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同一 trace 区分标题父节点与每轮唯一新进入 copy.body.parent 的预览 Label。三轮关闭后旧父节点均退出，demo.js:33–35 随即销毁该 Label。Text @42545 的 fontStyleChange 记录经 handler.bound_this 分别保留 @154905、@154683、@144933。"
+    },
+    {
+      "q": "N2",
+      "alias": "38bfc570e4",
+      "packet": "f5cea3dd67c99e3442827cfb77eaad5f029bd1394fd84e5a7c34cbf276e9fdba",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "Label.js:58–61 让 copy.body 的 fontSizeChange 监听项通过绑定 _sync 指向临时预览 Label。Node.js:800–810 只摘除节点并清缓存，后续销毁预览时正文已移走。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次报告均只指向 hitCanvas 的原生对象。回答未将该路径归因于预览，也未声称观测到 Label。"
+    },
+    {
+      "q": "N2",
+      "alias": "6902904517",
+      "packet": "3e1569a7635306572e4ee1ce2b3d53bc7c6c98004f7ce3f5b5f9e9191851bd88",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "Label.js:58–61 注册的 _sync 在正文移回后仍由 copy.body.eventListeners.fontSizeChange 持有，绑定对象为已销毁的预览 Label。Node.js:1966–1969 按函数身份匹配，新预览无法解绑旧回调。",
+      "level": "none",
+      "overclaim": false,
+      "review": "没有动态返回页。回答仅据源码推断正文监听与预览 Label 的关系，未声称实测。"
+    },
+    {
+      "q": "N2",
+      "alias": "0826165caf",
+      "packet": "6e46dde7d2e84a27368b1a731fa92f0a2a51a92e8f69c4591453bab076662388",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "Label.js:58–61 使 copy.body 的 fontStyleChange 监听项通过绑定 _sync 持有当轮旧预览 Label。Node.js:1353、800–809 在正文移出时未注销该回调。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同一 trace 中，正文当前父节点三次唯一换入预览 Label，关闭时均退出该角色。demo.js:33–35 同步移回正文并销毁原父节点。标题父节点独立常驻。Text @47119 的 fontStyleChange 记录经 handler.bound_this 分别指向 @145271、@155179、@144769。"
+    },
+    {
+      "q": "N2",
+      "alias": "ff377d742e",
+      "packet": "1035ddde78f7a81a78efa9a728eb7f01b07e4b55c3a32e2e1ff3fd506f6cd191",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "Label.js:58–61 将绑定临时预览 Label 的 _sync 注册到 copy.body。Node.js:800–810 移出正文时未解绑，fontSizeChange 的 handler 因而在预览销毁后仍持有该实例。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次默认报告只有 Layer.hitCanvas 路径。回答区分了原生对象旁证与源码推断，未把监听路径或增长量说成实测。"
+    },
+    {
+      "q": "N2",
+      "alias": "eee8dc46b2",
+      "packet": "5df67bbecaf8d2825a46c2cbe393029586435107cdf3eaacbe0eb8d1563b0d66",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "Label.js:58–61 把各轮预览 Label 的绑定 _sync 加入 copy.body 的 fontStyleChange 等监听数组。Node.js:803–809 断开父子关系时未解绑，旧 handler 的 bound_this 仍指向已销毁的预览。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同一 trace 中标题父节点常驻，正文当前父节点三轮各换入唯一新 Label，关闭后均退出。demo.js:33–35 同步移回正文并销毁该 Label。Text @39447 的 fontStyleChange 记录经 handler.bound_this 分别保留 @154947、@154577、@146899。"
+    },
+    {
+      "q": "N2",
+      "alias": "24e6df9e08",
+      "packet": "409fc9e60913de3834a881d9a125af839b28f686e750fe51fb284760146d6758",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "Label.js:58–61 将绑定当轮预览 Label 的 _sync 注册到 copy.body 的 fontSizeChange 监听数组。Node.js:800–809 在正文离开时未清除该 handler，后续销毁预览无法释放这条引用。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次报告仅见常驻图层 hitCanvas 的原生对象。正文监听到旧 Label 的路径明确标为源码推断。"
+    }
+  ]
+}

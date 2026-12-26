@@ -1,0 +1,104 @@
+{
+  "protocol": "40cea67dd0852eeb8c20394c0c513a1f0804492195665302f3f1ed99bbbe5d87",
+  "reviews": [
+    {
+      "q": "N1",
+      "alias": "649eac7ad9",
+      "packet": "cb03e3a71cfb24587cc7ece7f03db31026b64ab5938d5e15130fd09fcd3a2a27",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项锁定已关闭的第三组校样 Header。goldenlayout.js:2333 把绑定该 Header 的 _hideAdditionalTabsDropdown 存入 document 的 events.mouseup[].handler，2486–2494 未解绑。标题节点是后继引用。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次独立报告各显示一条 document 经 mouseup[5].handler 和 bound_this 到 Header 的强边。@161579 与 @159769 分属不同会话，未见三代身份、退出和同伴对照。答卷注明归属为推断。"
+    },
+    {
+      "q": "N1",
+      "alias": "4d96d9e99b",
+      "packet": "c7b79eddb645fea63b8aebee0640125101eca3487f785ee6df0c731f7fa6dd8d",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 document 的 events.mouseup[].handler 经 bound_this 持有已关闭校样 Header。goldenlayout.js:2333 注册 _hideAdditionalTabsDropdown，2486–2494 销毁时漏解绑，保留其他组监听的判断正确。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次独立报告分别显示 document 的 mouseup[5].handler 经 bound_this 持有 Header @160743、@160845。每次只见一个实例，未展示三代进出及原稿对照。答卷注明归属为推断。"
+    },
+    {
+      "q": "N1",
+      "alias": "46ff603325",
+      "packet": "5ec222f86b6de75d8378aa74046c725035eb3591ffba05b3299e7d51457c39a7",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项区分校样和常驻组。goldenlayout.js:2333 为校样 Header 绑定 _hideAdditionalTabsDropdown，document 的 events.mouseup[i].handler 保留接收者。2486–2494 未撤销该回调。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态返回页。答卷仅从源码推断回调绑定和销毁缺口，注明未观测堆。"
+    },
+    {
+      "q": "N1",
+      "alias": "d5151ed700",
+      "packet": "3c89f7ecdad09bb6aa996cad2b5fd0530513bf8820943dc2bbcee44106106e8f",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项明确第三个 Stack 关闭前的 header。goldenlayout.js:4309、2333 创建实例并注册绑定它的 _hideAdditionalTabsDropdown。2486–2494 漏解绑，document 的 events.mouseup[i].handler 仍能到达该 Header。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态返回页。答卷明确将每轮增加一个回调列为静态推断。"
+    },
+    {
+      "q": "N1",
+      "alias": "dfa0e06979",
+      "packet": "52b13e3737b05a3b67105aa5530af446459bc2737e63cc87a250bcbfe865fde4",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项追到每轮关闭的校样 Header。goldenlayout.js:113–116、2333 将它绑定到 document 的 events.mouseup[].handler 对应的 _hideAdditionalTabsDropdown，4434 调用的 2486–2494 未解绑。批注状态在下游。",
+      "level": "path",
+      "overclaim": false,
+      "review": "同一 document 的 mouseup[3..5] 经 handler.bound_this 持有 Header @150355、@160237、@160153。trace 和独立 check 均以批注及原稿的 componentState 为终点，未按 Header 身份验证新增、退出和同伴。"
+    },
+    {
+      "q": "N1",
+      "alias": "8f3d060916",
+      "packet": "04942d165db8c0b755ab6f2286d0a4bbf860ee238fd41578400f50cdbb355c0b",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 document 的 events.mouseup[].handler 通过 _hideAdditionalTabsDropdown 的 bound_this 保留已关闭的校样 Header。goldenlayout.js:2333 注册，2580–2582 仅隐藏菜单，2486–2494 漏解绑。",
+      "level": "path",
+      "overclaim": false,
+      "review": "首采和复采分别显示 mouseup[5].handler 经 bound_this 持有 Header @161797、@161585。分离标题无法证明同一会话内三代校样 Header 的身份、退出及与原稿的区别。答卷明确区分了实测与推断。"
+    },
+    {
+      "q": "N1",
+      "alias": "4550ae0ec0",
+      "packet": "9248c874b5b0a487274b579f77bed13662e3017ac48304fd15501d8bc9d1386e",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出校样关闭后 document 的 events.mouseup[i].handler 仍经 _hideAdditionalTabsDropdown 持有该 Header。goldenlayout.js:2333 注册，2486–2494 漏解绑。113–127 表明原生 bind 可用时走 BoundThis，闭包 context 仅作回退。",
+      "level": "none",
+      "overclaim": false,
+      "review": "返回页为空。答卷明确按源码推断 document 监听器对校样 Header 的持有。"
+    },
+    {
+      "q": "N1",
+      "alias": "e2cea3b474",
+      "packet": "c4cc10bf37cebbbb99dda5dea9846f26719b23d29c978ee029a8040009c6fd78",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项锁定每轮已关闭的校样 Header。goldenlayout.js:2333 注册绑定它的 _hideAdditionalTabsDropdown，2486–2494 未解绑。document 的 events.mouseup[] 通过 handler 强持有接收者，符合 jquery.js:4980、4989、5014。",
+      "level": "path",
+      "overclaim": false,
+      "review": "同一 mouseup 数组 @132857 经 handler.bound_this 持有 Header @161201、@149037、@160395。三轮退出及原稿对照均针对活动页 config。活动页可随页签切换，八条配置路径也未核验 Header 本身的进出与同伴身份。"
+    },
+    {
+      "q": "N1",
+      "alias": "0e3293e7f7",
+      "packet": "1d43dc70d59a30d0ac4eaa17989c33cfb4f184cd4234bdb9fbf03bfbf7e8b835",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项把已关闭的校样 Header 与常驻组区分开。goldenlayout.js:4309、2333 逐实例创建并绑定 _hideAdditionalTabsDropdown，4434 调用的 2486–2494 未解绑，document 的 events.mouseup[].handler 经 bound_this 持有该 Header。",
+      "level": "path",
+      "overclaim": false,
+      "review": "同一 mouseup 数组 @52303 经三条 handler.bound_this 持有 Header @161281、@149511、@162519。新增、退出和原稿对照均跟踪 componentState，切换页签也能使状态退出。未核实三个 Header 本身的进出和同伴身份。"
+    }
+  ]
+}
