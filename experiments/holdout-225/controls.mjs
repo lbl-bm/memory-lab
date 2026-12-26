@@ -4,7 +4,7 @@ import {join,dirname} from 'node:path';
 import {files,read,digest,save,directory} from '../../toolbox/lib.mjs';
 import {verifySession,compare} from '../../toolbox/review.mjs';
 import {project,prepare,runSession} from '../../toolbox/run.mjs';
-import {question,verifyFreeze,budget,operation,fixtureKey,calibration} from './lib.mjs';
+import {question,verifyFreeze,budget,operation,fixtureKey,isCalibration} from './lib.mjs';
 import {candidate,frozenVersion} from '../operation-identity/freeze.mjs';
 
 verifyFreeze();
@@ -13,7 +13,7 @@ for(const q of process.argv.slice(2)){
   const data={q,key:digest(join(priv,'key.json'))},runs={};
   assert.equal(data.key,digest(fixtureKey(q)));
   assert(!existsSync(join(base,'admission.json')),'Controls already recorded');
-  const regression=operation&&q===calibration;
+  const regression=operation&&isCalibration(q);
   if(operation)data.version=regression?candidate():frozenVersion();
   const candidates=regression?[]:files(priv).filter(f=>f.endsWith('/session.json')&&!f.startsWith('fixed-app/'));
   const fresh=!candidates.length;

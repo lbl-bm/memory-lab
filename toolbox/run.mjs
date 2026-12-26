@@ -55,6 +55,7 @@ export async function prepare(p,probe) {
 
 async function observe(page,scenario,role) {
   if (!scenario.subject) return;
+  if (scenario.joint) return page.evaluate(scenario.subject,role);
   const handle=await page.evaluateHandle(scenario.subject,role==='retired'||role==='warmup'?'opened':'peer');
   try {
     await page.evaluate(({value,role})=>{
@@ -258,6 +259,7 @@ export async function runSession(prepared,mode,parent,expectedChrome) {
     assert(report.temporaryProfileRemoved && report.browserMs<=policy.sessionMs,'Browser cleanup or deadline failed');
     report.stage='audit';
     report.facts=end.facts;
+    if (prepared.scenario.joint) report.related=end.related;
     report.dom=end.dom;
     report.shots=meta.shots;
     report.probe=review(end,prepared.app);

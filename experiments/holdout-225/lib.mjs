@@ -8,9 +8,11 @@ import {checkCandidate,frozenVersion} from '../operation-identity/freeze.mjs';
 
 const study=process.env.MEMORY_LAB_STUDY;
 const next=study==='evidence-next';
-export const ownership=study==='ownership';
+export const joint=study==='joint';
+export const ownership=joint||study==='ownership';
 export const operation=ownership||study==='operation-identity';
 export const calibration=ownership?'W0':'E1';
+export const isCalibration=q=>joint?/^R[12]$/.test(q):q===calibration;
 export const here=next||operation?join(import.meta.dirname,'..',study):import.meta.dirname;
 export const base=join(root,'runs',next||operation?study:'holdout');
 const original=read(join(import.meta.dirname,'../oss-three/budget.json'));
@@ -35,12 +37,12 @@ export function ticket(id){
   return join(base,'desks',id);
 }
 export function question(q,{archive=false}={}){
-  assert.match(q,ownership?/^W[012]$/:operation?/^(E1|N1|N2)$/:next?/^H1$/:/^(E1|T1|X1)$/);
+  assert.match(q,joint?/^[RJ][12]$/:ownership?/^W[012]$/:operation?/^(E1|N1|N2)$/:next?/^H1$/:/^(E1|T1|X1)$/);
   const dir=join(base,q);
   if(operation){
     const admission=join(dir,'admission.json');
     const version=existsSync(admission)?read(admission).version:null;
-    if(q===calibration){
+    if(isCalibration(q)){
       if(version!==null)checkCandidate(version,archive);
     }else{
       const frozen=frozenVersion();
@@ -50,6 +52,7 @@ export function question(q,{archive=false}={}){
   return dir;
 }
 export function fixtureKey(q){
+  if(joint&&isCalibration(q))return join(here,'../ownership/fixtures','W'+q[1],'private/key.json');
   if(ownership&&q===calibration)return join(here,'../operation-identity/fixtures/N1/private/key.json');
   return join(operation&&q==='E1'?import.meta.dirname:here,'fixtures',q,'private/key.json');
 }

@@ -28,18 +28,19 @@ export function verifySession(dir) {
   assert.equal(r.reopen,'checked');
   assert.equal(r.behavior.filter(x=>x==='peer').length,r.peer==='checked'?6:0);
   for(const hook of ['action','back']) assert.equal(r.behavior.filter(action=>action===hook).length,5);
-  const targets=r.facts.filter(x=>x.role==='retired');
-  if (r.facts.length) {
+  for(const facts of [r.facts,r.related??[]]) {
+    if(!facts.length)continue;
+    const targets=facts.filter(x=>x.role==='retired');
     assert.deepEqual(targets.map(t=>t.phase),['return-1','return-2','return-3']);
     assert(targets.every(f=>f.ended && typeof f.alive==='boolean'));
-    assert.equal(r.facts.filter(t=>t.role==='warmup').length,1);
-    const peers=r.facts.filter(t=>t.role==='companion');
+    assert.equal(facts.filter(t=>t.role==='warmup').length,1);
+    const peers=facts.filter(t=>t.role==='companion');
     assert.equal(peers.length,r.peer==='checked'?1:0);
     assert(peers.every(x=>!x.ended && x.alive));
-    assert.equal(r.facts.length,4+peers.length);
-    assert.equal(new Set(r.facts.map(t=>t.label)).size,r.facts.length);
+    assert.equal(facts.length,4+peers.length);
+    assert.equal(new Set(facts.map(t=>t.label)).size,facts.length);
   }
-  const all=[...r.facts,...r.dom.flatMap(g=>g.slots)];
+  const all=[...r.facts,...r.related??[],...r.dom.flatMap(g=>g.slots)];
   assert.equal(new Set(all.map(t=>t.slot)).size,all.length);
   const probe=['combined','probe'].includes(r.mode);
   assert.equal(!!r.probe,probe);

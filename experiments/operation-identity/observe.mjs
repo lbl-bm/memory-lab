@@ -32,7 +32,7 @@ export function install(spec) {
   }
   function select(companion=false,filter=true){
     const services=globalThis.lab.services();
-    let left=4096;
+    let left=spec.also?2048:4096;
     function resolve(path,keys){
       const found=new Set();
       function visit(v,i,map){

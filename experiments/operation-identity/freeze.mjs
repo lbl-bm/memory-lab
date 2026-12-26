@@ -4,8 +4,9 @@ import {existsSync} from 'node:fs';
 import {join} from 'node:path';
 import {buildInfo,fingerprint,read,root,save} from '../../toolbox/lib.mjs';
 
-const ownership=process.env.MEMORY_LAB_STUDY==='ownership';
-const here=ownership?join(import.meta.dirname,'../ownership'):import.meta.dirname;
+const study=process.env.MEMORY_LAB_STUDY;
+const joint=study==='joint',ownership=joint||study==='ownership';
+const here=ownership?join(import.meta.dirname,'..',study):import.meta.dirname;
 const file=join(here,'frozen.json');
 const scripts=[
   'experiments/operation-identity/observe.mjs','experiments/operation-identity/study.mjs',
@@ -18,9 +19,12 @@ const scripts=[
 ];
 if(ownership)scripts.push('tools/ownership.mjs','experiments/ownership/study.mjs',
   'experiments/ownership/protocol.md','experiments/ownership/locator.md');
+if(joint)scripts.push('experiments/joint/study.mjs','experiments/joint/observe.mjs','experiments/joint/binding.mjs',
+  'experiments/joint/protocol.md','experiments/joint/locator.md');
 const paths=['src','toolbox','experiments/oss-three','experiments/memlab-route',...scripts,
   'experiments/operation-identity/budget.json','package.json','pnpm-lock.yaml'];
 if(ownership)paths.push('experiments/ownership/budget.json');
+if(joint)paths.push('experiments/joint/budget.json');
 const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'utf8',windowsHide:true}).trim();
 function objects(commit){
   assert.match(commit,/^[0-9a-f]{40}$/);
@@ -62,12 +66,13 @@ export function checkCandidate(version,archive){
 export function freeze(){
   assert.equal(git('status','--porcelain'),'','Commit all changes before freezing');
   const version=snapshot();
-  if(ownership){
-    const report=read(join(here,'w0-results.json'));
+  for(const id of joint?['R1','R2']:ownership?['W0']:[]){
+    const report=read(join(here,id.toLowerCase()+'-results.json'));
     const [calibration]=report.studies;
-    assert.deepEqual(report.passed,['W0']);
-    assert(calibration.id==='W0'&&calibration.gate&&!calibration.version.dirty);
+    assert.deepEqual(report.passed,[id]);
+    assert(calibration.id===id&&calibration.gate&&!calibration.version.dirty);
     checkCandidate(calibration.version,false);
+    if(joint)assert.deepEqual(objects(calibration.version.commit),objects(version.commit));
   }
   save(file,{...version,objects:objects(version.commit)});
   console.log('Frozen',frozenVersion().commit,version.tool,version.implementation);

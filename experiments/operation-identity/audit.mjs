@@ -2,14 +2,14 @@
 import assert from 'node:assert/strict';
 import {existsSync,readFileSync} from 'node:fs';
 import {basename,join} from 'node:path';
-import {hash} from '../../src/config.mjs';
+import {members} from '../joint/binding.mjs';
 import {digest,read,save} from '../../toolbox/lib.mjs';
 import {policy,prepare,project,runSession} from '../../toolbox/run.mjs';
 import {compare,verifySession} from '../../toolbox/review.mjs';
 import {install} from './observe.mjs';
 
-if(process.env.MEMORY_LAB_STUDY!=='ownership')process.env.MEMORY_LAB_STUDY='operation-identity';
-const {budget,question,ticket,verifyFreeze}=await import('../holdout-225/lib.mjs');
+if(!['ownership','joint'].includes(process.env.MEMORY_LAB_STUDY))process.env.MEMORY_LAB_STUDY='operation-identity';
+const {budget,question,ticket,verifyFreeze,joint}=await import('../holdout-225/lib.mjs');
 verifyFreeze();
 assert.equal(policy.mode,budget.mode);
 const q=process.argv[2],dir=question(q),output=join(dir,'audit.json');
@@ -35,11 +35,16 @@ for(const [alias,{id,sha}] of Object.entries(index)){
     const source=verifySession(session);
     assert.equal(source.chrome,budget.chrome);
     assert.equal(source.project.scriptHash,controls.old.script);
-    const {paths,skip,...spec}=selection;
-    const key=hash(JSON.stringify(spec,(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)
-      ?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v));
-    if(!declarations.has(key))declarations.set(key,{spec,sources:[]});
-    declarations.get(key).sources.push({alias,op,sha:receipt.sha});
+    for(const {member,spec,specSha} of members(selection)){
+      if(member&&!joint)continue;
+      const item=member?receipt.also:receipt;
+      if(joint&&(item?.reason||item?.operation?.length!==policy.cycles+1)){
+        skipped.push({alias,op,member,reason:'incomplete-declaration'});
+        continue;
+      }
+      if(!declarations.has(specSha))declarations.set(specSha,{spec,sources:[]});
+      declarations.get(specSha).sources.push({alias,op,sha:receipt.sha,member:joint?member:undefined});
+    }
   }
 }
 

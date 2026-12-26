@@ -5,7 +5,7 @@ import {hash} from '../../src/config.mjs';
 import {read,save,inside,digest} from '../../toolbox/lib.mjs';
 import {text} from '../agent-blind/study.mjs';
 import {display} from '../agent-blind/materials.mjs';
-import {question,ticket,budget,operation,ownership} from './lib.mjs';
+import {question,ticket,budget,operation,ownership,joint} from './lib.mjs';
 
 const now=Date.now(),[id,op]=process.argv.slice(2);
 const stop=s=>{console.log(s);process.exit();};
@@ -37,6 +37,7 @@ const menu=[
  '另有 Memory Lab。请自己选观察对象，提出并实际核验至少两条相互竞争的引用路径。services {q?} 查全量服务编号，按字母排序，无预选。编号区分大小写，取应用 lab.services() 的键。',
  'trace {opened:[服务编号,属性,...],peer?:[...]} 最多一次，按你选择的对象以弱引用跟踪。返回三次关闭后的存活、到根的实际保留路径。未出现不等于不存在。可在 check 前使用。耗时约一分钟。',
  'check {opened:[...],peer?:[...],paths:[[服务编号,字段,...],...]} 最多一次，独立新会话，核对具体路径终点是否与旧实例或同伴严格相同。在报告中记录你的核验结果。可与 trace 选择不同对象，耗时约十秒。',
+ ...(joint?['trace 和 check 可同时选两个对象。用 also:{opened:[...],peer:[...],...} 写第二套独立选择，两套平分选择预算。两者共用 8 条 paths。可加 link:[字段,...] 验证主对象沿自有数据字段能否到达第二个对象。links.round=-1 是同伴。单条路径不支持或某个选择失败时，其他结果仍有效。']:[]),
  ...(operation?[
  ...(ownership?[
  '先根据源码判断哪个实例的生命周期应结束、谁应解除哪条边。trace 的 opened 和 peer 请直接指向该实例及其同类同伴。能辨认它的附属数据、当前内容、绑定方法等可以换掉或被复用，观察这些对象不能代替观察实例本身。',
@@ -95,7 +96,7 @@ async function data(){
           return {phase:t.phase,status:x.status,id:x.id,path:x.path?.map(n=>[n.id,n.name,n.to?.type,n.to?.name])};
         }):undefined;
         output={facts,operation:receipt.operation,checks:receipt.checks,paths,peerBehavior:r.peer,reopen:r.reopen,strict:receipt.strict,
-          shutdownErrors:receipt.consoleErrors,ms:receipt.elapsedMs};
+          also:receipt.also,links:receipt.links,reason:receipt.reason,shutdownErrors:receipt.consoleErrors,ms:receipt.elapsedMs};
       }
     }catch(e){save(join(dir,'failure.json'),{message:String(e).slice(0,250)});output={status:'unavailable',reason:'input or runtime failure'};}
     save(f,output);return output;

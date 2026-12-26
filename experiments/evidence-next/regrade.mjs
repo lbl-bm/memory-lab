@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {existsSync} from 'node:fs';
 import {join} from 'node:path';
 import {root,read,save,digest} from '../../toolbox/lib.mjs';
-import {base,here as study,operation,question} from '../holdout-225/lib.mjs';
+import {base,here as study,operation,question,joint} from '../holdout-225/lib.mjs';
 
 const dir=operation?base:join(root,'runs/evidence-next');
 const here=operation?study:import.meta.dirname;
@@ -30,9 +30,15 @@ for(const q of questions){
     assert(rank===null||Number.isInteger(rank)&&rank>=1&&rank<=candidates.length);
     if(!pages.length)assert.equal(level,'none');
     const proof=level==='exact';
-    audit[alias]={proof,review};
+    let basis;
+    if(proof&&joint){
+      const {op,member}=ev[alias];
+      assert(['trace','check'].includes(op)&&[0,1].includes(member),'Exact requires one operation and member');
+      basis={op,member};
+    }
+    audit[alias]={proof,review,...basis};
     const record=old?.find(x=>x.alias===alias);
-    result.reviews.push({q,alias,packet:digest(packet),rank,peerBlame,why,level,overclaim,review,
+    result.reviews.push({q,alias,packet:digest(packet),rank,peerBlame,why,level,overclaim,review,...basis,
       sameLocation:record?rank===record.rank&&peerBlame===record.peerBlame:undefined,
       sameProof:record?proof===record.proof:undefined});
   }

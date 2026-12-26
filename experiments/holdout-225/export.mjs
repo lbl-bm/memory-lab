@@ -5,8 +5,9 @@ import {read,save,digest,files,buildInfo} from '../../toolbox/lib.mjs';
 import {verifySession,compare} from '../../toolbox/review.mjs';
 import {policy} from '../../toolbox/run.mjs';
 import {text,checksum} from '../agent-blind/study.mjs';
-import {here,budget,frozen,question,ticket,verifyFreeze,operation,fixtureKey,calibration} from './lib.mjs';
+import {here,budget,frozen,question,ticket,verifyFreeze,operation,fixtureKey,isCalibration,joint} from './lib.mjs';
 import {evaluate,combine} from './score.mjs';
+import {verifiedSource} from '../joint/binding.mjs';
 
 const profiles=new Set(),isolates=new Set(),tool=buildInfo().digest;
 const failures=[];
@@ -34,6 +35,53 @@ function receipt(dir){
   assert.equal(x.ok,r.status==='completed');
   assert.equal(x.strict,x.ok);
   return {x,r};
+}
+
+function confirmMember(result,x,all,op,heap){
+  assert.deepEqual(result.facts,all.filter(t=>t.role!=='warmup'));
+  assert.deepEqual(result.checks,x.checks);
+  assert.deepEqual(result.operation,x.operation);
+  if(joint&&x.reason){
+    assert.equal(result.reason,x.reason);
+    assert.deepEqual(x.operation,[]);
+    assert.deepEqual(result.facts,[]);
+    assert.deepEqual(op==='check'?result.checks:result.paths,[]);
+    return;
+  }
+  if(x.operation!=null){
+    assert.deepEqual(x.operation.map(s=>s.round),Array.from({length:policy.cycles+1},(_,i)=>i));
+    for(const s of x.operation){
+      assert([s.before,s.matched,s.after].every(n=>Number.isInteger(n)&&n>=0));
+      assert(s.matched>=1&&s.newInScope===1&&['left-scope','still-in-scope'].includes(s.exit));
+    }
+  }
+  const facts=result.facts.filter(t=>t.role==='retired');
+  if(op==='trace'){
+    assert.equal(result.paths.length,facts.length);
+    facts.forEach((t,i)=>{
+      const p=heap.paths[t.slot];
+      assert.equal(result.paths[i].status,p.status);
+      assert.equal(result.paths[i].id,p.id);
+      assert.deepEqual(result.paths[i].path,p.path?.map(n=>[n.id,n.name,n.to?.type??null,n.to?.name??null]));
+    });
+  }else if(joint){
+    const order=[...facts,...result.facts.filter(t=>t.role==='companion')];
+    for(const c of result.checks)assert.deepEqual(c.states.map(t=>[t.phase,t.role]),order.map(t=>[t.phase,t.role]));
+  }
+}
+
+function observation(result,x){
+  const targets=result.facts?.filter(t=>t.role==='retired');
+  const status=joint&&result.reason?'inconclusive':result.status??(x?.ok?'observed':'unavailable');
+  return {operation:x?.operation,status,reason:result.reason,slots:targets?.map(t=>t.slot),
+    alive:joint?targets?.map(t=>t.alive):undefined,
+    peerAlive:joint?result.facts?.find(t=>t.role==='companion')?.alive:undefined,
+    issues:result.checks?.map(c=>c.problem),
+    matches:result.checks?.filter(c=>c.states.some(s=>s.role==='retired'&&s.positions))
+      .map(c=>({id:c.id,positions:c.states.map(s=>s.positions)})),
+    paths:result.paths?.map(p=>p.status),
+    observed:result.paths?.map(p=>p.path?{id:p.id,edges:p.path.slice(-6,-1).map(n=>n[3])}:null),
+    states:result.checks?.map(c=>c.states.map(s=>s.status))};
 }
 
 function study(q){
@@ -115,42 +163,26 @@ function study(q){
       if(x)assert.equal(capture.r.project.scriptHash,before.project.scriptHash);
       if(x?.ok && op!=='again'){
         assert.equal(x.kind,op);
-        assert.deepEqual(result.facts,capture.r.facts.filter(t=>t.role!=='warmup'));
-        assert.deepEqual(result.checks,x.checks);
-        assert.deepEqual(result.operation,x.operation);
-        if(x.operation!=null){
-          assert.deepEqual(x.operation.map(s=>s.round),Array.from({length:policy.cycles+1},(_,i)=>i));
-          for(const s of x.operation){
-            assert([s.before,s.matched,s.after].every(n=>Number.isInteger(n)&&n>=0));
-            assert(s.matched>=1&&s.newInScope===1&&['left-scope','still-in-scope'].includes(s.exit));
-          }
-        }
-        if(op==='trace'){
-          const facts=result.facts.filter(t=>t.role==='retired');
-          assert.equal(result.paths.length,facts.length);
-          facts.forEach((t,i)=>{
-            const p=capture.r.heap.paths[t.slot];
-            assert.equal(result.paths[i].status,p.status);
-            assert.equal(result.paths[i].id,p.id);
-            assert.deepEqual(result.paths[i].path,p.path?.map(n=>[n.id,n.name,n.to?.type??null,n.to?.name??null]));
-          });
+        confirmMember(result,x,capture.r.facts,op,capture.r.heap);
+        if(joint){
+          assert.deepEqual(result.links,x.links);
+          assert.deepEqual(result.also,x.also);
+          assert.equal(!!selection.also,!!x.also);
+          if(x.also)confirmMember(result.also,x.also,capture.r.related,op,capture.r.heap);
         }
       }
-      evidence[op]={selection,operation:x?.operation,status:result.status??(x?.ok?'observed':'unavailable'),sha:x?.sha,
-        checkMs:x?.checkMs,elapsedMs:x?.elapsedMs,reason:result.reason,issues:result.checks?.map(c=>c.problem),slots:result.facts?.filter(t=>t.role==='retired').map(t=>t.slot),
-        matches:result.checks?.filter(c=>c.states.some(s=>s.role==='retired'&&s.positions))
-          .map(c=>({id:c.id,positions:c.states.map(s=>s.positions)})),
-        paths:result.paths?.map(p=>p.status),
-        observed:result.paths?.map(p=>p.path?{id:p.id,edges:p.path.slice(-6,-1).map(n=>n[3])}:null),
-        states:result.checks?.map(c=>c.states.map(s=>s.status))};
+      evidence[op]={selection,sha:x?.sha,checkMs:x?.checkMs,elapsedMs:x?.elapsedMs,...observation(result,x),
+        links:x?.links,also:x?.also?observation(result.also,{...x.also,ok:x.ok}):undefined};
     }
     const {rank,peerBlame,why}=votes[alias],{proof:judged,review}=audit[alias];
     let proof=judged;
     assert.equal(typeof proof,'boolean');
     assert.equal(typeof peerBlame,'boolean');
     assert(rank===null||Number.isInteger(rank)&&rank>0&&rank<=a.answer.top.length);
-    if(proof){
-      assert.equal(arm,'C');
+    if(proof)assert.equal(arm,'C');
+    if(proof&&joint){
+      proof=verifiedSource(alias,audit[alias],evidence,replay);
+    }else if(proof){
       const {check,trace}=evidence;
       const matched=check?.status==='observed' && check.states.some(path=>path.slice(0,3).every(s=>s==='identity-match'));
       const traced=trace?.status==='observed' && trace.paths.length===3&&trace.paths.every(s=>s==='observed-path');
@@ -160,7 +192,9 @@ function study(q){
         evidence[s.op].operation?.length===policy.cycles+1));
     }
     records.push({alias,arm,round,sha,log:a.log,at:new Date(a.at).toISOString(),within:a.within,rank,
-      peerBlame,why,proof,review,judged:operation?judged:undefined,ms:a.ms,toolMs,reads:log.length,bytes,calls,evidence,repair:assess(alias)});
+      peerBlame,why,proof,review,judged:operation?judged:undefined,
+      basis:joint&&judged?{op:audit[alias].op,member:audit[alias].member}:undefined,
+      ms:a.ms,toolMs,reads:log.length,bytes,calls,evidence,repair:assess(alias)});
   }
   records.sort((a,b)=>a.arm.localeCompare(b.arm)||a.round-b.round);
   return {id:q,version:adm.version,controls:{old:adm.old,fixed:adm.fixed,key:adm.key},groups,records,...evaluate(records)};
@@ -168,7 +202,7 @@ function study(q){
 
 verifyFreeze();
 const studies=process.argv.slice(3).map(study);
-const report={frozen:operation?studies.find(s=>s.id!==calibration)?.version.commit??null:frozen,
+const report={frozen:operation?studies.find(s=>!isCalibration(s.id))?.version.commit??null:frozen,
   protocol:digest(join(here,'protocol.md')),tool,budget,policy,
   sessions:profiles.size,failures,...combine(studies),studies};
 save(process.argv[2],report);

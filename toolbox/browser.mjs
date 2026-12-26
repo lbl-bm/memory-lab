@@ -5,7 +5,7 @@ import { ownershipObserver, nativeBudget } from '../src/ownership-observer.mjs';
 import { installResourceObserver } from '../src/resource-observer.mjs';
 
 export function install(instrument) {
-  const refs=[], facts=[], dom=[];
+  const refs=[], facts=[], dom=[], related=[];
   const known=new WeakSet();
   let prior, phase='setup', peer, reads=0;
   const meter=instrument ? observationMeter() : null;
@@ -31,13 +31,14 @@ export function install(instrument) {
     known.add(value);
     return refs.push(new WeakRef(value))-1;
   };
-  function watch(value,role) {
+  function watch(value,role,member=0) {
     const slot=id(value);
     const label=role==='companion'?'peer':phase;
     const objectId=observer?.trackObject(value,label);
     if (writes && (!objectId || !writes.watch(value,objectId,label))) throw Error('probe-enrollment-failed');
-    facts.push({slot,label,role,phase,objectId,ended:false});
-    if (role==='companion') peer=slot;
+    (member?related:facts).push({slot,label,role,phase,objectId,ended:false});
+    if (!member && role==='companion') peer=slot;
+    return slot;
   }
   function elements() {
     const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_ELEMENT);
@@ -51,6 +52,7 @@ export function install(instrument) {
   globalThis.__mlSession={
     phase(value) { phase=value; meter?.phase(value); },
     watch,
+    withdraw(member) { (member?related:facts).length=0; },
     confirm(value) { if (!value || refs[peer]?.deref()!==value) throw Error('companion-replaced'); },
     before() {
       if (!refs.length) id(document);
@@ -65,7 +67,7 @@ export function install(instrument) {
       dom.push({phase,slots,found:added?.length??null,limited:!added || added.length>8});
     },
     closed() {
-      for (const f of facts) if (f.phase===phase && f.role!=='companion') f.ended=true;
+      for (const f of [...facts,...related]) if (f.phase===phase && f.role!=='companion') f.ended=true;
       for (const row of dom.at(-1).slots) {
         const n=refs[row.slot].deref();
         row.detached=n ? !n.isConnected : null;
@@ -76,7 +78,7 @@ export function install(instrument) {
       // Read weak references once after the final collection. No reopen
       // business checks or CDP handle lookups until this boundary is closed.
       const alive=refs.map(ref=>!!ref.deref());
-      for (const f of facts) f.alive=alive[f.slot];
+      for (const f of [...facts,...related]) f.alive=alive[f.slot];
       for (const round of dom) for (const n of round.slots) {
         n.alive=alive[n.slot];
         n.connected=n.alive?refs[n.slot].deref().isConnected:null;
@@ -90,7 +92,7 @@ export function install(instrument) {
           report:{resources:resources.length,events:events.length,objects:objects.length}};
         delete globalThis.__mlWrites;
       }
-      return {facts,dom,alive,probe};
+      return {facts,related,dom,alive,probe};
     },
     resolve(keys) {return keys.map(key=>observer.resolve(key));}
   };
