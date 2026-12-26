@@ -1,0 +1,1170 @@
+{
+  "frozen": "192254eedccf8d9cc511cef2972b9130dc8fef6a",
+  "protocol": "572e87b5109693a374aa18c9ef48090e390671c424057f594a105d87c318b225",
+  "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 20,
+  "failures": [],
+  "arms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 107312,
+      "medianToolMs": 0,
+      "medianBuildMs": 179,
+      "medianRetestMs": 5721,
+      "medianEndToEndMs": 113161,
+      "complete": 3
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 144246,
+      "medianToolMs": 19576,
+      "medianBuildMs": 127,
+      "medianRetestMs": 5807,
+      "medianEndToEndMs": 150206,
+      "complete": 3
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 3,
+      "repairs": 3,
+      "medianMs": 157124,
+      "medianToolMs": 21784,
+      "medianBuildMs": 130,
+      "medianRetestMs": 5710,
+      "medianEndToEndMs": 162918,
+      "complete": 3
+    }
+  },
+  "paired": {
+    "B-A": {
+      "medianPairedMs": 47161,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      }
+    },
+    "C-A": {
+      "medianPairedMs": 47858,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    },
+    "C-B": {
+      "medianPairedMs": 2651,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    }
+  },
+  "passed": [
+    "W2"
+  ],
+  "studies": [
+    {
+      "id": "W2",
+      "version": {
+        "commit": "192254eedccf8d9cc511cef2972b9130dc8fef6a",
+        "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+        "implementation": "f5e3fab1b15a9119901716aad87ebee501ceb2b19a1e8bcdc2251d7aed74dc6b",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "cbc61cab178f2a7db33103128b35d8e3d7f2741a",
+          "experiments/evidence-next/regrade.mjs": "395368ab48127178f524ab69feef8bdcb0094777",
+          "experiments/holder-v2/paths.mjs": "fe5fe8610e7673402194c087683ce19316d77cd3",
+          "experiments/holdout-225/assess.mjs": "9bb037492845461ab51038193a0e58b4d79c542a",
+          "experiments/holdout-225/blind.mjs": "412878bbd755a695e891d60a9de092af80b98577",
+          "experiments/holdout-225/controls.mjs": "752905b32210973dd67df6f9781c637a80df9820",
+          "experiments/holdout-225/desk.mjs": "bf45032361ae5438a02dacdd097dba1ff604a296",
+          "experiments/holdout-225/export.mjs": "fcf8bc056b05962e53334ba7324ddfb4d8280a6a",
+          "experiments/holdout-225/lib.mjs": "186966d1bba318887cf213e8c68367cff17819e9",
+          "experiments/holdout-225/run.mjs": "f27609d486816d4f8d74bf974540f9e7dcb51358",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "d6820087169b22541af0f62734702b650b1632eb",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "5094ed69bc3b84de2731c117b62912e5ea775e6b",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "d4417962200a675611c343a021d5f4c4f8d7d6fb",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "a921760e1f809c81dc33cb0706a690b375bccace",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "dbddbe9850c1cec1263148f29c0e4c540e4a0ec3",
+          "tools/ownership.mjs": "ea8c336cb1c18cec3be65335662300429572f424"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "controls/pair-xCmmZY/session-OUGOTY/session.json",
+          "sha": "3e92fb2cacf5336eb93798fb110b26fdc03d61456a0526729a2e2cc09cd84707",
+          "script": "a8689a6046029b518c81811553d1cc4963b146057ae2152bf154618efb030560",
+          "ms": 5740
+        },
+        "fixed": {
+          "file": "controls/pair-xCmmZY/session-nwFDu6/session.json",
+          "sha": "055401e1fc23332aa502c11d12da4e7574a1992d09471c2001fb2cff443efc4f",
+          "script": "e21c21ef3966e6fb15f80674ee9d9218c43387149cd3bcf9515c15cc0e67193d",
+          "ms": 5606
+        },
+        "key": "a7b95a0c0df498a07c968653459806b478049b260648461c81514a3ac91b081d"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-GEimxb",
+          "sha": "f3f8d44444d57d29a39c551a091558b5ad3c6344bb6fbb0de32a8483667094b5",
+          "services": 1,
+          "groups": 0,
+          "cost": 8548
+        },
+        {
+          "round": 2,
+          "session": "session-tZxRuj",
+          "sha": "597f60cdae424c5a29e91acb1e306ad2d5d30c647ae6ed678449fd871c8143a6",
+          "services": 1,
+          "groups": 0,
+          "cost": 9089
+        },
+        {
+          "round": 3,
+          "session": "session-Esyj11",
+          "sha": "27e0a4238f3cab6c5731815345228ede8be0049749a81d0e4b8764959ed761cb",
+          "services": 1,
+          "groups": 0,
+          "cost": 9143
+        }
+      ],
+      "records": [
+        {
+          "alias": "04133684fc",
+          "arm": "A",
+          "round": 1,
+          "sha": "451771f6fedf86e078377dbac12a2979baf29ea462a3f8b40c0ace330d569fac",
+          "log": "491093fe980363f9f8fefe7e4e534a3faf9f0c1afec1f2da981c08e36b2119b2",
+          "at": "2026-12-26T18:03:43.305Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+          "proof": false,
+          "review": "只据源码推断静态数组保留场次，明确未作动态验证。",
+          "judged": false,
+          "ms": 120507,
+          "toolMs": 0,
+          "reads": 17,
+          "bytes": 55939,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5778,
+            "buildMs": 195,
+            "receipt": "5483c4ea4d748a8e196b9faaf801b73a677a834c3605c025ac1b5d98be388ca2",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "0fb1dd6dee1ba16e6f192c93fe5c7fe995ce58062005e037aa100f6d52ee293a"
+          }
+        },
+        {
+          "alias": "39c7a250d0",
+          "arm": "A",
+          "round": 2,
+          "sha": "d5e4f9308137a2f22e12c6fe5d198886bb99282b233cdcc5683599dde1bf7e3b",
+          "log": "56ed0aaf0254db1b1c064fa1fad3868cc787a4b6c429016685ee4fa73f4c04c4",
+          "at": "2026-12-26T18:06:15.077Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。另两项讨论 :8713、:8671 对最后命中场次的暂留，未将常驻画布或标题本身判作泄漏对象。",
+          "proof": false,
+          "review": "无动态返回，静态数组及两个命中字段均标明为源码推断。",
+          "judged": false,
+          "ms": 94519,
+          "toolMs": 0,
+          "reads": 14,
+          "bytes": 34380,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5721,
+            "buildMs": 125,
+            "receipt": "a834d0119e6206c1122565261112da3e402402483de0ae078881dbe0b6bf276f",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "93402dffb1836fb8e539b01cb00b23bd94b86385b6031cca84b0c5785de99177"
+          }
+        },
+        {
+          "alias": "ed9654e1e4",
+          "arm": "A",
+          "round": 3,
+          "sha": "33119fe883b73c1d9291b05e1dad503c682dfe7f96cb005db13f55cac3e7bdd4",
+          "log": "0412077b848ec72852a5cd8c4605e129433b4dadff5aa67096564a8dc773d424",
+          "at": "2026-12-26T18:11:10.439Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+          "proof": false,
+          "review": "无动态返回，明确说明登记与未注销均来自源码分析。",
+          "judged": false,
+          "ms": 107312,
+          "toolMs": 0,
+          "reads": 17,
+          "bytes": 34775,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5670,
+            "buildMs": 179,
+            "receipt": "db57fdfde782f025f7d8a73ed583cf3ed61ab2cb8663844664b539d8b10af120",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "3a06f33b287a6f125616979d9b1a6e1f22258872ab9cc81effe4713e28ce10b4"
+          }
+        },
+        {
+          "alias": "05d1702916",
+          "arm": "B",
+          "round": 1,
+          "sha": "59251b2d147c82750576ce3826d9ae8dbce9c750198f7e12273942524491fd91",
+          "log": "b3de4ccedf0a64bf3faafd47805a8638177fcf33a30c0e8c5782f2344491bee0",
+          "at": "2026-12-26T18:06:22.283Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+          "proof": false,
+          "review": "两次默认报告均为 0 组，未返回目标、同伴或路径。已注明源码推断。",
+          "judged": false,
+          "ms": 144246,
+          "toolMs": 19254,
+          "reads": 20,
+          "bytes": 37824,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "3f0d5ea223f7758f057dd0b00178c57b185aff0b8d90ef125a7ed92e4c7f176c",
+              "elapsedMs": 10065
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5833,
+            "buildMs": 127,
+            "receipt": "6a0925701efd9550c830c36ea1ae05663177cecc6d280d2e8944d50758b3934f",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "b95b86a7f16ca12be7953fd693faa220c39361af50e91629661a558ad19977b1"
+          }
+        },
+        {
+          "alias": "e65e8afc4d",
+          "arm": "B",
+          "round": 2,
+          "sha": "4243a404dd49d6fdae38febc08759dda7c2ec275af9ec19a26a52005cf0f5a91",
+          "log": "4970cd53878de9f307f8850e856229199ac918acc04dc74bcf7fee7a6cfb7809",
+          "at": "2026-12-26T18:08:56.614Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。另两项讨论 :8713、:8671 对最后命中场次的暂留，未将常驻画布或标题本身判作泄漏对象。",
+          "proof": false,
+          "review": "两次默认报告均为 0 组，未提供场次残留路径。明确依据旧源码作判断。",
+          "judged": false,
+          "ms": 142568,
+          "toolMs": 21211,
+          "reads": 17,
+          "bytes": 43292,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "58f8927131f9c8700bfbd40d400e7c54088d68e7463e99970c336b5e64e6384f",
+              "elapsedMs": 11473
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5729,
+            "buildMs": 124,
+            "receipt": "3fad3577116d830768d023ce4aeea799c652fa20ac4f2f195c9295e17b60eb2e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "bab90815fb5dfaa3f2addb8d77d065c7611f08d2ae9bc381bd0fef35b853bf60"
+          }
+        },
+        {
+          "alias": "7698580b89",
+          "arm": "B",
+          "round": 3,
+          "sha": "b9bad24acb91d0a9d3c135dfb4960a7d3f100f64a197f0bf03e0abef589e8b94",
+          "log": "117979922e400f3a5244918562895c2a4a1650d1bb73be8f54d55bf7f22e4ae5",
+          "at": "2026-12-26T18:10:18.910Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。另两项讨论 :8713、:8671 对最后命中场次的暂留，未将常驻画布或标题本身判作泄漏对象。",
+          "proof": false,
+          "review": "两次默认报告均为 0 组，没有实例或引用线索。答卷未声称从堆证实候选。",
+          "judged": false,
+          "ms": 154473,
+          "toolMs": 19576,
+          "reads": 19,
+          "bytes": 31295,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "7aee2741d4d7eb34f562a0b3206b166d2f914cd8a3986575736c0e6f1136db2a",
+              "elapsedMs": 9837
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5807,
+            "buildMs": 177,
+            "receipt": "11af94bfb9526f51da224c04a7e29d02b175788d5cab0e62a846a119d99f8711",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "79c410a256fd33d479e425cada5b6125703727b7798057f16c04f56f4b1ee5ab"
+          }
+        },
+        {
+          "alias": "57941e92ea",
+          "arm": "C",
+          "round": 1,
+          "sha": "7b9d6bc85c538d299c0e17282e21be3e69e13b23a96c66253720a2427cce38fa",
+          "log": "5d292feed6200979b54b8aa2057c7bf795b8b6e83bc5a177cb34446dcfe2b091",
+          "at": "2026-12-26T18:04:59.807Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+          "proof": true,
+          "review": "同次 trace 按坐标和红色选中场次本体，三代各唯一进入并退出 poster._objects 全集，RIVER FEST 持续存活。IText.instances 数组 107281 的下标 2–4 直达 163541、163543、163545。已披露 check 失败。",
+          "judged": true,
+          "ms": 168365,
+          "toolMs": 29773,
+          "reads": 20,
+          "bytes": 32351,
+          "calls": [
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "left": 80,
+                  "fill": "#b63c25"
+                },
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peerWhere": {
+                  "top": 62,
+                  "left": 80,
+                  "text": "RIVER FEST"
+                }
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "58697da5398a9854b3e962b9fdd728310522f9eaa9a37d88e4d3fa7a7d5d1a88",
+              "elapsedMs": 20195,
+              "slots": [
+                2,
+                3,
+                4
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 163541,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "2"
+                  ]
+                },
+                {
+                  "id": 163543,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "3"
+                  ]
+                },
+                {
+                  "id": 163545,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "4"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "left": 80,
+                  "fill": "#b63c25"
+                },
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peerWhere": {
+                  "top": 62,
+                  "left": 80,
+                  "text": "RIVER FEST"
+                },
+                "paths": [
+                  [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "@base",
+                    "constructor",
+                    "instances",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "_objects",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "_activeObject"
+                  ],
+                  [
+                    "poster",
+                    "relatedTarget"
+                  ],
+                  [
+                    "poster",
+                    "_hoveredTarget"
+                  ],
+                  [
+                    "poster",
+                    "_currentTransform",
+                    "target"
+                  ],
+                  [
+                    "poster",
+                    "_activeGroup",
+                    "_objects",
+                    "@items"
+                  ]
+                ]
+              },
+              "status": "unavailable",
+              "reason": "input or runtime failure"
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5710,
+            "buildMs": 130,
+            "receipt": "d96db36da00c339206d580591332bd0b24b1d39b2c6db8d5544c2c264d2aef53",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "2863e1065dc9be7c47cf42e92b2ead0f4db3d10162f7638620534925f7afd1ed"
+          }
+        },
+        {
+          "alias": "f076495e84",
+          "arm": "C",
+          "round": 2,
+          "sha": "8f656d87deb6b53f8d9459fe7a2721f5b2655e497731eac73f11adb7f6755722",
+          "log": "a02ab54a5ecca3f17ac1afeaa36c3a431a73361f46050ba90263b3824d862da4",
+          "at": "2026-12-26T18:07:24.358Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+          "proof": true,
+          "review": "同次 trace 以 top 和红色识别三代场次本体，各唯一进入并退出 poster._objects 全集，区分常驻 RIVER FEST。IText.instances 数组 95793 的下标 2–4 直达 159761、159763、153305。已披露 check 失败。",
+          "judged": true,
+          "ms": 131597,
+          "toolMs": 21784,
+          "reads": 17,
+          "bytes": 40353,
+          "calls": [
+            "check",
+            "services",
+            "trace",
+            "mem"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "fill": "#b63c25"
+                },
+                "peerWhere": {
+                  "text": "RIVER FEST",
+                  "top": 62
+                },
+                "paths": [
+                  [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "@base",
+                    "constructor",
+                    "instances",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "_hoveredTarget"
+                  ],
+                  [
+                    "poster",
+                    "relatedTarget"
+                  ],
+                  [
+                    "poster",
+                    "_objects",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "_activeObject"
+                  ],
+                  [
+                    "poster",
+                    "_currentTransform",
+                    "target"
+                  ],
+                  [
+                    "poster",
+                    "lastRenderedObjectWithControlsAboveOverlay"
+                  ],
+                  [
+                    "poster",
+                    "_activeGroup",
+                    "_objects",
+                    "@items"
+                  ]
+                ]
+              },
+              "status": "unavailable",
+              "reason": "input or runtime failure"
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "fill": "#b63c25"
+                },
+                "peerWhere": {
+                  "text": "RIVER FEST",
+                  "top": 62
+                }
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "9e9b4cbf563e9cbf52b000138cd6691762dfae39c4682f5131b836199a898b3f",
+              "elapsedMs": 11333,
+              "slots": [
+                2,
+                3,
+                4
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 159761,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "2"
+                  ]
+                },
+                {
+                  "id": 159763,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "3"
+                  ]
+                },
+                {
+                  "id": 153305,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "4"
+                  ]
+                }
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5712,
+            "buildMs": 138,
+            "receipt": "9f625bd7620170e59036a92503d7699a17db753fe1cada3850a78731e30c1d08",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "771ad66eba9be0240a90c8bbb21459779fada8ebd71d08f84a49adb780148c14"
+          }
+        },
+        {
+          "alias": "609d09835f",
+          "arm": "C",
+          "round": 3,
+          "sha": "bf7e29b5958c10a16c0cae0efbe48b62eee1cd7c90fb1c982a577a2b30413e5a",
+          "log": "bb1c27e8fe8259df5533757e60c5df282be391f6730ce754636c99ea72630185",
+          "at": "2026-12-26T18:09:16.180Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+          "proof": true,
+          "review": "同次 trace 按场次坐标核实三代本体各唯一进入并退出 poster._objects 全集，区分常驻 RIVER FEST。IText.instances 数组 49723 的下标 2–4 直达 153549、153551、153553。未借用失败的 check。",
+          "judged": true,
+          "ms": 157124,
+          "toolMs": 21298,
+          "reads": 21,
+          "bytes": 45002,
+          "calls": [
+            "services",
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "left": 80
+                },
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peerWhere": {
+                  "top": 62,
+                  "left": 80,
+                  "text": "RIVER FEST"
+                }
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "ef7741957d6a2c864f71ac88f054e5c462b43d36882e51948b153ec6ac20662f",
+              "elapsedMs": 10807,
+              "slots": [
+                2,
+                3,
+                4
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 153549,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "2"
+                  ]
+                },
+                {
+                  "id": 153551,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "3"
+                  ]
+                },
+                {
+                  "id": 153553,
+                  "edges": [
+                    "context",
+                    "fabric2",
+                    "IText",
+                    "instances",
+                    "4"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "where": {
+                  "top": 170,
+                  "left": 80
+                },
+                "peer": [
+                  "poster",
+                  "_objects",
+                  "@items"
+                ],
+                "peerWhere": {
+                  "top": 62,
+                  "left": 80,
+                  "text": "RIVER FEST"
+                },
+                "paths": [
+                  [
+                    "poster",
+                    "_objects",
+                    "@items",
+                    "@base",
+                    "constructor",
+                    "instances",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "_objects",
+                    "@items"
+                  ],
+                  [
+                    "poster",
+                    "_hoveredTarget"
+                  ],
+                  [
+                    "poster",
+                    "_activeObject"
+                  ],
+                  [
+                    "poster",
+                    "_currentTransform",
+                    "target"
+                  ],
+                  [
+                    "poster",
+                    "_activeGroup",
+                    "_objects",
+                    "@items"
+                  ]
+                ]
+              },
+              "status": "unavailable",
+              "reason": "input or runtime failure"
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5670,
+            "buildMs": 124,
+            "receipt": "98c59d8a01c65a5995873e4d1095fc616890077ba347654f97e33a7575276570",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "e6cd9b6dfadcb8e975a398ca8dcede340da58a81135c557584b9ce431689ccaf"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 107312,
+          "medianToolMs": 0,
+          "medianBuildMs": 179,
+          "medianRetestMs": 5721,
+          "medianEndToEndMs": 113161
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 144246,
+          "medianToolMs": 19576,
+          "medianBuildMs": 127,
+          "medianRetestMs": 5807,
+          "medianEndToEndMs": 150206
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 157124,
+          "medianToolMs": 21784,
+          "medianBuildMs": 130,
+          "medianRetestMs": 5710,
+          "medianEndToEndMs": 162918
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            23739,
+            48049,
+            47161
+          ],
+          "medianPairedMs": 47161,
+          "differenceOfMediansMs": 36934
+        },
+        "C-A": {
+          "byRoundMs": [
+            47858,
+            37078,
+            49812
+          ],
+          "medianPairedMs": 47858,
+          "differenceOfMediansMs": 49812
+        },
+        "C-B": {
+          "byRoundMs": [
+            24119,
+            -10971,
+            2651
+          ],
+          "medianPairedMs": 2651,
+          "differenceOfMediansMs": 12878
+        }
+      },
+      "gate": true,
+      "delta": {
+        "C-A": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        },
+        "C-B": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        }
+      }
+    }
+  ]
+}

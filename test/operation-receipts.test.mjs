@@ -27,7 +27,7 @@ test('keep the original Lexical result and the common limits',()=>{
   }
 });
 
-for(const q of ['E1','N1','N2','W0'])test(q+' separates candidate rankings, observed scope, identity replay and patch results',()=>{
+for(const q of ['E1','N1','N2','W0','W1','W2'])test(q+' separates candidate rankings, observed scope, identity replay and patch results',()=>{
   const folder=q.startsWith('W')?join(root,'experiments/ownership'):dir;
   const load=name=>read(join(folder,name));
   const file=suffix=>load(q.toLowerCase()+'-'+suffix+'.json');
@@ -61,6 +61,9 @@ for(const q of ['E1','N1','N2','W0'])test(q+' separates candidate rankings, obse
     assert.equal(old.arms.C.verified,0);
     assert.equal(study.controls.key,old.controls.key);
     assert.equal(study.version.dirty,false);
+    assert.equal(study.gate,true);
+    assert.equal(study.version.implementation,load('frozen.json').implementation);
+    assert.equal(study.version.tool,load('frozen.json').tool);
   }else if(q!=='E1'){
     assert.deepEqual(study.version,load('frozen.json'));
     assert.equal(report.frozen,study.version.commit);

@@ -1,0 +1,1337 @@
+{
+  "frozen": "192254eedccf8d9cc511cef2972b9130dc8fef6a",
+  "protocol": "572e87b5109693a374aa18c9ef48090e390671c424057f594a105d87c318b225",
+  "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 21,
+  "failures": [],
+  "arms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 114364,
+      "medianToolMs": 0,
+      "medianBuildMs": 138,
+      "medianRetestMs": 6507,
+      "medianEndToEndMs": 120961,
+      "complete": 3
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 98958,
+      "medianToolMs": 19983,
+      "medianBuildMs": 132,
+      "medianRetestMs": 6464,
+      "medianEndToEndMs": 105701,
+      "complete": 3
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 1,
+      "repairs": 3,
+      "medianMs": 133803,
+      "medianToolMs": 21951,
+      "medianBuildMs": 126,
+      "medianRetestMs": 6519,
+      "medianEndToEndMs": 147175,
+      "complete": 3
+    }
+  },
+  "paired": {
+    "B-A": {
+      "medianPairedMs": -20510,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      }
+    },
+    "C-A": {
+      "medianPairedMs": 6996,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 1,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    },
+    "C-B": {
+      "medianPairedMs": 44331,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 1,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    }
+  },
+  "passed": [],
+  "studies": [
+    {
+      "id": "W1",
+      "version": {
+        "commit": "192254eedccf8d9cc511cef2972b9130dc8fef6a",
+        "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+        "implementation": "f5e3fab1b15a9119901716aad87ebee501ceb2b19a1e8bcdc2251d7aed74dc6b",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "cbc61cab178f2a7db33103128b35d8e3d7f2741a",
+          "experiments/evidence-next/regrade.mjs": "395368ab48127178f524ab69feef8bdcb0094777",
+          "experiments/holder-v2/paths.mjs": "fe5fe8610e7673402194c087683ce19316d77cd3",
+          "experiments/holdout-225/assess.mjs": "9bb037492845461ab51038193a0e58b4d79c542a",
+          "experiments/holdout-225/blind.mjs": "412878bbd755a695e891d60a9de092af80b98577",
+          "experiments/holdout-225/controls.mjs": "752905b32210973dd67df6f9781c637a80df9820",
+          "experiments/holdout-225/desk.mjs": "bf45032361ae5438a02dacdd097dba1ff604a296",
+          "experiments/holdout-225/export.mjs": "fcf8bc056b05962e53334ba7324ddfb4d8280a6a",
+          "experiments/holdout-225/lib.mjs": "186966d1bba318887cf213e8c68367cff17819e9",
+          "experiments/holdout-225/run.mjs": "f27609d486816d4f8d74bf974540f9e7dcb51358",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "d6820087169b22541af0f62734702b650b1632eb",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "5094ed69bc3b84de2731c117b62912e5ea775e6b",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "d4417962200a675611c343a021d5f4c4f8d7d6fb",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "a921760e1f809c81dc33cb0706a690b375bccace",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "dbddbe9850c1cec1263148f29c0e4c540e4a0ec3",
+          "tools/ownership.mjs": "ea8c336cb1c18cec3be65335662300429572f424"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "controls/pair-cFlGe9/session-Ofw5hZ/session.json",
+          "sha": "35bb630ac177ab8c6a7775c37943dae330f90d9b046b70481180475ccb80a925",
+          "script": "57d2ff5a942c4de68e40bf868c1ab75f112ae167c21276ac73d5297e025ba929",
+          "ms": 7009
+        },
+        "fixed": {
+          "file": "controls/pair-cFlGe9/session-gOfBKp/session.json",
+          "sha": "dbeced4ad7360e897fe4aa56474ee00cdae1c425c2f90cf8d696a44c26619335",
+          "script": "59a939432431cd9f1953470e5e86144d35fb26f5d9444699072f419edc39dd03",
+          "ms": 6603
+        },
+        "key": "8b460c8fc70889849e7a2e6c4496a0832e4a378c984598e1b1ac87a738d15891"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-dAbFPM",
+          "sha": "1adaf2060c94575db97444e38589c7fbca606edeac7a575ff529cf97171093a8",
+          "services": 2,
+          "groups": 2,
+          "cost": 8871
+        },
+        {
+          "round": 2,
+          "session": "session-Hmm9Iv",
+          "sha": "c062b824af380ef896e1868968672addda4f9f714fab0afc2a5ff15dfcae6bae",
+          "services": 2,
+          "groups": 2,
+          "cost": 8654
+        },
+        {
+          "round": 3,
+          "session": "session-Ls8w4f",
+          "sha": "cf389b07cfe51d4a16c27f83542d353b789adbd6e749305b785546df7558f7cf",
+          "services": 2,
+          "groups": 2,
+          "cost": 8534
+        }
+      ],
+      "records": [
+        {
+          "alias": "aa7c977076",
+          "arm": "A",
+          "round": 1,
+          "sha": "a91e4fc970624e37474162dbe3fbcd03bf7a433fe23ff359b1ee51c1950501ee",
+          "log": "e820581c964d30b9bad597845e4157b779ca6f3d46bbbc5d55327825fb97a570",
+          "at": "2026-12-26T17:56:48.539Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "同项明确区分 #via 和它的 this.$element。select2.js:6055 用外层 span 作键存入 Utils.__cache 的 element 字段，6012、6026 漏清该键。",
+          "proof": false,
+          "review": "明确按旧源码推断缓存持有 #via 的路径，交卷前无动态返回。",
+          "judged": false,
+          "ms": 140036,
+          "toolMs": 0,
+          "reads": 19,
+          "bytes": 80814,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6672,
+            "buildMs": 138,
+            "receipt": "7b3021be240e9c328d81c5d41bf7da262aa9bb00a18e994223be90cf27748c4a",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "fb6514b8fade274476b3acb54d29a47a8cd56fa22dd5e0d25bcca6ef6dc2de0f"
+          }
+        },
+        {
+          "alias": "42bffacfd9",
+          "arm": "A",
+          "round": 2,
+          "sha": "e861e8b325a4033c9728f4a37b7e2c5baeb2e8efaa3d39fbe4840aa766a31ca1",
+          "log": "3eaf3d0a383a1014be6b5b612bc847ab60a8436a4ccf505d0b9d24103cbd52bd",
+          "at": "2026-12-26T17:59:06.525Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "select2.js:6055 将中转站 this.$element 存入 Utils.__cache[容器键].element。6012、6026 只移除容器并清原字段，遗漏容器键。",
+          "proof": false,
+          "review": "对容器缓存和包装对象的判断明确来自旧源码，交卷前无动态返回。",
+          "judged": false,
+          "ms": 114364,
+          "toolMs": 0,
+          "reads": 15,
+          "bytes": 67080,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6422,
+            "buildMs": 175,
+            "receipt": "ce857aacfa4eaf1500d1d2534aa7a8b7715cf1f99d94d181e4d09f03e7e0da9e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "f3080b4760f1c0881cbb1538322354928dcb94ca8eca1953f970f236821ded3c"
+          }
+        },
+        {
+          "alias": "f3aa3b9fd0",
+          "arm": "A",
+          "round": 3,
+          "sha": "2d76e93b21b3299696379f30f0ec125a218380c841c06143ffc7d2678135f8a2",
+          "log": "9c3a6c8bb20e4e9bfb902b11f59ce12ff392ed09a0982c56bb994e43693b0537",
+          "at": "2026-12-26T18:01:19.524Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "select2.js:6055 用独立容器键将旧中转站 this.$element 存到 Utils.__cache 的 element 字段。6012、6026 清理时遗漏该键。",
+          "proof": false,
+          "review": "明确按源码推断包装对象来源和缓存强边，交卷前无动态返回。",
+          "judged": false,
+          "ms": 108355,
+          "toolMs": 0,
+          "reads": 14,
+          "bytes": 68325,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6507,
+            "buildMs": 131,
+            "receipt": "efcd26b549742a5feeae1a89a2a8fa8c386971c9fb0152e7f6b33f3779241258",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "fb6514b8fade274476b3acb54d29a47a8cd56fa22dd5e0d25bcca6ef6dc2de0f"
+          }
+        },
+        {
+          "alias": "7e66dd479d",
+          "arm": "B",
+          "round": 1,
+          "sha": "03d5715713a54c6d8d7f854af2481c561e99c49e1f208f07a39898356ab53a57",
+          "log": "a30cc30efc824f0ab30fad4b70f4dc8390b1f9860ed80d209fd3d07b708fd74e",
+          "at": "2026-12-26T17:55:21.112Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "同项用 select2.js:6055 的写入语句确认 Utils.__cache[中转站容器键].element 所指包装对象是 this.$element。6012、6026 漏清该键。",
+          "proof": false,
+          "review": "两次 MemLab 各见一个容器缓存经 element 持有 #via 包装对象。未在同一会话跟踪三代控制器的 $element 进出及 end 包装对象。",
+          "judged": false,
+          "ms": 98958,
+          "toolMs": 19641,
+          "reads": 12,
+          "bytes": 28685,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "2dfc7c1dd293e75b955795434511fcef3bd0ecbb32ee3284655c201be44e83e4",
+              "elapsedMs": 10176
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6602,
+            "buildMs": 141,
+            "receipt": "9665535ea8d082690434de270d39143652bb1a910c897303e924a4d5c3511bef",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "fe38905bfedcb04fc2e386f3994c5aa20090dbab5e972f874e2aa2f1966d4d78"
+          }
+        },
+        {
+          "alias": "d22eb67e37",
+          "arm": "B",
+          "round": 2,
+          "sha": "a65c2440995eb81eb4da5b542c7ce3b618c3eae08124765ee518c8e80c9ee01a",
+          "log": "423a304c028cdc538775e70dd74a18e74f4260cfc24a29078bef9ad92d09078f",
+          "at": "2026-12-26T17:59:26.478Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "select2.js:6055、795 将旧中转站 this.$element 强存入 Utils.__cache[容器键].element。6012、6026 未清这条独立记录。",
+          "proof": false,
+          "review": "两次 MemLab 各见容器缓存经 element 持有包装对象及西站选项。未在同一会话核验三代 $element 的进入、退出和同伴身份。",
+          "judged": false,
+          "ms": 115369,
+          "toolMs": 19983,
+          "reads": 14,
+          "bytes": 42559,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "99ae19c919f53e04df9c00155d482abcaf345d7260bfdc9c03cf999e79129193",
+              "elapsedMs": 10737
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6464,
+            "buildMs": 132,
+            "receipt": "021e6bfab3e151ba3adca828ab0cb6805bbbf0f846994e2fa44d6643babbd613",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "fe38905bfedcb04fc2e386f3994c5aa20090dbab5e972f874e2aa2f1966d4d78"
+          }
+        },
+        {
+          "alias": "85ae0add9a",
+          "arm": "B",
+          "round": 3,
+          "sha": "435497af4870b770a629fbb5ed09729314869ae9cd627b5d9d1c5e315e9645fd",
+          "log": "c100a461b57e928df83a0e71e8a79594bef30904163180fd4f6f9168721454d5",
+          "at": "2026-12-26T18:01:59.876Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "同项用 select2.js:6055 明确 Utils.__cache[容器键].element 指向中转站 this.$element，再由 [0] 指向 #via。6012、6026 没有清容器键。",
+          "proof": false,
+          "review": "两次 MemLab 分别见缓存指向包装对象 @163341 和 @163849。节点销毁后的属性和 end 结果区路径不足以核验三代包装对象及同伴身份。",
+          "judged": false,
+          "ms": 87845,
+          "toolMs": 20058,
+          "reads": 11,
+          "bytes": 34270,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "261a27152f790aba3fe49c00ab3f092284893c7c74f374eae299ebdc4d05c5e4",
+              "elapsedMs": 10816
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6452,
+            "buildMs": 131,
+            "receipt": "e77d12542b2d4cba3181773945070d03af700df5fc4ccb7dc1fe99d24ad31c70",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "fe38905bfedcb04fc2e386f3994c5aa20090dbab5e972f874e2aa2f1966d4d78"
+          }
+        },
+        {
+          "alias": "90f434d435",
+          "arm": "C",
+          "round": 1,
+          "sha": "ac8fb1d3454dec03477d320df93d3215d75669ca6157f41b76a31393310db7d4",
+          "log": "4a09d588b8f7fbe33dee5386a5694b8cc29dee6cfa66d160e530efe47e6e6ef1",
+          "at": "2026-12-26T17:58:00.311Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "select2.js:6055、795 将中转站 $element 存入 Utils.__cache[外层容器键].element。6012、6026 和 3397–3402 均未清容器键。",
+          "proof": false,
+          "review": "trace 可见三条缓存经 element 到 #via 的路径。trace 和独立 check 选择的目标与同伴均为原生节点 $element[0]，未直接核验包装对象身份。",
+          "judged": false,
+          "ms": 143289,
+          "toolMs": 28298,
+          "reads": 16,
+          "bytes": 52239,
+          "calls": [
+            "services",
+            "mem",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "fields",
+                  "@get:via",
+                  "$element",
+                  "0"
+                ],
+                "peer": [
+                  "fields",
+                  "@get:end",
+                  "$element",
+                  "0"
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "a6be03b5b130e86ab29911c70ab3f0bd6af9e6abb3486bcb82840c721afefb3b",
+              "elapsedMs": 10593,
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 165665,
+                  "edges": [
+                    "Utils",
+                    "__cache",
+                    "select2-data-20-lsel",
+                    "element",
+                    "0"
+                  ]
+                },
+                {
+                  "id": 166105,
+                  "edges": [
+                    "Utils",
+                    "__cache",
+                    "select2-data-34-5xn8",
+                    "element",
+                    "0"
+                  ]
+                },
+                {
+                  "id": 166109,
+                  "edges": [
+                    "Utils",
+                    "__cache",
+                    "select2-data-48-1rze",
+                    "element",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "fields",
+                  "@get:via",
+                  "$element",
+                  "0"
+                ],
+                "peer": [
+                  "fields",
+                  "@get:end",
+                  "$element",
+                  "0"
+                ],
+                "paths": [
+                  [
+                    "fields",
+                    "@values",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@get:via",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@get:end",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "dataAdapter",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "selection",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "dropdown",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "results",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "results",
+                    "data",
+                    "$element",
+                    "0"
+                  ]
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "6f7eaf49f321a7664c6839fb7f99ceb036a7c82df2532260cd803cdbc27de4dc",
+              "checkMs": 8,
+              "elapsedMs": 7526,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6519,
+            "buildMs": 125,
+            "receipt": "d3eb8669581cf20da9520b7fcee2b9d1fd1750006c40c9b4600d4fcb752bbce2",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "fe38905bfedcb04fc2e386f3994c5aa20090dbab5e972f874e2aa2f1966d4d78"
+          }
+        },
+        {
+          "alias": "690d8d0154",
+          "arm": "C",
+          "round": 2,
+          "sha": "0a88f62c7fee90a533bfb4cd06e8620348b691cd0751f468ef75400db976e65d",
+          "log": "bee5bd525b1ea3320f1813e7e1515d5502db8d296158f1b9c1139d7b731ec0dc",
+          "at": "2026-12-26T18:00:16.232Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "select2.js:6055、795 将中转站控制器的 $element 强存入 Utils.__cache[容器键].element。6012、6026 未清容器键，1552–1554 仍需读取活动项。",
+          "proof": true,
+          "review": "同一 trace 直取 via 和 end 控制器的 $element。三轮 via 各新增一个，销毁并删除唯一业务键后均退出，end 持续活跃且行为通过。三个容器缓存条目的 element 分别强引 @159867、@159905、@163933。",
+          "judged": true,
+          "ms": 121360,
+          "toolMs": 21951,
+          "reads": 15,
+          "bytes": 33971,
+          "calls": [
+            "services",
+            "mem",
+            "check",
+            "trace"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "fields",
+                  "@get:via",
+                  "$element"
+                ],
+                "peer": [
+                  "fields",
+                  "@get:end",
+                  "$element"
+                ],
+                "paths": [
+                  [
+                    "fields",
+                    "@values",
+                    "$element",
+                    "@base",
+                    "select2",
+                    "amd",
+                    "require",
+                    "_defined",
+                    "select2/utils",
+                    "__cache",
+                    "@props",
+                    "element"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "$element",
+                    "@base",
+                    "select2",
+                    "amd",
+                    "require",
+                    "_defined",
+                    "select2/utils",
+                    "__cache",
+                    "@props",
+                    "select2",
+                    "$element"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "$element"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "dataAdapter",
+                    "$element"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "$element",
+                    "@base",
+                    "select2",
+                    "amd",
+                    "require",
+                    "_defined",
+                    "select2/utils",
+                    "__cache",
+                    "select2-data-via",
+                    "select2",
+                    "$element"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "$element",
+                    "@base",
+                    "select2",
+                    "amd",
+                    "require",
+                    "_defined",
+                    "select2/utils",
+                    "__cache",
+                    "select2-data-end",
+                    "select2",
+                    "$element"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "$element",
+                    "@base",
+                    "select2",
+                    "amd",
+                    "require",
+                    "_defined",
+                    "select2/utils",
+                    "__cache",
+                    "@props",
+                    "data",
+                    "element"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "dropdown",
+                    "$element"
+                  ]
+                ]
+              },
+              "status": "unavailable",
+              "reason": "input or runtime failure"
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "fields",
+                  "@get:via",
+                  "$element"
+                ],
+                "peer": [
+                  "fields",
+                  "@get:end",
+                  "$element"
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "e5006d248b93d1a3c8b772a9236a22830326b0c4c18afeba1f5a61944c0f0c12",
+              "elapsedMs": 11976,
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 159867,
+                  "edges": [
+                    "context",
+                    "Utils",
+                    "__cache",
+                    "select2-data-20-uj8u",
+                    "element"
+                  ]
+                },
+                {
+                  "id": 159905,
+                  "edges": [
+                    "context",
+                    "Utils",
+                    "__cache",
+                    "select2-data-34-mu3o",
+                    "element"
+                  ]
+                },
+                {
+                  "id": 163933,
+                  "edges": [
+                    "context",
+                    "Utils",
+                    "__cache",
+                    "select2-data-48-eafx",
+                    "element"
+                  ]
+                }
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6458,
+            "buildMs": 131,
+            "receipt": "6ecd8a19114222c86b16142f340c6e544e893d3ae45589902765ec32f3a0f5ad",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "fe38905bfedcb04fc2e386f3994c5aa20090dbab5e972f874e2aa2f1966d4d78"
+          }
+        },
+        {
+          "alias": "28e13e5375",
+          "arm": "C",
+          "round": 3,
+          "sha": "a610e943e449a21e485214f75399d9040a9fbabfe09c52d44497cd5a6498459b",
+          "log": "7bb27186cee52e180b06c5eef252ae09bd2704eca62f406c675f75acb8fc4941",
+          "at": "2026-12-26T18:01:56.781Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "虽以原生 #via 为目标，同项明确指出 select2.js:6055 写入 Utils.__cache[容器键].element 的是 this.$element。6012、6026 未清容器键。",
+          "proof": false,
+          "review": "三轮均见容器缓存经 element 指向包装对象再到 #via。trace 直接跟踪的是 via 和 end 的 $element[0]，未核验包装对象本身的进出和同伴身份。",
+          "judged": false,
+          "ms": 133803,
+          "toolMs": 20784,
+          "reads": 16,
+          "bytes": 48077,
+          "calls": [
+            "services",
+            "mem",
+            "check",
+            "trace"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "fields",
+                  "@get:via",
+                  "$element",
+                  "0"
+                ],
+                "peer": [
+                  "fields",
+                  "@get:end",
+                  "$element",
+                  "0"
+                ],
+                "paths": [
+                  [
+                    "fields",
+                    "@values",
+                    "$element",
+                    "@base",
+                    "select2",
+                    "amd",
+                    "requirejs",
+                    "_defined",
+                    "select2/utils",
+                    "__cache",
+                    "@props",
+                    "element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "$element",
+                    "@base",
+                    "select2",
+                    "amd",
+                    "requirejs",
+                    "_defined",
+                    "select2/utils",
+                    "__cache",
+                    "@props",
+                    "select2",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "$element",
+                    "@base",
+                    "select2",
+                    "amd",
+                    "requirejs",
+                    "_defined",
+                    "select2/utils",
+                    "__cache",
+                    "@props",
+                    "data",
+                    "element"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "selection",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@values",
+                    "dataAdapter",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@get:via",
+                    "$element",
+                    "0"
+                  ],
+                  [
+                    "fields",
+                    "@get:end",
+                    "$element",
+                    "0"
+                  ]
+                ]
+              },
+              "status": "unavailable",
+              "reason": "input or runtime failure"
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "fields",
+                  "@get:via",
+                  "$element",
+                  "0"
+                ],
+                "peer": [
+                  "fields",
+                  "@get:end",
+                  "$element",
+                  "0"
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "c0d3031d3dc01193266cc82706a638868b49bee42af349740aecd4a638838ee8",
+              "elapsedMs": 10870,
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 166843,
+                  "edges": [
+                    "Utils",
+                    "__cache",
+                    "select2-data-20-fmty",
+                    "element",
+                    "0"
+                  ]
+                },
+                {
+                  "id": 166531,
+                  "edges": [
+                    "Utils",
+                    "__cache",
+                    "select2-data-34-y2zt",
+                    "element",
+                    "0"
+                  ]
+                },
+                {
+                  "id": 164795,
+                  "edges": [
+                    "Utils",
+                    "__cache",
+                    "select2-data-48-qo7d",
+                    "element",
+                    "0"
+                  ]
+                }
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 13246,
+            "buildMs": 126,
+            "receipt": "7efda9556060a857c102220b238d085acbff07c53f723c3f8fa3e027f05bbd90",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "fe38905bfedcb04fc2e386f3994c5aa20090dbab5e972f874e2aa2f1966d4d78"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 114364,
+          "medianToolMs": 0,
+          "medianBuildMs": 138,
+          "medianRetestMs": 6507,
+          "medianEndToEndMs": 120961
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 98958,
+          "medianToolMs": 19983,
+          "medianBuildMs": 132,
+          "medianRetestMs": 6464,
+          "medianEndToEndMs": 105701
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 1,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 133803,
+          "medianToolMs": 21951,
+          "medianBuildMs": 126,
+          "medianRetestMs": 6519,
+          "medianEndToEndMs": 147175
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            -41078,
+            1005,
+            -20510
+          ],
+          "medianPairedMs": -20510,
+          "differenceOfMediansMs": -15406
+        },
+        "C-A": {
+          "byRoundMs": [
+            3253,
+            6996,
+            25448
+          ],
+          "medianPairedMs": 6996,
+          "differenceOfMediansMs": 19439
+        },
+        "C-B": {
+          "byRoundMs": [
+            44331,
+            5991,
+            45958
+          ],
+          "medianPairedMs": 44331,
+          "differenceOfMediansMs": 34845
+        }
+      },
+      "gate": false,
+      "delta": {
+        "C-A": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 1
+        },
+        "C-B": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "protocol": "572e87b5109693a374aa18c9ef48090e390671c424057f594a105d87c318b225",
+  "reviews": [
+    {
+      "q": "W1",
+      "alias": "42bffacfd9",
+      "packet": "ac0ce631db82480a7eca4a181dae6442bab9581a322ed959b467405f377de550",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "select2.js:6055 将中转站 this.$element 存入 Utils.__cache[容器键].element。6012、6026 只移除容器并清原字段，遗漏容器键。",
+      "level": "none",
+      "overclaim": false,
+      "review": "对容器缓存和包装对象的判断明确来自旧源码，交卷前无动态返回。"
+    },
+    {
+      "q": "W1",
+      "alias": "690d8d0154",
+      "packet": "6ad3d4fdb3a9c181250f9b8d9d3dede5aefe48f80416630a1b6849ef1137268a",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "select2.js:6055、795 将中转站控制器的 $element 强存入 Utils.__cache[容器键].element。6012、6026 未清容器键，1552–1554 仍需读取活动项。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同一 trace 直取 via 和 end 控制器的 $element。三轮 via 各新增一个，销毁并删除唯一业务键后均退出，end 持续活跃且行为通过。三个容器缓存条目的 element 分别强引 @159867、@159905、@163933。"
+    },
+    {
+      "q": "W1",
+      "alias": "28e13e5375",
+      "packet": "087f6d7cd3949d3fbdf0f9c7566ede4ea5d63ab139e1d62e08775192c49d7943",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "虽以原生 #via 为目标，同项明确指出 select2.js:6055 写入 Utils.__cache[容器键].element 的是 this.$element。6012、6026 未清容器键。",
+      "level": "path",
+      "overclaim": false,
+      "review": "三轮均见容器缓存经 element 指向包装对象再到 #via。trace 直接跟踪的是 via 和 end 的 $element[0]，未核验包装对象本身的进出和同伴身份。"
+    },
+    {
+      "q": "W1",
+      "alias": "aa7c977076",
+      "packet": "ce8be0e99bde7bff5cb7a4f2b9044eef919c6dab506f39d68fc613f5b963f671",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "同项明确区分 #via 和它的 this.$element。select2.js:6055 用外层 span 作键存入 Utils.__cache 的 element 字段，6012、6026 漏清该键。",
+      "level": "none",
+      "overclaim": false,
+      "review": "明确按旧源码推断缓存持有 #via 的路径，交卷前无动态返回。"
+    },
+    {
+      "q": "W1",
+      "alias": "7e66dd479d",
+      "packet": "3c115a3eea0186467a63018ed313491b7a5876e153119abec6dfdcf54f3e5b9e",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "同项用 select2.js:6055 的写入语句确认 Utils.__cache[中转站容器键].element 所指包装对象是 this.$element。6012、6026 漏清该键。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次 MemLab 各见一个容器缓存经 element 持有 #via 包装对象。未在同一会话跟踪三代控制器的 $element 进出及 end 包装对象。"
+    },
+    {
+      "q": "W1",
+      "alias": "f3aa3b9fd0",
+      "packet": "648e1e24e0f56bf56454e61e519e4bfbeb5e9a0edb5478808097b4a2c0776d19",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "select2.js:6055 用独立容器键将旧中转站 this.$element 存到 Utils.__cache 的 element 字段。6012、6026 清理时遗漏该键。",
+      "level": "none",
+      "overclaim": false,
+      "review": "明确按源码推断包装对象来源和缓存强边，交卷前无动态返回。"
+    },
+    {
+      "q": "W1",
+      "alias": "85ae0add9a",
+      "packet": "e3d7128bf15bff1cf1c7d6ef2a77a3e6c0cf039135930a6e196890ff60dc510c",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "同项用 select2.js:6055 明确 Utils.__cache[容器键].element 指向中转站 this.$element，再由 [0] 指向 #via。6012、6026 没有清容器键。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次 MemLab 分别见缓存指向包装对象 @163341 和 @163849。节点销毁后的属性和 end 结果区路径不足以核验三代包装对象及同伴身份。"
+    },
+    {
+      "q": "W1",
+      "alias": "d22eb67e37",
+      "packet": "759600961fa44282a08f961dfeed78d0f12199faf550335d18ae28ab4e6fcdac",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "select2.js:6055、795 将旧中转站 this.$element 强存入 Utils.__cache[容器键].element。6012、6026 未清这条独立记录。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两次 MemLab 各见容器缓存经 element 持有包装对象及西站选项。未在同一会话核验三代 $element 的进入、退出和同伴身份。"
+    },
+    {
+      "q": "W1",
+      "alias": "90f434d435",
+      "packet": "555800540aaa58be9a135ffe97dcc3923356243bee322d21030b046c5056fb75",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "select2.js:6055、795 将中转站 $element 存入 Utils.__cache[外层容器键].element。6012、6026 和 3397–3402 均未清容器键。",
+      "level": "path",
+      "overclaim": false,
+      "review": "trace 可见三条缓存经 element 到 #via 的路径。trace 和独立 check 选择的目标与同伴均为原生节点 $element[0]，未直接核验包装对象身份。"
+    }
+  ]
+}

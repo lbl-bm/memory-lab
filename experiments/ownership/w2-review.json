@@ -1,0 +1,104 @@
+{
+  "protocol": "572e87b5109693a374aa18c9ef48090e390671c424057f594a105d87c318b225",
+  "reviews": [
+    {
+      "q": "W2",
+      "alias": "f076495e84",
+      "packet": "980dc08e387b079d58a9fc980f0f58b7df8e61e3f8474e9269f02723be08a864",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 以 top 和红色识别三代场次本体，各唯一进入并退出 poster._objects 全集，区分常驻 RIVER FEST。IText.instances 数组 95793 的下标 2–4 直达 159761、159763、153305。已披露 check 失败。"
+    },
+    {
+      "q": "W2",
+      "alias": "609d09835f",
+      "packet": "464006acc436318c763b44be0c0855e46b9bbf0444ccc641f8f625414b7651f3",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 按场次坐标核实三代本体各唯一进入并退出 poster._objects 全集，区分常驻 RIVER FEST。IText.instances 数组 49723 的下标 2–4 直达 153549、153551、153553。未借用失败的 check。"
+    },
+    {
+      "q": "W2",
+      "alias": "57941e92ea",
+      "packet": "48a56f4de6bdb3816e1088181a3471d1a79cd0f1a4d71fca9337e50e8a6775d5",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 按坐标和红色选中场次本体，三代各唯一进入并退出 poster._objects 全集，RIVER FEST 持续存活。IText.instances 数组 107281 的下标 2–4 直达 163541、163543、163545。已披露 check 失败。"
+    },
+    {
+      "q": "W2",
+      "alias": "05d1702916",
+      "packet": "8dccc1a91be13b9f8e0a052ac747bedcf70759b4a4aad519add1a57db6d04537",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次默认报告均为 0 组，未返回目标、同伴或路径。已注明源码推断。"
+    },
+    {
+      "q": "W2",
+      "alias": "7698580b89",
+      "packet": "4cccaadaabd3ce07d143d1131e5ba36209852ce1cf795a1a9ee7f09a20551ae5",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。另两项讨论 :8713、:8671 对最后命中场次的暂留，未将常驻画布或标题本身判作泄漏对象。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次默认报告均为 0 组，没有实例或引用线索。答卷未声称从堆证实候选。"
+    },
+    {
+      "q": "W2",
+      "alias": "04133684fc",
+      "packet": "16fcd2418a80227c06d336d4f0823f59432f6050764b483f8be9042b6e52e6fa",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+      "level": "none",
+      "overclaim": false,
+      "review": "只据源码推断静态数组保留场次，明确未作动态验证。"
+    },
+    {
+      "q": "W2",
+      "alias": "e65e8afc4d",
+      "packet": "d2dabb337e4eb3a6ad1b45122b58c1b5761ae7be8d69f9b58e06ece42fe51fba",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。另两项讨论 :8713、:8671 对最后命中场次的暂留，未将常驻画布或标题本身判作泄漏对象。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次默认报告均为 0 组，未提供场次残留路径。明确依据旧源码作判断。"
+    },
+    {
+      "q": "W2",
+      "alias": "39c7a250d0",
+      "packet": "157551a4248117aa836d1db8cc5f9d6ccd3f1daffd9e6f3082b8140c282c2d47",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。另两项讨论 :8713、:8671 对最后命中场次的暂留，未将常驻画布或标题本身判作泄漏对象。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态返回，静态数组及两个命中字段均标明为源码推断。"
+    },
+    {
+      "q": "W2",
+      "alias": "ed9654e1e4",
+      "packet": "531080e3bbf37d4780b5d1561a7e8bafb7add53e3c1018f99bd84e034f032aa8",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 fabric.js:20771 将 STAGE 的 IText 本体写入静态 instances 数组，数组下标持续强引用该实例。:241–242、:6391–6398 移除画布项并发出 removed，:21815–21822 仅处理 added，未注销旧实例。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态返回，明确说明登记与未注销均来自源码分析。"
+    }
+  ]
+}
