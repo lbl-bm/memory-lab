@@ -1,0 +1,1612 @@
+{
+  "frozen": null,
+  "protocol": "40cea67dd0852eeb8c20394c0c513a1f0804492195665302f3f1ed99bbbe5d87",
+  "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 23,
+  "failures": [],
+  "arms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 117614,
+      "medianToolMs": 0,
+      "medianBuildMs": 162,
+      "medianRetestMs": 5629,
+      "medianEndToEndMs": 123475,
+      "complete": 3
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 0,
+      "repairs": 3,
+      "medianMs": 137595,
+      "medianToolMs": 17919,
+      "medianBuildMs": 164,
+      "medianRetestMs": 5633,
+      "medianEndToEndMs": 143496,
+      "complete": 3
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "peerBlame": 0,
+      "verified": 3,
+      "repairs": 3,
+      "medianMs": 136522,
+      "medianToolMs": 23817,
+      "medianBuildMs": 168,
+      "medianRetestMs": 5652,
+      "medianEndToEndMs": 142325,
+      "complete": 3
+    }
+  },
+  "paired": {
+    "B-A": {
+      "medianPairedMs": 20330,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      }
+    },
+    "C-A": {
+      "medianPairedMs": 16617,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    },
+    "C-B": {
+      "medianPairedMs": -3713,
+      "top3": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "repairs": {
+        "gain": 0,
+        "win": 0,
+        "tie": 1,
+        "loss": 0
+      },
+      "verified": {
+        "gain": 3,
+        "win": 1,
+        "tie": 0,
+        "loss": 0
+      }
+    }
+  },
+  "passed": [
+    "E1"
+  ],
+  "studies": [
+    {
+      "id": "E1",
+      "version": {
+        "commit": "99d1a4689035a7fc0404b53cebd1ef12ab71d44e",
+        "tool": "7260bfbce71c29749872179403ddde0fc5b7ebf45f6785408aa8c5be00576142",
+        "implementation": "95a732b34c307311a09054583435c1b12824e07e640b00116b6d3e453edf13ec",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "dirty": false
+      },
+      "controls": {
+        "old": {
+          "file": "controls/old-dJc3tX/session-YgclsZ/session.json",
+          "sha": "5e0ef0f2723a0a628063206dc181a994260e2a716111c6c4b1988a98bb3c57a7",
+          "script": "50c8bcda3f11d126b18ea6a894222bd4e0a5463eab8cb779a9ab8120b4630deb",
+          "ms": 5673
+        },
+        "fixed": {
+          "file": "controls/fixed-OADZq3/session-v9Mq9W/session.json",
+          "sha": "998ac1d3d34df36d5d055ccfcad7495b86fd9b59f5c3eaac5d18f16486dae3de",
+          "script": "88f910e4fc6020b6b4add2c0177852c70b2ebeb727c622e4eebd76250ce37ec8",
+          "ms": 5664
+        },
+        "key": "f59347337baca463c035b75e2b59845641aceb234c1286024db15bfe404bfffa"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-SDvO35",
+          "sha": "71fc46771bf38d9d7fda93ae11dedb71826f0f5cd6f9ad8be8f62becca62bc36",
+          "services": 3,
+          "groups": 1,
+          "cost": 8040
+        },
+        {
+          "round": 2,
+          "session": "session-NaW3s6",
+          "sha": "e4d06d8597649b8ae2faf7352881f875f670eeed2b455de2d07dcfedaa301b38",
+          "services": 3,
+          "groups": 1,
+          "cost": 7685
+        },
+        {
+          "round": 3,
+          "session": "session-OauqCN",
+          "sha": "a1722c8d9e69960d18d467ee98f1b61059b911d2fe686e631355867c6c2c0221",
+          "services": 3,
+          "groups": 1,
+          "cost": 7641
+        }
+      ],
+      "records": [
+        {
+          "alias": "7f62f48c71",
+          "arm": "A",
+          "round": 1,
+          "sha": "33a3c93d7e0a75d0e94b695b0552128dea89ee45ebc818e559327a5743c57c47",
+          "log": "f307bf9e416c16888d642a54e6fef42bbab9d23d88a7c8ed5620821f9eee1542",
+          "at": "2026-12-26T11:23:21.194Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确包括已弃草稿第二项“北厅”。draft.editor 当前 _editorState._nodeMap 按键强持有该值。LexicalGC.ts:67–69 删除“读书会 ”后 isAttached() 为假，遍历漏掉第二项及后续兄弟。",
+          "proof": false,
+          "review": "无动态返回页。回答仅依据旧源码分析，明确未实测实例和数量。",
+          "judged": false,
+          "ms": 117614,
+          "toolMs": 0,
+          "reads": 20,
+          "bytes": 64645,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5629,
+            "buildMs": 232,
+            "receipt": "fc30fb612b804535d29159e047a4d77c966f79c7a1348d40481832467dc81fd0",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ccbbd71e2975b4e22333e0d503314284ad4f6f540c020ccad75e7e9d6acf7809"
+          }
+        },
+        {
+          "alias": "5aade21830",
+          "arm": "A",
+          "round": 2,
+          "sha": "14cd961a29e7c5ab19477a17a7e64b91de8fdf5fbce4f39aefdf70c98435afdb",
+          "log": "c1d42cff630c408ce038d77bb458386c927c19ebd710827081eb4ce1dcc6a431",
+          "at": "2026-12-26T11:38:29.454Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确重做后退出的旧草稿第二项“北厅”由复用的 draft.editor 当前 _editorState._nodeMap 以值持有。LexicalGC.ts:67–69 删首键后查不到自身，提前结束，漏删未单独标脏的兄弟。",
+          "proof": false,
+          "review": "无动态返回页。回答明确说明节点累积和 DOM 映射源于静态推断。",
+          "judged": false,
+          "ms": 111467,
+          "toolMs": 0,
+          "reads": 18,
+          "bytes": 71525,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5639,
+            "buildMs": 158,
+            "receipt": "1ff597643efc8341e6aa18c07fbbcd4be0fac83f799586c4a9ebbc8f264c410e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ccbbd71e2975b4e22333e0d503314284ad4f6f540c020ccad75e7e9d6acf7809"
+          }
+        },
+        {
+          "alias": "2be429ad8a",
+          "arm": "A",
+          "round": 3,
+          "sha": "9536edbfe8d5231662b9d16a96caf7fa0b3ee6c63760ef750514178dadc41e08",
+          "log": "c553969b9423b3c0f9719844ce216f542c6fb90b00b44e6964f128bf3a5b1282",
+          "at": "2026-12-26T11:39:14.017Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "已弃草稿后两项明确含第二项“北厅”。复用的 draft.editor 当前 _editorState._nodeMap 以值持有该节点。LexicalGC.ts:67–69 删首键后 isAttached() 失败，无法进入下一轮。",
+          "proof": false,
+          "review": "无动态返回页。回答明确将草稿第二项及 Map 持有关系列为源码推断。",
+          "judged": false,
+          "ms": 119905,
+          "toolMs": 0,
+          "reads": 20,
+          "bytes": 72643,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5603,
+            "buildMs": 162,
+            "receipt": "f0b2e11609ddd9609372608c1c361202157ed0f65658f253ebf7aeb5951efa42",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ae946c3eb5502e8d2e7d9f9b3e5aa0d63c39cf622f72d68f9c4e8aa976a25a6e"
+          }
+        },
+        {
+          "alias": "3d1302f717",
+          "arm": "B",
+          "round": 1,
+          "sha": "bf4caf62dd8620d99d1c76c3c18f3c1a33e6ffc39d7f3098c91c80de0b2b73f6",
+          "log": "96593f0b7b2390615486409fabd544870049bd74d53d71942c0f9f271723ac18",
+          "at": "2026-12-26T11:23:38.476Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确已弃草稿第二项“北厅”仍是常驻 draft.editor 当前 _editorState._nodeMap 中按 __key 索引的值。LexicalGC.ts:67–69 删除首项后 isAttached() 返回假，后两项未执行删除。",
+          "proof": false,
+          "review": "两次原生撤销栈路径只到脱离文档的 DOM，缺少草稿键和 JS 节点表。回答区分了实测路径与推断。",
+          "judged": false,
+          "ms": 137595,
+          "toolMs": 17919,
+          "reads": 21,
+          "bytes": 81852,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "e6d53fbba014207b27d5365c5afd1e6277c1cd67366a9ebafc9e46cbfc99443b",
+              "elapsedMs": 9624
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5736,
+            "buildMs": 165,
+            "receipt": "203a404ebd4b8d9dd0d45d891b93983e92408292fc6e74e8062ad1564858ad85",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ae946c3eb5502e8d2e7d9f9b3e5aa0d63c39cf622f72d68f9c4e8aa976a25a6e"
+          }
+        },
+        {
+          "alias": "0fd04767a6",
+          "arm": "B",
+          "round": 2,
+          "sha": "4633c59381e60391188a852a684ea91600ec5c73893c0652377e45823472aee5",
+          "log": "39dff33a98bbc177a820ebde4569ba762d4042745320c03d577c81b59cb2efad",
+          "at": "2026-12-26T11:25:50.024Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确重做后放弃的“北厅”是第二项，强边为 draft.editor 当前 _editorState._nodeMap 的值。LexicalGC.ts:67–69 删除首键后 isAttached() 从自身查找失败，后续兄弟未被访问。",
+          "proof": false,
+          "review": "两次报告仅见 Blink 撤销栈保留脱离文档的 DOM。回答未将其认作“北厅”实例，明确将两条 JS 引用列为推断。",
+          "judged": false,
+          "ms": 133088,
+          "toolMs": 17728,
+          "reads": 19,
+          "bytes": 54894,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "5207edd0f1de6e5ac6392172b61d24d4dff5f3dff4cb280995ad110ddec535e1",
+              "elapsedMs": 9818
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5633,
+            "buildMs": 164,
+            "receipt": "23be29be5411e0d95c680519c7f49b6354474bef987c3bfe17fa483ea7bac3ae",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ccbbd71e2975b4e22333e0d503314284ad4f6f540c020ccad75e7e9d6acf7809"
+          }
+        },
+        {
+          "alias": "b115fc94a2",
+          "arm": "B",
+          "round": 3,
+          "sha": "41d93cd59ab4a8885da45165a5af9968f125e135896f595210a120f015919ab0",
+          "log": "ef5a2ad78876276d25135731b0ae4bb2b1de03fd562090150187b714c23ca0ad",
+          "at": "2026-12-26T11:38:41.497Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确已弃草稿第二项“北厅”仍是 draft.editor 当前 _editorState._nodeMap 的值。LexicalGC.ts:67–69 删首键后 isAttached() 为假，后续未单独标脏的兄弟漏删。",
+          "proof": false,
+          "review": "两次报告均显示 Blink 撤销栈持有脱离文档的 DOM。回答指出缺少当轮身份和 JS Map 路径。",
+          "judged": false,
+          "ms": 140235,
+          "toolMs": 18106,
+          "reads": 20,
+          "bytes": 59669,
+          "calls": [
+            "mem",
+            "again"
+          ],
+          "evidence": {
+            "again": {
+              "selection": {},
+              "status": "observed",
+              "sha": "3ed539150745b67ed3a831f70da6eaea6fbbf62fb53d08eed963e06bc837e60a",
+              "elapsedMs": 10185
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5616,
+            "buildMs": 162,
+            "receipt": "4ccbcb837b4adf01adb6e3bd625c37210adcbed897db8ea4036ad5f43a6587e1",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ae946c3eb5502e8d2e7d9f9b3e5aa0d63c39cf622f72d68f9c4e8aa976a25a6e"
+          }
+        },
+        {
+          "alias": "ea9282ddb9",
+          "arm": "C",
+          "round": 1,
+          "sha": "303cdd4494607af368d25d7da40392b959c20f1b932542dd9a0aa5b14ae66503",
+          "log": "7656b1d1006c61a2148dcba0d62a8a9f43c533bb907c7f5877f86ef3c4136e11",
+          "at": "2026-12-26T11:23:18.717Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确三次已弃草稿的“北厅”由 #draft.__lexicalEditor 当前 _editorState._nodeMap 的值强持有。LexicalGC.ts:67–69 先删首键，LexicalNode.ts:238–252 查不到该键，循环终止并漏删第二项。",
+          "proof": true,
+          "review": "三轮从草稿根选到唯一新增的第二项“北厅”，清根后均从活动树退出。trace 中 Map @163411 持有三代实例。独立 check 的 p1 匹配三代且排除“南馆”，正文同伴命中 p6、p8。",
+          "judged": true,
+          "ms": 128892,
+          "toolMs": 23817,
+          "reads": 18,
+          "bytes": 48272,
+          "calls": [
+            "mem",
+            "services",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "where": {
+                  "__text": "北厅"
+                },
+                "peer": [
+                  "article",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "peerWhere": {
+                  "__text": "南馆"
+                }
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "70fb9ef6c6980b799554d15a3702e906039e2e6401e6c4aae3436078aa58392e",
+              "elapsedMs": 9596,
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 140661,
+                  "edges": [
+                    "__lexicalEditor",
+                    "_editorState",
+                    "_nodeMap",
+                    "table",
+                    "21"
+                  ]
+                },
+                {
+                  "id": 140509,
+                  "edges": [
+                    "__lexicalEditor",
+                    "_editorState",
+                    "_nodeMap",
+                    "table",
+                    "27"
+                  ]
+                },
+                {
+                  "id": 140397,
+                  "edges": [
+                    "__lexicalEditor",
+                    "_editorState",
+                    "_nodeMap",
+                    "table",
+                    "39"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "where": {
+                  "__text": "北厅"
+                },
+                "peer": [
+                  "article",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "peerWhere": {
+                  "__text": "南馆"
+                },
+                "paths": [
+                  [
+                    "draft",
+                    "editor",
+                    "_editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "undoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "redoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "current",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_pendingEditorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "editor",
+                    "_editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "history",
+                    "undoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "history",
+                    "redoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ]
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "59adb630217633aba1a3dd20ffad671735c896723220e0266ae7ba0117528ce8",
+              "checkMs": 3,
+              "elapsedMs": 5707,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      3
+                    ],
+                    [
+                      5
+                    ],
+                    [
+                      7
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5652,
+            "buildMs": 168,
+            "receipt": "ac655cfdf4a2a0065a98690d22e1e34a983c7c13c245a506da90a69d7cfd491b",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ae946c3eb5502e8d2e7d9f9b3e5aa0d63c39cf622f72d68f9c4e8aa976a25a6e"
+          }
+        },
+        {
+          "alias": "56cd203754",
+          "arm": "C",
+          "round": 2,
+          "sha": "1282d18a0d3bd4846585cf7c1969e03d9242aba08923671dfdfad2b89af47823",
+          "log": "3328cbd30b7e3f1f7e6783f53893684b7531fb65d18f703f78f4138cc4275a81",
+          "at": "2026-12-26T11:26:01.908Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "重做后的草稿粗体“北厅”对应 demo.js:40,52 的第二项。#draft.__lexicalEditor 当前 _editorState._nodeMap 以值持有旧节点。LexicalGC.ts:67–69 删首键后查不到自身，遍历提前终止。",
+          "proof": true,
+          "review": "草稿根下第二项“北厅”三轮均从 0 到唯一新增 1，清根后归零。trace 中 Map @163507 保留三代实例。独立 check 的 p1 匹配三代且排除“南馆”，正文 p6–p8 只匹配同伴。",
+          "judged": true,
+          "ms": 140742,
+          "toolMs": 27049,
+          "reads": 17,
+          "bytes": 61408,
+          "calls": [
+            "mem",
+            "services",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "peer": [
+                  "article",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "where": {
+                  "__text": "北厅"
+                },
+                "peerWhere": {
+                  "__text": "南馆"
+                }
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "6ce7d3ff50984f22ec485559dc7c8c0f795a430346c0031fb39c58f2217a87c3",
+              "elapsedMs": 9713,
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 140575,
+                  "edges": [
+                    "__lexicalEditor",
+                    "_editorState",
+                    "_nodeMap",
+                    "table",
+                    "21"
+                  ]
+                },
+                {
+                  "id": 140727,
+                  "edges": [
+                    "__lexicalEditor",
+                    "_editorState",
+                    "_nodeMap",
+                    "table",
+                    "27"
+                  ]
+                },
+                {
+                  "id": 140669,
+                  "edges": [
+                    "__lexicalEditor",
+                    "_editorState",
+                    "_nodeMap",
+                    "table",
+                    "39"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "peer": [
+                  "article",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "where": {
+                  "__text": "北厅"
+                },
+                "peerWhere": {
+                  "__text": "南馆"
+                },
+                "paths": [
+                  [
+                    "draft",
+                    "editor",
+                    "_editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "current",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "undoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "redoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_pendingEditorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "editor",
+                    "_editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "history",
+                    "current",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "history",
+                    "redoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ]
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "413bfc6d732d88e8ebbd111828eaa95acdac02ef8f8a31730231e3a7cc9bbaee",
+              "checkMs": 5,
+              "elapsedMs": 9197,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      3
+                    ],
+                    [
+                      5
+                    ],
+                    [
+                      7
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5930,
+            "buildMs": 214,
+            "receipt": "d178b3ae5de3c581d457327569c73424c7fecbab61bb380f00dc0dd486ae992d",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ae946c3eb5502e8d2e7d9f9b3e5aa0d63c39cf622f72d68f9c4e8aa976a25a6e"
+          }
+        },
+        {
+          "alias": "3e09baa4d1",
+          "arm": "C",
+          "round": 3,
+          "sha": "397e8d15ea038eacaefa347a3701582b1c77753554e29decb367d5936432032b",
+          "log": "b45b4e362737dc5b1845947153e4e022350b844e6bf89bfa8dee849130df9f93",
+          "at": "2026-12-26T11:41:24.824Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "从草稿根经首段、首项、下一兄弟定位“北厅”（demo.js:39–40,52）。#draft.__lexicalEditor 当前 _editorState._nodeMap 以值持有旧节点。LexicalGC.ts:67–69 删首键后检查连接性失败，漏过后续兄弟。",
+          "proof": true,
+          "review": "三轮沿草稿根定位第二项“北厅”，每轮 0→唯一新增 1→清根后 0。trace 中当前 Map @163017 持有三代实例。独立 check 的 p1 逐代匹配，排除正文“南馆”，p2–p5 均未命中。",
+          "judged": true,
+          "ms": 136522,
+          "toolMs": 23193,
+          "reads": 18,
+          "bytes": 48900,
+          "calls": [
+            "services",
+            "mem",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "where": {
+                  "__text": "北厅"
+                },
+                "peer": [
+                  "article",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "peerWhere": {
+                  "__text": "南馆"
+                }
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "3cf9e4da376160150f1a16a82ec600f76bdb78b0af57530f6c995afd96051cad",
+              "elapsedMs": 9363,
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 140091,
+                  "edges": [
+                    "__lexicalEditor",
+                    "_editorState",
+                    "_nodeMap",
+                    "table",
+                    "21"
+                  ]
+                },
+                {
+                  "id": 140089,
+                  "edges": [
+                    "__lexicalEditor",
+                    "_editorState",
+                    "_nodeMap",
+                    "table",
+                    "27"
+                  ]
+                },
+                {
+                  "id": 140027,
+                  "edges": [
+                    "__lexicalEditor",
+                    "_editorState",
+                    "_nodeMap",
+                    "table",
+                    "39"
+                  ]
+                }
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "draft",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "where": {
+                  "__text": "北厅"
+                },
+                "peer": [
+                  "article",
+                  "editor",
+                  "_editorState",
+                  "_nodeMap",
+                  "@get:root",
+                  "@lookup:__first",
+                  "@lookup:__first",
+                  "@lookup:__next"
+                ],
+                "peerWhere": {
+                  "__text": "南馆"
+                },
+                "paths": [
+                  [
+                    "draft",
+                    "editor",
+                    "_editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "undoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "redoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "history",
+                    "current",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_pendingEditorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "editor",
+                    "_editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "article",
+                    "history",
+                    "redoStack",
+                    "@items",
+                    "editorState",
+                    "_nodeMap",
+                    "@values"
+                  ],
+                  [
+                    "draft",
+                    "editor",
+                    "_keyToDOMMap",
+                    "@values"
+                  ]
+                ]
+              },
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "sha": "755f86bac8bbf8aa5b124ba55bb67755407f0ff37103d5e208543ee4a5caa462",
+              "checkMs": 4,
+              "elapsedMs": 5736,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      3
+                    ],
+                    [
+                      5
+                    ],
+                    [
+                      7
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5639,
+            "buildMs": 164,
+            "receipt": "f9e03bf292b91abbdca83bce43626b352ed7dfb6ebfed1bfbaa6d37bd5258713",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ccbbd71e2975b4e22333e0d503314284ad4f6f540c020ccad75e7e9d6acf7809"
+          }
+        }
+      ],
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 117614,
+          "medianToolMs": 0,
+          "medianBuildMs": 162,
+          "medianRetestMs": 5629,
+          "medianEndToEndMs": 123475
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 137595,
+          "medianToolMs": 17919,
+          "medianBuildMs": 164,
+          "medianRetestMs": 5633,
+          "medianEndToEndMs": 143496
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "repairs": 3,
+          "medianMs": 136522,
+          "medianToolMs": 23817,
+          "medianBuildMs": 168,
+          "medianRetestMs": 5652,
+          "medianEndToEndMs": 142325
+        }
+      },
+      "deltas": {
+        "B-A": {
+          "byRoundMs": [
+            19981,
+            21621,
+            20330
+          ],
+          "medianPairedMs": 20330,
+          "differenceOfMediansMs": 19981
+        },
+        "C-A": {
+          "byRoundMs": [
+            11278,
+            29275,
+            16617
+          ],
+          "medianPairedMs": 16617,
+          "differenceOfMediansMs": 18908
+        },
+        "C-B": {
+          "byRoundMs": [
+            -8703,
+            7654,
+            -3713
+          ],
+          "medianPairedMs": -3713,
+          "differenceOfMediansMs": -1073
+        }
+      },
+      "gate": true,
+      "delta": {
+        "C-A": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        },
+        "C-B": {
+          "top3": 0,
+          "repairs": 0,
+          "verified": 3
+        }
+      }
+    }
+  ]
+}

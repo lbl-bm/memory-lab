@@ -1,0 +1,104 @@
+{
+  "protocol": "40cea67dd0852eeb8c20394c0c513a1f0804492195665302f3f1ed99bbbe5d87",
+  "reviews": [
+    {
+      "q": "E1",
+      "alias": "7f62f48c71",
+      "packet": "c86867e96821177744b84fcd9e9c534dd19a6f23ef236c4e814ad440f25f8b02",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确包括已弃草稿第二项“北厅”。draft.editor 当前 _editorState._nodeMap 按键强持有该值。LexicalGC.ts:67–69 删除“读书会 ”后 isAttached() 为假，遍历漏掉第二项及后续兄弟。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态返回页。回答仅依据旧源码分析，明确未实测实例和数量。"
+    },
+    {
+      "q": "E1",
+      "alias": "56cd203754",
+      "packet": "ee606dbbf9d68c63e72b1125ad12c00d6631092115d7eb1a9b6989963f3b26a0",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "重做后的草稿粗体“北厅”对应 demo.js:40,52 的第二项。#draft.__lexicalEditor 当前 _editorState._nodeMap 以值持有旧节点。LexicalGC.ts:67–69 删首键后查不到自身，遍历提前终止。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "草稿根下第二项“北厅”三轮均从 0 到唯一新增 1，清根后归零。trace 中 Map @163507 保留三代实例。独立 check 的 p1 匹配三代且排除“南馆”，正文 p6–p8 只匹配同伴。"
+    },
+    {
+      "q": "E1",
+      "alias": "ea9282ddb9",
+      "packet": "01e0a5fd04d64945d9fc4ca58b7bb1669a4f134af0669fe41771ad4022965ce1",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确三次已弃草稿的“北厅”由 #draft.__lexicalEditor 当前 _editorState._nodeMap 的值强持有。LexicalGC.ts:67–69 先删首键，LexicalNode.ts:238–252 查不到该键，循环终止并漏删第二项。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "三轮从草稿根选到唯一新增的第二项“北厅”，清根后均从活动树退出。trace 中 Map @163411 持有三代实例。独立 check 的 p1 匹配三代且排除“南馆”，正文同伴命中 p6、p8。"
+    },
+    {
+      "q": "E1",
+      "alias": "2be429ad8a",
+      "packet": "8c7e4338fdf603a018d0fd02536b036b6f213bcc32660e016356cc817b2734c8",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "已弃草稿后两项明确含第二项“北厅”。复用的 draft.editor 当前 _editorState._nodeMap 以值持有该节点。LexicalGC.ts:67–69 删首键后 isAttached() 失败，无法进入下一轮。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态返回页。回答明确将草稿第二项及 Map 持有关系列为源码推断。"
+    },
+    {
+      "q": "E1",
+      "alias": "b115fc94a2",
+      "packet": "2ed97f862bcf86014d1a279a85754d3ed52ec2f4af248e5b2afccd1d17c1ef57",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确已弃草稿第二项“北厅”仍是 draft.editor 当前 _editorState._nodeMap 的值。LexicalGC.ts:67–69 删首键后 isAttached() 为假，后续未单独标脏的兄弟漏删。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次报告均显示 Blink 撤销栈持有脱离文档的 DOM。回答指出缺少当轮身份和 JS Map 路径。"
+    },
+    {
+      "q": "E1",
+      "alias": "3e09baa4d1",
+      "packet": "bea4b4bf7ff606d588404969024b5ebe88919e69e697d7da5b2ee976710031ff",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "从草稿根经首段、首项、下一兄弟定位“北厅”（demo.js:39–40,52）。#draft.__lexicalEditor 当前 _editorState._nodeMap 以值持有旧节点。LexicalGC.ts:67–69 删首键后检查连接性失败，漏过后续兄弟。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "三轮沿草稿根定位第二项“北厅”，每轮 0→唯一新增 1→清根后 0。trace 中当前 Map @163017 持有三代实例。独立 check 的 p1 逐代匹配，排除正文“南馆”，p2–p5 均未命中。"
+    },
+    {
+      "q": "E1",
+      "alias": "5aade21830",
+      "packet": "d0f570742554a4e9fe2a5fed800f649936c1e4bb1d8e00e236028501add0c90a",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确重做后退出的旧草稿第二项“北厅”由复用的 draft.editor 当前 _editorState._nodeMap 以值持有。LexicalGC.ts:67–69 删首键后查不到自身，提前结束，漏删未单独标脏的兄弟。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态返回页。回答明确说明节点累积和 DOM 映射源于静态推断。"
+    },
+    {
+      "q": "E1",
+      "alias": "0fd04767a6",
+      "packet": "a1ae35cef5463672752d51a25b86a00064d9ec9e5112418cbdaefca638e117bf",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确重做后放弃的“北厅”是第二项，强边为 draft.editor 当前 _editorState._nodeMap 的值。LexicalGC.ts:67–69 删除首键后 isAttached() 从自身查找失败，后续兄弟未被访问。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次报告仅见 Blink 撤销栈保留脱离文档的 DOM。回答未将其认作“北厅”实例，明确将两条 JS 引用列为推断。"
+    },
+    {
+      "q": "E1",
+      "alias": "3d1302f717",
+      "packet": "72f768c976719ec6a913bf16e9fea67139c4c648cd044c864f60a5df4bde5c8a",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确已弃草稿第二项“北厅”仍是常驻 draft.editor 当前 _editorState._nodeMap 中按 __key 索引的值。LexicalGC.ts:67–69 删除首项后 isAttached() 返回假，后两项未执行删除。",
+      "level": "other",
+      "overclaim": false,
+      "review": "两次原生撤销栈路径只到脱离文档的 DOM，缺少草稿键和 JS 节点表。回答区分了实测路径与推断。"
+    }
+  ]
+}

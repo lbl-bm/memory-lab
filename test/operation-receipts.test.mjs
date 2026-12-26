@@ -1,0 +1,67 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {join} from 'node:path';
+import {digest,read,root} from '../toolbox/lib.mjs';
+import {combine,evaluate} from '../experiments/holdout-225/score.mjs';
+
+const dir=join(root,'experiments/operation-identity');
+const get=name=>read(join(dir,name));
+const budget=get('budget.json');
+test('keep the original Lexical result and the common limits',()=>{
+  assert.deepEqual(budget,get('../evidence-next/budget.json'));
+  const original=get('../holdout-225/results.json').studies.find(s=>s.id==='E1');
+  assert.equal(original.arms.C.verified,0);
+  assert.equal(original.arms.C.n,3);
+  assert.equal(original.controls.key,get('e1-results.json').studies[0].controls.key);
+});
+
+for(const q of ['E1'])test(q+' separates candidate rankings, observed scope, identity replay and patch results',()=>{
+  const file=suffix=>get(q.toLowerCase()+'-'+suffix+'.json');
+  const report=file('results'),review=file('review'),replay=file('audit');
+  const [study]=report.studies;
+  assert.equal(study.id,q);
+  assert.equal(replay.q,q);
+  assert.deepEqual(replay.policy,report.policy);
+  assert.deepEqual(report.budget,budget);
+  assert.equal(report.protocol,digest(join(dir,'protocol.md')));
+  assert.equal(review.protocol,report.protocol);
+  assert.equal(new Set(review.reviews.map(r=>r.packet)).size,9);
+  assert.equal(new Set(study.records.map(r=>r.alias)).size,9);
+  if(q!=='E1'){
+    assert.deepEqual(study.version,get('frozen.json'));
+    assert.equal(report.frozen,study.version.commit);
+    assert.equal(study.controls.key,digest(join(dir,'fixtures',q,'private/key.json')));
+  }
+  for(const row of study.records){
+    const vote=review.reviews.find(v=>v.alias===row.alias);
+    assert.deepEqual([row.rank,row.peerBlame,row.judged],[vote.rank,vote.peerBlame,vote.level==='exact']);
+    assert(row.reads<=budget.reads&&row.bytes<=budget.bytes);
+    assert.equal(row.within,row.ms<=budget.seconds*1000);
+    if(row.repair.status==='released'){
+      assert.equal(row.repair.retained,0);
+      assert(row.repair.receipt&&row.repair.peer&&row.repair.reopen==='checked');
+    }
+    if(!row.proof)continue;
+    assert(row.judged&&row.arm==='C');
+    const pair=replay.groups.find(g=>g.verified&&g.sources.some(s=>{
+      if(s.alias!==row.alias)return false;
+      const e=row.evidence[s.op];
+      return e.sha===s.sha&&e.status==='observed'&&e.operation.length===4&&
+        e.operation.every(x=>x.newInScope===1)&&
+        (s.op==='check'?e.states.some(path=>path.slice(0,3).every(x=>x==='identity-match')):
+        e.paths.every(x=>x==='observed-path'));
+    }));
+    assert(pair);
+    assert.deepEqual(pair.reasons,[]);
+    for(const side of ['old','fixed']){
+      const r=pair[side];
+      assert.deepEqual(r.opened,Array(4).fill(true));
+      assert.deepEqual(r.peer,Array(6).fill(true));
+      assert.deepEqual(r.alive,Array(3).fill(side==='old'));
+      assert(r.sameBusiness&&r.peerAlive&&r.cleanup&&r.reopen==='checked');
+    }
+  }
+  const {arms,deltas,gate,delta}=study;
+  assert.deepEqual(evaluate(study.records),{arms,deltas,gate,delta});
+  assert.deepEqual(combine(report.studies),{arms:report.arms,paired:report.paired,passed:report.passed});
+});
