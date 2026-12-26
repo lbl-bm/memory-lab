@@ -8,7 +8,7 @@ import {policy,prepare,project,runSession} from '../../toolbox/run.mjs';
 import {compare,verifySession} from '../../toolbox/review.mjs';
 import {install} from './observe.mjs';
 
-process.env.MEMORY_LAB_STUDY='operation-identity';
+if(process.env.MEMORY_LAB_STUDY!=='ownership')process.env.MEMORY_LAB_STUDY='operation-identity';
 const {budget,question,ticket,verifyFreeze}=await import('../holdout-225/lib.mjs');
 verifyFreeze();
 assert.equal(policy.mode,budget.mode);

@@ -4,7 +4,9 @@ import {existsSync} from 'node:fs';
 import {join} from 'node:path';
 import {buildInfo,fingerprint,read,root,save} from '../../toolbox/lib.mjs';
 
-const here=import.meta.dirname,file=join(here,'frozen.json');
+const ownership=process.env.MEMORY_LAB_STUDY==='ownership';
+const here=ownership?join(import.meta.dirname,'../ownership'):import.meta.dirname;
+const file=join(here,'frozen.json');
 const scripts=[
   'experiments/operation-identity/observe.mjs','experiments/operation-identity/study.mjs',
   'experiments/operation-identity/audit.mjs','experiments/operation-identity/locator.md',
@@ -14,8 +16,11 @@ const scripts=[
   ...['materials','study','score','repair'].map(n=>'experiments/agent-blind/'+n+'.mjs'),
   'experiments/evidence-next/packets.mjs','experiments/evidence-next/regrade.mjs'
 ];
+if(ownership)scripts.push('tools/ownership.mjs','experiments/ownership/study.mjs',
+  'experiments/ownership/protocol.md','experiments/ownership/locator.md');
 const paths=['src','toolbox','experiments/oss-three','experiments/memlab-route',...scripts,
   'experiments/operation-identity/budget.json','package.json','pnpm-lock.yaml'];
+if(ownership)paths.push('experiments/ownership/budget.json');
 const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'utf8',windowsHide:true}).trim();
 function objects(commit){
   assert.match(commit,/^[0-9a-f]{40}$/);
@@ -36,7 +41,7 @@ function snapshot(){
 let verified;
 export function frozenVersion(){
   if(verified)return verified;
-  assert(existsSync(file),'N1/N2 require experiments/operation-identity/frozen.json');
+  assert(existsSync(file),'Missing freeze record '+file);
   const version=read(file),current=snapshot();
   assert.equal(git('status','--porcelain','--',...paths),'','Frozen tools changed');
   assert.deepEqual(objects(version.commit),version.objects);
@@ -52,11 +57,19 @@ export function checkCandidate(version,archive){
   const {tool,implementation,budget}=snapshot();
   assert.equal(version.tool,tool);
   assert.deepEqual(version.budget,budget);
-  if(!archive)assert.equal(version.implementation,implementation,'E1 candidate changed');
+  if(!archive)assert.equal(version.implementation,implementation,'Calibration candidate changed');
 }
-if(process.argv[1]===import.meta.filename){
+export function freeze(){
   assert.equal(git('status','--porcelain'),'','Commit all changes before freezing');
   const version=snapshot();
+  if(ownership){
+    const report=read(join(here,'w0-results.json'));
+    const [calibration]=report.studies;
+    assert.deepEqual(report.passed,['W0']);
+    assert(calibration.id==='W0'&&calibration.gate&&!calibration.version.dirty);
+    checkCandidate(calibration.version,false);
+  }
   save(file,{...version,objects:objects(version.commit)});
   console.log('Frozen',frozenVersion().commit,version.tool,version.implementation);
 }
+if(process.argv[1]===import.meta.filename)freeze();

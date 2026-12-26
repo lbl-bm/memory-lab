@@ -4,6 +4,12 @@ export function install(spec) {
   const field=k=>typeof k==='string' && /^[\w$.-]{1,96}$/.test(k) &&
     !/^(?:__ml|__proto__$|constructor$|prototype$)/.test(k);
   const fail=reason=>{throw Error(reason);};
+  // A witness only filters candidates. It must never become the tracked object.
+  const {witness,peerWitness=witness}=spec;
+  for(const path of [witness,peerWitness]){
+    if(path!==undefined&&(!Array.isArray(path)||!path.length||path.length>16||
+      !path.every(field)))fail('invalid-witness');
+  }
   for(const path of [opened,peer,keysIn,peerKeysIn].filter(p=>p!==undefined)){
     if(!Array.isArray(path)||!path.length||path.length>16||!field(path[0]))fail('invalid-selector');
     for(const k of path.slice(1)){
@@ -24,7 +30,7 @@ export function install(spec) {
     if(d&&!('value' in d))fail('selector-accessor');
     return d?.value;
   }
-  function select(companion=false){
+  function select(companion=false,filter=true){
     const services=globalThis.lab.services();
     let left=4096;
     function resolve(path,keys){
@@ -68,8 +74,18 @@ export function install(spec) {
       Map.prototype.has.call(keys,null);
     }
     const all=resolve(companion?peer:opened,keys);
+    if(!filter)return {all};
     const tests=Object.entries(companion?peerWhere:where);
-    const matches=[...all].filter(v=>tests.every(([k,x])=>Object.is(own(v,k),x)));
+    const path=(companion?peerWitness:witness)??[];
+    const matches=[...all].filter(candidate=>{
+      let v=candidate;
+      for(const k of path){
+        if(--left<0)fail('selection-limit');
+        if(!object(v))return false;
+        v=own(v,k);
+      }
+      return object(v)&&tests.every(([k,x])=>Object.is(own(v,k),x));
+    });
     return {all,matches};
   }
   const seen=new WeakSet();
@@ -77,7 +93,7 @@ export function install(spec) {
   globalThis.__mlOperation={
     before(){
       if(prior)fail('operation-order');
-      const {all}=select();
+      const {all}=select(false,false);
       prior=new WeakSet(all);
       summary={before:all.size};
     },
@@ -103,7 +119,7 @@ export function install(spec) {
     },
     after(){
       if(!active)fail('operation-order');
-      const {all}=select();
+      const {all}=select(false,false);
       const result={...summary,after:all.size,exit:all.has(active.deref())?'still-in-scope':'left-scope'};
       prior=active=summary=undefined;
       return result;

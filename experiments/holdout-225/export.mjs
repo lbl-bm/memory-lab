@@ -5,7 +5,7 @@ import {read,save,digest,files,buildInfo} from '../../toolbox/lib.mjs';
 import {verifySession,compare} from '../../toolbox/review.mjs';
 import {policy} from '../../toolbox/run.mjs';
 import {text,checksum} from '../agent-blind/study.mjs';
-import {here,budget,frozen,question,ticket,verifyFreeze,operation,fixtureKey} from './lib.mjs';
+import {here,budget,frozen,question,ticket,verifyFreeze,operation,fixtureKey,calibration} from './lib.mjs';
 import {evaluate,combine} from './score.mjs';
 
 const profiles=new Set(),isolates=new Set(),tool=buildInfo().digest;
@@ -168,7 +168,7 @@ function study(q){
 
 verifyFreeze();
 const studies=process.argv.slice(3).map(study);
-const report={frozen:operation?studies.find(s=>s.id!=='E1')?.version.commit??null:frozen,
+const report={frozen:operation?studies.find(s=>s.id!==calibration)?.version.commit??null:frozen,
   protocol:digest(join(here,'protocol.md')),tool,budget,policy,
   sessions:profiles.size,failures,...combine(studies),studies};
 save(process.argv[2],report);

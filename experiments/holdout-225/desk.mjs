@@ -5,7 +5,7 @@ import {hash} from '../../src/config.mjs';
 import {read,save,inside,digest} from '../../toolbox/lib.mjs';
 import {text} from '../agent-blind/study.mjs';
 import {display} from '../agent-blind/materials.mjs';
-import {question,ticket,budget} from './lib.mjs';
+import {question,ticket,budget,operation,ownership} from './lib.mjs';
 
 const now=Date.now(),[id,op]=process.argv.slice(2);
 const stop=s=>{console.log(s);process.exit();};
@@ -37,7 +37,11 @@ const menu=[
  '另有 Memory Lab。请自己选观察对象，提出并实际核验至少两条相互竞争的引用路径。services {q?} 查全量服务编号，按字母排序，无预选。编号区分大小写，取应用 lab.services() 的键。',
  'trace {opened:[服务编号,属性,...],peer?:[...]} 最多一次，按你选择的对象以弱引用跟踪。返回三次关闭后的存活、到根的实际保留路径。未出现不等于不存在。可在 check 前使用。耗时约一分钟。',
  'check {opened:[...],peer?:[...],paths:[[服务编号,字段,...],...]} 最多一次，独立新会话，核对具体路径终点是否与旧实例或同伴严格相同。在报告中记录你的核验结果。可与 trace 选择不同对象，耗时约十秒。',
- ...(process.env.MEMORY_LAB_STUDY==='operation-identity'?[
+ ...(operation?[
+ ...(ownership?[
+ '先根据源码判断哪个实例的生命周期应结束、谁应解除哪条边。trace 的 opened 和 peer 请直接指向该实例及其同类同伴。能辨认它的附属数据、当前内容、绑定方法等可以换掉或被复用，观察这些对象不能代替观察实例本身。',
+ '若身份特征在下层，另给 witness:["相对字段",...] 和 where:{字段:值}，只用子对象字段筛选。peerWitness 默认沿用 witness，搭配 peerWhere。返回的目标仍是 opened/peer 的终点，关闭时无视筛选条件，核对整个活动范围。用遍历覆盖所有位置，单个槽位变化不足以证明退出。'
+ ]:[]),
  '自主证明对象属于当轮操作。trace/check 请给 opened 和 peer 两条路径，从服务名逐段读取自有数据属性（含双下划线字段），不能用 getter 或调用方法。选择可从界面和源码交叉验证、有稳定区别于其他对象的业务特征，并排除同伴。不要依赖集合固定下标。追踪和核对各一次，可先 check 验证选择。',
  'opened/peer 可用 @items 遍历数组、@set 遍历 Set、@values/@keys 遍历 Map、@get:字符串键 取 Map 项、@lookup:字段 用当前对象的字段值返回最近 Map 查找下一对象，可连续使用。另可给顶层 where:{字段:原始值}、peerWhere:{...} 严格匹配各自对象自有字段。可给 keysIn:[服务,字段,...] 或 peerKeysIn:[...] 将遍历限制在另一张活动 Map 也存在的键上。',
  '工具对比操作前后对象身份，只收当轮唯一新进入所选范围、未跨代重复的对象。peer 需稳定且唯一。operation 中 round=0 暖机，1..3 正式轮。exit=left-scope 表示关闭后已退出所选范围，still-in-scope 仅表明仍在此范围内。请用当前活动关系确定退出，留存路径另查。范围变化不证明新分配或回收。'
@@ -82,7 +86,7 @@ async function data(){
       const {run}=await import('./run.mjs');
       const {dir:session,r,receipt}=await run({q:meta.q,kind:op==='again'?'mem':op,parent:dir,spec:a});
       if(!receipt.ok) output={status:'inconclusive',stage:receipt.stage,
-        reason:['unresolved-selection','missing-subject','reused-subject','companion-replaced','Timeout','ambiguous-subject','preexisting-subject','ambiguous-peer','selector-accessor','invalid-selector','unresolved-index','selection-limit','invalid-filter','missing-lookup-map'].find(t=>receipt.reason?.includes(t))??'runtime or evidence unavailable'};
+        reason:['unresolved-selection','missing-subject','reused-subject','companion-replaced','Timeout','ambiguous-subject','preexisting-subject','ambiguous-peer','selector-accessor','invalid-selector','unresolved-index','selection-limit','invalid-filter','invalid-witness','missing-lookup-map'].find(t=>receipt.reason?.includes(t))??'runtime or evidence unavailable'};
       else if(op==='again')output=display(session);
       else {
         const facts=r.facts.filter(t=>t.role!=='warmup');

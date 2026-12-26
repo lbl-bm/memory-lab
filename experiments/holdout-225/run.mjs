@@ -5,17 +5,27 @@ import {digest,ms,save} from '../../toolbox/lib.mjs';
 import {verifySession} from '../../toolbox/review.mjs';
 import {inspectPaths,reconcile} from '../holder-v2/paths.mjs';
 import {choice} from '../oss-three/run.mjs';
-import {budget,question} from './lib.mjs';
+import {budget,question,operation as scopedStudy} from './lib.mjs';
 import {install} from '../operation-identity/observe.mjs';
 
 export async function run({q,kind,parent,spec}){
+  const config=join(question(q),'public/project.json');
+  return capture({config,kind,parent,spec,chrome:budget.chrome},scopedStudy);
+}
+
+export async function runLocal(options){
+  assert(['trace','check'].includes(options.kind));
+  return capture(options,true);
+}
+
+async function capture({config,kind,parent,spec,chrome},useScope){
   const start=performance.now();
-  const app=await prepare(project(join(question(q),'public/project.json')),false);
+  const app=await prepare(project(config),false);
   const s=app.scenario;
   assert(!s.subject && s.peer);
   let observed,checkMs,catalog;
   const hooks={...s};
-  const scoped=process.env.MEMORY_LAB_STUDY==='operation-identity'&&(kind==='trace'||kind==='check');
+  const scoped=useScope&&(kind==='trace'||kind==='check');
   const operation=scoped?[]:undefined;
   if(scoped){
     assert(Array.isArray(spec.opened)&&(!spec.paths||Array.isArray(spec.paths)&&spec.paths.length<=8));
@@ -23,13 +33,15 @@ export async function run({q,kind,parent,spec}){
       typeof k==='string'&&!/^(?:__ml|__proto__$|constructor$|prototype$)/.test(k)&&
       /^(?:[\w$.-]{1,96}|@(?:items|values|keys|set|props|base|get:[\w.-]{1,96}))$/.test(k)));
     hooks.setup=async page=>{
-      await s.setup(page);
+      const result=await s.setup(page);
       await page.evaluate(install,spec);
+      return result;
     };
     hooks.subject=role=>globalThis.__mlOperation.pick(role);
     hooks.back=async(page,n)=>{
-      await s.back(page,n);
+      const result=await s.back(page,n);
       if(n<=policy.cycles)operation.push({round:n,...await page.evaluate(()=>globalThis.__mlOperation.after())});
+      return result;
     };
   }else if(kind==='trace'||kind==='check')hooks.subject=choice(spec);
   if(kind==='check')assert(spec.paths?.length);
@@ -52,7 +64,7 @@ export async function run({q,kind,parent,spec}){
     return s.action(page,n);
   };
   app.scenario=hooks;
-  const {dir,report:r}=await runSession(app,kind==='check'?'baseline':'heap',parent,budget.chrome);
+  const {dir,report:r}=await runSession(app,kind==='check'?'baseline':'heap',parent,chrome);
   const receipt={kind,session:basename(dir),sha:digest(join(dir,'session.json')),elapsedMs:ms(start),checkMs,
     catalog,operation,strict:false,ok:false,status:r.status,stage:r.stage,reason:r.error,consoleErrors:r.consoleErrors};
   if(r.status==='completed'){
