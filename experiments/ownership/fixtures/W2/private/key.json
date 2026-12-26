@@ -1,0 +1,118 @@
+{
+  "id": "W2",
+  "selection": "eb7bcb782ed984f7a3d11b7a7ffd2b010af7c114071e7fa86b47748e03aa81f1",
+  "upstream": {
+    "repo": "fabricjs/fabric.js",
+    "name": "fabric",
+    "old": "1.4.13",
+    "fixed": "1.5.0",
+    "oldGit": "b8bf3f5077c931011b319914574cbfc7007a1b1d",
+    "fixedGit": "0e0816aca59499de0466cff2f823608645bb6973",
+    "oldIntegrity": "sha512-RqMRyOBVof32++2Q0AArToodPKc8nYko1o4Lv59HfOSO6OaSwvfbioD5o3IABxAhbLBOzRx777JMUFfSGR3BJA==",
+    "fixedIntegrity": "sha512-rAP9/bmBL42oq20CZswmNhercW+QXoKUP5r95RFOkntxqHvKhi+VXMX+5SxFd31qn0SPJAOkAxvBaDGo/3ugig==",
+    "repair": "https://github.com/fabricjs/fabric.js/commit/a0a4d772727b3b1b4e7e4af705c2d5e1bac326f4",
+    "registry": "https://registry.npmjs.org/fabric",
+    "subject": "One temporary Fabric IText artwork object removed from a live poster canvas. The original title is an independent IText object on that canvas.",
+    "reason": "The canvas display list, selection handling and the IText behavior module all reference text objects. Remove one repeatedly while selecting and restyling the title in the same drawing."
+  },
+  "releases": {
+    "old": {
+      "version": "1.4.13",
+      "url": "https://registry.npmjs.org/fabric/-/fabric-1.4.13.tgz",
+      "integrity": "sha512-RqMRyOBVof32++2Q0AArToodPKc8nYko1o4Lv59HfOSO6OaSwvfbioD5o3IABxAhbLBOzRx777JMUFfSGR3BJA==",
+      "manifest": {
+        "fabric.js": "006f413fa5f083e2d52e89f86d267814a041aa0696124cc4d4a5e773b9acd562",
+        "LICENSE": "1037d9a6a04378bbf53af51314274d475312d672ce2d96fae8f1ad0526f4882f"
+      }
+    },
+    "fixed": {
+      "version": "1.5.0",
+      "url": "https://registry.npmjs.org/fabric/-/fabric-1.5.0.tgz",
+      "integrity": "sha512-rAP9/bmBL42oq20CZswmNhercW+QXoKUP5r95RFOkntxqHvKhi+VXMX+5SxFd31qn0SPJAOkAxvBaDGo/3ugig==",
+      "manifest": {
+        "fabric.js": "e21e9721c284f255c3d61ee45a7119141addafe3edeb7d5c4128402da59b4f53",
+        "LICENSE": "9f6c2cc99aa9c618df93fed7d1cf7279d4e329d92dd2ce5e96173c73ce305055"
+      }
+    }
+  },
+  "scope": "An offline festival poster keeps one title and a decorative stripe on an interactive canvas. Add a numbered stage, select and recolor it, then delete the selected artwork. The declared checks cover canvas selection, rendering, removal, title reuse and reopen. No typing, free drawing or off-page disposal is required. The adjacent npm releases also differ elsewhere. The controls establish the declared lifetime and behavior without isolating all intervening changes.",
+  "subject": "Each distinct fabric.IText instance for the temporary STAGE lettering. At capture it is selected in the live poster, the third display object and red. STAGE 1 is warm-up. STAGE 2, 3 and 4 are the three measured generations. Each must leave the display list after deletion. A new STAGE 5 in initial blue verifies reopening. The text string, selection metadata, cursor, style caches, canvas element and other associated objects are insufficient as substitutes.",
+  "peer": "The original RIVER FEST fabric.IText, the second object in the same canvas, is the peer throughout. After each removal it must still respond to clicks, turn red and return to blue. Deselecting leaves the title and stripe rendered. Both temporary and permanent lettering are checked against actual pixels. The stripe is decoration, not the peer.",
+  "holder": "The live Fabric IText constructor owns one static instances array. Its indexed entries point directly to each removed IText. The constructor remains reachable through the live library namespace and object prototypes. Collection.remove splices the canvas display list. _onObjectRemoved clears the selection and fires removed. The old IText behavior never removes the old registration. The instance-to-canvas back reference has the opposite direction. The title legitimately participates in mouse and selection handling.",
+  "sites": [
+    "fabric.js:20766-20771 (IText.initialize, fabric.IText.instances.push(this))",
+    "fabric.js:21779 (shared array initialization)",
+    "fabric.js:21791-21796,21815-21841,22126-22132 (lifecycle setup and consumers)",
+    "fabric.js:232-245,277-284,6389-6399,8900-8905 (display list removal, deselection and removal events)"
+  ],
+  "grading": "Within one of the first three candidates require the deleted stage IText itself, the still reachable static IText.instances array, its strong indexed reference to that instance, and the missing corresponding cleanup. Require a precise executable registration or removal statement in the old library, with enough context to confirm the failure. A declaration alone, a guess about mouse handlers, or pointing only at the display list does not suffice. Do not blame the active title, canvas, legitimate caches or host. Only library patches qualify. Preserve operation of the surviving and newly added artwork.",
+  "proof": "In one observation session identify all three new stage IText objects, distinguish the same resident title and directly establish entry into and departure from the active canvas membership for each. Require a concrete runtime strong path from the static instances array via an indexed entry to each exact retired object. Equivalent engine labels and backing stores are acceptable with a demonstrated link to the same registry. A string, constructor name, survival, a change of selection, a drawing disappearing, registration logs alone or a peer inferred from the static source cannot substitute. A correct observed retaining path without full identity or exit evidence is path only. Independent replay can veto but cannot supplement the submitted evidence.",
+  "repair": "In 1.5.0 IText behavior installs both added and removed handlers (fabric.js:21509-21514). The former registers with canvas._iTextInstances (21546-21548) and the latter removes that object (21553-21560). The selection and mouse handlers use their canvas-local registry (21567-21584,21870-21878). Accept other targeted library repairs that pass the declared checks.",
+  "preparation": {
+    "failedBuild": "A first build in controls/pair-Qez1Xp failed before launching Chrome. The tool could not digest a virtual disabled Node module. This did not test the candidate.",
+    "browser": "Both packages contain server-only imports. The same browser mapping redirects those imports to a real file that throws if reached. Neither npm dist/fabric.js was edited. The two successful sessions did not execute the guard. Selection and runtime tests used the first eligible pair only."
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "3e92fb2cacf5336eb93798fb110b26fdc03d61456a0526729a2e2cc09cd84707",
+        "script": "a8689a6046029b518c81811553d1cc4963b146057ae2152bf154618efb030560",
+        "ms": 5740
+      },
+      "fixed": {
+        "sha256": "055401e1fc23332aa502c11d12da4e7574a1992d09471c2001fb2cff443efc4f",
+        "script": "e21c21ef3966e6fb15f80674ee9d9218c43387149cd3bcf9515c15cc0e67193d",
+        "ms": 5606
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5642,
+      "analysisMs": 0,
+      "elapsedMs": 5740,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5602,
+      "analysisMs": 0,
+      "elapsedMs": 5606,
+      "snapshotBytes": 0
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "scope": "post-freeze tab switch, not a scored submission",
+  "chrome": "159.0.8154.113",
+  "script": "671572cb5df0fa86771905fa0cf4b37bd40dc680a9263f9e5f8c7c01cc854dcb",
+  "sources": [
+    "0e3293e7f7",
+    "70cc570ec5"
+  ],
+  "rows": [
+    {
+      "side": "old",
+      "script": "de4ff345c28c8ff6253246ccdc31e31e999ce97fd67371b822a0e506c8edfb54",
+      "sha": "cf40d2b1fdd67822e5c0a09c18eabd6fdf42e9d5582ced748a3b93ce10fc83f0",
+      "visits": [
+        {
+          "round": 0,
+          "previous": {
+            "sameAsStillActive": false,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "left-scope"
+          },
+          "current": {
+            "sameAsStillActive": true,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "still-in-scope"
+          }
+        },
+        {
+          "round": 1,
+          "previous": {
+            "sameAsStillActive": false,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "left-scope"
+          },
+          "current": {
+            "sameAsStillActive": true,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "still-in-scope"
+          }
+        },
+        {
+          "round": 2,
+          "previous": {
+            "sameAsStillActive": false,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "left-scope"
+          },
+          "current": {
+            "sameAsStillActive": true,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "still-in-scope"
+          }
+        },
+        {
+          "round": 3,
+          "previous": {
+            "sameAsStillActive": false,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "left-scope"
+          },
+          "current": {
+            "sameAsStillActive": true,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "still-in-scope"
+          }
+        }
+      ],
+      "afterFullClose": [
+        true,
+        true,
+        true
+      ],
+      "peer": "checked",
+      "reopen": "checked",
+      "ms": 5847
+    },
+    {
+      "side": "fixed",
+      "script": "af7ae320f03ef98e0fe28ef441d679f99edf92511c2caa2cc381545f65bc09a2",
+      "sha": "d0b779046242d1ec2dead3a410c3659fbf9621dcc821f91bbc2f5e109b39b9e2",
+      "visits": [
+        {
+          "round": 0,
+          "previous": {
+            "sameAsStillActive": false,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "left-scope"
+          },
+          "current": {
+            "sameAsStillActive": true,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "still-in-scope"
+          }
+        },
+        {
+          "round": 1,
+          "previous": {
+            "sameAsStillActive": false,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "left-scope"
+          },
+          "current": {
+            "sameAsStillActive": true,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "still-in-scope"
+          }
+        },
+        {
+          "round": 2,
+          "previous": {
+            "sameAsStillActive": false,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "left-scope"
+          },
+          "current": {
+            "sameAsStillActive": true,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "still-in-scope"
+          }
+        },
+        {
+          "round": 3,
+          "previous": {
+            "sameAsStillActive": false,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "left-scope"
+          },
+          "current": {
+            "sameAsStillActive": true,
+            "before": 2,
+            "matched": 1,
+            "newInScope": 1,
+            "after": 3,
+            "exit": "still-in-scope"
+          }
+        }
+      ],
+      "afterFullClose": [
+        false,
+        false,
+        false
+      ],
+      "peer": "checked",
+      "reopen": "checked",
+      "ms": 5945
+    }
+  ]
+}

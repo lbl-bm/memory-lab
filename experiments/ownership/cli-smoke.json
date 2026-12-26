@@ -1,0 +1,303 @@
+{
+  "scope": "compatibility only, replay first C selections",
+  "samples": [
+    {
+      "q": "e1",
+      "mode": "check",
+      "alias": "ea9282ddb9",
+      "sha": "390f54d063df9178c0284a76c8f1c62e5c229f5f3d988f00d55cd4d2c6a99948",
+      "script": "50c8bcda3f11d126b18ea6a894222bd4e0a5463eab8cb779a9ab8120b4630deb",
+      "chrome": "159.0.8154.113",
+      "cleanup": true,
+      "operation": [
+        {
+          "round": 0,
+          "before": 0,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 0,
+          "exit": "left-scope"
+        },
+        {
+          "round": 1,
+          "before": 0,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 0,
+          "exit": "left-scope"
+        },
+        {
+          "round": 2,
+          "before": 0,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 0,
+          "exit": "left-scope"
+        },
+        {
+          "round": 3,
+          "before": 0,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 0,
+          "exit": "left-scope"
+        }
+      ],
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "peer": "checked",
+      "reopen": "checked",
+      "checks": [
+        [
+          "identity-match",
+          "identity-match",
+          "identity-match",
+          "not-in-path"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "not-in-path"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "not-in-path"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "not-in-path"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "not-in-path"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "identity-match"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "not-in-path"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "identity-match"
+        ]
+      ]
+    },
+    {
+      "q": "n2",
+      "mode": "trace",
+      "alias": "0826165caf",
+      "sha": "c431c0aaf7c64d647dcafbb16fd3e6b3f5d927408f5cc2e73e7b21b528bdf31a",
+      "script": "135ff5b65bbe74a89fe95898bbc5103ff6114e0b5c72e59d60bd0712edc84dd4",
+      "chrome": "159.0.8154.113",
+      "cleanup": true,
+      "operation": [
+        {
+          "round": 0,
+          "before": 1,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 1,
+          "exit": "left-scope"
+        },
+        {
+          "round": 1,
+          "before": 1,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 1,
+          "exit": "left-scope"
+        },
+        {
+          "round": 2,
+          "before": 1,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 1,
+          "exit": "left-scope"
+        },
+        {
+          "round": 3,
+          "before": 1,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 1,
+          "exit": "left-scope"
+        }
+      ],
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "peer": "checked",
+      "reopen": "checked",
+      "paths": [
+        "observed-path",
+        "observed-path",
+        "observed-path"
+      ]
+    },
+    {
+      "q": "w0",
+      "mode": "check",
+      "alias": "70cc570ec5",
+      "sha": "2a5d7ca5d8bc5427caaf8f96c24d613a18c0d25184f72dceb8a05f1abe767740",
+      "script": "de4ff345c28c8ff6253246ccdc31e31e999ce97fd67371b822a0e506c8edfb54",
+      "chrome": "159.0.8154.113",
+      "cleanup": true,
+      "operation": [
+        {
+          "round": 0,
+          "before": 2,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 2,
+          "exit": "left-scope"
+        },
+        {
+          "round": 1,
+          "before": 2,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 2,
+          "exit": "left-scope"
+        },
+        {
+          "round": 2,
+          "before": 2,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 2,
+          "exit": "left-scope"
+        },
+        {
+          "round": 3,
+          "before": 2,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 2,
+          "exit": "left-scope"
+        }
+      ],
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "peer": "checked",
+      "reopen": "checked",
+      "checks": [
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "identity-match"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "identity-match"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "identity-match"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "not-in-path"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "not-in-path"
+        ],
+        [
+          "not-in-path",
+          "not-in-path",
+          "not-in-path",
+          "not-in-path"
+        ]
+      ]
+    },
+    {
+      "q": "w0",
+      "mode": "trace",
+      "alias": "70cc570ec5",
+      "sha": "ef23ca25826093def41f63a7f93e1b4433d43e88829d36dfb4632b6946f154f2",
+      "script": "de4ff345c28c8ff6253246ccdc31e31e999ce97fd67371b822a0e506c8edfb54",
+      "chrome": "159.0.8154.113",
+      "cleanup": true,
+      "operation": [
+        {
+          "round": 0,
+          "before": 2,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 2,
+          "exit": "left-scope"
+        },
+        {
+          "round": 1,
+          "before": 2,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 2,
+          "exit": "left-scope"
+        },
+        {
+          "round": 2,
+          "before": 2,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 2,
+          "exit": "left-scope"
+        },
+        {
+          "round": 3,
+          "before": 2,
+          "matched": 1,
+          "newInScope": 1,
+          "after": 2,
+          "exit": "left-scope"
+        }
+      ],
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "peer": "checked",
+      "reopen": "checked",
+      "paths": [
+        "observed-path",
+        "observed-path",
+        "observed-path"
+      ]
+    }
+  ]
+}

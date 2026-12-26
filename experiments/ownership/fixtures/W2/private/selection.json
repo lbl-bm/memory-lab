@@ -1,0 +1,22 @@
+{
+  "id": "W2",
+  "frozenAt": "2026-12-26T17:53:39.756Z",
+  "selection": "Before building or running any candidate, try the listed adjacent stable npm pairs in order. Stop at the first eligible case. Use the unmodified published JavaScript, a single connected page and a sandboxed loopback Chrome Standard baseline without diagnostic probes. Require one warm-up, three distinct measured objects still retained in old and zero in fixed, the same live functional peer and a fresh reopen. Preserve failures. No selection on scores, probes or heap results.",
+  "search": "Searched public upstream fixes to graphics and visualization object lifetimes, checked the actual repair in the npm tarballs and matched releases against the registry. Checked prior experiments and benchmarks before admission. Leaflet (#6117) was screened out before any build or browser trial because MAP02 already uses that lifetime. OpenLayers and Chart.js were also excluded (MAP01 and CH01). No Fabric.js fixture found.",
+  "attemptOrder": [
+    {
+      "repo": "fabricjs/fabric.js",
+      "name": "fabric",
+      "old": "1.4.13",
+      "fixed": "1.5.0",
+      "oldGit": "b8bf3f5077c931011b319914574cbfc7007a1b1d",
+      "fixedGit": "0e0816aca59499de0466cff2f823608645bb6973",
+      "oldIntegrity": "sha512-RqMRyOBVof32++2Q0AArToodPKc8nYko1o4Lv59HfOSO6OaSwvfbioD5o3IABxAhbLBOzRx777JMUFfSGR3BJA==",
+      "fixedIntegrity": "sha512-rAP9/bmBL42oq20CZswmNhercW+QXoKUP5r95RFOkntxqHvKhi+VXMX+5SxFd31qn0SPJAOkAxvBaDGo/3ugig==",
+      "repair": "https://github.com/fabricjs/fabric.js/commit/a0a4d772727b3b1b4e7e4af705c2d5e1bac326f4",
+      "registry": "https://registry.npmjs.org/fabric",
+      "subject": "One temporary Fabric IText artwork object removed from a live poster canvas. The original title is an independent IText object on that canvas.",
+      "reason": "The canvas display list, selection handling and the IText behavior module all reference text objects. Remove one repeatedly while selecting and restyling the title in the same drawing."
+    }
+  ]
+}

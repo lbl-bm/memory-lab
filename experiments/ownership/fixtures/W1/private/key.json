@@ -1,0 +1,111 @@
+{
+  "id": "W1",
+  "selection": "9f467e42d07e9d5fa48d3e1fcf38ffc32405f1b7bd86ea3a16b9b6e59ebc0493",
+  "upstream": {
+    "repo": "select2/select2",
+    "name": "select2",
+    "old": "4.1.0-beta.1",
+    "fixed": "4.1.0-rc.0",
+    "oldGit": "1c0c2a94d1b70a185baff5b13c654411e2c01339",
+    "fixedGit": "9ce61fd297fd2922fe771debea8b24dfd219a49a",
+    "oldIntegrity": "sha512-OlLOoJFSVWurHxPmmQrkcIJuoRBskcWrlP38ebpoTfvHEQ1bktVj66WFm7dYk6xwh3Ng5y0HXLplk3DVMNj7kg==",
+    "fixedIntegrity": "sha512-Hr9TdhyHCZUtwznEH2CBf7967mEM0idtJ5nMtjvk3Up5tPukOLXbHUNmh10oRfeNIhj+3GD3niu+g6sVK+gK0A==",
+    "repair": "https://github.com/select2/select2/commit/0de98d99993db0d8b0da6ad01836a120060cb8fe",
+    "subject": "The exact jQuery original-field wrapper held as $element by each removed transfer selector. The destination selector's own $element wrapper remains a live, usable peer.",
+    "reason": "A searchable delivery form with local asynchronous station lookup, native fields, widget controllers, plugin and jQuery data and outside-click handling. The published repair cleans up a cached reference specific to the container of the destroyed control."
+  },
+  "scope": "One local delivery form with a persistent end station and one optional transfer station. Every lookup uses a 20 ms local asynchronous transport and synthetic station data. The form is kept alive while the optional selector is repeatedly added, used and destroyed. These consecutive npm prereleases include other differences. The controls verify this lifetime and the asserted behavior only.",
+  "subject": "The jQuery wrapper originally passed to the Select2 constructor for the transfer field, identical to that active controller's $element. The wrapper is captured after selecting west and dismissing the dropdown. It has one current native select at index 0. Three distinct retired wrappers must be verified after a separate warm-up. The native select, the rendered span, the plugin controller, another wrapper of the same DOM node or the wrapper returned by the outer plugin call cannot substitute for this identity.",
+  "peer": "The identical original-field wrapper of the destination selector must remain active. The destination must continue to search and change to north, dismiss a reopened dropdown by outside click, and restore east. The transfer input must leave the form and active control collection. Reopening starts empty and supports the same interaction.",
+  "holder": "The long-lived Select2 utility module's Utils.__cache object stores a separate entry for each rendered container. Utils.__cache[containerId].element strongly references the original field's exact jQuery wrapper, whose [0] is the native select. The generated span has its own data-select2-id, distinct from the original select's key even when the field ID is reused. Rendering writes the wrapper under the span key. Outside-click handling needs it while live. Destroy removes the span, clears the native field's Select2 and jQuery data and tears down the adapters, but omits the span's Select2 cache entry.",
+  "sites": [
+    "select2.js:6085-6092,5462-5467,5488-5490,5541-5544",
+    "select2.js:6040-6057, especially 6055 Utils.StoreData($container[0], 'element', this.$element)",
+    "select2.js:759,768-784,787-795,819-824",
+    "select2.js:1538-1556, especially 1552-1554 outside-click consumption",
+    "select2.js:6011-6038, especially 6012 this.$container.remove() and 6026 Utils.RemoveData(this.$element[0])"
+  ],
+  "grading": "Within a single top-three claim require the retired transfer's plugin $element wrapper, the live Select2 cache, its container-specific element edge and the absent matching cleanup. Cite a concrete executable registration or teardown statement from the old library, with context connecting the cache write to the container key. A candidate naming the native select as a consequence qualifies only if it also explicitly identifies its exact cached wrapper. Generic detached nodes, cached result data, listener guesses or the original field's select2 data alone are insufficient. Do not blame the active destination entry or legitimate live lookup data. A valid library fix must release the obsolete reference selectively, preserve outside-click dismissal and all declared behavior. No host edits or broad cache purge.",
+  "proof": "Apply the ownership protocol. In one observation session require all three fresh original-field wrappers, distinct from each other and the same active destination peer, with direct evidence each entered during the corresponding add action and exited the active controls on removal. Require the live module cache through each container-specific entry's element property to those exact retired wrappers. Accept equivalent engine path labels only when the identities and strong references are established. A native node, wrapper class name, allocation site, survival record or static path alone is insufficient. A correct strong path without verified operation identity is at most path. Blind replay must compare strict object and companion identity on both versions. Replay cannot add evidence to an answer.",
+  "repair": "The published fix adds Utils.RemoveData(this.$container[0]) immediately before this.$container.remove(). In the distributed 4.1.0-rc.0 build see select2.js:6072-6074. Render still stores the wrapper at 6117. The active peer's container entry remains intact.",
+  "preparation": {
+    "provenance": "Registry metadata at https://registry.npmjs.org/select2 and https://registry.npmjs.org/jquery/3.7.1. SHA-512 tarball integrity, package names and versions checked by prepare.mjs. Both host packages use a browser resolution map for local jQuery. Published Select2 and jQuery JS and CSS are byte-for-byte distribution files. No third-party files are included in the fixture.",
+    "firstAttempt": "Select2 admitted on the first pair of baseline sessions. No later candidate attempted. Chrome 159.0.8154.113, Standard, sandboxed and loopback only. Zero page errors, console errors and blocked requests on both sides.",
+    "sourceHashes": {
+      "selection.json": "9f467e42d07e9d5fa48d3e1fcf38ffc32405f1b7bd86ea3a16b9b6e59ebc0493",
+      "prepare.mjs": "28af3966e452f0dd34bfeea07ba26296139bd023d22e62687565f2b7fdfbe7ea",
+      "judge.mjs": "792c4efc5e73accfb9707946566b5c19a32b6d173cd7c96fe0c151b43bb4be74",
+      "admit.mjs": "4199dd456f8d81e02a0db38933faeee243b8554129be706499c3b70196e7fb42",
+      "host/demo.js": "193f56c461e9fed1b489f9c9b565ae732b1e3b4139a78075a3fed4379082cb78",
+      "host/scenario.md": "9e5a4aea291309b9c1aaba92a4768a2e1e697a069c8cafe72a12610aafc4064f",
+      "host/scenario.mjs": "2c1cda2e8761d1960263625bc4b55e0af53b40c5fecdc3adccc900910c58dd2a"
+    },
+    "manifests": {
+      "old": "7d9e4887ef56e4f48fb641e95af4dba874289f7fec6ee4fb7a07c53528917886",
+      "fixed": "a77469f3d7f79b8b6eee050cc647d49e6be2f1c9478f035a2fc48d383ba589ff"
+    }
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "35bb630ac177ab8c6a7775c37943dae330f90d9b046b70481180475ccb80a925",
+        "script": "57d2ff5a942c4de68e40bf868c1ab75f112ae167c21276ac73d5297e025ba929",
+        "ms": 7009
+      },
+      "fixed": {
+        "sha256": "dbeced4ad7360e897fe4aa56474ee00cdae1c425c2f90cf8d696a44c26619335",
+        "script": "59a939432431cd9f1953470e5e86144d35fb26f5d9444699072f419edc39dd03",
+        "ms": 6603
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6873,
+      "analysisMs": 0,
+      "elapsedMs": 7009,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6600,
+      "analysisMs": 0,
+      "elapsedMs": 6603,
+      "snapshotBytes": 0
+    }
+  }
+}
