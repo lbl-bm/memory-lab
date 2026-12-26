@@ -1,16 +1,20 @@
 import assert from 'node:assert/strict';
+import {existsSync} from 'node:fs';
 import {join,dirname} from 'node:path';
 import {files,read,digest,save,directory} from '../../toolbox/lib.mjs';
 import {verifySession,compare} from '../../toolbox/review.mjs';
 import {project,prepare,runSession} from '../../toolbox/run.mjs';
-import {question,verifyFreeze,budget,here} from './lib.mjs';
+import {question,verifyFreeze,budget,operation,fixtureKey} from './lib.mjs';
+import {candidate,frozenVersion} from '../operation-identity/freeze.mjs';
 
 verifyFreeze();
 for(const q of process.argv.slice(2)){
   const base=question(q),priv=join(base,'private');
   const data={q,key:digest(join(priv,'key.json'))},runs={};
-  assert.equal(data.key,digest(join(here,'fixtures',q,'private/key.json')));
-  const candidates=files(priv).filter(f=>f.endsWith('/session.json')&&!f.startsWith('fixed-app/'));
+  assert.equal(data.key,digest(fixtureKey(q)));
+  assert(!existsSync(join(base,'admission.json')),'Controls already recorded');
+  if(operation)data.version=q==='E1'?candidate():frozenVersion();
+  const candidates=operation&&q==='E1'?[]:files(priv).filter(f=>f.endsWith('/session.json')&&!f.startsWith('fixed-app/'));
   const fresh=!candidates.length;
   const key=read(join(priv,'key.json'));
   const official=key.admission?.receipts??key.preflight;

@@ -5,7 +5,7 @@ import {read,save,digest,files,buildInfo} from '../../toolbox/lib.mjs';
 import {verifySession,compare} from '../../toolbox/review.mjs';
 import {policy} from '../../toolbox/run.mjs';
 import {text,checksum} from '../agent-blind/study.mjs';
-import {here,budget,frozen,question,ticket,verifyFreeze} from './lib.mjs';
+import {here,budget,frozen,question,ticket,verifyFreeze,operation,fixtureKey} from './lib.mjs';
 import {evaluate,combine} from './score.mjs';
 
 const profiles=new Set(),isolates=new Set(),tool=buildInfo().digest;
@@ -37,12 +37,12 @@ function receipt(dir){
 }
 
 function study(q){
-  const base=question(q),grade=join(base,'grade'),pub=join(base,'public');
+  const base=question(q,{archive:true}),grade=join(base,'grade'),pub=join(base,'public');
   const index=read(join(grade,'index.json')),votes=read(join(grade,'votes.json')),audit=read(join(grade,'audit.json'));
   const source=join(base,'sources.json'),adm=read(join(base,'admission.json'));
   assert.deepEqual(Object.values(index).map(m=>m.id).sort(),read(join(base,'deck.json')).sort());
   assert.equal(read(source).sha,checksum(files(pub).map(f=>[f,digest(join(pub,f))])));
-  assert.equal(adm.key,digest(join(here,'fixtures',q,'private/key.json')));
+  assert.equal(adm.key,digest(fixtureKey(q)));
   const control=side=>session(dirname(join(base,'private',adm[side].file)),adm[side].sha);
   const before=control('old'),fixed=control('fixed');
   assert.deepEqual(compare(before,fixed).reasons,[]);
@@ -60,6 +60,23 @@ function study(q){
     }else assert(!['released','retained'].includes(s.status));
     const {status,ms,buildMs,receipt,retained,peer,reopen,script}=s;
     return {status,ms,buildMs,receipt,retained,peer,reopen,script};
+  }
+  const replay=operation?read(join(base,'audit.json')):undefined;
+  if(replay){
+    assert.equal(replay.q,q);
+    assert.deepEqual(replay.policy,policy);
+    assert.equal(replay.chrome,budget.chrome);
+    for(const group of replay.groups.filter(g=>g.verified)){
+      assert.deepEqual(group.reasons,[]);
+      for(const side of ['old','fixed']){
+        const t=group[side];
+        assert.equal(t.script,adm[side].script);
+        assert(t.same&&t.opened.length===4&&t.opened.every(Boolean)&&t.peer.length===6&&t.peer.every(Boolean));
+        assert.deepEqual(t.alive,Array(3).fill(side==='old'));
+        assert(t.cleanup&&t.peerAlive&&t.peerBehavior==='checked'&&t.reopen==='checked');
+        assert.equal(digest(join(base,'audits',t.session,'session.json')),t.sha);
+      }
+    }
   }
   const groups=[],records=[];
   for(const [alias,{id,sha}] of Object.entries(index)){
@@ -97,8 +114,17 @@ function study(q){
       const x=capture?.x;
       if(x)assert.equal(capture.r.project.scriptHash,before.project.scriptHash);
       if(x?.ok && op!=='again'){
+        assert.equal(x.kind,op);
         assert.deepEqual(result.facts,capture.r.facts.filter(t=>t.role!=='warmup'));
         assert.deepEqual(result.checks,x.checks);
+        assert.deepEqual(result.operation,x.operation);
+        if(x.operation!=null){
+          assert.deepEqual(x.operation.map(s=>s.round),Array.from({length:policy.cycles+1},(_,i)=>i));
+          for(const s of x.operation){
+            assert([s.before,s.matched,s.after].every(n=>Number.isInteger(n)&&n>=0));
+            assert(s.matched>=1&&s.newInScope===1&&['left-scope','still-in-scope'].includes(s.exit));
+          }
+        }
         if(op==='trace'){
           const facts=result.facts.filter(t=>t.role==='retired');
           assert.equal(result.paths.length,facts.length);
@@ -110,7 +136,7 @@ function study(q){
           });
         }
       }
-      evidence[op]={selection,status:result.status??(x?.ok?'observed':'unavailable'),sha:x?.sha,
+      evidence[op]={selection,operation:x?.operation,status:result.status??(x?.ok?'observed':'unavailable'),sha:x?.sha,
         checkMs:x?.checkMs,elapsedMs:x?.elapsedMs,reason:result.reason,issues:result.checks?.map(c=>c.problem),slots:result.facts?.filter(t=>t.role==='retired').map(t=>t.slot),
         matches:result.checks?.filter(c=>c.states.some(s=>s.role==='retired'&&s.positions))
           .map(c=>({id:c.id,positions:c.states.map(s=>s.positions)})),
@@ -118,7 +144,8 @@ function study(q){
         observed:result.paths?.map(p=>p.path?{id:p.id,edges:p.path.slice(-6,-1).map(n=>n[3])}:null),
         states:result.checks?.map(c=>c.states.map(s=>s.status))};
     }
-    const {rank,peerBlame,why}=votes[alias],{proof,review}=audit[alias];
+    const {rank,peerBlame,why}=votes[alias],{proof:judged,review}=audit[alias];
+    let proof=judged;
     assert.equal(typeof proof,'boolean');
     assert.equal(typeof peerBlame,'boolean');
     assert(rank===null||Number.isInteger(rank)&&rank>0&&rank<=a.answer.top.length);
@@ -128,17 +155,21 @@ function study(q){
       const matched=check?.status==='observed' && check.states.some(path=>path.slice(0,3).every(s=>s==='identity-match'));
       const traced=trace?.status==='observed' && trace.paths.length===3&&trace.paths.every(s=>s==='observed-path');
       assert(matched||traced);
+      if(replay)proof=replay.groups.some(g=>g.verified&&g.sources.some(s=>
+        s.alias===alias&&s.sha===evidence[s.op]?.sha&&(s.op==='check'?matched:traced)&&
+        evidence[s.op].operation?.length===policy.cycles+1));
     }
     records.push({alias,arm,round,sha,log:a.log,at:new Date(a.at).toISOString(),within:a.within,rank,
-      peerBlame,why,proof,review,ms:a.ms,toolMs,reads:log.length,bytes,calls,evidence,repair:assess(alias)});
+      peerBlame,why,proof,review,judged:operation?judged:undefined,ms:a.ms,toolMs,reads:log.length,bytes,calls,evidence,repair:assess(alias)});
   }
   records.sort((a,b)=>a.arm.localeCompare(b.arm)||a.round-b.round);
-  return {id:q,controls:{old:adm.old,fixed:adm.fixed,key:adm.key},groups,records,...evaluate(records)};
+  return {id:q,version:adm.version,controls:{old:adm.old,fixed:adm.fixed,key:adm.key},groups,records,...evaluate(records)};
 }
 
 verifyFreeze();
 const studies=process.argv.slice(3).map(study);
-const report={frozen,protocol:digest(join(here,'protocol.md')),tool,budget,policy,
+const report={frozen:operation?studies.find(s=>s.id!=='E1')?.version.commit??null:frozen,
+  protocol:digest(join(here,'protocol.md')),tool,budget,policy,
   sessions:profiles.size,failures,...combine(studies),studies};
 save(process.argv[2],report);
 console.log({sessions:report.sessions,arms:report.arms,paired:report.paired,passed:report.passed});

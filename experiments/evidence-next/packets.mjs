@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict';
 import {join} from 'node:path';
-import {mkdirSync} from 'node:fs';
+import {existsSync,mkdirSync} from 'node:fs';
 import {root,digest,save,read} from '../../toolbox/lib.mjs';
 import {display} from '../agent-blind/materials.mjs';
 import {text} from '../agent-blind/study.mjs';
 import {hash} from '../../src/config.mjs';
-import {budget} from '../holdout-225/lib.mjs';
+import {base,budget,operation,question} from '../holdout-225/lib.mjs';
 
 // Recreate only the bytes delivered before submission, including pagination.
 function received(row,index,used,elapsed,raw){
@@ -23,10 +23,10 @@ function received(row,index,used,elapsed,raw){
   throw Error('Delivered page hash mismatch at read '+(index+1));
 }
 for(const q of process.argv.slice(2)){
-  assert(['T1','E1','X1','H1'].includes(q));
-  const dir=join(root,'runs',q==='H1'?'evidence-next':'holdout');
-  const grade=join(dir,q,'grade');
-  const target=join(root,'runs/evidence-next/packets');
+  if(!operation)assert(['T1','E1','X1','H1'].includes(q));
+  const dir=operation?base:join(root,'runs',q==='H1'?'evidence-next':'holdout');
+  const grade=join(operation?question(q,{archive:true}):join(dir,q),'grade');
+  const target=join(operation?base:join(root,'runs/evidence-next'),'packets');
   mkdirSync(target,{recursive:true});
   const index=read(join(grade,'index.json'));
   for(const [alias,{id,sha}] of Object.entries(index)){
@@ -48,7 +48,9 @@ for(const q of process.argv.slice(2)){
       used+=row.bytes;
     }
     const candidates=reply.answer.top.map(({target,edge,holder,evidence})=>({target,edge,holder,evidence}));
-    save(join(target,q+'-'+alias+'.json'),{candidates,note:reply.answer.note,evidence});
+    const file=join(target,q+'-'+alias+'.json'),packet={candidates,note:reply.answer.note,evidence};
+    if(operation&&existsSync(file))assert.deepEqual(read(file),JSON.parse(JSON.stringify(packet)));
+    else save(file,packet);
   }
   console.log(q,Object.keys(index).length,'packets');
 }

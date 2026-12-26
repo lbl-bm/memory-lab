@@ -6,6 +6,7 @@ import {verifySession} from '../../toolbox/review.mjs';
 import {inspectPaths,reconcile} from '../holder-v2/paths.mjs';
 import {choice} from '../oss-three/run.mjs';
 import {budget,question} from './lib.mjs';
+import {install} from '../operation-identity/observe.mjs';
 
 export async function run({q,kind,parent,spec}){
   const start=performance.now();
@@ -14,7 +15,23 @@ export async function run({q,kind,parent,spec}){
   assert(!s.subject && s.peer);
   let observed,checkMs,catalog;
   const hooks={...s};
-  if(kind==='trace'||kind==='check')hooks.subject=choice(spec);
+  const scoped=process.env.MEMORY_LAB_STUDY==='operation-identity'&&(kind==='trace'||kind==='check');
+  const operation=scoped?[]:undefined;
+  if(scoped){
+    assert(Array.isArray(spec.opened)&&(!spec.paths||Array.isArray(spec.paths)&&spec.paths.length<=8));
+    for(const p of spec.paths??[])assert(Array.isArray(p)&&p.length>=2&&p.length<=17&&p.every(k=>
+      typeof k==='string'&&!/^(?:__ml|__proto__$|constructor$|prototype$)/.test(k)&&
+      /^(?:[\w$.-]{1,96}|@(?:items|values|keys|set|props|base|get:[\w.-]{1,96}))$/.test(k)));
+    hooks.setup=async page=>{
+      await s.setup(page);
+      await page.evaluate(install,spec);
+    };
+    hooks.subject=role=>globalThis.__mlOperation.pick(role);
+    hooks.back=async(page,n)=>{
+      await s.back(page,n);
+      if(n<=policy.cycles)operation.push({round:n,...await page.evaluate(()=>globalThis.__mlOperation.after())});
+    };
+  }else if(kind==='trace'||kind==='check')hooks.subject=choice(spec);
   if(kind==='check')assert(spec.paths?.length);
   hooks.action=async(page,n)=>{
     if(n===policy.cycles+1){
@@ -31,12 +48,13 @@ export async function run({q,kind,parent,spec}){
       }
       if(kind==='mem')catalog=await page.evaluate(()=>[...globalThis.lab.services().keys()].sort());
     }
+    if(scoped&&n<=policy.cycles)await page.evaluate(()=>globalThis.__mlOperation.before());
     return s.action(page,n);
   };
   app.scenario=hooks;
   const {dir,report:r}=await runSession(app,kind==='check'?'baseline':'heap',parent,budget.chrome);
   const receipt={kind,session:basename(dir),sha:digest(join(dir,'session.json')),elapsedMs:ms(start),checkMs,
-    catalog,strict:false,ok:false,status:r.status,stage:r.stage,reason:r.error,consoleErrors:r.consoleErrors};
+    catalog,operation,strict:false,ok:false,status:r.status,stage:r.stage,reason:r.error,consoleErrors:r.consoleErrors};
   if(r.status==='completed'){
     verifySession(dir);
     assert.equal(r.peer,'checked');

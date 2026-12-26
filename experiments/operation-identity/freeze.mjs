@@ -1,0 +1,62 @@
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {existsSync} from 'node:fs';
+import {join} from 'node:path';
+import {buildInfo,fingerprint,read,root,save} from '../../toolbox/lib.mjs';
+
+const here=import.meta.dirname,file=join(here,'frozen.json');
+const scripts=[
+  'experiments/operation-identity/observe.mjs','experiments/operation-identity/study.mjs',
+  'experiments/operation-identity/audit.mjs','experiments/operation-identity/locator.md',
+  'experiments/operation-identity/protocol.md',
+  'experiments/operation-identity/freeze.mjs','experiments/holder-v2/paths.mjs',
+  ...['desk','run','stage','controls','lib','blind','assess','score','export'].map(n=>'experiments/holdout-225/'+n+'.mjs'),
+  ...['materials','study','score','repair'].map(n=>'experiments/agent-blind/'+n+'.mjs'),
+  'experiments/evidence-next/packets.mjs','experiments/evidence-next/regrade.mjs'
+];
+const paths=['src','toolbox','experiments/oss-three','experiments/memlab-route',...scripts,
+  'experiments/operation-identity/budget.json','package.json','pnpm-lock.yaml'];
+const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'utf8',windowsHide:true}).trim();
+function objects(commit){
+  assert.match(commit,/^[0-9a-f]{40}$/);
+  const entries=git('ls-tree',commit,'--',...paths).split('\n').map(line=>{
+    const [meta,name]=line.split('\t');
+    return [name,meta.split(' ')[2]];
+  });
+  assert.deepEqual(entries.map(([name])=>name).sort(),paths.toSorted());
+  return Object.fromEntries(entries);
+}
+function snapshot(){
+  const {commit,digest:tool}=buildInfo();
+  const budget=read(join(here,'budget.json'));
+  assert.deepEqual(budget,read(join(here,'../evidence-next/budget.json')));
+  assert.equal(process.versions.node,budget.node);
+  return {commit,tool,implementation:fingerprint(scripts),budget};
+}
+let verified;
+export function frozenVersion(){
+  if(verified)return verified;
+  assert(existsSync(file),'N1/N2 require experiments/operation-identity/frozen.json');
+  const version=read(file),current=snapshot();
+  assert.equal(git('status','--porcelain','--',...paths),'','Frozen tools changed');
+  assert.deepEqual(objects(version.commit),version.objects);
+  assert.deepEqual(version,{...current,commit:version.commit,objects:objects(current.commit)});
+  verified=version;
+  return version;
+}
+export function candidate(){
+  const version=snapshot();
+  return {...version,dirty:!!git('status','--porcelain','--',...paths)};
+}
+export function checkCandidate(version,archive){
+  const {tool,implementation,budget}=snapshot();
+  assert.equal(version.tool,tool);
+  assert.deepEqual(version.budget,budget);
+  if(!archive)assert.equal(version.implementation,implementation,'E1 candidate changed');
+}
+if(process.argv[1]===import.meta.filename){
+  assert.equal(git('status','--porcelain'),'','Commit all changes before freezing');
+  const version=snapshot();
+  save(file,{...version,objects:objects(version.commit)});
+  console.log('Frozen',frozenVersion().commit,version.tool,version.implementation);
+}
