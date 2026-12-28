@@ -5,7 +5,9 @@ import {read,save,digest,files,buildInfo} from '../../toolbox/lib.mjs';
 import {verifySession,compare} from '../../toolbox/review.mjs';
 import {policy} from '../../toolbox/run.mjs';
 import {text,checksum} from '../agent-blind/study.mjs';
-import {here,budget,frozen,question,ticket,verifyFreeze,operation,fixtureKey,isCalibration,joint} from './lib.mjs';
+import {here,budget,frozen,question,ticket,verifyFreeze,operation,fixtureKey,isCalibration,joint,ablation} from './lib.mjs';
+import {verifyPair,snapshot,toolsFor} from '../ablation/record.mjs';
+import * as trial from '../ablation/score.mjs';
 import {evaluate,combine} from './score.mjs';
 import {verifiedSource} from '../joint/binding.mjs';
 
@@ -93,10 +95,12 @@ function study(q){
   assert.equal(adm.key,digest(fixtureKey(q)));
   const control=side=>session(dirname(join(base,'private',adm[side].file)),adm[side].sha);
   const before=control('old'),fixed=control('fixed');
-  assert.deepEqual(compare(before,fixed).reasons,[]);
-  function assess(alias){
+  const negative=ablation&&!!adm.negative;
+  if(ablation)assert.equal(negative,read(fixtureKey(q)).negative===true);
+  assert.deepEqual((negative?compare(fixed,before):compare(before,fixed)).reasons,[]);
+  function assess(alias,expected=index[alias].sha){
     const dir=join(base,'assess',alias),s=read(join(dir,'score.json'));
-    assert.equal(s.sha,index[alias].sha);
+    assert.equal(s.sha,expected);
     if(s.receipt){
       const r=session(join(dir,s.session),s.receipt);
       if(['released','retained'].includes(s.status)){
@@ -120,7 +124,7 @@ function study(q){
         const t=group[side];
         assert.equal(t.script,adm[side].script);
         assert(t.same&&t.opened.length===4&&t.opened.every(Boolean)&&t.peer.length===6&&t.peer.every(Boolean));
-        assert.deepEqual(t.alive,Array(3).fill(side==='old'));
+        assert.deepEqual(t.alive,Array(3).fill(side===(negative?'fixed':'old')));
         assert(t.cleanup&&t.peerAlive&&t.peerBehavior==='checked'&&t.reopen==='checked');
         assert.equal(digest(join(base,'audits',t.session,'session.json')),t.sha);
       }
@@ -154,7 +158,8 @@ function study(q){
     assert(arm!=='A'||!calls.length);
     const evidence={};
     for(const op of new Set(calls.filter(c=>['trace','check','again'].includes(c)))){
-      assert.equal(arm,op==='again'?'B':'C');
+      if(ablation)assert(toolsFor(arm).includes(op));
+      else assert.equal(arm,op==='again'?'B':'C');
       const folder=join(dir,op),selection=read(join(folder,'selection.json'));
       assert.deepEqual(selection,tools.find(row=>row.op===op).a);
       const result=read(join(folder,'result.json'));
@@ -179,9 +184,9 @@ function study(q){
     assert.equal(typeof proof,'boolean');
     assert.equal(typeof peerBlame,'boolean');
     assert(rank===null||Number.isInteger(rank)&&rank>0&&rank<=a.answer.top.length);
-    if(proof)assert.equal(arm,'C');
+    if(proof)assert(ablation?['C','D','E'].includes(arm):arm==='C');
     if(proof&&joint){
-      proof=verifiedSource(alias,audit[alias],evidence,replay);
+      proof=(negative?trial.verifiedCollection:verifiedSource)(alias,audit[alias],evidence,replay);
     }else if(proof){
       const {check,trace}=evidence;
       const matched=check?.status==='observed' && check.states.some(path=>path.slice(0,3).every(s=>s==='identity-match'));
@@ -195,15 +200,28 @@ function study(q){
       peerBlame,why,proof,review,judged:operation?judged:undefined,
       basis:joint&&judged?{op:audit[alias].op,member:audit[alias].member}:undefined,
       ms:a.ms,toolMs,reads:log.length,bytes,calls,evidence,repair:assess(alias)});
+    if(ablation){
+      const ref=index[alias].initial;
+      const {initial,boundary}=verifyPair(dir,budget,ref.sha);
+      const prior={alias:ref.alias,sha:ref.sha,...snapshot(initial),...votes[ref.alias],within:initial.within,
+        ms:initial.ms,reads:boundary,repair:assess(ref.alias,ref.sha)};
+      assert(prior.rank===null||Number.isInteger(prior.rank)&&prior.rank>=1&&prior.rank<=initial.answer.top.length);
+      prior.outcome=trial.grade(prior,negative);
+      const row=records.at(-1);
+      Object.assign(row,snapshot(a),{clear:votes[alias].clear,before:prior,note:a.answer.note});
+      row.outcome=trial.grade(row,negative);
+    }
   }
   records.sort((a,b)=>a.arm.localeCompare(b.arm)||a.round-b.round);
-  return {id:q,version:adm.version,controls:{old:adm.old,fixed:adm.fixed,key:adm.key},groups,records,...evaluate(records)};
+  const metrics=ablation?trial.summarize(records,negative):evaluate(records);
+  return {id:q,version:adm.version,controls:{old:adm.old,fixed:adm.fixed,key:adm.key},groups,records,...metrics};
 }
 
 verifyFreeze();
 const studies=process.argv.slice(3).map(study);
 const report={frozen:operation?studies.find(s=>!isCalibration(s.id))?.version.commit??null:frozen,
   protocol:digest(join(here,'protocol.md')),tool,budget,policy,
-  sessions:profiles.size,failures,...combine(studies),studies};
+  sessions:profiles.size,failures,...(ablation?trial.combine(studies):combine(studies)),studies};
 save(process.argv[2],report);
-console.log({sessions:report.sessions,arms:report.arms,paired:report.paired,passed:report.passed});
+if(ablation)console.log('sessions',report.sessions,studies.map(s=>[s.id,Object.values(s.arms).map(a=>[a.top3,a.solved,a.verified].join('/'))]));
+else console.log({sessions:report.sessions,arms:report.arms,paired:report.paired,passed:report.passed});

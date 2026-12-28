@@ -5,7 +5,7 @@ import {root,digest,save,read} from '../../toolbox/lib.mjs';
 import {display} from '../agent-blind/materials.mjs';
 import {text} from '../agent-blind/study.mjs';
 import {hash} from '../../src/config.mjs';
-import {base,budget,operation,question} from '../holdout-225/lib.mjs';
+import {base,budget,operation,question,ablation} from '../holdout-225/lib.mjs';
 
 // Recreate only the bytes delivered before submission, including pagination.
 function received(row,index,used,elapsed,raw){
@@ -43,12 +43,13 @@ for(const q of process.argv.slice(2)){
         const raw=typeof v==='string'?v:JSON.stringify(v);
         const elapsed=row.at+row.ms-rows[0].at+meta.prepay;
         const page=received(row,i,used,elapsed,raw);
-        evidence.push({request:row.a,page});
+        evidence.push({op:ablation?row.op:undefined,request:row.a,page});
       }
       used+=row.bytes;
     }
     const candidates=reply.answer.top.map(({target,edge,holder,evidence})=>({target,edge,holder,evidence}));
-    const file=join(target,q+'-'+alias+'.json'),packet={candidates,note:reply.answer.note,evidence};
+    const file=join(target,q+'-'+alias+'.json'),packet={candidates,note:reply.answer.note,evidence,
+      decision:ablation?reply.answer.decision:undefined,plan:ablation?reply.answer.plan:undefined};
     if(operation&&existsSync(file))assert.deepEqual(read(file),JSON.parse(JSON.stringify(packet)));
     else save(file,packet);
   }

@@ -5,7 +5,8 @@ import {hash} from '../../src/config.mjs';
 import {read,save,inside,digest} from '../../toolbox/lib.mjs';
 import {text} from '../agent-blind/study.mjs';
 import {display} from '../agent-blind/materials.mjs';
-import {question,ticket,budget,operation,ownership,joint} from './lib.mjs';
+import {question,ticket,budget,operation,ownership,joint,ablation} from './lib.mjs';
+import {declaration,toolsFor} from '../ablation/record.mjs';
 
 const now=Date.now(),[id,op]=process.argv.slice(2);
 const stop=s=>{console.log(s);process.exit();};
@@ -14,26 +15,38 @@ const base=question(meta.q),old=join(base,'public/app');
 const list=read(join(base,'sources.json'));
 const log=join(folder,'reads.jsonl'),sealed=join(folder,'answer.json');
 const rows=existsSync(log)?text(log).trim().split('\n').map(s=>JSON.parse(s)):[];
-const elapsed=()=>Date.now()-(rows[0]?.at??now)+meta.prepay;
+const initial=join(folder,'initial.json'),locked=ablation&&existsSync(initial);
+const enabled=!ablation||locked||op==='lock';
+const elapsed=()=>Date.now()-(rows[0]?.at??now)+(enabled?meta.prepay:0);
 const left=budget.bytes-rows.reduce((sum,r)=>sum+r.bytes,0);
 if(existsSync(sealed))stop('Already sealed');
 if(!rows.length&&op!=='open')stop('Open first');
 const raw=op==='open'?'{}':readFileSync(0,'utf8').trim()||'{}';
 let a;
 try{a=JSON.parse(raw);}catch{stop('JSON required');}
+if(ablation){
+  if(!['open','find','view','files','lock','submit'].includes(op)&&(!locked||!toolsFor(meta.arm).includes(op)))stop('Unavailable command');
+  if(op==='lock'&&locked)stop('Already locked');
+  if(op==='submit'&&!locked)stop('Lock first');
+  if(['trace','check'].includes(op)&&rows.some(r=>r.op===op)&&!(Number(a.skip)>0))stop('Already captured');
+  if(op==='lock'||op==='submit'){
+    const bytes=Buffer.byteLength(raw)+(locked?read(initial).bytes:0);
+    if(!declaration(a)||bytes>budget.submission)stop('Expected decision, plan, top[], edits[], combined <=12KiB');
+  }
+}
 if(op==='submit'){
   if(!Array.isArray(a.top)||a.top.length>3||!Array.isArray(a.edits)||Buffer.byteLength(raw)>budget.submission)
     stop('Expected top[] up to 3, edits[], total <=12KiB');
-  const ms=elapsed(),within=ms<=budget.seconds*1000;
-  save(sealed,{at:Date.now(),ms,within,log:digest(log),bytes:Buffer.byteLength(raw),answer:a});
+  const at=Date.now(),ms=at-rows[0].at+meta.prepay,within=ms<=budget.seconds*1000;
+  save(sealed,{at,ms,within,initial:locked?digest(initial):undefined,log:digest(log),bytes:Buffer.byteLength(raw),answer:a});
   stop(id+' sealed '+ms+'ms');
 }
 if(rows.length>=budget.reads||elapsed()>=budget.seconds*1000||left<150)stop('No reads left, submit now.');
 const menu=[
  'files {q?} 旧版路径，view {file,from?,n?} 起始行从1计，find {q,in?} 查代码，q/in 是忽略大小写的 JS 正则。大项目建议 in 限定相对路径。skip 是所有返回的分页字符偏移。',
  ...(meta.arm!=='A'?['mem {} 读取未标注的 Meta MemLab 默认三堆报告。']:[]),
- ...(meta.arm==='B'?['again {} 可选再采一次默认三堆报告。']:[]),
- ...(meta.arm==='C'?[
+ ...(!ablation&&meta.arm==='B'?['again {} 可选再采一次默认三堆报告。']:[]),
+ ...((meta.arm==='C'||ablation&&['D','E'].includes(meta.arm))?[
  '另有 Memory Lab。请自己选观察对象，提出并实际核验至少两条相互竞争的引用路径。services {q?} 查全量服务编号，按字母排序，无预选。编号区分大小写，取应用 lab.services() 的键。',
  'trace {opened:[服务编号,属性,...],peer?:[...]} 最多一次，按你选择的对象以弱引用跟踪。返回三次关闭后的存活、到根的实际保留路径。未出现不等于不存在。可在 check 前使用。耗时约一分钟。',
  'check {opened:[...],peer?:[...],paths:[[服务编号,字段,...],...]} 最多一次，独立新会话，核对具体路径终点是否与旧实例或同伴严格相同。在报告中记录你的核验结果。可与 trace 选择不同对象，耗时约十秒。',
@@ -51,6 +64,17 @@ const menu=[
  ]:[])
 ];
 function look(){
+  if(ablation&&op==='lock'){
+    const ms=now-rows[0].at;
+    save(initial,{at:now,ms,within:ms<=budget.seconds*1000,bytes:Buffer.byteLength(raw),answer:a,log:digest(log)});
+    const tools=toolsFor(meta.arm);
+    const guide=menu.slice(1).filter(line=>!line.startsWith('check ')||tools.includes('check'))
+      .filter(line=>!line.startsWith('trace ')||tools.includes('trace'))
+      .filter(line=>!line.startsWith('paths ')||tools.includes('check'));
+    return '初稿已封存，终稿余 '+(budget.submission-Buffer.byteLength(raw))+' 字节。先独立复核，再交卷。'+
+      (tools.length?'本轮仅开放以下动态命令，请使用 '+tools.join('、')+'。未列出的命令不可用。paths 仅写在顶层。\n'+guide.join('\n'):'本轮只读源码，独立检查竞争解释和修复范围。');
+  }
+  if(ablation&&op==='open')return list.brief+'\n'+menu[0]+'\n只允许修复 files 中的库源码。demo.* 为宿主，禁止修改。请先 lock 初稿。';
   if(op==='open')return list.brief+'\n'+menu.join('\n');
   if(op==='view'){
     assert(list.files.includes(a.file));
@@ -73,11 +97,11 @@ function look(){
 }
 async function data(){
   if(op==='mem'&&meta.arm!=='A')return display(join(base,'runs',meta.prefetch,meta.session));
-  if(op==='services'&&meta.arm==='C'){
+  if(op==='services'&&(meta.arm==='C'||ablation)){
     const re=new RegExp(a.q??'','i');
     return read(join(base,'runs',meta.prefetch,'outcome.json')).catalog.filter(x=>re.test(x)).join('\n');
   }
-  if(op==='again'&&meta.arm==='B'||(op==='trace'||op==='check')&&meta.arm==='C'){
+  if(op==='again'&&meta.arm==='B'||(op==='trace'||op==='check')&&(meta.arm==='C'||ablation)){
     const dir=join(folder,op),f=join(dir,'result.json');
     if(existsSync(f))return read(f);
     mkdirSync(dir);

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {existsSync} from 'node:fs';
 import {join} from 'node:path';
 import {root,read,save,digest} from '../../toolbox/lib.mjs';
-import {base,here as study,operation,question,joint} from '../holdout-225/lib.mjs';
+import {base,here as study,operation,question,joint,ablation} from '../holdout-225/lib.mjs';
 
 const dir=operation?base:join(root,'runs/evidence-next');
 const here=operation?study:import.meta.dirname;
@@ -19,7 +19,9 @@ for(const q of questions){
   const old=next?null:read(prior).studies.find(s=>s.id===q).records;
   const ids=next?Object.keys(read(join(grade,'index.json'))):old.map(x=>x.alias);
   const src=next?source:source[q],ev=next?evidence:evidence[q];
-  for(const sheet of [src,ev])assert.deepEqual(Object.keys(sheet).sort(),ids.toSorted());
+  const pairs=ablation?read(join(grade,'index.json')):null;
+  assert.deepEqual(Object.keys(ev).sort(),ids.toSorted());
+  assert.deepEqual(Object.keys(src).sort(),(ablation?ids.flatMap(a=>[a,pairs[a].initial.alias]):ids).toSorted());
   const audit={};
   for(const alias of ids){
     const packet=join(dir,'packets',q+'-'+alias+'.json');
@@ -39,6 +41,7 @@ for(const q of questions){
     audit[alias]={proof,review,...basis};
     const record=old?.find(x=>x.alias===alias);
     result.reviews.push({q,alias,packet:digest(packet),rank,peerBlame,why,level,overclaim,review,...basis,
+      before:ablation?src[pairs[alias].initial.alias]:undefined,clear:ablation?src[alias].clear:undefined,
       sameLocation:record?rank===record.rank&&peerBlame===record.peerBlame:undefined,
       sameProof:record?proof===record.proof:undefined});
   }

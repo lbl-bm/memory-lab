@@ -8,7 +8,7 @@ import {policy,prepare,project,runSession} from '../../toolbox/run.mjs';
 import {compare,verifySession} from '../../toolbox/review.mjs';
 import {install} from './observe.mjs';
 
-if(!['ownership','joint'].includes(process.env.MEMORY_LAB_STUDY))process.env.MEMORY_LAB_STUDY='operation-identity';
+if(!['ownership','joint','ablation'].includes(process.env.MEMORY_LAB_STUDY))process.env.MEMORY_LAB_STUDY='operation-identity';
 const {budget,question,ticket,verifyFreeze,joint}=await import('../holdout-225/lib.mjs');
 verifyFreeze();
 assert.equal(policy.mode,budget.mode);
@@ -129,7 +129,7 @@ for(const [specSha,{spec,sources}] of declarations){
     }
   }
   if(reports.old&&reports.fixed){
-    try{group.reasons.push(...compare(reports.old,reports.fixed).reasons);}
+    try{group.reasons.push(...(controls.negative?compare(reports.fixed,reports.old):compare(reports.old,reports.fixed)).reasons);}
     catch{group.reasons.push('incompatible-sessions');}
   }
   group.verified=!group.reasons.length;

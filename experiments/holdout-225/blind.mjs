@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import {randomBytes,randomInt} from 'node:crypto';
 import {join} from 'node:path';
 import {mkdirSync} from 'node:fs';
-import {question,budget,ticket} from './lib.mjs';
+import {question,budget,ticket,ablation} from './lib.mjs';
+import {verifyPair} from '../ablation/record.mjs';
 import {digest,read,save} from '../../toolbox/lib.mjs';
 import {text} from '../agent-blind/study.mjs';
 
@@ -24,8 +25,19 @@ while(deck.length) {
   const alias=randomBytes(5).toString('hex');
   index[alias]={id,sha:digest(f)};
   const hide=s=>String(s??'').replace(/(?:memory\s*lab|memlab|probe|heap|trace|@[\d]{4,}|工具|探针|堆快照)/gi,'[…]');
-  claims[alias]=reply.answer.top.map(t=>Object.fromEntries(['file','line','target','holder','edge','reason']
-    .map(key=>[key,hide(t[key])])));
+  function claim({answer}){
+    const top=answer.top.map(t=>Object.fromEntries(['file','line','target','holder','edge','reason']
+      .map(key=>[key,hide(t[key])])));
+    return ablation?{top,decision:answer.decision,plan:hide(answer.plan)}:top;
+  }
+  claims[alias]=claim(reply);
+  if(ablation){
+    const {initial,sha}=verifyPair(dir,budget);
+    const other=randomBytes(5).toString('hex');
+    index[alias].initial={alias:other,sha};
+    claims[other]=claim(initial);
+  }
 }
 const parent=join(base,'grade');
-mkdirSync(parent);save(join(parent,'index.json'),index);save(join(parent,'claims.json'),claims);
+mkdirSync(parent);save(join(parent,'index.json'),index);
+save(join(parent,'claims.json'),ablation?Object.fromEntries(Object.entries(claims).sort(([a],[b])=>a.localeCompare(b))):claims);

@@ -4,7 +4,7 @@ import {join,dirname} from 'node:path';
 import {files,read,digest,save,directory} from '../../toolbox/lib.mjs';
 import {verifySession,compare} from '../../toolbox/review.mjs';
 import {project,prepare,runSession} from '../../toolbox/run.mjs';
-import {question,verifyFreeze,budget,operation,fixtureKey,isCalibration} from './lib.mjs';
+import {question,verifyFreeze,budget,operation,fixtureKey,isCalibration,ablation} from './lib.mjs';
 import {candidate,frozenVersion} from '../operation-identity/freeze.mjs';
 
 verifyFreeze();
@@ -18,6 +18,10 @@ for(const q of process.argv.slice(2)){
   const candidates=regression?[]:files(priv).filter(f=>f.endsWith('/session.json')&&!f.startsWith('fixed-app/'));
   const fresh=!candidates.length;
   const key=read(join(priv,'key.json'));
+  if(ablation){
+    assert.equal(key.selection,digest(join(priv,'selection.json')));
+    data.negative=key.negative===true;
+  }
   const official=key.admission?.receipts??key.preflight;
   for(const side of ['old','fixed']){
     const p=await prepare(project(join(priv,side+'.json')),false);
@@ -39,7 +43,7 @@ for(const q of process.argv.slice(2)){
     }
     assert(runs[side],side);
   }
-  data.comparison=compare(runs.old,runs.fixed);
+  data.comparison=data.negative?compare(runs.fixed,runs.old):compare(runs.old,runs.fixed);
   assert.deepEqual(data.comparison.reasons,[]);
   save(join(base,'admission.json'),data);
   console.log(q,'official',data.comparison.before.retained,data.comparison.after.retained);
