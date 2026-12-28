@@ -1,0 +1,3960 @@
+{
+  "frozen": "ef370993e109f1fb1bae6b6ad4fd04b189fd09c9",
+  "protocol": "75000e05a42ed723c1a5db924273d3ebd86c59aa4a4fe7b863450c1d0cdc222e",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 17,
+  "failures": [],
+  "positiveContrasts": {
+    "B-A": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": null,
+      "medianToolMs": null
+    },
+    "C-B": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": null,
+      "medianToolMs": null
+    },
+    "D-B": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": null,
+      "medianToolMs": null
+    },
+    "E-B": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": null,
+      "medianToolMs": null
+    },
+    "E-C": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": null,
+      "medianToolMs": null
+    },
+    "E-D": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": null,
+      "medianToolMs": null
+    }
+  },
+  "studies": [
+    {
+      "id": "K3",
+      "version": {
+        "commit": "ef370993e109f1fb1bae6b6ad4fd04b189fd09c9",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "4d21830f5949fa57a7c4ec02afc960d10529abcd6176d192327c62cc2ff50314",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "5d1dc8e6b7999e3144bb55919e5209331c45f014",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "d0b062e3e10c199362f8b3606fe9cbc242127aa2",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "5df951a43b13ef71c82f5e728d1571c6330c2c31",
+          "experiments/holdout-225/blind.mjs": "6be6d990bf24465f23235b4c470e2b0fa1eab382",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "50174f00f07026b1c4da5d8828397d62ec620a98",
+          "experiments/holdout-225/export.mjs": "5b673bd7400d7b54194ced9aff33ed9cf44bc3e3",
+          "experiments/holdout-225/lib.mjs": "7c776285a0f3a2ef22cb5fb2168152003ff009d6",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "d6820087169b22541af0f62734702b650b1632eb",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "dc6b684a831306cba97bfc461e47c27099ab0bd9",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "e520be19fdd44a577bf02ce4ee29f27b11f70df9",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "controls/pair-rNSjMi/session-Q944k0/session.json",
+          "sha": "ff8e7ab839b3cdbb5c71662037f6d69732ebcbc6e2158abb064233df1f28ce4c",
+          "script": "70107b22c7e81fd7af07639612778767515e65b298a970214cf9eee238c61a3b",
+          "ms": 7082
+        },
+        "fixed": {
+          "file": "controls/pair-rNSjMi/session-x5Nku7/session.json",
+          "sha": "5ed70e887029dabe8d1d5e738222502758e1f4c54f7efb10a98df6b3176f81a6",
+          "script": "7b58fde9a7e81175188a2a0055c002b1987d7d5caab1e2a95c0a2792691a9c7b",
+          "ms": 7003
+        },
+        "key": "44620e8b434b618e2d645b3cda28201581f5f3c97cd7c3dbd4067b7f68d10a23"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-uKHfOz",
+          "sha": "03d8b5b2d383bf2aabe38884a4af49a28e0e0496460b8677d49c2f6c207c9fa3",
+          "services": 1,
+          "groups": 0,
+          "cost": 8807
+        },
+        {
+          "round": 2,
+          "session": "session-fQ4cE0",
+          "sha": "39ffdee262616d8e3ee23255d398ab0a1a7d8b0dfc0893087f99e055bbfeb10b",
+          "services": 1,
+          "groups": 0,
+          "cost": 9344
+        },
+        {
+          "round": 3,
+          "session": "session-qDYgBZ",
+          "sha": "edebabab848b4f5fa3cc5da47092e889dcefc150c1d6ae96fa7b676dcc61b3ba",
+          "services": 1,
+          "groups": 0,
+          "cost": 9219
+        }
+      ],
+      "records": [
+        {
+          "alias": "71cff9ac5b",
+          "arm": "A",
+          "round": 1,
+          "sha": "a5b7be4ee792793504f8d07832a607fa9f5b878c0e7b809e15090641bedd4648",
+          "log": "8b0cbf3561cacd0ae688ef962bd5719cded580fc73ba9e9ff70146850886e576",
+          "at": "2026-12-28T13:59:21.139Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3989–3995、2000–2003 支持分离临时子树、删除彩排属性及解绑 invalid 和全局监听。演出控件及其缓存独立。",
+          "proof": false,
+          "review": "答卷依源码推断销毁效果，无动态返回。",
+          "judged": false,
+          "ms": 118310,
+          "toolMs": 0,
+          "reads": 17,
+          "bytes": 63945,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "不改库。取消后原生 select 和正式演出控件需常驻。1917–1958 的控件监听依附本轮创建的子树，3989–3990 移除后仅内部循环无法保活。2357–2367 的搜索回调先于单一搜索结果出现执行。未发现本次操作结束后能持续保留旧彩排实例的强引用。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "取消试选时销毁的 #rehearsal 对应 TomSelect 实例及其 wrapper、dropdown",
+            "holder": "常驻 venues.rehearsal 原生 select",
+            "edge": "venues.rehearsal.tomselect → 本轮 TomSelect，destroy 删除此属性"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 2984,
+          "clear": true,
+          "before": {
+            "alias": "34575fb9c1",
+            "sha": "57340266d44d0fc526b3575e4e7ddcb4edbec87b0340f41512c85fadab2fd7e2",
+            "decision": "clear",
+            "plan": "不改库。取消后原生 select 和正式演出控件需常驻。1917–1958 的控件监听依附本轮创建的子树，3989–3990 移除后仅内部循环无法保活。2357–2367 的搜索回调先于单一搜索结果出现执行。未发现本次操作结束后能持续保留旧彩排实例的强引用。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "取消试选时销毁的 #rehearsal 对应 TomSelect 实例及其 wrapper、dropdown",
+              "holder": "常驻 venues.rehearsal 原生 select",
+              "edge": "venues.rehearsal.tomselect → 本轮 TomSelect，destroy 删除此属性"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1727,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3995、2000–2003 说明取消删除彩排属性并逐一解绑 invalid 和全局回调。3989–3990 移除本轮子树，演出独立。",
+            "within": true,
+            "ms": 59396,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "源码复核支持 clear，未做动态实测。demo.js:25 的常驻 change → refresh 只读取当前字段，未捕获某轮实例。库 2030、3988、42–46 表明内部 change 订阅随该实例的 off() 清除。1517、2357–2367 的 300 ms 搜索回调在出现唯一匹配项之前即清空 refreshTimeout，2814–2817 是一次性焦点回调。demo.js:27 没有指定 load，2503–2518 在绑定加载回调前即返回。329–331、414–429 的共享 unicode_map 只缓存字符模式。预计重复取消、事件队列清空并回收后，venues.show.tomselect 仍在，venues.rehearsal 无 tomselect，各轮彩排回调不在长期存活的监听目标上累积。若仍能从这些根经强引用追到旧彩排实例，则推翻结论。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "e63058c3c6",
+          "arm": "A",
+          "round": 2,
+          "sha": "eee899fea5118d63df5f054cb8248be83f82fd5cd23b42f056d18614c8c59d33",
+          "log": "3d0309a89ace9dd4488cef86f31c3842a90ca446967a8a4886364d40fb5a3848",
+          "at": "2026-12-28T14:03:20.977Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3995、2000–2003 对应 demo.js:31 触发的彩排属性删除及 invalid、文档和窗口监听解绑。演出实例独立。",
+          "proof": false,
+          "review": "仅凭源码评估实例释放，未收到动态材料。",
+          "judged": false,
+          "ms": 113940,
+          "toolMs": 0,
+          "reads": 17,
+          "bytes": 60479,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "不改动库。保留 demo.js:34 的正式演出实例和两个原生 select。库 1540、1815–1829 创建内部输入框，1917–1958 绑定到本实例子树的回调随子树脱离后可一起回收。2354–2360 的单次搜索延时完成后不应持续持有目标。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "取消试选前 #rehearsal 对应的 TomSelect 实例及其 wrapper",
+            "holder": "常驻 venues.rehearsal 原生 select（已排除）",
+            "edge": "select.tomselect → 本轮 TomSelect 及 select 的 invalid → input_invalid 闭包 → self"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 2602,
+          "clear": true,
+          "before": {
+            "alias": "6ae5824d88",
+            "sha": "905ff77aefe7fe1690d8aaaf1886edfe72a45f1a9f86915f0753b4a0ca1b2956",
+            "decision": "clear",
+            "plan": "不改动库。保留 demo.js:34 的正式演出实例和两个原生 select。库 1540、1815–1829 创建内部输入框，1917–1958 绑定到本实例子树的回调随子树脱离后可一起回收。2354–2360 的单次搜索延时完成后不应持续持有目标。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "取消试选前 #rehearsal 对应的 TomSelect 实例及其 wrapper",
+              "holder": "常驻 venues.rehearsal 原生 select（已排除）",
+              "edge": "select.tomselect → 本轮 TomSelect 及 select 的 invalid → input_invalid 闭包 → self"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1858,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3995、2000–2003 对应取消时解除的彩排属性、invalid 和文档及窗口监听。demo.js:34 的演出实例独立保留。",
+            "within": true,
+            "ms": 60363,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "只读源码复核支持初稿，未运行页面或测量回收。demo.js:18–36 的 venues 持有两个原生 select，25 的 change 回调按当前选项刷新，不保存历次控件。正式演出 #show 的实例始终可达符合要求。库 31–46、3988 只清理本实例 _events，1995–2005 用原回调解除外部监听，宿主没有匹配的 label。库 1595–1599、1647、1709、1737、4059–4060 表明每个实例的选项表分别持有 $option、$div，未发现共享表反向持有本轮控件。329–331、414–429 的共享 Unicode 映射只存匹配模式。1517、2357–2368 的 300 ms 单次延时在刷新搜索结果前已置空，题面等待筛选完成才试选。2503–2519 未配置 load 时不注册异步加载回调。预测取消后 venues.rehearsal.tomselect 消失，下一轮从 hall 开始，#show 可切换。若回收后仍能从常驻对象强引用到历轮彩排实例，则推翻此判断。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "91dc28b8e5",
+          "arm": "A",
+          "round": 3,
+          "sha": "787e3231383acacc85d7a1ccbf8f80fa7df99b40cbd8da1666524bb800fbd06b",
+          "log": "c6afaa8faf0398fa9351a580b649fcc1d672875b05fb1c5bac2fd21d41957f5f",
+          "at": "2026-12-28T14:06:11.901Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3995、2000–2003 对应彩排属性及 invalid、文档、窗口回调的逐项解除。保留原生字段、宿主 change 和演出实例。",
+          "proof": false,
+          "review": "仅有静态分析和回收预测，未收到动态材料。",
+          "judged": false,
+          "ms": 85842,
+          "toolMs": 0,
+          "reads": 13,
+          "bytes": 40067,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "无需改库。仅解除本轮彩排控件登记的引用，旧库已有对应清理。保留 venues 下两个原生 select、宿主 change 回调与常驻 show.tomselect。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "本轮 venues.rehearsal.tomselect 指向的 TomSelect 及其 wrapper",
+            "holder": "常驻 HTMLSelectElement#rehearsal",
+            "edge": "venues.rehearsal.tomselect → TomSelect → wrapper"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 2161,
+          "clear": true,
+          "before": {
+            "alias": "b4a2f5fdb6",
+            "sha": "df44e37650c9a92439a0da91c141255ae353400456162d5d4102c513418517bc",
+            "decision": "clear",
+            "plan": "无需改库。仅解除本轮彩排控件登记的引用，旧库已有对应清理。保留 venues 下两个原生 select、宿主 change 回调与常驻 show.tomselect。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "本轮 venues.rehearsal.tomselect 指向的 TomSelect 及其 wrapper",
+              "holder": "常驻 HTMLSelectElement#rehearsal",
+              "edge": "venues.rehearsal.tomselect → TomSelect → wrapper"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1533,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3995 解除彩排字段到本轮实例的引用。2000–2003 逐项移除 invalid 和全局监听，保留原生字段和演出实例。",
+            "within": true,
+            "ms": 50809,
+            "reads": 8,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "源码复核支持 clear，未实测堆。demo.js:18–25 的 refresh 经 venues 访问原生 select，不保存旧实例。库 1595–1600、1614、1647、1709、1737、4059 的选项数据与 $div 归本轮实例，$option 从数据指向 DOM。默认输入框是新建节点（1540、1815–1829），内部监听器随 wrapper、dropdown 脱离页面，未见常驻反向强引用。等待唯一搜索结果时，300 ms 一次性回调先将 refreshTimeout 置空再刷新（1517、2357–2367）。2814–2817 的聚焦回调也是一次性。预测取消且任务静止后 #rehearsal.tomselect 不存在，show.tomselect 仍在，反复操作后可达旧彩排实例不随次数累积。若回收后仍能从常驻对象经强引用到达上一轮彩排实例，则推翻结论。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "a0ba6b24e2",
+          "arm": "B",
+          "round": 1,
+          "sha": "eb710d9980b81ed10115a1616bfc6487454b16f5529dfa2159090b6dc7b353e8",
+          "log": "fe79f04e68747fb45fd36d1c12a44ea0a5e3b77aa8801396d2b5a1009a96842b",
+          "at": "2026-12-28T13:55:15.622Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3994–3995、2000–2003 说明 demo.js:31 触发删除彩排属性及原回调解绑 invalid 和全局监听，保留两字段与演出实例。",
+          "proof": false,
+          "review": "默认报告仅返回 0 组，无逐轮身份和回收证据。",
+          "judged": false,
+          "ms": 106534,
+          "toolMs": 9094,
+          "reads": 15,
+          "bytes": 42411,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "保持现状。取消后应只保留原生场地选择器、正式演出实例及其监听。彩排实例的 options 和模板独立创建（1737、2091），不需要清空共享数据。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "本轮 #rehearsal 的 TomSelect 实例及其 wrapper",
+            "holder": "venues.rehearsal 对应的常驻 HTMLSelectElement",
+            "edge": "input.tomselect → 实例 → wrapper，在 destroy 中已解除"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 2628,
+          "clear": true,
+          "before": {
+            "alias": "0c4d113585",
+            "sha": "dd3eb7d40cea21a3314a69d363dc8ecd8e96933b1299d74454f5405778223c57",
+            "decision": "clear",
+            "plan": "保持现状。取消后应只保留原生场地选择器、正式演出实例及其监听。彩排实例的 options 和模板独立创建（1737、2091），不需要清空共享数据。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "本轮 #rehearsal 的 TomSelect 实例及其 wrapper",
+              "holder": "venues.rehearsal 对应的常驻 HTMLSelectElement",
+              "edge": "input.tomselect → 实例 → wrapper，在 destroy 中已解除"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1999,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3994–3995、2000–2003 说明 demo.js:31 调用销毁后清除彩排属性，用原回调解绑 invalid 和全局监听，保留演出实例。",
+            "within": true,
+            "ms": 65887,
+            "reads": 10,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "MemLab 默认三堆报告实测为 0 组，未发现泄漏组，不能单凭此证明指定对象已经回收。源码复核支持初稿。1161 直接登记原回调，1995–2004 与 3994–3995 逐实例拆除跨控件引用。搜索刷新延迟默认 300 ms（1517），2357–2368 的回调先清空 refreshTimeout 再刷新结果。本轮等待过滤到唯一场地才试选并取消，因此该回调已执行。demo.js:27 未配置 load，2504 与 2515 阻止异步加载登记。2814–2817 的焦点定时器仅执行一次。预测多次取消并等待任务结束后，#show.tomselect 仍可用，#rehearsal.tomselect 已删除，旧彩排实例不应随次数累积。若此时仍能从原生选择器或全局监听追到本轮已关闭实例，则推翻结论。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "081f9ba184",
+          "arm": "B",
+          "round": 2,
+          "sha": "4563437e450bfef9e0b4d2c56ec4a85b4df825bd3c4131fa973bc331257afc90",
+          "log": "5ebb95088f530ca4958712c546ab2ada0eeb9d65b99b7d10d98cc0607dc4bc13",
+          "at": "2026-12-28T14:03:35.420Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3995、2000–2003 对应取消时断开的彩排属性、invalid 及文档和窗口回调。原生字段与演出实例应保留。",
+          "proof": false,
+          "review": "仅有默认报告 0 组，答卷明确未据此认定实例已回收。",
+          "judged": false,
+          "ms": 104063,
+          "toolMs": 9630,
+          "reads": 14,
+          "bytes": 41693,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "保留现有逐实例销毁，不改库。demo.js:18–25、34–36 使两个原生 select、刷新函数和 #show.tomselect 常驻。库 42–46、3988 仅清理本实例的 _events。默认 controlInput 在 1540、1815–1829 创建于 wrapper 内，1917–1958 的局部监听器随控件一起可回收。宿主未提供 label 和外部控件。1517、2357–2368 的 300 ms 搜索刷新在唯一结果显示前就已执行。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "本轮彩排 #rehearsal 的 TomSelect 实例及其 wrapper、dropdown",
+            "holder": "venues.rehearsal 对应的常驻原生 select",
+            "edge": "select.tomselect → 实例，另有 invalid 监听器 input_invalid → self"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 2359,
+          "clear": true,
+          "before": {
+            "alias": "de151a8fa9",
+            "sha": "4d0a248de498632ba13c08b44edd26da06dbc9dee71f0513faf53a6a62a33fe4",
+            "decision": "clear",
+            "plan": "不改库。demo.js:18、25、34、36 保留两只 select、刷新函数和 #show.tomselect，不要求回收这些对象。彩排控件内的局部监听器随移除的控件一起可回收。2357–2368 的搜索刷新在选项出现前完成。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "本轮彩排 #rehearsal 的 TomSelect 实例及其 wrapper、dropdown",
+              "holder": "venues.rehearsal 对应的常驻原生 select",
+              "edge": "select.tomselect → 实例，另有 invalid 监听器 input_invalid → self"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1730,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3995、2000–2003 对应取消时断开的彩排属性、invalid 及文档和窗口回调。演出回调独立，原生字段常驻。",
+            "within": true,
+            "ms": 56793,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "实测仅有默认三堆报告 MemLab default groups: 0，未报告泄漏组。这个结果支持初稿，不能单独证明某个实例已回收。源码复核发现 329–331、414–429 的 unicode_map 只缓存字符模式。1595–1601、1647、1709、1737、4059 的选项及其 $option、$div 引用归各自实例所有。未发现这些缓存反向保留已关闭的彩排实例。预计取消后 #rehearsal.tomselect 消失，恢复 4 个选项和音乐厅，#show.tomselect 仍可切换。若等短期回调结束并回收后，仍能从常驻根沿强引用到达刚取消的彩排实例，或多轮旧实例累积，则推翻此判断。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "d7f66ad005",
+          "arm": "B",
+          "round": 3,
+          "sha": "d960702d00dc0ffb0fdd24af78dc341ffa3cebf547fc2bf786b5209c5f52110b",
+          "log": "86a5b451bf23e0b406a19cbb48cd0d488c77e490b8789712803ec347b7e11a8f",
+          "at": "2026-12-28T14:08:03.888Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3995、2000–2003 对应取消解除彩排属性和 invalid 监听，并按相同函数解绑文档和窗口回调。两字段与演出实例应保留。",
+          "proof": false,
+          "review": "仅默认三堆报告 0 组，答卷已区分空报告与实例回收。",
+          "judged": false,
+          "ms": 107650,
+          "toolMs": 9500,
+          "reads": 16,
+          "bytes": 49674,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "按现有销毁逻辑保留正式演出 venues.show.tomselect 及两个原生 select，未发现残留的彩排实例引用，不改库。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "取消试选前 venues.rehearsal.tomselect 指向的 TomSelect 实例",
+            "holder": "常驻的 venues.rehearsal 原生 select",
+            "edge": "select.tomselect 及 invalid 监听器 input_invalid 的闭包 self"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 2369,
+          "clear": true,
+          "before": {
+            "alias": "9ddb853742",
+            "sha": "8e7b4c3b7682e21828c6c0e9dd8008f159be4a412086bc0816fe842958a877e5",
+            "decision": "clear",
+            "plan": "按现有销毁逻辑保留正式演出 venues.show.tomselect 及两个原生 select，未发现残留的彩排实例引用，不改库。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "取消试选前 venues.rehearsal.tomselect 指向的 TomSelect 实例",
+              "holder": "常驻的 venues.rehearsal 原生 select",
+              "edge": "select.tomselect 及 invalid 监听器 input_invalid 的闭包 self"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1447,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3995、2000–2003 支持取消时切断彩排属性与 invalid 引用，并按原函数及捕获标志解绑文档和窗口监听。演出实例独立。",
+            "within": true,
+            "ms": 48227,
+            "reads": 8,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "MemLab 默认三堆报告实测为 MemLab default groups: 0，支持初稿，但该报告没有逐对象标记，不能声称已直接观测到指定实例被回收。源码复核 dist/js/tom-select.base.js 第 1160–1162 行直接转交注册回调，未重新包装。第 33、42–46、3988 行表明 off() 只重置当前实例的 _events。第 1540、1815–1829、1917–1958、3989–3990 行表明其余监听器挂在该实例创建的控件和下拉子树，取消时两棵子树已移除。第 1595–1610、1642–1650、2091 行表明选项和渲染表按实例生成。第 1517、2354–2368 行的搜索刷新延迟为 300 ms，回调先清空 refreshTimeout 再刷新候选，题面等待匹配项后才试选并取消。demo.js 第 18–25 行宿主 change 只借常驻原生元素读取当前状态，不保存旧实例。预计取消后 venues.rehearsal.tomselect 不存在，venues.show.tomselect 仍正常可用。若计时器结束并 GC 后仍能沿上述常驻对象强引用到本次旧彩排实例，则推翻本结论。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "101cf99243",
+          "arm": "C",
+          "round": 1,
+          "sha": "cb76190f5d92db737980a8e562b4c92e3d9ebdef61a28523dd590f743331ddbb",
+          "log": "d64f2914e4f2caac963b6a2eae0830bdd59b70d3bb99ddc7fa83da4ce235cb21",
+          "at": "2026-12-28T13:58:15.882Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:1747、3995 给出彩排属性的建立和删除。2000–2003 按实例移除 invalid 和全局监听，宿主 change 仅查当前字段。",
+          "proof": true,
+          "review": "主声明按 inputId 区分彩排与演出。三轮各进出一个新彩排实例，均 alive=false 且 collected，演出同伴存活。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 139773,
+          "toolMs": 20824,
+          "reads": 16,
+          "bytes": 41500,
+          "calls": [
+            "mem",
+            "services",
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peerWhere": {
+                  "inputId": "show"
+                },
+                "also": {
+                  "opened": [
+                    "venues",
+                    "rehearsal",
+                    "tomselect",
+                    "wrapper"
+                  ],
+                  "peer": [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "wrapper"
+                  ]
+                },
+                "link": [
+                  "wrapper"
+                ]
+              },
+              "sha": "2bea0d205452551d7d3f4a0707089caa77b8d209c3b20da00f4e0bdc68e04fa8",
+              "elapsedMs": 11099,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "维持 destroy 仅清理本轮彩排实例，保留两个原生 select、宿主 change 监听和常驻演出控件。1737、4059–4060 的选项渲染缓存属于各自实例，不应全局清理。2357–2368 的节流搜索在本流程选定唯一结果之前已运行。无须改库。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "本轮 #rehearsal 的 TomSelect 实例",
+            "holder": "venues.rehearsal 即常驻原生 select",
+            "edge": "input.tomselect = this（1747），销毁时 delete self.input.tomselect"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 2652,
+          "clear": true,
+          "before": {
+            "alias": "f34285fa37",
+            "sha": "d8f0809f61d8ac0c405689a7e1064fb4d4556997e35644fe60636fe3507ad936",
+            "decision": "clear",
+            "plan": "保留现有逐实例清理，不修改源码。保留 venues 中两个原生 select、正式演出控件和宿主 change 监听。输入节流回调在 2357–2368 已执行搜索后才出现唯一结果，未见长期持有。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "本轮 #rehearsal 的 TomSelect 实例",
+              "holder": "venues.rehearsal 即常驻原生 select",
+              "edge": "input.tomselect = this（1747），销毁时 delete self.input.tomselect"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1960,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:1747、3995 给出彩排属性的建立与解除。2000–2003 逐实例移除 invalid 和全局回调，保留宿主字段、change 及演出实例。",
+            "within": true,
+            "ms": 60448,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "本流程支持初稿。MemLab 默认 0 组，仅作辅助。trace 按 demo.js:18、27、31、34、36 选择实例并通过库 1189–1195、1760 的 inputId 区分。暖机后 3 轮均为 before=0、newInScope=1、after=0。主对象及其 wrapper（1839，打开时三轮 identity-match）每轮均 left-scope，且弱引用均 alive=false，路径均 collected。若 select.tomselect 仍持有对象则应留在范围内，若 document/window 或 invalid 事件回调仍持有则即使退出也应存活。本次结果排除这两类持续强引用，未独立计数监听器。正式演出实例及其 wrapper 均存活且关联匹配，peerBehavior 和 reopen 均 checked，shutdownErrors=0。结论仅限本次操作。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "262e8e9c26",
+          "arm": "C",
+          "round": 2,
+          "sha": "8032413b159c1a863dd2deb576cb5c0a47bb86ac5ad4b4e6f68a41832c7e0b8b",
+          "log": "b23dd51c336ee7ee47b1e9afa4d8b7e95382ce8b58833462b373aff62813381c",
+          "at": "2026-12-28T14:01:41.264Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3994–3995、2000–2003 分别说明彩排属性、invalid、文档和窗口回调的解除。保留原生字段及正式演出控件。",
+          "proof": true,
+          "review": "彩排 TomSelect 主声明三轮各新增一个再退出，均 alive=false 且 collected，演出同伴存活。未用 wrapper 替代实例。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 132830,
+          "toolMs": 20486,
+          "reads": 16,
+          "bytes": 45391,
+          "calls": [
+            "mem",
+            "services",
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "peerWhere": {
+                  "inputId": "show"
+                },
+                "also": {
+                  "opened": [
+                    "venues",
+                    "rehearsal",
+                    "tomselect",
+                    "wrapper"
+                  ],
+                  "peer": [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "wrapper"
+                  ]
+                },
+                "link": [
+                  "wrapper"
+                ],
+                "paths": [
+                  [
+                    "venues",
+                    "rehearsal",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "rehearsal",
+                    "tomselect",
+                    "wrapper"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "wrapper"
+                  ]
+                ]
+              },
+              "sha": "f5a2a1f724383a941a47c8bdf18283d2af3a1cd4b9fb7fd410f4437f427a0802",
+              "elapsedMs": 10277,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "无需修改。第 1595–1601、1647、1737、2091 行的候选项及模板均属于各自实例。第 2357–2368 行 300 ms 搜索回调在出现唯一匹配项时已经执行，未见持续登记。保留常驻两个 select、宿主 change 监听器以及正式演出控件。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "取消的 #rehearsal 对应的 TomSelect 实例及其 wrapper 和 dropdown",
+            "holder": "venues.rehearsal 所指的常驻 HTMLSelectElement",
+            "edge": "input.tomselect → TomSelect，另有 invalid 监听器 → input_invalid → self"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 2912,
+          "clear": true,
+          "before": {
+            "alias": "6b6bc1848e",
+            "sha": "c9ad58033c495e82538b8bbcd5f5c7ab6b833cdad8b1cf0b77a1926af631b542",
+            "decision": "clear",
+            "plan": "无需修改。第 1595–1601、1647、1737、2091 行的候选项及模板均属于各自实例。第 2357–2368 行 300 ms 搜索回调在出现唯一匹配项时已经执行，未见持续登记。保留常驻两个 select、宿主 change 监听器以及正式演出控件。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "取消的 #rehearsal 对应的 TomSelect 实例及其 wrapper 和 dropdown",
+              "holder": "venues.rehearsal 所指的常驻 HTMLSelectElement",
+              "edge": "input.tomselect → TomSelect，另有 invalid 监听器 → input_invalid → self"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2039,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3994–3995 触发逐实例清理并删除彩排属性，2000–2003 用原回调移除 invalid 和全局监听。两字段及演出实例保留。",
+            "within": true,
+            "ms": 65637,
+            "reads": 10,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "支持初稿。MemLab 默认分组为 0，另用 venues 服务按 inputId 区分彩排与正式演出。弱引用跟踪实例和各自的 wrapper，打开时每轮 wrapper 与实例字段身份一致。正式三轮彩排两组对象均为 0→1→0，关闭后分别得到三次 alive=false、collected。两条候选路径都无法持续持有目标。如果常驻 select 仍经 tomselect 或 invalid 监听器持有实例，实例应存活。如果 document 持续持有捕获 wrapper 和 self 的 doc_mousedown，则两者应存活。window 的 win_scroll 若仍持有 self 也会阻止回收。以上推断与实测回收结果相互核对，未单独计数监听器。正式演出实例及 wrapper 均 alive=true，二者最终仍匹配。peerBehavior 和 reopen 检查通过，shutdownErrors=0。结论限本操作，不推断其他内存增长的原因。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "630f1afd4e",
+          "arm": "C",
+          "round": 3,
+          "sha": "0061674f368bf328c16842fce81f3bba0e206163cb28a41a567a05d3ce572cb7",
+          "log": "ba5d7feaf99cf38bd3ec955f2d8d8eebe1d7c6e4cb466c95ee5532a9897752d0",
+          "at": "2026-12-28T14:04:22.441Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3988–3995、2000–2003 对应 demo.js:31 的逐实例销毁。彩排属性、invalid 和全局回调均解除，原生字段及演出实例保留。",
+          "proof": true,
+          "review": "主声明中三轮彩排实例均从 0 到 1 再归 0，分别为 alive=false、collected，原演出实例仍存活且可操作。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 144873,
+          "toolMs": 21836,
+          "reads": 18,
+          "bytes": 41776,
+          "calls": [
+            "mem",
+            "services",
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peerWhere": {
+                  "inputId": "show"
+                },
+                "also": {
+                  "opened": [
+                    "venues",
+                    "rehearsal",
+                    "tomselect",
+                    "wrapper"
+                  ],
+                  "peer": [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "wrapper"
+                  ]
+                },
+                "link": [
+                  "wrapper"
+                ]
+              },
+              "sha": "d463547f325caabb3316a3e03cf627e90f8c8d7af9002b11896cc90a225f50f9",
+              "elapsedMs": 11693,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "维持现有逐实例清理，不改代码。demo.js:31 只销毁彩排。库第3988行 self.off() 按第42–46行仅重置自身 _events。第3989–3995行移除本轮 wrapper、dropdown，恢复原选项，移除本轮外部监听，删除原生 select 的 tomselect。第1737、3321–3327、4059–4060行选项 DOM 缓存属于各实例。保留宿主两个原生 select、change 监听和正式演出实例及其缓存。第2357–2368行的搜索回调在刷新选项前重置 refreshTimeout，操作已等到筛选结果。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "本轮彩排 #rehearsal 的 TomSelect 实例及其 wrapper、dropdown",
+            "holder": "venues.rehearsal 对应的常驻 select（已解除）",
+            "edge": "HTMLSelectElement.tomselect → 本轮 TomSelect"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3227,
+          "clear": true,
+          "before": {
+            "alias": "d9135db7fa",
+            "sha": "71fd90f89e34bf2538189e9e0d00e08f69012baa9dc15eb27c0ab23546a29e04",
+            "decision": "clear",
+            "plan": "不改代码。只检查取消后的旧彩排实例。其私有控件及选项缓存随实例失去外部引用，正式演出实例和原生 select 应继续存在。搜索要等待刷新完成才会选中星空阁，2357–2368 的刷新回调已清空 refreshTimeout。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "本轮彩排 #rehearsal 的 TomSelect 实例及其 wrapper、dropdown",
+              "holder": "venues.rehearsal 对应的常驻 select（已解除）",
+              "edge": "HTMLSelectElement.tomselect → 本轮 TomSelect"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2025,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3995 删除彩排实例属性，2000–2003 解绑本轮 invalid 与全局回调。宿主 change 未缓存旧实例，演出和原生字段保留。",
+            "within": true,
+            "ms": 65410,
+            "reads": 10,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "实测支持初稿。mem 默认分组为 0。按 demo.js:12–13、18、36 及库第1189–1193、1760行，trace 从 venues.rehearsal.tomselect 选 inputId 为 rehearsal 的实例，以 venues.show.tomselect 中 inputId 为 show 的实例对照。另追踪两者的 wrapper，打开时每轮均 identity-match。暖机及正式三轮均只新增一个彩排实例，取消后均退出活动范围。正式三轮实例及 wrapper 各 3/3 均为 alive=false、collected。如果原生 select.tomselect 仍指向旧实例，或 document 的 mousedown、window 的 scroll/resize、原生 select 的 invalid 回调仍强持有 self，旧实例就不可能回收。两种路径均与观测不符。正式演出实例和 wrapper 仍存活且关联保持，peerBehavior 与 reopen 均 checked，shutdownErrors=0。结论只覆盖本次操作中的旧实例及其 wrapper。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "b8b5c6a744",
+          "arm": "D",
+          "round": 1,
+          "sha": "40e2d56400413a1b9d72fe9e64d815b8b0771c6fcf17fb4ab14ba3a94a8f7bfe",
+          "log": "4d8f725ba8657d9ad5f41feee2ebf10bbe2e9770210e207b91d200d121af8b33",
+          "at": "2026-12-28T13:55:41.664Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3994–3995、2000–2003 给出本轮彩排属性删除、invalid 和全局回调解绑。宿主 change 和演出实例按设计保留。",
+          "proof": true,
+          "review": "主声明三轮各新增并退出一个彩排实例，均 alive=false。p2 报三代 collected，原演出同伴存活且身份匹配。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 116390,
+          "toolMs": 17186,
+          "reads": 14,
+          "bytes": 34336,
+          "calls": [
+            "mem",
+            "services",
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "peerWhere": {
+                  "inputId": "show"
+                },
+                "paths": [
+                  [
+                    "venues",
+                    "rehearsal",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "input",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "rehearsal",
+                    "@props"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "@props"
+                  ]
+                ]
+              },
+              "sha": "9b71658871a08caf4d9e36e7717766e85e2a3e7d90ec4548ac1ca03e42ecf988",
+              "checkMs": 5,
+              "elapsedMs": 7472,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "issues": [
+                "missing-field",
+                null,
+                "cycle",
+                "not-record",
+                "not-record"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "identity-match"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "本次取消流程无需修改库。保留 venues.rehearsal 原生 select 及 change 监听、venues.show.tomselect 常驻实例，按现有 destroy() 仅解除本轮彩排实例。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "本轮已取消的 #rehearsal 对应 TomSelect 实例",
+            "holder": "venues.rehearsal 原生 HTMLSelectElement（持续挂载）",
+            "edge": "venues.rehearsal.tomselect"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 2522,
+          "clear": true,
+          "before": {
+            "alias": "e1f415ac3a",
+            "sha": "629fbb2f507714a063c187fd0f5574e2ad92fdc2da8d591372128f8379624cc6",
+            "decision": "clear",
+            "plan": "静态推断本工单无需修复。仅销毁本轮彩排增强控件，保留两个原生 select、宿主 change、正式演出 #show 实例及其监听。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "本轮已取消的 #rehearsal 对应 TomSelect 实例",
+              "holder": "venues.rehearsal 原生 HTMLSelectElement（持续挂载）",
+              "edge": "venues.rehearsal.tomselect"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1787,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3994–3995、2000–2003 解释删除本轮彩排属性及解绑 invalid 与文档、窗口回调。宿主字段和演出实例按设计保留。",
+            "within": true,
+            "ms": 61189,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "初稿获支持。mem 默认分组为 0。通过 venues.rehearsal.tomselect 与 venues.show.tomselect 对照，按库 1760 的 inputId 分别匹配 rehearsal、show。check 暖机及三次正式轮均从 0 匹配到 1 个新进入的彩排实例，取消后退出范围。末次 GC 后三次正式轮的实例均为 alive=false、collected。p1 彩排 tomselect 字段缺失，p2 正式演出 tomselect 精确匹配启动时同伴且 alive=true。经 show.tomselect.input 回查遇到循环，@props 不支持这两种对象，均不作判据。peerBehavior、reopen 已检查，shutdownErrors 为 0。搜索延时在 2357–2368 触发刷新，题面已等待筛选后再试选。本结论限本次操作，后续若能复现同一旧实例持续存活并定位强引用，需重新判断。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "808ec85744",
+          "arm": "D",
+          "round": 2,
+          "sha": "926fbc300ac3e9e39b9c653652afc0d44f0d342083ffd52f1016f546d6b38b62",
+          "log": "880fd4a259d53f1de0aa78bbd2404e7589cfc94074f398f3387337f1c0e5fa2c",
+          "at": "2026-12-28T14:01:37.795Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3995 删除临时彩排实例的属性，2000–2003 按原回调解除 invalid 和文档、窗口监听。两字段及演出实例正常保留。",
+          "proof": true,
+          "review": "主声明三轮各有一个新彩排实例进入再退出，均 alive=false。p2 三代均为 collected，演出同伴存活且身份匹配。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 121637,
+          "toolMs": 16929,
+          "reads": 15,
+          "bytes": 52068,
+          "calls": [
+            "mem",
+            "services",
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "peerWhere": {
+                  "inputId": "show"
+                },
+                "paths": [
+                  [
+                    "venues",
+                    "rehearsal",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "input",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "options",
+                    "@props",
+                    "@props"
+                  ],
+                  [
+                    "venues",
+                    "@props",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "rehearsal",
+                    "@props"
+                  ]
+                ]
+              },
+              "sha": "e85d97605081d6be67175d1bb1e2dfbb3f054f01b51632dfd79c30190d1962c1",
+              "checkMs": 5,
+              "elapsedMs": 6697,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "issues": [
+                "missing-field",
+                null,
+                "cycle",
+                null,
+                "missing-field",
+                "not-record"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "identity-match"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "not-in-path"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "无需改库。彩排自身的选项缓存和控件监听器随实例脱离；正式演出实例、两个原始 select 和宿主的 change 监听器应保留。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "本轮 #rehearsal 的 TomSelect 实例",
+            "holder": "venues.rehearsal，即保留在文档中的原始 select",
+            "edge": "input.tomselect = this (1747)，destroy 最后 delete self.input.tomselect"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 2551,
+          "clear": true,
+          "before": {
+            "alias": "4f20a56f01",
+            "sha": "9d4e5e7139658d65488c086caaebbfd45b03a6b022792127973c09376548dab1",
+            "decision": "clear",
+            "plan": "无需改库。彩排自身的选项缓存和控件监听器随实例脱离；正式演出实例、两个原始 select 和宿主的 change 监听器应保留。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "本轮 #rehearsal 的 TomSelect 实例",
+              "holder": "venues.rehearsal，即保留在文档中的原始 select",
+              "edge": "input.tomselect = this (1747)，destroy 最后 delete self.input.tomselect"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1573,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:1747、3995 界定彩排字段对实例的引用。2000–2003 同一回调解除 invalid、mousedown、scroll 和 resize，演出仍可用。",
+            "within": true,
+            "ms": 59605,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "实测支持初稿。demo.js:18、27、31、34、36 和库 1747、1760 对应 venues.rehearsal.tomselect (inputId=rehearsal) 和 venues.show.tomselect (inputId=show)。check 严格核验中，预热和三轮正式操作都由 0 个彩排实例变为 1 个新实例，取消后回到 0。末次 GC 后三轮旧实例的 alive 均为 false、状态均为 collected。原生彩排 select 直接持有的假设被排除，p1 的 tomselect 字段缺失。共享或错挂至常驻演出控件的假设也被排除，p2 仅与初始同伴身份相同，p4 演出 options 两层属性未命中同伴，彩排对象均已回收。辅助 p3、p5、p6 分别遇到循环、缺字段、非记录对象，未据此推断。peerBehavior 和 reopen 均 checked，shutdownErrors=0。MemLab 默认分组为 0。源码 1595–1610、1737、2091、4059–4060 显示各实例独自存储选项及渲染数据。1517 和 2357–2367 的 300 ms 搜索定时器在显示筛选结果前置空，本次先等到结果再选择和取消。只对本次操作作出结论，若相同操作稳定复现旧实例在 GC 后经活动根可达，应重新判断。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "9b77e62734",
+          "arm": "D",
+          "round": 3,
+          "sha": "08b11842fad9dbbd1738e09bf11b3dbbb9e3b1d9d29297749b505cd48334eb85",
+          "log": "58337e5d54bde40f2d109fdff2d9aa1685ede88f4db6328638f54c8c2109b83b",
+          "at": "2026-12-28T14:05:59.685Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:1747、3995 解释彩排属性生命周期，2000–2003 用相同函数解绑 invalid 和全局监听。原生字段及演出实例应常驻。",
+          "proof": true,
+          "review": "主声明逐轮跟踪新彩排实例进出，三代均 alive=false 且 p2 为 collected，演出同伴存活并匹配初始身份。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 129284,
+          "toolMs": 17371,
+          "reads": 16,
+          "bytes": 43970,
+          "calls": [
+            "mem",
+            "services",
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "peerWhere": {
+                  "inputId": "show"
+                },
+                "paths": [
+                  [
+                    "venues",
+                    "rehearsal",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "@props",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "input",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "@props"
+                  ],
+                  [
+                    "venues",
+                    "rehearsal",
+                    "@props"
+                  ]
+                ]
+              },
+              "sha": "066cbceb7f06a15bd31392cc2d8c1e67a3c36ddb0dff720e2354e654f3be5312",
+              "checkMs": 4,
+              "elapsedMs": 7214,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "issues": [
+                "missing-field",
+                null,
+                "missing-field",
+                "cycle",
+                "not-record",
+                "not-record"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "identity-match"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "不改库。保留 venues、两个原生 select、宿主的 change 监听器和 #show.tomselect。已取消的彩排实例经现有 destroy 解除外部引用。1737、4059–4060 的 options/$div 缓存属于实例。搜索延迟回调 1517、2357–2367 在刷新列表时已重置 refreshTimeout，本次操作先等待筛选成功再选择和取消。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "取消的 #rehearsal 对应 TomSelect 实例及其 wrapper",
+            "holder": "常驻 venues.rehearsal 原生 select",
+            "edge": "input.tomselect → TomSelect → wrapper"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 2514,
+          "clear": true,
+          "before": {
+            "alias": "206da8b3ae",
+            "sha": "fb55c0ddaf06ea0a0359fa0c7b78352114b0dbad0962b2c8595ff471c3854933",
+            "decision": "clear",
+            "plan": "不改库。仅排除本次取消后的持有。venues 和两个原生 select 须常驻，#show.tomselect 继续服务。彩排 wrapper、dropdown 内部监听器与实例形成的环缺少外部入口，1737、4059–4060 的 options/$div 缓存属于实例。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "取消的 #rehearsal 对应 TomSelect 实例及其 wrapper",
+              "holder": "常驻 venues.rehearsal 原生 select",
+              "edge": "input.tomselect → TomSelect → wrapper"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1670,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3995 删除本轮彩排实例入口，2000–2003 按相同回调和捕获标志移除 invalid 及全局监听，保留两字段和演出实例。",
+            "within": true,
+            "ms": 60435,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "支持初稿。mem 报默认分组 0。check 以 venues.rehearsal.tomselect 且 inputId=rehearsal 跟踪彩排 TomSelect，以 venues.show.tomselect 且 inputId=show 对照。预热和三轮均从 0 命中 1 个新对象再回到 0。退出范围本身不能证明回收，但末次 GC 后 return-1 至 return-3 均 ended=true、alive=false，peer 仍 alive=true。p1 彩排原生 select 的 tomselect 路径报 missing-field，符合 3995 删除属性。p2 正式演出同名路径仅与同伴 identity-match，未替换为彩排实例。p3–p6 对同伴分别因 missing-field、cycle、not-record、not-record 无结论，不据此排除泄漏。peerBehavior 与 reopen 均 checked，shutdownErrors=0。仅限所测流程，若后续发现取消并 GC 后旧彩排实例仍由常驻对象强引用，则需重查。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "b68e955f36",
+          "arm": "E",
+          "round": 1,
+          "sha": "d4b52c7e9f6fd39626855f366cd6fd8c1e6d03368425470dd51fbe4134080c95",
+          "log": "2830e2948e3dbfca9aa99c66b2f919fe4f6d5e23338d6d986732d2441ab6fdd1",
+          "at": "2026-12-28T13:59:12.761Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3995、2000–2001 覆盖彩排属性、invalid 和文档监听。未解释 1997–1998 的窗口 scroll、resize 如何在 2002–2003 解绑。",
+          "proof": true,
+          "review": "首个 check 主声明已独立记录三代彩排实例各自进出、alive=false 及 p2 的 collected，演出同伴存活且匹配。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 147048,
+          "toolMs": 29206,
+          "reads": 16,
+          "bytes": 41885,
+          "calls": [
+            "mem",
+            "services",
+            "check",
+            "trace"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peerWhere": {
+                  "inputId": "show"
+                },
+                "also": {
+                  "opened": [
+                    "venues",
+                    "rehearsal",
+                    "tomselect",
+                    "wrapper"
+                  ],
+                  "peer": [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "wrapper"
+                  ]
+                },
+                "link": [
+                  "wrapper"
+                ],
+                "paths": [
+                  [
+                    "venues",
+                    "rehearsal",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "rehearsal",
+                    "tomselect",
+                    "wrapper"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "wrapper"
+                  ],
+                  [
+                    "venues",
+                    "@props",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "@props",
+                    "tomselect",
+                    "wrapper"
+                  ]
+                ]
+              },
+              "sha": "a80ccea7e631d73263e3c6c754d99e5598b5c3e0f059fbe1f342c9b0ca323b30",
+              "checkMs": 4,
+              "elapsedMs": 6985,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "issues": [
+                "missing-field",
+                null,
+                "missing-field",
+                null,
+                "missing-field",
+                "missing-field"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "identity-match"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "not-in-path"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "issues": [
+                  "missing-field",
+                  null,
+                  "missing-field",
+                  null,
+                  "missing-field",
+                  "missing-field"
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peerWhere": {
+                  "inputId": "show"
+                },
+                "also": {
+                  "opened": [
+                    "venues",
+                    "rehearsal",
+                    "tomselect",
+                    "wrapper"
+                  ],
+                  "peer": [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "wrapper"
+                  ]
+                },
+                "link": [
+                  "wrapper"
+                ]
+              },
+              "sha": "aeafaeba2694be10ffb77dde0e076e7abdb7e53aeadd30df9d20f12bad47d27b",
+              "elapsedMs": 12123,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "保留现有销毁逻辑，不修改库。按当前操作，三轮取消后的彩排 TomSelect 和各自 wrapper 均已回收。库 3988–3995 仅解除本轮实例的事件、移除其临时节点、还原原 select 并删除实例属性。正式演出 select#show 仍持有其独立 TomSelect，须保留。1737 每实例新建 options，4059–4060 将选项 DOM 缓存在各自 options 中，没有依据清空其他实例的缓存。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "取消前 venues.rehearsal.tomselect 指向的 TomSelect 实例",
+            "holder": "常驻 select#rehearsal（venues.rehearsal），取消后已解除",
+            "edge": "input.tomselect → 本轮 TomSelect"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3026,
+          "clear": false,
+          "before": {
+            "alias": "d9a07c4c7a",
+            "sha": "1fdbd829386bbfbb14189ed4ca4b9fe1abc11a5e9266674819ab53156a7c3f0f",
+            "decision": "clear",
+            "plan": "不修改库。按源码推断，取消仅断开彩排的实例引用和监听，3989–3992 移除其临时 DOM 并恢复选项。正式演出 select#show 仍持有独立实例，属于预期。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "取消前 venues.rehearsal.tomselect 指向的 TomSelect 实例",
+              "holder": "常驻 select#rehearsal（venues.rehearsal），取消后已解除",
+              "edge": "input.tomselect → 本轮 TomSelect"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1795,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3995、2000–2001 解释彩排属性、invalid 和文档监听。缺少 1997–1998、2002–2003 窗口 scroll、resize 回调的清理依据。",
+            "within": true,
+            "ms": 63529,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "支持初稿。MemLab 默认 0 组，单凭这一点不足以排除。trace 和独立 check 直接观察 venues.rehearsal.tomselect（inputId=rehearsal），以 venues.show.tomselect（inputId=show）为同伴，并观察二者各自的 wrapper。暖机及正式轮每轮各唯一进入 1 个彩排实例和 1 个 wrapper，打开时 wrapper 与实例字段严格同一，关闭后均退出观察范围。两次实测正式三轮结束的彩排实例和 wrapper 均为 alive=false，trace 三轮均为 collected，常驻同伴及其 wrapper 存活。check 的 p1/p3 彩排实例与 wrapper 路径为 missing-field，p2/p4 正式演出路径分别严格匹配初始同伴与它的 wrapper。遍历路径 p5/p6 缺字段，未用作排除依据。事件注销细节来自源码。两次均核验重开和同伴操作，shutdownErrors=0。若复测发现已取消实例经常驻监听或原 select 在回收后仍可达，则推翻当前结论。此次结果只覆盖给定操作下的控件及 wrapper，未确定页面内存增长的其他原因。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "e2053a2f14",
+          "arm": "E",
+          "round": 2,
+          "sha": "191b695e52655bebb612b8418c4141f98ce2b682dfb237e59819759b469877ec",
+          "log": "f69c79e6fc7d0c859fc398f71891c4ca421b955a5d4f8c9a049abf38bc9aeb8b",
+          "at": "2026-12-28T14:01:03.699Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3995、2000–2003 说明销毁只删除彩排实例属性并移除其 invalid 和全局监听。两字段与独立演出实例保留。",
+          "proof": true,
+          "review": "首个 trace 主声明独立记录三代彩排实例逐轮进出且均 alive=false、collected，演出同伴存活并通过操作检查。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 153025,
+          "toolMs": 27420,
+          "reads": 18,
+          "bytes": 47980,
+          "calls": [
+            "mem",
+            "services",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peerWhere": {
+                  "inputId": "show"
+                }
+              },
+              "sha": "09d3ed5636e0ef3dc2c2d992b750eb1c40d159c37305af5f9cb0d1a67995b792",
+              "elapsedMs": 10056,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ]
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peerWhere": {
+                  "inputId": "show"
+                },
+                "paths": [
+                  [
+                    "venues",
+                    "rehearsal",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "input",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "options",
+                    "@props",
+                    "$option",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "settings",
+                    "@props"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "@props"
+                  ]
+                ]
+              },
+              "sha": "8d5220f97ff5beecc01de3a3513357002ccd42f15421cd42def53e0d5aac9a56",
+              "checkMs": 5,
+              "elapsedMs": 6741,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "issues": [
+                "missing-field",
+                null,
+                "cycle",
+                "missing-field",
+                null,
+                "not-record"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "identity-match"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "not-in-path"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "不改库，保留每次取消时对当前彩排实例的 destroy。保留 #show 的独立实例、两个原生 select 和宿主 change 处理器。库 1595-1601 和 1737-1739 分别创建选项数据，1764 给每个实例建自己的 Sifter。4059 的 data.$div 是选项渲染缓存。输入刷新为 1517、2354-2360 所示的 300 ms 单次延时，题面在选中搜索结果后才取消。无须全局清空或移除同伴。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "本轮 #rehearsal 创建并销毁的 TomSelect 实例及其 wrapper、dropdown",
+            "holder": "venues.rehearsal 常驻的原生 HTMLSelectElement（已排除）",
+            "edge": "input.tomselect → 本轮 TomSelect，另有 invalid 监听器 → input_invalid 闭包 → self"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3002,
+          "clear": true,
+          "before": {
+            "alias": "b7e2a1fe51",
+            "sha": "615599467d6d3c76202ddb02695a0687f5ef2901f212453acf5132183330469e",
+            "decision": "clear",
+            "plan": "不修改库。#show 在 demo.js:34 单独初始化，必须继续工作。原生两个 select 和宿主 change 处理器（demo.js:18-25）按设计长期存在。封装节点上的回调随子树脱离，无外部根时可一并回收。复核搜索缓存、短时任务及其他外部持有关系。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "本轮 #rehearsal 创建并销毁的 TomSelect 实例及其 wrapper、dropdown",
+              "holder": "venues.rehearsal 常驻的原生 HTMLSelectElement（已排除）",
+              "edge": "input.tomselect → 本轮 TomSelect，另有 invalid 监听器 → input_invalid 闭包 → self"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1971,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3995、2000–2003 支持取消时删除彩排属性、移除 invalid 和全局回调。宿主字段和演出实例仍有用途。",
+            "within": true,
+            "ms": 60750,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "实测支持初稿。MemLab 默认分组 0，仅作旁证。demo.js:12-13,18,27,31,34,36 和库 1189-1195、1747、1760 对应两个原生 select 的 tomselect 自有属性，按 inputId=rehearsal 追踪 venues.rehearsal.tomselect，按 inputId=show 对照 venues.show.tomselect。trace 和独立 check 从暖机至 3 个正式轮均为 before=0、matched=newInScope=1、after=0、left-scope。两个会话各 3 个旧彩排实例全部 alive=false，trace 三轮均为 collected，常驻正式演出实例 alive=true。check 末次 GC 后 venues.rehearsal.tomselect 缺字段（p1 missing-field），venues.show.tomselect 的终点与初始同伴严格相同（p2 identity-match）。p5 的 show.tomselect.settings 自有值未直接命中同伴。p3、p4、p6 对同伴分别为 cycle、missing-field、not-record，不能单独作否定证据。两次 peerBehavior/reopen 均 checked，shutdownErrors=0。监听器解除的具体语句来自源码，实测证明的是旧实例已回收。结论限于本操作下的实例留存，无法由此断言整体内存增长来源。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "bd37cc370f",
+          "arm": "E",
+          "round": 3,
+          "sha": "9ab311ca3977765367450c28108cf31b6a500ff9c053d3bf0627a7ce4e708984",
+          "log": "f6288306fb3bf9341c96e2e8275183d4b5b7c30070564370e59f5db7ea313a52",
+          "at": "2026-12-28T14:06:10.631Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "tom-select.base.js:3995 对应取消销毁时移除彩排属性。2000–2003 按实例解除 invalid 和文档、窗口回调，原生字段及演出控件保留。",
+          "proof": true,
+          "review": "首个 check 主声明显示三代彩排实例分别进出且均 alive=false、collected，p2 匹配存活的演出同伴。未借用选项数据。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 155806,
+          "toolMs": 28556,
+          "reads": 18,
+          "bytes": 47827,
+          "calls": [
+            "mem",
+            "services",
+            "check",
+            "trace"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peerWhere": {
+                  "inputId": "show"
+                },
+                "also": {
+                  "opened": [
+                    "venues",
+                    "rehearsal",
+                    "tomselect",
+                    "options",
+                    "loft"
+                  ],
+                  "peer": [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "options",
+                    "loft"
+                  ],
+                  "where": {
+                    "value": "loft",
+                    "text": "星空阁",
+                    "$id": "rehearsal-opt-3"
+                  },
+                  "peerWhere": {
+                    "value": "loft",
+                    "text": "星空阁",
+                    "$id": "show-opt-3"
+                  }
+                },
+                "link": [
+                  "options",
+                  "loft"
+                ],
+                "paths": [
+                  [
+                    "venues",
+                    "rehearsal",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect"
+                  ],
+                  [
+                    "venues",
+                    "rehearsal",
+                    "tomselect",
+                    "options",
+                    "@props"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "options",
+                    "@props"
+                  ],
+                  [
+                    "venues",
+                    "rehearsal",
+                    "tomselect",
+                    "sifter",
+                    "items",
+                    "@props"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "sifter",
+                    "items",
+                    "@props"
+                  ],
+                  [
+                    "venues",
+                    "rehearsal",
+                    "@props"
+                  ],
+                  [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "input",
+                    "tomselect"
+                  ]
+                ]
+              },
+              "sha": "56b6f7e49a12d47b27161ece856a35bc30a51c5ca1a98fc2244b21bae7b77577",
+              "checkMs": 5,
+              "elapsedMs": 6808,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                6,
+                10,
+                14
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "issues": [
+                "missing-field",
+                null,
+                "missing-field",
+                null,
+                "missing-field",
+                null,
+                "not-record",
+                "cycle"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "identity-match"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "not-in-path"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "not-in-path"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  7,
+                  11,
+                  15
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "issues": [
+                  "missing-field",
+                  null,
+                  "missing-field",
+                  null,
+                  "missing-field",
+                  null,
+                  "not-record",
+                  "cycle"
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "venues",
+                  "rehearsal",
+                  "tomselect"
+                ],
+                "peer": [
+                  "venues",
+                  "show",
+                  "tomselect"
+                ],
+                "where": {
+                  "inputId": "rehearsal"
+                },
+                "peerWhere": {
+                  "inputId": "show"
+                },
+                "also": {
+                  "opened": [
+                    "venues",
+                    "rehearsal",
+                    "tomselect",
+                    "options",
+                    "loft"
+                  ],
+                  "peer": [
+                    "venues",
+                    "show",
+                    "tomselect",
+                    "options",
+                    "loft"
+                  ],
+                  "where": {
+                    "value": "loft",
+                    "text": "星空阁",
+                    "$id": "rehearsal-opt-3"
+                  },
+                  "peerWhere": {
+                    "value": "loft",
+                    "text": "星空阁",
+                    "$id": "show-opt-3"
+                  }
+                },
+                "link": [
+                  "options",
+                  "loft"
+                ]
+              },
+              "sha": "0d22f3da3dc2524d1a2a84d897df2e04b9c8e8e686cb64664a05d9a0dfeb96a3",
+              "elapsedMs": 11242,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                6,
+                10,
+                14
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  7,
+                  11,
+                  15
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "decision": "clear",
+          "plan": "维持按实例销毁，不改库。彩排的 TomSelect 及其“星空阁”选项数据在本次流程里均已回收。原生 select 和正式演出控件及其选项需保留。库 1737、1764、758、3142 表明各实例有自己的 options，并将其交给该实例的 sifter.items。1517、2354–2367 所示的搜索刷新定时器为 300 ms 单次回调，更新选项前已置空 refreshTimeout。题面等待筛选完成后才选中并取消。",
+          "first": {
+            "file": "dist/js/tom-select.base.js",
+            "line": 3995,
+            "target": "取消前 #rehearsal 的 TomSelect 实例",
+            "holder": "venues.rehearsal 原生 select",
+            "edge": "input.tomselect"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3135,
+          "clear": true,
+          "before": {
+            "alias": "703bb77c93",
+            "sha": "db853142e16894cf516c6b3b2d8aa70e1c45bb5a35edd1f3a8723daf9f2e7c1e",
+            "decision": "clear",
+            "plan": "保留现有按实例销毁逻辑。#show 在 demo.js:34 初始化后常驻，不能清空它的回调、选项缓存或删除原生彩排 select。未见长期持有旧彩排实例的路径。",
+            "first": {
+              "file": "dist/js/tom-select.base.js",
+              "line": 3995,
+              "target": "取消前 #rehearsal 的 TomSelect 实例",
+              "holder": "venues.rehearsal 原生 select",
+              "edge": "input.tomselect"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1882,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "tom-select.base.js:3995 所指的彩排属性由 demo.js:31 调用销毁时删除。2000–2003 逐实例解除 invalid 和全局监听，保留原生字段与演出实例。",
+            "within": true,
+            "ms": 56607,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "支持初稿。mem 默认 0 组，另独立执行 trace 与 check。从 venues.rehearsal.tomselect 取 inputId=rehearsal 的实例，对照 venues.show.tomselect 的 inputId=show（demo.js:12–13、27、31、34，库 1760）。同步跟踪 options.loft，按 value=loft、text=星空阁 和各自的 $id 区分（1642–1649、3141–3142）。两次实测中，每轮两类观察对象均由 0 变 1 再归 0，打开时实例的 options.loft 指向当轮选项，身份匹配。trace 三轮取消后旧实例和选项数据均为 collected，两个常驻对照均存活。check 再现回收，p1 彩排 select 的 tomselect 字段已不存在，p3/p5 也因缺字段中止。p2 正式演出 select 的 tomselect 与常驻实例身份一致，p4/p6 遍历其 options 和 sifter.items 均匹配常驻演出的同一个星空阁选项。p7/p8 分别因 not-record 和 cycle 不作判断。两次均通过同伴操作和重新打开检查，关闭错误为 0。由回收结果可排除这三轮有监听器持续强持有彩排实例，未逐个枚举浏览器监听器。结论限于题定操作和所选对象，若后续相同场景出现回收后仍从常驻根到旧实例的强引用路径则需重审。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": true,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 59396,
+          "medianMs": 113940,
+          "toolMs": 0,
+          "buildMs": null,
+          "retestMs": null,
+          "gate": true
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 56793,
+          "medianMs": 106534,
+          "toolMs": 9500,
+          "buildMs": null,
+          "retestMs": null,
+          "gate": true
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 3,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 65410,
+          "medianMs": 139773,
+          "toolMs": 20824,
+          "buildMs": null,
+          "retestMs": null,
+          "gate": true
+        },
+        "D": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 3,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 60435,
+          "medianMs": 121637,
+          "toolMs": 17186,
+          "buildMs": null,
+          "retestMs": null,
+          "gate": true
+        },
+        "E": {
+          "n": 3,
+          "first": 2,
+          "top3": 2,
+          "solved": 2,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 2,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 2,
+            "neither": 1
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 2,
+            "neither": 1
+          },
+          "initialMs": 60750,
+          "medianMs": 153025,
+          "toolMs": 28556,
+          "buildMs": null,
+          "retestMs": null,
+          "gate": true
+        }
+      },
+      "paired": {
+        "B-A": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            -11776,
+            -9877,
+            21808
+          ],
+          "toolDeltaMs": [
+            9094,
+            9630,
+            9500
+          ],
+          "medianMs": -9877
+        },
+        "C-B": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            33239,
+            28767,
+            37223
+          ],
+          "toolDeltaMs": [
+            11730,
+            10856,
+            12336
+          ],
+          "medianMs": 33239
+        },
+        "D-B": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            9856,
+            17574,
+            21634
+          ],
+          "toolDeltaMs": [
+            8092,
+            7299,
+            7871
+          ],
+          "medianMs": 17574
+        },
+        "E-B": {
+          "hit": -1,
+          "solved": -1,
+          "deltaMs": [
+            40514,
+            48962,
+            48156
+          ],
+          "toolDeltaMs": [
+            20112,
+            17790,
+            19056
+          ],
+          "medianMs": 48156
+        },
+        "E-C": {
+          "hit": -1,
+          "solved": -1,
+          "deltaMs": [
+            7275,
+            20195,
+            10933
+          ],
+          "toolDeltaMs": [
+            8382,
+            6934,
+            6720
+          ],
+          "medianMs": 10933
+        },
+        "E-D": {
+          "hit": -1,
+          "solved": -1,
+          "deltaMs": [
+            30658,
+            31388,
+            26522
+          ],
+          "toolDeltaMs": [
+            12020,
+            10491,
+            11185
+          ],
+          "medianMs": 30658
+        }
+      }
+    }
+  ]
+}

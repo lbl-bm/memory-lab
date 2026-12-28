@@ -1,0 +1,4287 @@
+{
+  "frozen": "ef370993e109f1fb1bae6b6ad4fd04b189fd09c9",
+  "protocol": "75000e05a42ed723c1a5db924273d3ebd86c59aa4a4fe7b863450c1d0cdc222e",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 47,
+  "failures": [],
+  "positiveContrasts": {
+    "B-A": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": -11045,
+      "medianToolMs": 8699
+    },
+    "C-B": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": 34234,
+      "medianToolMs": 10996
+    },
+    "D-B": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": 39655,
+      "medianToolMs": 6483
+    },
+    "E-B": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": 38208,
+      "medianToolMs": 17376
+    },
+    "E-C": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": -11009,
+      "medianToolMs": 6076
+    },
+    "E-D": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": -1447,
+      "medianToolMs": 10930
+    }
+  },
+  "studies": [
+    {
+      "id": "K1",
+      "version": {
+        "commit": "ef370993e109f1fb1bae6b6ad4fd04b189fd09c9",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "4d21830f5949fa57a7c4ec02afc960d10529abcd6176d192327c62cc2ff50314",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "5d1dc8e6b7999e3144bb55919e5209331c45f014",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "d0b062e3e10c199362f8b3606fe9cbc242127aa2",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "5df951a43b13ef71c82f5e728d1571c6330c2c31",
+          "experiments/holdout-225/blind.mjs": "6be6d990bf24465f23235b4c470e2b0fa1eab382",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "50174f00f07026b1c4da5d8828397d62ec620a98",
+          "experiments/holdout-225/export.mjs": "5b673bd7400d7b54194ced9aff33ed9cf44bc3e3",
+          "experiments/holdout-225/lib.mjs": "7c776285a0f3a2ef22cb5fb2168152003ff009d6",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "d6820087169b22541af0f62734702b650b1632eb",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "dc6b684a831306cba97bfc461e47c27099ab0bd9",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "e520be19fdd44a577bf02ce4ee29f27b11f70df9",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/pair-KqaT74/session-pq1e4Z/session.json",
+          "sha": "57278a44e4259bb98cf49827f5fd626451678cf52e16b2a945087b69fab91805",
+          "script": "008297c09b71906e3a18d750068ee5b1546484e24e10578e86c08135a5a8c126",
+          "ms": 5828
+        },
+        "fixed": {
+          "file": "preflight/pair-KqaT74/session-GMMHQ5/session.json",
+          "sha": "48f9ab675005e5c7343b8e000b8999abd00b6b33e3752648a073c4dd1bdbc9b6",
+          "script": "2577fb0867e9a9c9f0e8544066d6024a8fe737f48a8490c962fdb98c1d28e72f",
+          "ms": 5682
+        },
+        "key": "db7334eaa9371dac5bc4c0d3f526e0199a6cd90148206bd014d0f246be037038"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-lijoQG",
+          "sha": "20729969adef2d54d4690ce760c378f8dac252c4114087cd00c0d894e4c9e644",
+          "services": 2,
+          "groups": 1,
+          "cost": 8362
+        },
+        {
+          "round": 2,
+          "session": "session-nE2f37",
+          "sha": "f938e585fc5dade54258686f6fe5a4423360fec59f05eae2e162f840d5cf15f9",
+          "services": 2,
+          "groups": 1,
+          "cost": 8329
+        },
+        {
+          "round": 3,
+          "session": "session-XCL7ZR",
+          "sha": "b759bbb01ae69bffbab0f518961f5bf7727c89112157e9badd95c97f891f4fbb",
+          "services": 2,
+          "groups": 1,
+          "cost": 8555
+        }
+      ],
+      "records": [
+        {
+          "alias": "57ead98e9b",
+          "arm": "A",
+          "round": 1,
+          "sha": "d0afc2cd8828b92fbdf0fa299a03f5806d605a1789dc7fcef9de658d57892d92",
+          "log": "216e471570f1bfc87491f6c6c4d56b40ccb895c72bdbcc5eff213639ceed66a3",
+          "at": "2026-12-28T13:46:47.390Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，指出 ge 的 Map 以旧 redactor 为强键写回空数组，区分了宿主删除记录与库内保留。",
+          "proof": false,
+          "review": "仅依照注册与注销语句推断旧键残留，未收到动态材料。",
+          "judged": false,
+          "ms": 134360,
+          "toolMs": 0,
+          "reads": 18,
+          "bytes": 66534,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5664,
+            "buildMs": 94,
+            "receipt": "138ca4b92000e67c5fb7dc8c4d8f0b8b9457aabde7c8e00ca87d3663f7f422e1",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "6487fba5dc0511b424bd6e03b953fe28c1e9587242a47fcebd117e354048b5f3"
+          },
+          "decision": "fault",
+          "plan": "ks.remove 保留查找和事件解绑。仅当过滤后的数组为空时删除当前元素键，否则保留该元素的其他快捷键。不碰其他编辑器或宿主。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "已关闭的 previous 编辑器 UI.nodes.redactor 元素及它的三段内容",
+            "holder": "模块级单例 ge（ks 实例）的 registeredShortcuts Map",
+            "edge": "ge → registeredShortcuts → Map 的强键 previous.ui.nodes.redactor。移除最后一个快捷键时仍 set(e, [])，空值数组不释放键。"
+          },
+          "edits": 1,
+          "patch": "856239f82804e3217b8b45a2d27a86cc5da0d71cc1ecabeaeec0faebf8518728",
+          "submission": 2380,
+          "clear": false,
+          "before": {
+            "alias": "a1671d77b9",
+            "sha": "c55ed750a2441df44b6e0f38069437164629744910c1dd25702b2767d62df8c9",
+            "decision": "fault",
+            "plan": "ks.remove 保留查找和事件解绑。仅当过滤后的数组为空时删除当前元素键，否则保留该元素的其他快捷键。不碰其他编辑器或宿主。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "已关闭的 previous 编辑器 UI.nodes.redactor 元素及它的三段内容",
+              "holder": "模块级单例 ge（ks 实例）的 registeredShortcuts Map",
+              "edge": "ge → registeredShortcuts → Map 的强键 previous.ui.nodes.redactor。移除最后一个快捷键时仍 set(e, [])，空值数组不释放键。"
+            },
+            "edits": 1,
+            "patch": "856239f82804e3217b8b45a2d27a86cc5da0d71cc1ecabeaeec0faebf8518728",
+            "submission": 1623,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，明确宿主已移除 previous，ge 的 Map 仍以其 redactor 为强键保存空数组。",
+            "within": true,
+            "ms": 77282,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5617,
+              "buildMs": 127,
+              "receipt": "ec12029d0cdd09afc05cc25552b4bc7801a2b82ee6e7d9b1f6595a1058cf3507",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "6487fba5dc0511b424bd6e03b953fe28c1e9587242a47fcebd117e354048b5f3"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "源码复核支持初稿，未运行应用或做堆测量。dist/editorjs.mjs:10662 每次创建独立 redactor，3316 对外暴露同一元素，即 demo.js:38 的 documents.get('previous').ui.nodes.redactor。11038–11050 在 UI 之后准备 BlockSelection，故无需按键也会注册。10948、10959、11070–11072 和 11133–11134 表明 BlockSelection.destroy 在 UI.destroy 前执行。Escape 的 clearSelection（7972–7988、10787）只改变选择状态。document 的常规键盘监听经 10703、1135–1138 交给本实例 listeners，销毁时 1061–1064 用原参数移除。demo.js:34 禁用 inlineToolbar，10479–10490 不为段落分配这些工具。查遍 registeredShortcuts 只见 4930 和 4944 写表，没有删键。预测旧库每关闭一次多一个上一班空数组键，修复后该键消失，本班键和同一元素剩余快捷键均保留。若旧库关闭后查不到该键，则推翻此判断。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "8c8dff52fb",
+          "arm": "A",
+          "round": 2,
+          "sha": "498c61a2ead851a525ee13d4169a2ddc2f69958f20bec1ff325460607e035fd0",
+          "log": "c07eac190e42957ea81c35744a5098544f442c58697675d229cf711f0a98b107",
+          "at": "2026-12-28T13:48:57.793Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，用 #previous 内的 redactor 准确标识目标，指出移除 CMD+A 后 ge 的 Map 强键仍在。",
+          "proof": false,
+          "review": "仅据源码推断关闭后 Map 仍保留元素键，未收到动态材料。",
+          "judged": false,
+          "ms": 107448,
+          "toolMs": 0,
+          "reads": 16,
+          "bytes": 48714,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5600,
+            "buildMs": 97,
+            "receipt": "ffadbe569d42b070a114f211bbdd540d8efa97c980f04817b6e44abcd4be788e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "15f1819137ee211f7188ea0ac3e10bdfe5726d30a34a1d21f557ff50bbed51f4"
+          },
+          "decision": "fault",
+          "plan": "只改 ks.remove，沿用 o.remove()。筛除命中项后，若仍有快捷键则写回，否则只删除该元素的键。保留本班快捷键、其他元素和宿主原文。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "documents.get('previous').ui.nodes.redactor，关闭前 #previous .codex-editor__redactor 对应的 HTMLDivElement。",
+            "holder": "库模块级单例 ge（ks 实例）的 registeredShortcuts Map",
+            "edge": "registeredShortcuts 的键 e 强引用 previous 的 redactor。最后一个快捷键移除后，仍以该 DOM 为键写回空数组。"
+          },
+          "edits": 1,
+          "patch": "f8e12f69d8c52beac492fb1e6e72dde68fbc68028e2f6ab3fa25e8211b80ea2b",
+          "submission": 2584,
+          "clear": false,
+          "before": {
+            "alias": "d0675b4821",
+            "sha": "870f9e9d8cf0af0804077c0efd20db99bac361ae44d5f6c5568461fdf9aa4c17",
+            "decision": "fault",
+            "plan": "只改 ks.remove，沿用 o.remove()。筛除命中项后，若仍有快捷键则写回，否则只删除该元素的键。保留本班快捷键、其他元素和宿主原文。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "已关闭的 previous 实例 ui.nodes.redactor（编辑区 div）",
+              "holder": "库模块级单例 ge（ks 实例）的 registeredShortcuts Map",
+              "edge": "registeredShortcuts 的键 e 强引用 previous 的 redactor。最后一个快捷键移除后，仍以该 DOM 为键写回空数组。"
+            },
+            "edits": 1,
+            "patch": "f8e12f69d8c52beac492fb1e6e72dde68fbc68028e2f6ab3fa25e8211b80ea2b",
+            "submission": 1741,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，区分两班的独立键，指出 ge 的 Map 在回调解绑后仍以已关闭的 previous redactor 为强键。",
+            "within": true,
+            "ms": 62048,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5624,
+              "buildMs": 86,
+              "receipt": "d76368dedf0b384e7af1009cd955ee5d3b64e048274799d0add18c813d81f726",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "15f1819137ee211f7188ea0ac3e10bdfe5726d30a34a1d21f557ff50bbed51f4"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "仅据源码复核，未运行应用。demo.js:17-21,27,35,45-48,57 中 notes 仅保存原始文本，documents 删除 previous，保留 current。dist/editorjs.mjs:1126-1138,1061-1065,11133-11134 显示普通监听器由实例分别移除。4873、4902 使用匹配的非捕获 keydown。4930、4944 对共享 Map 均只写入，没有删除键。5112-5115、5133-5137 表明同一编辑区还可有其他快捷键，不能无条件删除。预期旧版每次打开再关闭都会多一个已脱离页面的 previous 编辑区键，最后一个快捷键移除后值为 []。若旧键已消失，这一推断即被推翻。修复后本次关闭的键应消失，current 仍能两次 Ctrl+A 全选，取消后可恢复原文。两份原文各 24 字，末尾补字后对应一侧 25 字，再开 previous 应恢复 24 字。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "2f00162335",
+          "arm": "A",
+          "round": 3,
+          "sha": "d6679069bc540c1f4d5d7f20c8afbb786c30c082cd49846cfab24ec914141524",
+          "log": "8dd27d994f80318c4ada7d379cf63d21c1edff1058d53d80b53e2b0c68a55ddd",
+          "at": "2026-12-28T13:54:59.064Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，从 4930 的 e.on 登记追到 8048 注销，识别 ge 的 Map 保留旧 redactor 强键。",
+          "proof": false,
+          "review": "仅据源码预测每次关闭会多一个编辑区键，未收到动态材料。",
+          "judged": false,
+          "ms": 91378,
+          "toolMs": 0,
+          "reads": 14,
+          "bytes": 54238,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5624,
+            "buildMs": 84,
+            "receipt": "ad5ca8f20689277a99f1bf3472ae5c6ff17c835193b6848a560ca3a80ea5d50c",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "55150e29c290b8ebf5ef638a9d842e5940d7d6ea30d1a7164c01e6546521f943"
+          },
+          "decision": "fault",
+          "plan": "仅修改 ks.remove。对命中的快捷键照旧解除监听，过滤后非空继续保存同节点其他快捷键，空时只删除该节点的键。保留未命中直接返回和本班全部绑定。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "上一班 previous 编辑器已脱离文档的 editor.ui.nodes.redactor 及子节点",
+            "holder": "模块级快捷键管理器 ge（4957，ks 实例）的 registeredShortcuts 强 Map（4913）",
+            "edge": "registeredShortcuts 的 key 是上一班 redactor。最后一个快捷键移除后 value 虽然是 []，Map 仍强引用 DOM 键。"
+          },
+          "edits": 1,
+          "patch": "3c15c30ca5f6cee6d9d84ca253ded8616c342e70d8cf3b53aeeaea60fc13eda2",
+          "submission": 2212,
+          "clear": false,
+          "before": {
+            "alias": "9feef3cb28",
+            "sha": "9416f4983844938b74c639f2ace84ceb2ee8d6fa30a7bcc8719813a5cb7f00f3",
+            "decision": "fault",
+            "plan": "仅修改 ks.remove。对命中的快捷键照旧解除监听，过滤后非空继续保存同节点其他快捷键，空时只删除该节点的键。保留未命中直接返回和本班全部绑定。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "上一班 previous 编辑器已脱离文档的 editor.ui.nodes.redactor 及子节点",
+              "holder": "模块级快捷键管理器 ge（4957，ks 实例）的 registeredShortcuts 强 Map（4913）",
+              "edge": "registeredShortcuts 的 key 是上一班 redactor。最后一个快捷键移除后 value 虽然是 []，Map 仍强引用 DOM 键。"
+            },
+            "edits": 1,
+            "patch": "3c15c30ca5f6cee6d9d84ca253ded8616c342e70d8cf3b53aeeaea60fc13eda2",
+            "submission": 1643,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，说明 CMD+A 在 4902 解绑后，ge 的 Map 仍通过原强键保留已脱离页面的上一班 redactor。",
+            "within": true,
+            "ms": 50711,
+            "reads": 8,
+            "repair": {
+              "status": "released",
+              "ms": 5584,
+              "buildMs": 89,
+              "receipt": "56d6499dfe966910b89142af3bf06f742a65cf3773666b61f70d2ef4b25749eb",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "55150e29c290b8ebf5ef638a9d842e5940d7d6ea30d1a7164c01e6546521f943"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "封存后只复核源码，未实测。11038–11050 在 UI 准备后就准备 BlockSelection，4894 将 Ctrl 归为 CMD。故登记发生在创建时，连按两次只触发全选。10948、10959、11070–11075、11133–11135 表明 BlockSelection 在 UI 清空 holder 前执行销毁。4873 和 4902 使用同一节点、同一函数和相同的非捕获参数，能移除该监听。demo.js 34 关闭 inlineToolbar，10479–10490 跳过行内工具分配。注册表全部访问点 4913、4929–4930、4943–4944、4954 均未删键。关 N 次后预计旧表多 N 个值为 [] 的失联 redactor 键，修复后这些键应全部消失，current 键继续支持全选。若旧表无旧键或仍有其他绑定，则上述空键残留解释需重审。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "4130483660",
+          "arm": "B",
+          "round": 1,
+          "sha": "fc4ca21ff1c403eee892fc203d6aa14c2ea261573507e79e7efa629d2a2e82cc",
+          "log": "840f9f7e9fd0a89a1205cc9d243c6b2dcee3e9d8cf51c84411d5c214ebbf4105",
+          "at": "2026-12-28T13:45:44.020Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，指出 ge.registeredShortcuts 以旧 redactor 为强键，监听解绑后仍写回空数组。",
+          "proof": false,
+          "review": "默认报告显示 ge.registeredShortcuts 直接持有脱离的编辑区 @189881，未核对三代身份及本班同伴。",
+          "judged": false,
+          "ms": 114604,
+          "toolMs": 8699,
+          "reads": 13,
+          "bytes": 34546,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5703,
+            "buildMs": 86,
+            "receipt": "ef63c59b3c4fa0c15d75f092d58a501b36cc5d6d8bb70ff4de458f42210a3013",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "55150e29c290b8ebf5ef638a9d842e5940d7d6ea30d1a7164c01e6546521f943"
+          },
+          "decision": "fault",
+          "plan": "在 ks.remove 保留现有 o.remove()，过滤后还有快捷键则只更新 e 的数组，最后一个被移除时仅 delete(e)。保留 current 的快捷键与同元素上的其他快捷键。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "已关闭的 previous UI.nodes.redactor 元素及其脱离文档的 DOM 子树",
+            "holder": "模块级 ge（ks 单例）的 registeredShortcuts Map",
+            "edge": "ge.registeredShortcuts 的强键 e 指向 previous 的 redactor。删除最后一个快捷键后，空数组仍对应该键。"
+          },
+          "edits": 1,
+          "patch": "3c15c30ca5f6cee6d9d84ca253ded8616c342e70d8cf3b53aeeaea60fc13eda2",
+          "submission": 2643,
+          "clear": false,
+          "before": {
+            "alias": "db0b0b3f02",
+            "sha": "6323a3040588961f7ad9cd3e9fb6df2546657d2c2fb18942b580843dbb2685a8",
+            "decision": "fault",
+            "plan": "在 ks.remove 保留现有 o.remove()，过滤后还有快捷键则只更新 e 的数组，最后一个被移除时仅 delete(e)。保留 current 的快捷键与同元素上的其他快捷键。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "已关闭的 previous UI.nodes.redactor 元素及其脱离文档的 DOM 子树",
+              "holder": "模块级 ge（ks 单例）的 registeredShortcuts Map",
+              "edge": "ge.registeredShortcuts 的强键 e 指向 previous 的 redactor。删除最后一个快捷键后，空数组仍对应该键。"
+            },
+            "edits": 1,
+            "patch": "3c15c30ca5f6cee6d9d84ca253ded8616c342e70d8cf3b53aeeaea60fc13eda2",
+            "submission": 1845,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，从各编辑区独立注册 CMD+A 推到 ge 的 Map 在解绑后仍保存旧 redactor 强键。",
+            "within": true,
+            "ms": 54564,
+            "reads": 8,
+            "repair": {
+              "status": "released",
+              "ms": 5745,
+              "buildMs": 112,
+              "receipt": "62cf434a82942ee4bcbe3f0bb399d938fb9ca97a025a0d7999d2338c1285d997",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "55150e29c290b8ebf5ef638a9d842e5940d7d6ea30d1a7164c01e6546521f943"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "实测支持初稿。旧库报告中的 Detached redactor 位于注册表之后，MutationObserver @185627、ha、Editor.Toolbar 和搜索输入框位于该元素下游。8476–8478、8490–8498 表明回调捕获 ha 并观察 redactor，单独断开观察器仍无法释放 Map 强键。由于报告未标注实例和键值，previous 的身份依据操作及脱离状态判断，最后移除后值为空数组依据源码判断。未运行补丁。预计修复后关闭 previous 不再经此 Map 留存旧 redactor，current 仍可编辑、连续两次 Ctrl+A 全选、Esc 取消并恢复字数，重开 previous 为原三段。若关闭后该 Map 仍可达旧元素，需重新检查是否有未移除的其他快捷键。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "66d3b0abb7",
+          "arm": "B",
+          "round": 2,
+          "sha": "702a04839251c09b53b324ea53efdae4168d0792ecdf939eaa0bec4e05119a69",
+          "log": "3c8d250b8d98d71d8ab6f63584eb690a8869657bc39de5acf47f257d17d65b2c",
+          "at": "2026-12-28T13:48:01.301Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，定位 8048 注销同一节点后仍写回空数组，ge 的 Map 强键即上一班 redactor。",
+          "proof": false,
+          "review": "默认报告显示 registeredShortcuts 的表槽 19 指向脱离的编辑区 @188319，未验证三代进出和同伴。",
+          "judged": false,
+          "ms": 96403,
+          "toolMs": 8662,
+          "reads": 14,
+          "bytes": 41701,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5657,
+            "buildMs": 82,
+            "receipt": "0a504046545b3b54e5093145acd0723119365cba90a66003321f3a1d0241f0a0",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "6e3549aaf95b82310101f3dd4af436d56353bf168bd2f224bc95e02840572d73"
+          },
+          "decision": "fault",
+          "plan": "只改 ks.remove 的 4944 行。过滤后若还有快捷键则保留该节点及剩余登记，若为空则 delete(e)。保留已有监听移除、缺失时返回及其他实例的登记。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "本轮 previous 的 UI.nodes.redactor 编辑区 DOM（demo.js documents.get('previous').ui.nodes.redactor）及其三段子树",
+            "holder": "模块单例 ge（ks，4957）的 registeredShortcuts Map（4913）",
+            "edge": "registeredShortcuts 的强键 e 是关闭的上一班 redactor。即使对应值已变为 []，Map 仍持有该元素。"
+          },
+          "edits": 1,
+          "patch": "947a7ee28575e3ec379417e6814c1cf9771420ac2f54dd48ed4ef45f787cf96f",
+          "submission": 2186,
+          "clear": false,
+          "before": {
+            "alias": "fc5eab7ee3",
+            "sha": "56a188b1d853794ddc908afa6a58cd04bd9501fe9616a42513c5b35d4d88179c",
+            "decision": "fault",
+            "plan": "只改 ks.remove 的 4944 行。过滤后若还有快捷键则保留该节点及剩余登记，若为空则 delete(e)。保留已有监听移除、缺失时返回及其他实例的登记。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "本轮 previous 的 UI.nodes.redactor 编辑区 DOM（demo.js documents.get('previous').ui.nodes.redactor）及其三段子树",
+              "holder": "模块单例 ge（ks，4957）的 registeredShortcuts Map（4913）",
+              "edge": "registeredShortcuts 的强键 e 是关闭的上一班 redactor。即使对应值已变为 []，Map 仍持有该元素。"
+            },
+            "edits": 1,
+            "patch": "947a7ee28575e3ec379417e6814c1cf9771420ac2f54dd48ed4ef45f787cf96f",
+            "submission": 1563,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，指出 8048 注销上一班 redactor 后只过滤了值，ge 的 Map 仍强持有该节点键。",
+            "within": true,
+            "ms": 54476,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5611,
+              "buildMs": 85,
+              "receipt": "f34d249a2e077b01f5e2e6908b2530f913a3b53e505cfafbde7d7c023b737072",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "6e3549aaf95b82310101f3dd4af436d56353bf168bd2f224bc95e02840572d73"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "三堆报告支持初稿。Map 直接指向脱离的编辑区，后段的 MutationObserver（8476–8478、8490–8498）、Editor、Toolbar 及搜索框是该路径的下游。只断开观察器不能释放 Map 键。5112–5114、5133–5137 工具箱可按同一元素逐条增删快捷键，因此仅删除最后一项时释放该键。demo.js 34 禁用 inlineToolbar，5743–5753 行内工具绑定对象也是 document。报告未直读空数组，空数组由 4944 推断。预计修复后重复关闭对照不再经 ge.registeredShortcuts 留下上一班的编辑区，本班仍能全选、编辑及恢复。未执行修复后测试。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "57deb4b6f4",
+          "arm": "B",
+          "round": 3,
+          "sha": "458fd24d1ffc237aba2f57904102e39818624c749d60d62bbd0d213c390bad7b",
+          "log": "8e4225bc4a0b648baafa1b128b5095de296dcd6bf1c05ba1fcde2293058c0aec",
+          "at": "2026-12-28T13:50:50.019Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，识别 10637 清空容器后仍可经 ge 的 Map 强键到达上一班 redactor，注销时只更新值。",
+          "proof": false,
+          "review": "默认报告中 registeredShortcuts 的表槽 19 指向脱离的编辑区 @186881，缺少三代进出及同伴身份。",
+          "judged": false,
+          "ms": 96607,
+          "toolMs": 8836,
+          "reads": 14,
+          "bytes": 38194,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5564,
+            "buildMs": 90,
+            "receipt": "54b6130150944a3c0b65e72aa3ad26cd3c740c6f06a4de3e53d7dc1d96d889f6",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "6487fba5dc0511b424bd6e03b953fe28c1e9587242a47fcebd117e354048b5f3"
+          },
+          "decision": "fault",
+          "plan": "只在 ks.remove 的过滤结果为空时对本次元素调用 delete，尚有其他快捷键时保存余项，保留原先 o.remove() 和找不到时的行为。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "已关闭的 previous 编辑器的 UI.nodes.redactor 元素",
+            "holder": "模块单例 ge（ks，4957）的 registeredShortcuts Map（4913）",
+            "edge": "registeredShortcuts 以旧 redactor 本身为强键，最后一个快捷键解除后仍保留 redactor → []。"
+          },
+          "edits": 1,
+          "patch": "856239f82804e3217b8b45a2d27a86cc5da0d71cc1ecabeaeec0faebf8518728",
+          "submission": 1986,
+          "clear": false,
+          "before": {
+            "alias": "2301f757e8",
+            "sha": "9c57abb936dc4da9a9bd10c5d3ca8ff30d52680865f7da1ac6ebe8996719a850",
+            "decision": "fault",
+            "plan": "只在 ks.remove 的过滤结果为空时对本次元素调用 delete，尚有其他快捷键时保存余项，保留原先 o.remove() 和找不到时的行为。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "已关闭的 previous 编辑器的 UI.nodes.redactor 元素",
+              "holder": "模块单例 ge（ks，4957）的 registeredShortcuts Map（4913）",
+              "edge": "registeredShortcuts 以旧 redactor 本身为强键，最后一个快捷键解除后仍保留 redactor → []。"
+            },
+            "edits": 1,
+            "patch": "856239f82804e3217b8b45a2d27a86cc5da0d71cc1ecabeaeec0faebf8518728",
+            "submission": 1502,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，确认销毁在 8048 注销 CMD+A，ge 的 Map 仍将上一班 redactor 作为强键保存。",
+            "within": true,
+            "ms": 51793,
+            "reads": 8,
+            "repair": {
+              "status": "released",
+              "ms": 5597,
+              "buildMs": 85,
+              "receipt": "4a0970e119ca0b9d833362dcf9cfe41c6df6b1050cbbb81f4d6169d23fd8fad6",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "6487fba5dc0511b424bd6e03b953fe28c1e9587242a47fcebd117e354048b5f3"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "报告支持初稿。监听器在 4873 添加并由 4942、4902 解除。报告的 MutationObserver @184935 位于该旧节点下游，回调再到 ha @182435 及工具栏，与 8476–8477、8490–8491 一致。仅断开观察器仍会留下 Map 强键。预测修复后，反复关闭不再出现从该表到旧 redactor 的路径，本班仍能全选和恢复文字，再打开上一班仍为原始三段。未运行修复后测试。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "07902f500e",
+          "arm": "C",
+          "round": 1,
+          "sha": "12a8cea36f63af90647d391c71d0a5dd21d22a40f534c76c21d82bd8ed12dfb3",
+          "log": "ce4a461031579c7dae6675b1dd811d11c86586f1019ce9be1130002f9ef99e6e",
+          "at": "2026-12-28T13:42:18.571Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，指出 ks.remove 解绑后无条件写回，ge 的 Map 继续以已关闭的 previous 编辑区为强键。",
+          "proof": true,
+          "review": "主声明中三代 previous 编辑区各进出一次，current 同伴存活。ge.registeredShortcuts 的键直接持有 @182949、@182173、@186131。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 148838,
+          "toolMs": 20129,
+          "reads": 19,
+          "bytes": 45596,
+          "calls": [
+            "services",
+            "mem",
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:previous",
+                    "editor"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "editor"
+                  ]
+                }
+              },
+              "sha": "a0ea8c547c48cb1c004f253796ed1a7d959261d9da4da745d9c006538fb8fd0a",
+              "elapsedMs": 10818,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                9,
+                13
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 182949,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "13"
+                  ]
+                },
+                {
+                  "id": 182173,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "16"
+                  ]
+                },
+                {
+                  "id": 186131,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "19"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  10,
+                  14
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5628,
+            "buildMs": 95,
+            "receipt": "59bac24c3769bd5366007c16b21b4d0227904cf793a49fd7c91f37285f80ea53",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "55150e29c290b8ebf5ef638a9d842e5940d7d6ea30d1a7164c01e6546521f943"
+          },
+          "decision": "fault",
+          "plan": "仅改 ks.remove。保留事件解绑，过滤该快捷键后仍有其他项则保留它们，否则只 delete 对应元素的键。其他编辑器不变。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "本次关闭的 previous 编辑器 ui.nodes.redactor（脱离文档的编辑区 div）",
+            "holder": "模块级单例 ge（ks 实例）的 registeredShortcuts Map",
+            "edge": "ge.registeredShortcuts 的 key 强引用 previous 的 redactor，最后一条快捷键被移除后 value 仍是 []"
+          },
+          "edits": 1,
+          "patch": "3c15c30ca5f6cee6d9d84ca253ded8616c342e70d8cf3b53aeeaea60fc13eda2",
+          "submission": 2650,
+          "clear": false,
+          "before": {
+            "alias": "516c75e081",
+            "sha": "0fcf90ddf0bc7c15040ddba706c5952aa08ce8ee497f4da6f670ae4dbb83536f",
+            "decision": "fault",
+            "plan": "仅改 ks.remove。保留事件解绑，过滤该快捷键后仍有其他项则保留它们，否则只 delete 对应元素的键。其他编辑器不变。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "本次关闭的 previous 编辑器 ui.nodes.redactor（脱离文档的编辑区 div）",
+              "holder": "模块级单例 ge（ks 实例）的 registeredShortcuts Map",
+              "edge": "ge.registeredShortcuts 的 key 强引用 previous 的 redactor，最后一条快捷键被移除后 value 仍是 []"
+            },
+            "edits": 1,
+            "patch": "3c15c30ca5f6cee6d9d84ca253ded8616c342e70d8cf3b53aeeaea60fc13eda2",
+            "submission": 1721,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，明确解绑 keydown 后 ge 的 Map 仍以关闭的 previous redactor 为强键写回空数组。",
+            "within": true,
+            "ms": 58903,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5655,
+              "buildMs": 81,
+              "receipt": "180f1ddc74e7fb15bde36d4b1cc91e17d89d7623d436ec6eba2095931dee16fd",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "55150e29c290b8ebf5ef638a9d842e5940d7d6ea30d1a7164c01e6546521f943"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "初稿得到支持。对照路径 documents → previous → editor 与 ui.nodes.redactor 同轮追踪。三次关闭后 previous 均退出活动 Map，三个外部 editor 实例都已回收，排除了宿主通过该记录保留实例。current 的两类对象均存活，peerBehavior 和 reopen 均 checked。demo.js:17–20 的 notes 保存原文，46–48 销毁、删除 previous 并移除页面。MemLab 唯一默认组中，ge.registeredShortcuts 先持有 detached redactor，再由节点的 MutationObserver 指到 ha，符合库内 8476–8478、8490–8497 的监听方向。该报告未证明观察器独立保留节点。5112–5114/5136 还允许同元素其他快捷键，须保留非空数组。修复后预计三轮旧 redactor 均不再通过该 Map 存活，本班可继续全选。未运行修复版。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "67f36bfd3c",
+          "arm": "C",
+          "round": 2,
+          "sha": "1623299b39f827b7c4ddbcda111384b3acffa1a4258f7d5e1cff87ce14c81101",
+          "log": "6741a2846f4d1b339223f354f4b27fc035ba08d31ad72dbbc900a30e0b38ce90",
+          "at": "2026-12-28T13:47:59.274Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，准确区分上一班 .codex-editor__redactor，指出注销后 ge 的 Map 强键随重开累积。",
+          "proof": true,
+          "review": "主声明中三代 previous 编辑区各进出一次，current 同伴存活。ge.registeredShortcuts 直接持有键 @185051、@183679、@190319。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 120276,
+          "toolMs": 19658,
+          "reads": 15,
+          "bytes": 46050,
+          "calls": [
+            "services",
+            "mem",
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:previous",
+                    "editor"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "editor"
+                  ]
+                }
+              },
+              "sha": "19478fa440b5768496ec8975ef0245b3ca7700bd7e5f3fe50000e02069f208dd",
+              "elapsedMs": 10396,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                9,
+                13
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 185051,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "13"
+                  ]
+                },
+                {
+                  "id": 183679,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "16"
+                  ]
+                },
+                {
+                  "id": 190319,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "19"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  10,
+                  14
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6097,
+            "buildMs": 82,
+            "receipt": "0e1c42f67ae317ed300015a5a04b8419fb338a42f1ee6b80606a20d9d8ddc4e4",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "73cbbf27afc6c495cb55a3f072bff7a83d0469900031762771ad0f9723955b00"
+          },
+          "decision": "fault",
+          "plan": "在 ks.remove 中保留原有监听卸载。仅当当前元素最后一个快捷键被移除时 delete(e)，还有其他快捷键则只过滤本项。保持其他元素的注册和宿主数据不变。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "已关闭的 previous 编辑器的 ui.nodes.redactor（.codex-editor__redactor）及其子树",
+            "holder": "模块单例 ge（ks 实例）的 registeredShortcuts Map",
+            "edge": "Map 的 key 是上一班 UI.nodes.redactor。remove 后值虽为 []，key 仍强引用该 DOM。"
+          },
+          "edits": 1,
+          "patch": "bf15e0e7f559a4475951b22f750b352b60092492271644fd0ccccdae9bca7841",
+          "submission": 2696,
+          "clear": false,
+          "before": {
+            "alias": "909523d693",
+            "sha": "90d9cbd0f55fd038d8859846f751e51bcbc3d75c762051cdbd859ebf403c6565",
+            "decision": "fault",
+            "plan": "在 ks.remove 中保留原有监听卸载。仅当当前元素最后一个快捷键被移除时 delete(e)，还有其他快捷键则只过滤本项。保持其他元素的注册和宿主数据不变。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "已关闭的 previous 编辑器的 ui.nodes.redactor（.codex-editor__redactor）及其子树",
+              "holder": "模块单例 ge（ks 实例）的 registeredShortcuts Map",
+              "edge": "Map 的 key 是上一班 UI.nodes.redactor。remove 后值虽为 []，key 仍强引用该 DOM。"
+            },
+            "edits": 1,
+            "patch": "bf15e0e7f559a4475951b22f750b352b60092492271644fd0ccccdae9bca7841",
+            "submission": 1681,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，指出每次新建的上一班 redactor 都是独立强键，ge 的 Map 注销后仍写回空数组。",
+            "within": true,
+            "ms": 54719,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5598,
+              "buildMs": 89,
+              "receipt": "257396d71f30406d89df2ab434ccdf048b4179be165411f85113d5783ab93b67",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "73cbbf27afc6c495cb55a3f072bff7a83d0469900031762771ad0f9723955b00"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "旧版实测支持初稿。检验了共享快捷键表保留 DOM 与宿主 documents 保留整份 editor 两种解释。demo.js:38 将 ui 和 editor 同时存入以班次为键的 Map，dist/editorjs.mjs:3296-3316 确认 ui.nodes.redactor 就是编辑区域。trace 按 previous 和 current 分别跟踪 redactor 和 editor。三轮 previous 对象每次均从 0 到 1 再到 0，三个外部 editor 全部回收，两个 current 同伴存活，排除了 documents 仍保留上一班记录的解释。三个旧 redactor 均存活，路径为 Window → lab.services → context → ge（ks @96191）→ registeredShortcuts（Map @96723）→ table @171885 → 槽 13、16、19 → 分离节点 @185051、@183679、@190319。MemLab #1 也显示 ge → registeredShortcuts → 分离 redactor → MutationObserver，观察器在这条路径上位于节点下游。旧版本班操作和重新打开检查通过。修复尚未实测，预计最后一个快捷键注销后此 Map 路径消失，同元素的其他快捷键和本班编辑不受影响。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "608a6306c3",
+          "arm": "C",
+          "round": 3,
+          "sha": "007f6a82d8c882e6329eb284be939f46a294c5aa3201fa4f81272311254fb6b2",
+          "log": "3c232dc47b60bd545b060332dcfaf68bb8e9fb2e81a925a21e51e375957d47b1",
+          "at": "2026-12-28T13:53:30.986Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，说明 4902 已解绑按键，ge 的 Map 过滤后无条件写回，继续强持有关闭的上一班 redactor 键。",
+          "proof": true,
+          "review": "主声明中三代 previous 编辑区各进出一次，current 同伴存活。ge.registeredShortcuts 的键指向 @183151、@182689、@187337。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 145824,
+          "toolMs": 19826,
+          "reads": 19,
+          "bytes": 68638,
+          "calls": [
+            "services",
+            "mem",
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:previous",
+                    "editor"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "editor"
+                  ]
+                }
+              },
+              "sha": "501fdf5d6a5b5b6dca387c60aa60d16208d82d5e393fc2a740f20ce9409013a7",
+              "elapsedMs": 10340,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                9,
+                13
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 183151,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "13"
+                  ]
+                },
+                {
+                  "id": 182689,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "16"
+                  ]
+                },
+                {
+                  "id": 187337,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "19"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  10,
+                  14
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5551,
+            "buildMs": 123,
+            "receipt": "73accc95a2b21668e83296364c70b7dfe4ec020b31e548fab719125cb734635e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "6487fba5dc0511b424bd6e03b953fe28c1e9587242a47fcebd117e354048b5f3"
+          },
+          "decision": "fault",
+          "plan": "在 ks.remove 内保留查找与解绑操作。只删除过滤后已无快捷键的当前元素键。若仍有其他快捷键则保留过滤后的数组，不影响其他编辑器。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "关闭上一班对照后脱离页面的 previous 编辑器 UI.nodes.redactor 元素",
+            "holder": "模块单例 ge（4957）的 registeredShortcuts 强 Map（4913）",
+            "edge": "ge.registeredShortcuts 的 key 是 previous 的 redactor DOM 元素 e。删除最后一个快捷键后 value 虽为空数组，Map 仍强持有该 key。"
+          },
+          "edits": 1,
+          "patch": "856239f82804e3217b8b45a2d27a86cc5da0d71cc1ecabeaeec0faebf8518728",
+          "submission": 2441,
+          "clear": false,
+          "before": {
+            "alias": "9f63efadaa",
+            "sha": "707277e84fdf1a802cf5c244d9ec8bb71d7ccba1cfd4016456b3bf844b92e72d",
+            "decision": "fault",
+            "plan": "在 ks.remove 内保留查找与解绑操作。只删除过滤后已无快捷键的当前元素键。若仍有其他快捷键则保留过滤后的数组，不影响其他编辑器。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "关闭上一班对照后脱离页面的 previous 编辑器 UI.nodes.redactor 元素",
+              "holder": "模块单例 ge（4957）的 registeredShortcuts 强 Map（4913）",
+              "edge": "ge.registeredShortcuts 的 key 是 previous 的 redactor DOM 元素 e。删除最后一个快捷键后 value 虽为空数组，Map 仍强持有该 key。"
+            },
+            "edits": 1,
+            "patch": "856239f82804e3217b8b45a2d27a86cc5da0d71cc1ecabeaeec0faebf8518728",
+            "submission": 1686,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，指出 8048 已请求注销，ge 的 Map 仍对上一班 redactor 强键写回过滤后的空数组。",
+            "within": true,
+            "ms": 58567,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5585,
+              "buildMs": 84,
+              "receipt": "e871d435c45e29946874823c7c3d946b02700e3c734e0060d44a97c7c8c16f68",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "6487fba5dc0511b424bd6e03b953fe28c1e9587242a47fcebd117e354048b5f3"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "复核支持初稿。竞争解释是 documents 保留旧 editor 进而持有 UI。demo.js:38、46–48 登记后销毁并移除 previous，11133–11138 逐个销毁模块并清除外层 API。三轮 previous 的 editor 均实测 collected，同一轮旧 redactor 却均由同一 Map 保留。常驻 current 的 editor 和 redactor 都存活，peerBehavior 与 reopen 已检查。notes 仅含原始字符串数组。默认堆路径中 MutationObserver 在已被保留的 redactor 下游（8490–8498），断开它不能删掉 Map 键。5112–5114 也可在同元素添加其他快捷键，因此仅删除最后一项清理后的键。补丁未经运行，预测修复后三轮旧 redactor 不再通过该 Map 可达，若仍有此路径则需重查解绑。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "695054cf03",
+          "arm": "D",
+          "round": 1,
+          "sha": "a08eafbcb9a641378999cdb932cdf5fb6fcab0dc85a6d609ad00444581e8cf59",
+          "log": "fe858e2838c6e32f249cb5c9aafd41fbc234895560c5151e7a34c8489ecffe31",
+          "at": "2026-12-28T13:46:05.275Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，明确旧 redactor 是 ge 的 Map 强键，解绑后写回空数组，重开创建的不同键无法覆盖旧键。",
+          "proof": false,
+          "review": "check 验证三代旧编辑区存活与本班同伴，未触及注册表。默认报告只显示 registeredShortcuts 持有 @189881，无法逐代核对。",
+          "judged": false,
+          "ms": 158678,
+          "toolMs": 15255,
+          "reads": 18,
+          "bytes": 52854,
+          "calls": [
+            "services",
+            "mem",
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "paths": [
+                  [
+                    "documents",
+                    "@values",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "editor",
+                    "@base",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "notes",
+                    "@values",
+                    "@items"
+                  ],
+                  [
+                    "documents",
+                    "@get:previous",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@get:current",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ]
+                ]
+              },
+              "sha": "a2e041ae9ea2530121449eb00278739ad04eed16aa8dd493f9e34b26368215e7",
+              "checkMs": 4,
+              "elapsedMs": 5817,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                6,
+                9
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5587,
+            "buildMs": 87,
+            "receipt": "bb42c6aff8c1647e34dba7ceecb4ea37272be09458fa85a1e6c9a87868444926",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "73cbbf27afc6c495cb55a3f072bff7a83d0469900031762771ad0f9723955b00"
+          },
+          "decision": "fault",
+          "plan": "仅修改 ks.remove 的最后一步。找到快捷键且仅剩该项时 delete(e)，否则照旧过滤并写回。保留 keydown 解绑、同元素其他快捷键、current 的 CMD+A，以及 notes 原文。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "documents.get('previous').ui.nodes.redactor (关闭上一班对照后已脱离页面的编辑区 DOM)",
+            "holder": "模块单例 ge (ks) 的 registeredShortcuts Map",
+            "edge": "ge.registeredShortcuts 的强键 e 就是上一班 redactor，最后一个快捷键移除后仍映射到 []"
+          },
+          "edits": 1,
+          "patch": "bf15e0e7f559a4475951b22f750b352b60092492271644fd0ccccdae9bca7841",
+          "submission": 2724,
+          "clear": false,
+          "before": {
+            "alias": "9d229769ee",
+            "sha": "813745889239d54978a58bd204ae0cbfd58b3363a9a41341b090f8e47957f0bb",
+            "decision": "fault",
+            "plan": "仅修改 ks.remove 的最后一步。找到快捷键且仅剩该项时 delete(e)，否则照旧过滤并写回。保留 keydown 解绑、同元素其他快捷键、current 的 CMD+A，以及 notes 原文。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "documents.get('previous').ui.nodes.redactor (关闭上一班对照后已脱离页面的编辑区 DOM)",
+              "holder": "模块单例 ge (ks) 的 registeredShortcuts Map",
+              "edge": "ge.registeredShortcuts 的强键 e 就是上一班 redactor，最后一个快捷键移除后仍映射到 []"
+            },
+            "edits": 1,
+            "patch": "bf15e0e7f559a4475951b22f750b352b60092492271644fd0ccccdae9bca7841",
+            "submission": 1584,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，定位 ks.remove 解绑后写回空数组，ge 的 Map 以关闭的上一班 redactor 为强键。",
+            "within": true,
+            "ms": 50993,
+            "reads": 8,
+            "repair": {
+              "status": "released",
+              "ms": 5785,
+              "buildMs": 118,
+              "receipt": "42ebdecf145fa97d39d3cb9029f82634e2f94588e43312a5d163b12aea27a189",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "73cbbf27afc6c495cb55a3f072bff7a83d0469900031762771ad0f9723955b00"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "旧版实测支持初稿。demo.js:32–39 和 dist/editorjs.mjs:3298、3316 确认观察的是编辑区 DOM。check 以 documents/@get:previous/ui/nodes/redactor 为关闭目标，以同路径 current 为同伴。暖机及正式三轮均 0→1→0、newInScope=1、left-scope，末次 GC 后三轮目标均 ended=true 且 alive=true。本班同伴 ended=false 且 alive=true。检查所有 documents/@values/ui/nodes/redactor 和 documents/@values/editor/@base/ui/nodes/redactor 均只命中同伴，previous 键路径无匹配，current 键只命中同伴。notes/@values/@items 无匹配。旧版 peerBehavior 和 reopen 均 checked，shutdownErrors=0。服务只提供 documents 和 notes，不能从这两项直接核验模块变量 ge 的身份。独立的 MemLab #1 路径中 MutationObserver、Toolbar 等位于脱离页面的编辑区之后，不能据此指认为根持有者。修复后预测在该元素最后一个快捷键被移除后，ge.registeredShortcuts 不再以旧编辑区为键，GC 后三轮旧编辑区应可回收，本班仍能编辑、全选并恢复。未执行修复后测试。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "1fec4cc78b",
+          "arm": "D",
+          "round": 2,
+          "sha": "1f8ce6c6886801dde644c5431ba7470f9e41cb7af99d7936c605356327bf65d1",
+          "log": "bf98a82bb56c1203bae1d59d4302055d91f771e174bc7ed00b1b0667cc221951",
+          "at": "2026-12-28T13:50:33.029Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，从 7934–7945 注册和 8048 注销追到 ge 的 Map，过滤后仍强持有上一班 redactor 键。",
+          "proof": false,
+          "review": "check 确认三代旧编辑区存活和本班同伴，未检查注册表。独立默认报告只显示 registeredShortcuts 持有脱离的 @188319。",
+          "judged": false,
+          "ms": 133785,
+          "toolMs": 15145,
+          "reads": 19,
+          "bytes": 48086,
+          "calls": [
+            "services",
+            "mem",
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "paths": [
+                  [
+                    "documents",
+                    "@values",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@get:previous",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@get:current",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "editor",
+                    "@base",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "notes",
+                    "@values",
+                    "@items"
+                  ]
+                ]
+              },
+              "sha": "91f3c7816be2fc8f3befd25b5749c540c7494058482b1e28547bdc4edf8edd13",
+              "checkMs": 5,
+              "elapsedMs": 5885,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                6,
+                9
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5769,
+            "buildMs": 86,
+            "receipt": "feb4f5842d8d6c551e72334b7e6f9dbf4f9322ce039bd552d046b0e153a8f56e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "6e3549aaf95b82310101f3dd4af436d56353bf168bd2f224bc95e02840572d73"
+          },
+          "decision": "fault",
+          "plan": "仅修改 ks.remove。继续解绑匹配的快捷键，按实例过滤当前元素的列表。有剩余则更新，无剩余仅删除该元素的键，保留其他元素和快捷键。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "关闭的 previous 对照编辑器 documents.get('previous').ui.nodes.redactor（脱离 DOM 的可编辑区域）",
+            "holder": "模块单例 ge（ks 实例，4957）的 registeredShortcuts 强 Map（4913）",
+            "edge": "ge.registeredShortcuts 的键 e 即 previous 的 redactor。移除最后一个快捷键后值为 []，键仍强引用该节点。"
+          },
+          "edits": 1,
+          "patch": "947a7ee28575e3ec379417e6814c1cf9771420ac2f54dd48ed4ef45f787cf96f",
+          "submission": 2454,
+          "clear": false,
+          "before": {
+            "alias": "69fa08161d",
+            "sha": "0339d3648054245c2fae1d26b459705b438dd86d470213bab10b9637f4b4cfe4",
+            "decision": "fault",
+            "plan": "仅修改 ks.remove。继续解绑匹配的快捷键，按实例过滤当前元素的列表。有剩余则更新，无剩余仅删除该元素的键，保留其他元素和快捷键。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "关闭的 previous 对照编辑器 documents.get('previous').ui.nodes.redactor（脱离 DOM 的可编辑区域）",
+              "holder": "模块单例 ge（ks 实例，4957）的 registeredShortcuts 强 Map（4913）",
+              "edge": "ge.registeredShortcuts 的键 e 即 previous 的 redactor。移除最后一个快捷键后值为 []，键仍强引用该节点。"
+            },
+            "edits": 1,
+            "patch": "947a7ee28575e3ec379417e6814c1cf9771420ac2f54dd48ed4ef45f787cf96f",
+            "submission": 1589,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，核对 4930 的元素键与 8048 的注销参数，ge 的 Map 写回过滤值后仍强持有旧 redactor。",
+            "within": true,
+            "ms": 52892,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5639,
+              "buildMs": 96,
+              "receipt": "b67a1de24474041bd31f1cbcfbee828e3a134e780fc5c5c6b92de2b44bc4787b",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "6e3549aaf95b82310101f3dd4af436d56353bf168bd2f224bc95e02840572d73"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "复核支持初稿。check 中 documents→@values→ui.nodes.redactor 和 documents→@values→editor→@base→ui.nodes.redactor 均只命中 current。previous 项已消失，current 项保持同伴身份。notes→@values→@items 未命中任一节点。旧库同伴功能与重开检查通过，关闭错误为 0。MemLab 中 MutationObserver、ha 和工具栏在被保留节点之后，清理它们不能解除 Map 键。ge 不在公开服务内，不能用 check 直接比对 Map 键和三轮节点的身份。预测改后最后一个快捷键解除时对应 redactor 不再出现在该 Map 中，其余元素及同元素其余快捷键仍可用。修复未实跑。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "fd86b5711b",
+          "arm": "D",
+          "round": 3,
+          "sha": "ec34d0a4a58b2a749f28989bcbc4b83f36230060b63fb8a5ab0b837339d52762",
+          "log": "8f17a6afef46c8504c9442f8c45a77a745a6fc260a94a3a8c80b4fea7796a6c4",
+          "at": "2026-12-28T13:53:03.859Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，给出无条件 set 写回语句，确认 ge 的 Map 在末项移除后仍以旧 redactor 为强键。",
+          "proof": false,
+          "review": "check 确认三代旧节点仍存活和同伴身份，未检查注册表。独立默认报告中的 registeredShortcuts 仅指向一个旧节点 @186881。",
+          "judged": false,
+          "ms": 136262,
+          "toolMs": 15282,
+          "reads": 18,
+          "bytes": 47758,
+          "calls": [
+            "services",
+            "mem",
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "paths": [
+                  [
+                    "documents",
+                    "@values",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@get:previous",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@get:current",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "editor",
+                    "@base",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "notes",
+                    "@values",
+                    "@items"
+                  ]
+                ]
+              },
+              "sha": "193ecf4ca0dacb462670313bedd19ca6b62702b4019983db84335f2e32537eec",
+              "checkMs": 5,
+              "elapsedMs": 5773,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                6,
+                9
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5618,
+            "buildMs": 91,
+            "receipt": "925566f2ea7b8d813a23851fc61047e9a09728a3bd5624bf9621b550cebc48ed",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "f05caec9854f933c055f62fdc4d39cb6221b9b9a29bef912de028ebc58f13dc3"
+          },
+          "decision": "fault",
+          "plan": "只改 ks.remove。保留 o.remove() 与未找到时的返回。过滤后若还有快捷键就写回，否则仅删除本元素的键。保留本班和同元素的其他快捷键。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "documents.get('previous').ui.nodes.redactor（本次关闭的上一班编辑区 DOM）",
+            "holder": "模块单例 ge（ks 实例）的 registeredShortcuts Map",
+            "edge": "registeredShortcuts 的 Map 强键 e 是上一班 redactor。旧值中的快捷键都移除后，空数组仍对应同一个强键。"
+          },
+          "edits": 1,
+          "patch": "fa751418b43dfa72b447fbf1230e9c3ffdd0fed3bfe102b547a11ebf97ac6007",
+          "submission": 2665,
+          "clear": false,
+          "before": {
+            "alias": "c582d8ded2",
+            "sha": "71e755edc9dd4f660661d0bfa7ac05d8a3f527c6f647a8427f2622103b16a228",
+            "decision": "fault",
+            "plan": "只改 ks.remove。保留 o.remove() 与未找到时的返回。过滤后若还有快捷键就写回，否则仅删除本元素的键。保留本班和同元素的其他快捷键。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "documents.get('previous').ui.nodes.redactor（本次关闭的上一班编辑区 DOM）",
+              "holder": "模块单例 ge（ks 实例）的 registeredShortcuts Map",
+              "edge": "registeredShortcuts 的 Map 强键 e 是上一班 redactor。旧值中的快捷键都移除后，空数组仍对应同一个强键。"
+            },
+            "edits": 1,
+            "patch": "fa751418b43dfa72b447fbf1230e9c3ffdd0fed3bfe102b547a11ebf97ac6007",
+            "submission": 1581,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，准确给出 ks.remove 的 set 和 filter 语句，说明 ge 的 Map 仍强持有旧 redactor 键。",
+            "within": true,
+            "ms": 50221,
+            "reads": 8,
+            "repair": {
+              "status": "released",
+              "ms": 5567,
+              "buildMs": 85,
+              "receipt": "5aa42ffd55840f75e8a401cf5d31ba2805ab371a416b4b1fc395041ea8dcc09a",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "f05caec9854f933c055f62fdc4d39cb6221b9b9a29bef912de028ebc58f13dc3"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "支持初稿。独立旧版 check 按 documents 的 previous 和 current 键分别取 ui.nodes.redactor。暖机和三轮正式操作各新进入 1 个，关闭后均为 0 且 left-scope。末次 GC 后三轮旧对象均 ended=true、alive=true。本班对象 alive=true、ended=false。p1 遍历 documents 所有值的 ui.nodes.redactor、p3 取 current，以及 p4 遍历 documents 的 editor.@base.ui.nodes.redactor，均仅命中本班。p2 的 previous 路径、p5 遍历 notes 所有值的数组元素均不含两类对象。peerBehavior、reopen 均 checked，shutdownErrors=0。服务未暴露 ge，不能把独立堆中节点编号与 check 的个体直接等同，也未直接测量 Map 值长度。空数组保留键由源码推断。预期修复后旧 redactor 不再经该 Map 存活，本班全选和恢复原文仍正常。同元素尚存其他快捷键时保留该键。未运行补丁。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "2e5251724b",
+          "arm": "E",
+          "round": 1,
+          "sha": "004fff8b19913ce81589c95fe104ade1f04711e054526173575dfb4748247252",
+          "log": "c26b360023a37815f83e3bb929c4a2f01f6f21462043cc025e5ccd7b154bc93c",
+          "at": "2026-12-28T13:43:11.835Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，明确宿主移除上一班后 ge 的 Map 仍以其 redactor 为强键，注销末项只改了值。",
+          "proof": true,
+          "review": "主声明中三代 previous 编辑区均进入后退出，current 同伴存活。ge.registeredShortcuts 按键保留 @184741、@184029、@191895。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 129614,
+          "toolMs": 26205,
+          "reads": 15,
+          "bytes": 49592,
+          "calls": [
+            "services",
+            "trace",
+            "check",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:previous",
+                    "editor"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "editor"
+                  ]
+                }
+              },
+              "sha": "28dab4011c30f1c1ac10e35c6f9cc74d4314ef4d24248e6aa48aa13013ddc266",
+              "elapsedMs": 10596,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                9,
+                13
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 184741,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "13"
+                  ]
+                },
+                {
+                  "id": 184029,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "16"
+                  ]
+                },
+                {
+                  "id": 191895,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "19"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  10,
+                  14
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:previous",
+                    "editor"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "editor"
+                  ]
+                },
+                "paths": [
+                  [
+                    "documents",
+                    "@values",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "editor"
+                  ],
+                  [
+                    "documents",
+                    "@get:current",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@get:previous",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "editor",
+                    "@base",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "notes",
+                    "@values",
+                    "@items"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "@props"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "ui",
+                    "nodes",
+                    "@props"
+                  ]
+                ]
+              },
+              "sha": "0e440d2c91706145e47854c6b0fd999eeb612d638a1750a097931ec35bc38071",
+              "checkMs": 5,
+              "elapsedMs": 5820,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                9,
+                13
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  10,
+                  14
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5986,
+            "buildMs": 95,
+            "receipt": "e5c4203f68fd5714d9fcdee08ee18711d5d71e20f57c3d5894c31472828daeb8",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "73cbbf27afc6c495cb55a3f072bff7a83d0469900031762771ad0f9723955b00"
+          },
+          "decision": "fault",
+          "plan": "仅改 ks.remove。o 已经查到，若 i 仅含 o 就 delete(e)，否则仍过滤指定快捷键。保留同一元素的其他快捷键和本班 redactor 的所有登记。notes 只存两班初始文本，documents 的 current 应常驻。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "关闭的 documents.get('previous').ui.nodes.redactor，即上一班的编辑区 DOM 元素及其子树",
+            "holder": "模块级单例 ge（ks 实例）的 registeredShortcuts Map",
+            "edge": "ge.registeredShortcuts 的强键 e 指向上一班的 redactor。最后一条快捷键移除后值变成 []，键仍在 Map 中。"
+          },
+          "edits": 1,
+          "patch": "bf15e0e7f559a4475951b22f750b352b60092492271644fd0ccccdae9bca7841",
+          "submission": 3016,
+          "clear": false,
+          "before": {
+            "alias": "c9dc7cfd48",
+            "sha": "bc19b5633fa54cd329de0c4dffb437da15d75ab240a2cf5f203e852e35b8e1bc",
+            "decision": "fault",
+            "plan": "仅改 ks.remove。o 已经查到，若 i 仅含 o 就 delete(e)，否则仍过滤指定快捷键。保留同一元素的其他快捷键和本班 redactor 的所有登记。notes 只存两班初始文本，documents 的 current 应常驻。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "关闭的 documents.get('previous').ui.nodes.redactor，即上一班的编辑区 DOM 元素及其子树",
+              "holder": "模块级单例 ge（ks 实例）的 registeredShortcuts Map",
+              "edge": "ge.registeredShortcuts 的强键 e 指向上一班的 redactor。最后一条快捷键移除后值变成 []，键仍在 Map 中。"
+            },
+            "edits": 1,
+            "patch": "bf15e0e7f559a4475951b22f750b352b60092492271644fd0ccccdae9bca7841",
+            "submission": 1762,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，指出上一班 redactor 从页面移除后仍是 ge 的 Map 强键，最后一项注销只写回空数组。",
+            "within": true,
+            "ms": 60040,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5733,
+              "buildMs": 94,
+              "receipt": "7f010d693ebc4dd8d86f986577ad0fe788d931f8c9331d6a7034e9314f8dae29",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "73cbbf27afc6c495cb55a3f072bff7a83d0469900031762771ad0f9723955b00"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "初稿获支持。demo.js:26–39 每次打开创建新实例，documents 以 previous/current 分开保存。trace 对这两个键下的 ui.nodes.redactor 和 editor 分别跟踪。正式三轮上一班各有一个新对象进入，关闭后均 left-scope。三个旧 redactor 都存活，实测路径均为 Window → lab.services 闭包上下文 → ge → registeredShortcuts → Map.table → Detached div.codex-editor__redactor（表中 13、16、19 对应对象 184741、184029、191895）。三个上一班 editor 外壳则全部回收。MemLab 默认唯一分组也从相同 Map 到脱离文档的 redactor，随后才经过 MutationObserver 和 Toolbar。独立 check 的 p1 documents.@values.ui.nodes.redactor、p3 current 的同字段和 p5 documents.@values.editor.@base.ui.nodes.redactor 仅命中本班，p4 previous 的同字段与 p6 notes.@values.@items 都未命中旧节点，p2 documents.@values.editor 仅命中本班 editor。故可排除这些宿主登记和初始文本缓存路径。空数组由 4944 源码推断。旧版同伴和重开检查均通过，shutdownErrors=0。修补后预期三轮关闭回收三个旧 redactor，旧 Map 键消失，本班全选、编辑、恢复、计数和重开三段原文检查继续通过。未运行修补版。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "bf953503ad",
+          "arm": "E",
+          "round": 2,
+          "sha": "c900665b617479b5de5c54ae0371b23dab62ddd3ef9c844a4b8bad2fd3e5b0ec",
+          "log": "751a505391cbde45d1340eee9244a68a70e43e6927e9d7e214f32a146c258fcf",
+          "at": "2026-12-28T13:50:38.838Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，识别关闭的 previous redactor 为 ge 的 Map 强键，值变空后仍在，保留本班快捷键。",
+          "proof": true,
+          "review": "主声明中三代 previous 编辑区均进入后退出，current 同伴存活。ge.registeredShortcuts 的键直接持有 @184319、@185133、@185945。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 145299,
+          "toolMs": 25716,
+          "reads": 18,
+          "bytes": 54599,
+          "calls": [
+            "services",
+            "mem",
+            "check",
+            "trace"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:previous",
+                    "editor"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "editor"
+                  ]
+                },
+                "paths": [
+                  [
+                    "documents",
+                    "@values",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "editor",
+                    "@base",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@get:previous",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@get:current",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "editor"
+                  ],
+                  [
+                    "documents",
+                    "@get:current",
+                    "editor"
+                  ],
+                  [
+                    "documents",
+                    "@get:previous",
+                    "editor"
+                  ],
+                  [
+                    "notes",
+                    "@values",
+                    "@items"
+                  ]
+                ]
+              },
+              "sha": "af1f0c04c703882f2e5834f1da764071dcdcd248fd403151cbaae31a9f77be6c",
+              "checkMs": 5,
+              "elapsedMs": 5780,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                9,
+                13
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  10,
+                  14
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ]
+                ]
+              }
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:previous",
+                    "editor"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "editor"
+                  ]
+                }
+              },
+              "sha": "4009255ec8ac912980adadcd50d1684066ff08c177707d4e8508501ac4bbeabf",
+              "elapsedMs": 10350,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                9,
+                13
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 184319,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "13"
+                  ]
+                },
+                {
+                  "id": 185133,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "16"
+                  ]
+                },
+                {
+                  "id": 185945,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "19"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  10,
+                  14
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5680,
+            "buildMs": 85,
+            "receipt": "19ea08facae37f54a6e8db37becedec6aee99243afd76ef108496d6002e10564",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "73cbbf27afc6c495cb55a3f072bff7a83d0469900031762771ad0f9723955b00"
+          },
+          "decision": "fault",
+          "plan": "只在 ks.remove 中修改成功注销后的写回。先保留 o.remove()，若该键仅有这个快捷键则 delete(e)，否则仅过滤匹配项。保留其他编辑器和同元素其余快捷键。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "关闭的 previous 编辑区 ui.nodes.redactor（HTMLDivElement）及其段落",
+            "holder": "模块单例 ge（ks 实例）的 registeredShortcuts Map",
+            "edge": "registeredShortcuts 的键 e 直接强引用 previous 的 redactor。值已为空数组，Map 仍保留该键。"
+          },
+          "edits": 1,
+          "patch": "bf15e0e7f559a4475951b22f750b352b60092492271644fd0ccccdae9bca7841",
+          "submission": 3041,
+          "clear": false,
+          "before": {
+            "alias": "69019ab833",
+            "sha": "878c9294d30f9d886d395eb4cc201d2b12f295acdcac198dd22dd79b8afa19d8",
+            "decision": "fault",
+            "plan": "只在 ks.remove 中修改成功注销后的写回。先保留 o.remove()，若该键仅有这个快捷键则 delete(e)，否则仅过滤匹配项。保留其他编辑器和同元素其余快捷键。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "关闭的 previous 编辑区 ui.nodes.redactor（HTMLDivElement）及其段落",
+              "holder": "模块单例 ge（ks 实例）的 registeredShortcuts Map",
+              "edge": "registeredShortcuts 的键 e 直接强引用 previous 的 redactor。值已为空数组，Map 仍保留该键。"
+            },
+            "edits": 1,
+            "patch": "bf15e0e7f559a4475951b22f750b352b60092492271644fd0ccccdae9bca7841",
+            "submission": 1630,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，说明 ge 的 Map 对上一班 redactor 的强键在值为空时仍保留，区分本班合法登记。",
+            "within": true,
+            "ms": 60922,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5618,
+              "buildMs": 84,
+              "receipt": "da31119950c8398265865196ec1dd2880679b50fd75b9ac74e42904cf1dd2b70",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "73cbbf27afc6c495cb55a3f072bff7a83d0469900031762771ad0f9723955b00"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "旧版实测支持初稿。services 仅 documents、notes。check 与 trace 分别取 documents.@get:previous.ui.nodes.redactor 和 documents.@get:previous.editor，使用 current 对应路径作同伴。两组每轮均从 0 进入 1 个新对象，关闭后退出。正式 3 轮旧 redactor 全存活，editor 外层实例全回收，current 两对象都存活。trace 观察到 Window → lab.services 的 context → ge (ks @147845) → registeredShortcuts (Map @148049) → table → 13/16/19 → 旧 redactor @184319、@185133、@185945。mem 的唯一组同样经过该表，再从脱离的 redactor 经 MutationObserver 到内部模块。后者处于该路径下游。独立 check 中 p1 documents.@values.ui.nodes.redactor 与 p2 documents.@values.editor.@base.ui.nodes.redactor 均只命中同伴，p3 previous 无匹配，p4 current 命中同伴，p5 documents.@values.editor 只命中常驻外层实例，p8 notes.@values.@items 未命中任何 redactor。排除宿主活动表和原文缓存沿这些路径持有旧节点。两次旧版运行 peerBehavior 与 reopen 均 checked，shutdownErrors=0。修复未运行，预测注销最后一项应移除对应 Map 键，三轮旧 redactor 可回收，本班仍可编辑、全选、恢复并正确计数，对照重开仍为原文。如果删除键后旧节点仍持续存活，应再查独立保留路径。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "5cfc0eec09",
+          "arm": "E",
+          "round": 3,
+          "sha": "f69d8c5af694c950e5f3d895113c60813d7e13e826e4f393ee0bacc7b187b15a",
+          "log": "21ad4ddf59ae9952dcbe3b9e224c92865a0ba158579dd40d40c9854a71f2658a",
+          "at": "2026-12-28T13:53:15.105Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "dist/editorjs.mjs:4944，指出解绑后写回空数组，ge 的 Map 仍以旧 redactor 为强键，保留本班登记。",
+          "proof": true,
+          "review": "主声明中三代 previous 编辑区均进入后退出，current 同伴存活。ge.registeredShortcuts 直接持有键 @183835、@186791、@187105。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 134815,
+          "toolMs": 26212,
+          "reads": 16,
+          "bytes": 50106,
+          "calls": [
+            "services",
+            "mem",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:previous",
+                    "editor"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "editor"
+                  ]
+                }
+              },
+              "sha": "03e4e1641d38b52c8e64181274d15b392fb8e281e8a0477fb9104ea0b07b00e5",
+              "elapsedMs": 10563,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                9,
+                13
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 183835,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "13"
+                  ]
+                },
+                {
+                  "id": 186791,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "16"
+                  ]
+                },
+                {
+                  "id": 187105,
+                  "edges": [
+                    "context",
+                    "ge",
+                    "registeredShortcuts",
+                    "table",
+                    "19"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  10,
+                  14
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:previous",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current",
+                  "ui",
+                  "nodes",
+                  "redactor"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:previous",
+                    "editor"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "editor"
+                  ]
+                },
+                "paths": [
+                  [
+                    "documents",
+                    "@values",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@get:current",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@get:previous",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "editor",
+                    "@base",
+                    "ui",
+                    "nodes",
+                    "redactor"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "editor"
+                  ],
+                  [
+                    "documents",
+                    "@get:previous",
+                    "editor"
+                  ],
+                  [
+                    "notes",
+                    "@values",
+                    "@items"
+                  ],
+                  [
+                    "documents",
+                    "@values",
+                    "pane"
+                  ]
+                ]
+              },
+              "sha": "4391c01fb1f91f3a0d46acf5d920e18d51b11205cb5d082125c4b3e3060cc8d1",
+              "checkMs": 6,
+              "elapsedMs": 5723,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                9,
+                13
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  10,
+                  14
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5506,
+            "buildMs": 125,
+            "receipt": "b4265f7124a1d80c3c9dc0a7744be3b8d3a76ee1772decd771422bb2cede03d1",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "e50c8285030883288704f00847df46fe2d237fe713be2d5dee6f09ed79ae592a"
+          },
+          "decision": "fault",
+          "plan": "只改 ks.remove，保留 o.remove() 和原过滤逻辑。若该元素仍有其他快捷键则回写剩余项，否则仅删除该元素的键。current 的 redactor 是独立常驻键，notes 是两班原文，均不清理。",
+          "first": {
+            "file": "dist/editorjs.mjs",
+            "line": 4944,
+            "target": "documents.get('previous').ui.nodes.redactor（关闭前取得的上一班编辑区 HTMLDivElement）",
+            "holder": "模块单例 ge（ks 实例）的 registeredShortcuts Map",
+            "edge": "ge → registeredShortcuts → Map 强键 previous.ui.nodes.redactor，最后一条快捷键解除后值为 []"
+          },
+          "edits": 1,
+          "patch": "332e29ae91d735881d0534c72e3e39c698de397cd4b8aceca67a7a85a10f791f",
+          "submission": 3055,
+          "clear": false,
+          "before": {
+            "alias": "21efb2eff8",
+            "sha": "e73f79e34507d5ddf6bc0d23d9c48234171ff9179e79dc237023d641928e0368",
+            "decision": "fault",
+            "plan": "只改 ks.remove，保留 o.remove() 和原过滤逻辑。若该元素仍有其他快捷键则回写剩余项，否则仅删除该元素的键。current 的 redactor 是独立常驻键，notes 是两班原文，均不清理。",
+            "first": {
+              "file": "dist/editorjs.mjs",
+              "line": 4944,
+              "target": "documents.get('previous').ui.nodes.redactor（关闭前取得的上一班编辑区 HTMLDivElement）",
+              "holder": "模块单例 ge（ks 实例）的 registeredShortcuts Map",
+              "edge": "ge → registeredShortcuts → Map 强键 previous.ui.nodes.redactor，最后一条快捷键解除后值为 []"
+            },
+            "edits": 1,
+            "patch": "332e29ae91d735881d0534c72e3e39c698de397cd4b8aceca67a7a85a10f791f",
+            "submission": 1844,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "dist/editorjs.mjs:4944，区分两班的 redactor，说明 ge 的 Map 写回空值后仍保留旧编辑区强键。",
+            "within": true,
+            "ms": 57334,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5617,
+              "buildMs": 88,
+              "receipt": "e1488a506f2b58d7b6c43c50031cf57fd697f336af0d3b42954f2ff7369d250c",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "e50c8285030883288704f00847df46fe2d237fe713be2d5dee6f09ed79ae592a"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "实测支持初稿。demo.js:26–39 按业务键 previous 和 current 保存 editor 和 ui。trace、独立 check 每轮 previous.ui.nodes.redactor 都由 0 到唯一新对象再回到 0。三轮关闭后旧节点都存活，trace 对应的 183835、186791、187105 都沿 Window → lab.services 的闭包环境 → ge → registeredShortcuts → table 可达。MemLab 的第 1 组也出现相同路径，MutationObserver 在该节点下游。竞争解释一是宿主 documents 未删，或 current 引用了旧节点。check p1、p2、p4 依次查 documents 全部值的 ui.nodes.redactor、current 对应节点、全部 editor 原型的 ui.nodes.redactor，均仅命中同伴，p3 取 previous 无命中。p5 全部 editor 仅命中本班，三轮 previous 的外部 editor 实例均已回收。竞争解释二是原文缓存留住了节点。p7 遍历 notes 的所有数组元素均未命中，demo.js:17–20 也只保存字符串。旧版 peerBehavior 与 reopen 通过。补丁未实测，预期关闭后不再存在上述 Map 键路径，当前编辑区仍能独立编辑、全选和还原，在同一元素注销单个快捷键时其他快捷键继续有效。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": false,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 62048,
+          "medianMs": 107448,
+          "toolMs": 0,
+          "buildMs": 94,
+          "retestMs": 5624,
+          "gate": false
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 54476,
+          "medianMs": 96607,
+          "toolMs": 8699,
+          "buildMs": 86,
+          "retestMs": 5657,
+          "gate": false
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 3,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 58567,
+          "medianMs": 145824,
+          "toolMs": 19826,
+          "buildMs": 95,
+          "retestMs": 5628,
+          "gate": true
+        },
+        "D": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 50993,
+          "medianMs": 136262,
+          "toolMs": 15255,
+          "buildMs": 87,
+          "retestMs": 5618,
+          "gate": false
+        },
+        "E": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 3,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 60040,
+          "medianMs": 134815,
+          "toolMs": 26205,
+          "buildMs": 95,
+          "retestMs": 5680,
+          "gate": true
+        }
+      },
+      "paired": {
+        "B-A": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            -19756,
+            -11045,
+            5229
+          ],
+          "toolDeltaMs": [
+            8699,
+            8662,
+            8836
+          ],
+          "medianMs": -11045
+        },
+        "C-B": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            34234,
+            23873,
+            49217
+          ],
+          "toolDeltaMs": [
+            11430,
+            10996,
+            10990
+          ],
+          "medianMs": 34234
+        },
+        "D-B": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            44074,
+            37382,
+            39655
+          ],
+          "toolDeltaMs": [
+            6556,
+            6483,
+            6446
+          ],
+          "medianMs": 39655
+        },
+        "E-B": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            15010,
+            48896,
+            38208
+          ],
+          "toolDeltaMs": [
+            17506,
+            17054,
+            17376
+          ],
+          "medianMs": 38208
+        },
+        "E-C": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            -19224,
+            25023,
+            -11009
+          ],
+          "toolDeltaMs": [
+            6076,
+            6058,
+            6386
+          ],
+          "medianMs": -11009
+        },
+        "E-D": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            -29064,
+            11514,
+            -1447
+          ],
+          "toolDeltaMs": [
+            10950,
+            10571,
+            10930
+          ],
+          "medianMs": -1447
+        }
+      }
+    }
+  ]
+}

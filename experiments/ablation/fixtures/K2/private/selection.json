@@ -1,0 +1,33 @@
+{
+  "id": "K2",
+  "frozenAt": "2026-12-28T13:22:16.5208007Z",
+  "freeze": "759b5987445d082daf0da4bbffd41544965b9cd7",
+  "protocol": "5dcbdae5799d5a64d246e8a0cc58c29b0eb10e97",
+  "selection": "Register one adjacent public stable release pair before any host, build, browser, probes or scores. Use the first eligible pair in order. Retain unsuccessful preflights with their reasons. Register a later attempt only if this case cannot qualify. Never select on trace, check, MemLab output or submitted answers.",
+  "search": "Reviewed visualization and diagram editor memory fixes in Apache ECharts, Cytoscape.js, JointJS and others. Tracked fixtures mention JointJS in prior searches only. JointJS PR 1744 has a focused rendering defect and regression test. Read the PR diff and both published distributions, verified npm SHA-512 for both JointJS archives and checked dependency metadata before registration. No other builds or browser trials.",
+  "admission": "Use identical ordinary UI flows and dependencies on original readable npm code, Standard without probes, MemSafe off, local loopback only, sandboxed Chrome 159.0.8154.113 with a fresh profile per run. One warmup, three measured opens and closes, 250 ms settle, two forced GCs, 1000 ms follow-up and a reopen. All three distinct targets must survive on old and all must be collected on fixed. Verify the resident object identity, working peer edit and undo after each close, reopened fresh state and rendered diagram.",
+  "grading": "Apply experiments/ablation/protocol.md to a positive case. One candidate in the first three must identify the retiring trial PaperLayer view for the actual workflow cells, the long-lived MVC views record and its own cid-keyed strong value to that layer, the missed per-layer teardown and a checkable old-library executable statement. A diagnosis covering all retired PaperLayer views includes the cells one. A paper, graph, cell view, SVG element or empty sibling layer alone cannot substitute. Do not blame the live diagram or legitimate caches. Exact dynamic credit requires all three matching objects entering and exiting active workflow ownership, the same resident counterpart and the actual registry edge, in one operation and declaration member, subject to strict independent replay. Only a library edit passing collection, business, peer and reopen checks counts as a repair.",
+  "attemptOrder": [
+    {
+      "repo": "clientIO/joint",
+      "name": "jointjs",
+      "old": "3.5.5",
+      "fixed": "3.6.0",
+      "oldGit": "5ea29ab72f8ec44c8b969c05d67ded684c540e86",
+      "fixedGit": "88c6299f24da731f42df5d738a5de677eb92f2fd",
+      "oldIntegrity": "sha512-iuSWl/itGuB7XoKzx3lrr7fq0VWdJb9qX9NDvIyZcAsUCJ47L7eQZWazRtWM87W3bEqYZvEG/9/SfWgPN31CAg==",
+      "fixedIntegrity": "sha512-OYeFvGz2KBbHMcfoG9/LFeaEH2ZQ2lEIACwvN4Nx2KCzmaVLA49Iqr2dum+odcSkDcyBJWPD0fK9xtQ/PWT+2w==",
+      "repair": "https://github.com/clientIO/joint/pull/1744",
+      "commit": "e325f6ec7576b8b4e808fcf6d37184348f8f4b85",
+      "registry": "https://registry.npmjs.org/jointjs",
+      "subject": "The PaperLayer instance indexed by cells on each edited trial workflow paper, owning the rendered rectangles and connector. Its peer is the unchanged initial cells PaperLayer on the independently editable resident paper. Require fresh trials, connected SVG content and an actual shape position and connector update, then exit from the application workspaces and disconnection on close.",
+      "reason": "Opening a diagram constructs graph elements, cell views and several layers registered by a separate MVC subsystem. Event delegation, graph subscriptions, cell-view tables, layer pivots and detached SVG are plausible owners. The paper appears to call every cleanup, yet removeLayers passes the callback to Object.keys and never clears the MVC registration. The upstream change actually iterates the keys."
+    }
+  ],
+  "dependencies": [
+    {"name":"backbone","version":"1.4.1","entry":"backbone.js","integrity":"sha512-ADy1ztN074YkWbHi8ojJVFe3vAanO/lrzMGZWUClIP7oDD/Pjy2vrASraUP+2EVCfIiTtCW4FChVow01XneivA=="},
+    {"name":"jquery","version":"3.6.1","entry":"dist/jquery.js","integrity":"sha512-opJeO4nCucVnsjiXOE+/PcCgYw9Gwpvs/a6B1LL/lQhwWwpbVEVYDZ1FokFr8PRc7ghYlrFPuyHuiiDNTQxmcw=="},
+    {"name":"lodash","version":"4.17.21","entry":"lodash.js","integrity":"sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg=="},
+    {"name":"underscore","version":"1.13.6","entry":"underscore-umd.js","integrity":"sha512-+A5Sja4HP1M08MaXya7p5LvjuM7K6q/2EaC0+iovj/wOcMsTzMvDFbasi/oSapiwOlt252IqsKqPjCl7huKS0A=="}
+  ]
+}

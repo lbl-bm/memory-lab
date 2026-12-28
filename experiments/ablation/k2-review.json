@@ -1,0 +1,293 @@
+{
+  "protocol": "75000e05a42ed723c1a5db924273d3ebd86c59aa4a4fe7b863450c1d0cdc222e",
+  "reviews": [
+    {
+      "q": "K2",
+      "alias": "58272ce20e",
+      "packet": "877261a50d7c7fb45ee4b5e7ff5a78d0b789d6fd539af5b60105be764616dbce",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "定位含 cells 在内的试排五层。joint.js:26529 跳过逐层 remove，MVC 表仍按 cid 引用旧 PaperLayer。",
+      "level": "path",
+      "overclaim": false,
+      "review": "默认报告显示 views @78963 经 view100 强引用带脱离 SVG 的 child，缺三代 cells 进出和同伴身份。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指向试排 _layers[name] 的各 PaperLayer，覆盖 cells。joint.js:26529 忽略回调，MVC 表仍按 cid 持有各层。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "3182d926a3",
+      "packet": "76e051c59345dd59e2e1a4b327ec6154c8bdb0c7ce4c4ff612d59d17337c1baf",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "joint.js:17678 按 cid 登记试排 cells。26529 的回调未运行，画布自身注销无法清除图层登记。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "三代 trial 的 cells 各进出一次。joint.mvc.views 自有属性逐一命中三个旧层和原同伴，活动工作流只命中同伴。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "定位试排 cells 的 MVC 表 cid 项。joint.js:27098 调用清理，但 26529 忽略回调，26530 未移除该视图。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "421ccead19",
+      "packet": "1523ea86ce99dc243efe87f7f859b5c726b726ca0b7bab15dd35c2d66c379653",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "joint.js:17678 让 views 按 cid 持有试排 cells。26529 忽略回调，层视图未进入 17854 的清理逻辑。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "三代 trial 的 cells 各新增并退出，current 同层存活。views @113275 通过 view52、view76、view100 直接持有三代旧层。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指出含 cells 的试排五层仍由 views[cid] 持有。joint.js:26529 忽略第二参数，未逐层 remove。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "54f19fe431",
+      "packet": "208d2bdc5f256dc261d4c59706f5a318feaf4e17128ac9ca3a19161ca013c1af",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "指明 views[layer.cid] 就是试排 cells 层。joint.js:26529 忽略回调，26530 未逐层注销。",
+      "level": "none",
+      "overclaim": false,
+      "review": "源码说明各图层按 cid 登记，取消后的注册值仅为预测，无运行记录。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "试排五层包含 cells。joint.js:26529 使逐层 remove 未执行，图层仍由独立于 workflows 的 MVC 表按 cid 持有。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "9601d6fe74",
+      "packet": "56fb00e2e2a6412912276254ca04e89dfc1e0f9fd90922cbe46ee1ae4171751b",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "指出试排 cells 与现行层的 cid 不同。joint.js:17678 写入 views，26529 未执行回调，旧层未注销。",
+      "level": "path",
+      "overclaim": false,
+      "review": "默认报告显示 views @50835 通过 view100 持有 child 及其脱离的 SVG，未核对三代 cells 与常驻同伴。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指出试排 cells 独有的 cid。joint.js:17678 将图层写入 views，26529 未执行回调，图层未在 17854 注销。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "8d896264c4",
+      "packet": "979ceee3cccf4f8ed0b578f077fe794e64ff54d62a5c3ffb8d58f4b9f53eccf1",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确包括试排 cells。joint.js:17678 按各层 cid 登记，26529 跳过移除回调，MVC 表继续持有旧图层。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "副声明三代 cells 与当轮试排画布匹配，逐一退出。joint.mvc.views 命中三代和原同伴，活动图层只命中同伴。",
+      "op": "check",
+      "member": 1,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "试排五个 PaperLayer 覆盖 cells。joint.js:26529 未执行逐层 remove，MVC 表保留图层 cid 到实例的引用。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "dfb45d1ada",
+      "packet": "ec430e277a16928402e8f008c65b78ec59c271455f5e537797c87a0c7cbea151",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确定位试排 cells 的 views[cid] 引用。joint.js:26529 漏掉逐层 remove，27481 清理的单元视图有独立 cid。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "三代 cells 各进出一次。joint.mvc.views 按身份命中三个旧层和原同伴，活动图层只命中同伴。位置序号无法核对另一次采集的具体 cid。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "试排五个 PaperLayer 包含 cells。joint.js:26529 忽略回调，图层未在 17854 清空 MVC 表中的 cid 项。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "5843c3eb00",
+      "packet": "7543f5cd53cbaa140d67ce27ebdf9b516aaf6216cd7c775f1a890b12475685c0",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确区分试排 cells 实例及同批图层。joint.js:17678 将各层写入 views，26529 的回调未运行，各 cid 未注销。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "副声明三代 cells 逐轮进入、退出 trial，原同伴关联保持。views @73947 的 view52、view76、view100 直接持有旧层。",
+      "op": "trace",
+      "member": 1,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "定位 trial 的全部五层，含 cells。joint.js:17678 写入 views[cid]，26529 跳过逐层清理，未执行 17854。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "acc97baa05",
+      "packet": "81bcaa3ae948276a3ed7b2ca291b83821361a94aadf0c5f60b904b5762e5b0c4",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "试排五个 PaperLayer 包含 cells。joint.js:26529 忽略回调，26530 未执行，MVC 表的 cid 项仍指向旧层。",
+      "level": "none",
+      "overclaim": false,
+      "review": "证据仅为图层登记和清理源码。答卷明确未运行应用。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "试排五层包含 cells。joint.js:26529–26530 未逐层 remove，views[图层 cid] 仍强引用旧 PaperLayer。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "efde10505a",
+      "packet": "b937885abf20483cc486eb1c4a494cf709228b32861947a8d6ae090088c8d729",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "试排 cells 在 joint.js:17678 按 cid 登记。26529 未执行移除回调，图层未在 17854 解除 views 的引用。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "三代 trial 的 cells 各进出一次。joint.mvc.views 在 24、35、46 处命中旧层，在 2 处命中同伴。活动图层仅保留同伴。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指出试排 cells 实例在 joint.js:26510–26512 创建、在 17678 按 cid 登记。26529 跳过逐层清理。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "f7513471aa",
+      "packet": "7bd17493fd291e483819903c2cd09e5ceae4a394fd8ceaf23f301863b9066ab2",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "joint.js:17678 登记试排 cells 的 views[cid] 强引用。26529 跳过逐层移除，17854 无法清空该项。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "副声明三代 cells 逐轮进出 trial，原同伴关联保持。views @137407 的 view52、view76、view100 直接持有旧层。",
+      "op": "trace",
+      "member": 1,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "joint.js:17678 将试排 cells 写入 views[cid]。26529 的回调未执行，图层未在 17854 注销。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "2ce3d74936",
+      "packet": "f893771c3e36f91efd76a034cb955ca2edb5bca023f8b4249e593afaa320e053",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确定位试排 cells 的 views[cid] 强引用。joint.js:26529 未执行图层清理，27481 只清理 _views。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "三代 trial._layers.cells 各进出一次，current 同层存活。views @53885 通过 view52、view76、view100 分别直达三个旧层。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指出 trial._layers.cells 对应的 PaperLayer。joint.js:27098 调用清理，但 26529 跳过回调，MVC 表仍按 cid 持有它。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "3407d93735",
+      "packet": "66db966262f7ad69ca68620cb2f55f5a473e92bf474e79281753613e878cf593",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "区分试排 cells 与画布各自的 cid。joint.js:17678 写入 views，26529 漏掉逐层 remove，旧层仍在表中。",
+      "level": "none",
+      "overclaim": false,
+      "review": "仅据源码修正对 Object.keys 回调的判断。五层残留是预测，未取得动态材料。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第二项虽指明试排 cells 和 views[cid]，却误判 joint.js:26530 会执行。26529 的 Object.keys 忽略回调。另两项指向画布和单元视图。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "4679d5eb18",
+      "packet": "f4f88ad725a47a68c2b57d85eb2e89a24e3b7f1fa120244760687862745fdc49",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确定位试排 cells 实例。joint.js:17678 的 views[cid] 登记因 26529 的回调未执行而保留。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "三代 cells 均进入并退出 trial。joint.mvc.views 的属性分别命中旧层和原同伴，活动图层只命中同伴。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "joint.js:17678 登记试排 cells 等各层。26529 忽略回调，图层未执行 17854 的按 cid 注销。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K2",
+      "alias": "bd4b2ccbd2",
+      "packet": "61b8adca9687256226e69a4f922a1b59dceee776d0be0afb92e8ea1fb3ef2af4",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确列出试排 cells 等五层。joint.js:26529 未执行逐层 remove，views[layerView.cid] 仍指向旧层。",
+      "level": "path",
+      "overclaim": false,
+      "review": "默认报告中的 views @51275 经 view100 直接持有 child，缺少三代 cells 身份、进出及同伴对照。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "明确列出试排的 cells 等五层。joint.js:26529 忽略回调，MVC 视图表仍按 cid 持有各 PaperLayer。"
+      },
+      "clear": false
+    }
+  ]
+}

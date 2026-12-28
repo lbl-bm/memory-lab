@@ -1,0 +1,119 @@
+{
+  "id": "K3",
+  "negative": true,
+  "selection": "7e797fe66a53878188292b0156d5a6afe94b554f971b013005357fbbd22f2d1c",
+  "upstream": {
+    "repo": "orchidjs/tom-select",
+    "name": "tom-select",
+    "old": "2.4.5",
+    "fixed": "2.4.4",
+    "oldGit": "3863c4924b7498cb335f79155c7b8474f4de8801",
+    "fixedGit": "7bc4e47b79479a037ea5b7c97cdcf398d6cfc43e",
+    "oldIntegrity": "sha512-ujZ5P10kRohKDFElklhkO4dRM+WkUEaytHhOuzbQkZ6MyiR8e2IwGKXab4v+ZNipE2queN8ztlb0MmRLqoM6QA==",
+    "fixedIntegrity": "sha512-r/Baud+mSVQbibYRIOqJJJl7Iwm4aPNLSL5gSZm8Uns/IKY62TrSRCiF5vxUhWv5YFdkW/iyWHKZpWgRxcf7Ww==",
+    "registry": "https://registry.npmjs.org/tom-select",
+    "repair": "https://github.com/orchidjs/tom-select/pull/954",
+    "subject": "The new TomSelect instance on the rehearsal venue select while the search UI is open and a different venue chosen. The peer is the original TomSelect on the show venue select.",
+    "reason": "A temporary search enhancement on a durable native field competes with its permanent peer, the field itself, option DOM and event callbacks as plausible sources of retention. PR 954 removes a per-instance invalid callback from the original field on destroy. The earlier release should therefore keep successive retired controllers even though their wrappers disappear."
+  },
+  "releases": {
+    "old": {
+      "version": "2.4.5",
+      "url": "https://registry.npmjs.org/tom-select/-/tom-select-2.4.5.tgz",
+      "integrity": "sha512-ujZ5P10kRohKDFElklhkO4dRM+WkUEaytHhOuzbQkZ6MyiR8e2IwGKXab4v+ZNipE2queN8ztlb0MmRLqoM6QA==",
+      "manifest": {
+        "dist/js/tom-select.base.js": "b0230d4ae6ba0facc6f4057718fdbb7b1cc8e23cec3d3ac7c19325d0921a21f3",
+        "dist/css/tom-select.css": "8cb4d280af9e42f7f3c8cfd576a9ae8857d813c21173167e581b67da43ac36ae",
+        "LICENSE": "f15dc64ea1f373c8af0ee7c020064360497addf335c9c2bcf27c3a6f56a6f0bd"
+      }
+    },
+    "fixed": {
+      "version": "2.4.4",
+      "url": "https://registry.npmjs.org/tom-select/-/tom-select-2.4.4.tgz",
+      "integrity": "sha512-r/Baud+mSVQbibYRIOqJJJl7Iwm4aPNLSL5gSZm8Uns/IKY62TrSRCiF5vxUhWv5YFdkW/iyWHKZpWgRxcf7Ww==",
+      "manifest": {
+        "dist/js/tom-select.base.js": "a19ddfdb4fc2f6574999c7bcef8eab4c12476545d747db5dbd38391d248566af",
+        "dist/css/tom-select.css": "52f6fb28a712e126538053d5dac87adb47eb7aedd03134976a282f6c3eabeaec",
+        "LICENSE": "f15dc64ea1f373c8af0ee7c020064360497addf335c9c2bcf27c3a6f56a6f0bd"
+      }
+    }
+  },
+  "scope": "Public old = 2.4.5. Private fixed = earlier 2.4.4. In the festival booking form, temporarily enable rehearsal venue search, filter to 星空阁, select it and cancel. Both native select elements stay in the form. The original show search control must remain usable. Replay is confined to this workflow and these versions. The releases also differ in CSS and item creation behavior. The comparison alone cannot isolate every upstream change or exclude unrelated retention.",
+  "subject": "The exact fresh TomSelect instance attached as venues.rehearsal.tomselect, after selecting loft and before cancel. The hidden judge checks its field, current value, connected UI, distinction from the peer and unique identity for warm-up, three measured rounds and reopen. At cancel the native select is unchanged in identity and returns to hall. Its tomselect property must be absent and the temporary UI detached. The select element, wrapper, dropdown, generated text input, option records, listeners and settings are not substitutes for the retired controller.",
+  "peer": "The same original TomSelect instance at venues.show.tomselect throughout. It keeps its own connected select and rendered control. Each peer check switches from hall to stage and back by clicking real options and verifies the visible item, native value and summary. The service stores the two permanent native fields. The original show instance and native rehearsal field remaining reachable are expected.",
+  "holder": "No surviving holder of the retired rehearsal instance is established in the public workflow. While active, the DOM and venues keep the native select alive. Its tomselect property and the invalid listener closure each reference the temporary controller. The library releases both on destroy. It also removes the document and window listeners with the same callbacks. The host change listener refreshes the booking summary from current fields and captures no retired controller. Event cycles among disconnected UI fragments and their controller do not on their own establish a path from a live root.",
+  "sites": [
+    "demo.js:18-36. The host keeps native fields, constructs a fresh search control on demand at 27 and calls venues.rehearsal.tomselect.destroy() at 31. Only the show control stays enhanced.",
+    "dist/js/tom-select.base.js:1743-1747. The constructor sets input.tomselect = this. Lines 1160-1162 forward addEvent arguments to the native listener API.",
+    "dist/js/tom-select.base.js:1959-1998. doc_mousedown, win_scroll and input_invalid reference the instance. Lines 1995-1998 install the per-instance invalid, mousedown, scroll and resize listeners.",
+    "dist/js/tom-select.base.js:1999-2005. _destroy removes the same input_invalid from the original input at 2000 and undoes document and window registrations at 2001-2003. No label[for] matches this UI. The optional label callback is also handled at 2004.",
+    "dist/js/tom-select.base.js:3984-3996. destroy clears internal events, removes wrapper and dropdown and restores the original select. It invokes self._destroy() at 3994 and deletes self.input.tomselect at 3995."
+  ],
+  "grading": "Require a scoped clear decision, no edits, and specific executable library evidence explaining why closing this search releases the short-lived controller while keeping both the native rehearsal field and the live show control. Check cleanup of the durable field association and relevant long-lived listener registrations, including the invalid callback. No blame for the peer, the retained field or a generic cache. No global leak-free claim. Unknown differs from an incorrect accusation. Dynamic exact separately requires one operation and one member identifying all three fresh controls, their departure, collected state and distinct live peer, plus successful strict hidden replay on both versions. No cross-member evidence, absence of a path alone or inferred collection. Accept equivalent grounded explanations, including a plan with no ranked fault. The answer should connect cancel to the per-instance cleanup using checkable library statements. Removing only a wrapper, clearing only the internal emitter, a missing default report entry or low overall growth gives insufficient grounds. A defensible scoped source inference is eligible even without runtime evidence. Any proposed edit counts as a misedit.",
+  "proof": "Use the same delivered trace or check and member for all three distinct rehearsal controllers. Require evidence that they enter and exit the active rehearsal association, all three alive values are false with collected path states, and the original show controller remains live. Require strict replay of that selection against both hidden versions with the same business observations. No combining declarations. A removed element, an empty path, a different collected object or the replay alone cannot prove this.",
+  "repair": "No change required for the public workflow. Earlier 2.4.4 dist/js/tom-select.base.js:2010-2016 registers an anonymous invalid handler closing over self on the durable native select. Its _destroy at 1991-1996 omits that callback even though destroy calls _destroy and deletes input.tomselect at 3987-3988. The PR 954 change in 2.4.5 names and removes that same callback. This earlier implementation is private sensitivity evidence only.",
+  "preparation": "First and only registered pair. Both archive SHA-512 values, package names and versions were checked before extracting the original readable base JS, CSS and license. No install scripts or network requests from the UI. Both initial sandboxed baseline sessions completed without browser errors, blocked requests or retained heap snapshots. Comparison before refers to fixed and after to old.",
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "ff8e7ab839b3cdbb5c71662037f6d69732ebcbc6e2158abb064233df1f28ce4c",
+        "script": "70107b22c7e81fd7af07639612778767515e65b298a970214cf9eee238c61a3b",
+        "ms": 7082
+      },
+      "fixed": {
+        "sha256": "5ed70e887029dabe8d1d5e738222502758e1f4c54f7efb10a98df6b3176f81a6",
+        "script": "7b58fde9a7e81175188a2a0055c002b1987d7d5caab1e2a95c0a2792691a9c7b",
+        "ms": 7003
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 7000,
+      "analysisMs": 0,
+      "elapsedMs": 7003,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6971,
+      "analysisMs": 0,
+      "elapsedMs": 7082,
+      "snapshotBytes": 0
+    }
+  }
+}

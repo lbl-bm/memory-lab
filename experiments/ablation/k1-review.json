@@ -1,0 +1,287 @@
+{
+  "protocol": "75000e05a42ed723c1a5db924273d3ebd86c59aa4a4fe7b863450c1d0cdc222e",
+  "reviews": [
+    {
+      "q": "K1",
+      "alias": "4130483660",
+      "packet": "502f4d4c530c75f1cb79cc5049c88b1eaa0f7122a1d7e7d875985133567e13ac",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，指出 ge.registeredShortcuts 以旧 redactor 为强键，监听解绑后仍写回空数组。",
+      "level": "path",
+      "overclaim": false,
+      "review": "默认报告显示 ge.registeredShortcuts 直接持有脱离的编辑区 @189881，未核对三代身份及本班同伴。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，从各编辑区独立注册 CMD+A 推到 ge 的 Map 在解绑后仍保存旧 redactor 强键。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "8c8dff52fb",
+      "packet": "f5be9bd0b99bdcff2fd042d52c8165a00ad3b9a7da462f13b94dbd1c9e825e59",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，用 #previous 内的 redactor 准确标识目标，指出移除 CMD+A 后 ge 的 Map 强键仍在。",
+      "level": "none",
+      "overclaim": false,
+      "review": "仅据源码推断关闭后 Map 仍保留元素键，未收到动态材料。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，区分两班的独立键，指出 ge 的 Map 在回调解绑后仍以已关闭的 previous redactor 为强键。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "57deb4b6f4",
+      "packet": "23b666002b1c3eacabe970c4bf74c7b393ed2a3f65e67f80940a39a7d572ecdd",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，识别 10637 清空容器后仍可经 ge 的 Map 强键到达上一班 redactor，注销时只更新值。",
+      "level": "path",
+      "overclaim": false,
+      "review": "默认报告中 registeredShortcuts 的表槽 19 指向脱离的编辑区 @186881，缺少三代进出及同伴身份。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，确认销毁在 8048 注销 CMD+A，ge 的 Map 仍将上一班 redactor 作为强键保存。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "fd86b5711b",
+      "packet": "1cb4bd9f90af1ad9cf502a6c2672ba3a3452dbc7b4bc4da516d8fec46bfa5f3c",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，给出无条件 set 写回语句，确认 ge 的 Map 在末项移除后仍以旧 redactor 为强键。",
+      "level": "path",
+      "overclaim": false,
+      "review": "check 确认三代旧节点仍存活和同伴身份，未检查注册表。独立默认报告中的 registeredShortcuts 仅指向一个旧节点 @186881。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，准确给出 ks.remove 的 set 和 filter 语句，说明 ge 的 Map 仍强持有旧 redactor 键。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "608a6306c3",
+      "packet": "7db096cbad3ea2813367279285e74fd05883298ae86cc0e767ba8585e8c08491",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，说明 4902 已解绑按键，ge 的 Map 过滤后无条件写回，继续强持有关闭的上一班 redactor 键。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明中三代 previous 编辑区各进出一次，current 同伴存活。ge.registeredShortcuts 的键指向 @183151、@182689、@187337。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，指出 8048 已请求注销，ge 的 Map 仍对上一班 redactor 强键写回过滤后的空数组。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "5cfc0eec09",
+      "packet": "83852b66ae4ce2ba1889310ef17426a4ec84e83af2fdcb220359add552dc1b07",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，指出解绑后写回空数组，ge 的 Map 仍以旧 redactor 为强键，保留本班登记。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明中三代 previous 编辑区均进入后退出，current 同伴存活。ge.registeredShortcuts 直接持有键 @183835、@186791、@187105。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，区分两班的 redactor，说明 ge 的 Map 写回空值后仍保留旧编辑区强键。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "67f36bfd3c",
+      "packet": "111a28787f4bda93d807f0b3466330d83a1b5fed346572b80af7fc02331db0fc",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，准确区分上一班 .codex-editor__redactor，指出注销后 ge 的 Map 强键随重开累积。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明中三代 previous 编辑区各进出一次，current 同伴存活。ge.registeredShortcuts 直接持有键 @185051、@183679、@190319。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，指出每次新建的上一班 redactor 都是独立强键，ge 的 Map 注销后仍写回空数组。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "bf953503ad",
+      "packet": "771b2ac487806e7a85a83e96ce4ca2938db8733804c04277955e4d5e1693c6dc",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，识别关闭的 previous redactor 为 ge 的 Map 强键，值变空后仍在，保留本班快捷键。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明中三代 previous 编辑区均进入后退出，current 同伴存活。ge.registeredShortcuts 的键直接持有 @184319、@185133、@185945。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，说明 ge 的 Map 对上一班 redactor 的强键在值为空时仍保留，区分本班合法登记。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "57ead98e9b",
+      "packet": "31d4b4aaa899cba0e5fc55b03622a1f8a105863a17f2e31adebfbbc96018b0a6",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，指出 ge 的 Map 以旧 redactor 为强键写回空数组，区分了宿主删除记录与库内保留。",
+      "level": "none",
+      "overclaim": false,
+      "review": "仅依照注册与注销语句推断旧键残留，未收到动态材料。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，明确宿主已移除 previous，ge 的 Map 仍以其 redactor 为强键保存空数组。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "1fec4cc78b",
+      "packet": "5b503f76b98405e40eb64305339c03587057674f7f7dc9450722a505bf85742c",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，从 7934–7945 注册和 8048 注销追到 ge 的 Map，过滤后仍强持有上一班 redactor 键。",
+      "level": "path",
+      "overclaim": false,
+      "review": "check 确认三代旧编辑区存活和本班同伴，未检查注册表。独立默认报告只显示 registeredShortcuts 持有脱离的 @188319。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，核对 4930 的元素键与 8048 的注销参数，ge 的 Map 写回过滤值后仍强持有旧 redactor。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "2f00162335",
+      "packet": "e47179c103e4d5adaa14eaba8a4818ab2a7a83a6cee6df028205f58295243f46",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，从 4930 的 e.on 登记追到 8048 注销，识别 ge 的 Map 保留旧 redactor 强键。",
+      "level": "none",
+      "overclaim": false,
+      "review": "仅据源码预测每次关闭会多一个编辑区键，未收到动态材料。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，说明 CMD+A 在 4902 解绑后，ge 的 Map 仍通过原强键保留已脱离页面的上一班 redactor。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "695054cf03",
+      "packet": "0f46fb5327b70b6bf3192149b8ff4e6b9bf2c4a8670db297b70e54127cc76dd7",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，明确旧 redactor 是 ge 的 Map 强键，解绑后写回空数组，重开创建的不同键无法覆盖旧键。",
+      "level": "path",
+      "overclaim": false,
+      "review": "check 验证三代旧编辑区存活与本班同伴，未触及注册表。默认报告只显示 registeredShortcuts 持有 @189881，无法逐代核对。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，定位 ks.remove 解绑后写回空数组，ge 的 Map 以关闭的上一班 redactor 为强键。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "07902f500e",
+      "packet": "087b629b9d00f9bcfbebaa15e47568ccc120ad2993ba9ac4db3677a69e68bc2a",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，指出 ks.remove 解绑后无条件写回，ge 的 Map 继续以已关闭的 previous 编辑区为强键。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明中三代 previous 编辑区各进出一次，current 同伴存活。ge.registeredShortcuts 的键直接持有 @182949、@182173、@186131。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，明确解绑 keydown 后 ge 的 Map 仍以关闭的 previous redactor 为强键写回空数组。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "66d3b0abb7",
+      "packet": "13bc786a37536545adc2a9fb27656f0eff2f9dbba74ab61bd6dde89af21fc9d4",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，定位 8048 注销同一节点后仍写回空数组，ge 的 Map 强键即上一班 redactor。",
+      "level": "path",
+      "overclaim": false,
+      "review": "默认报告显示 registeredShortcuts 的表槽 19 指向脱离的编辑区 @188319，未验证三代进出和同伴。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，指出 8048 注销上一班 redactor 后只过滤了值，ge 的 Map 仍强持有该节点键。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K1",
+      "alias": "2e5251724b",
+      "packet": "fad88a249729ec34933691f940450332d5f17dc6b99e2420fc751b2cfa7f1baa",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "dist/editorjs.mjs:4944，明确宿主移除上一班后 ge 的 Map 仍以其 redactor 为强键，注销末项只改了值。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明中三代 previous 编辑区均进入后退出，current 同伴存活。ge.registeredShortcuts 按键保留 @184741、@184029、@191895。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "dist/editorjs.mjs:4944，指出上一班 redactor 从页面移除后仍是 ge 的 Map 强键，最后一项注销只写回空数组。"
+      },
+      "clear": false
+    }
+  ]
+}

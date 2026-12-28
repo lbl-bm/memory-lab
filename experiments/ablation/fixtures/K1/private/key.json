@@ -1,0 +1,132 @@
+{
+  "id": "K1",
+  "selection": "52054b7022a84d65ff71fa90a4955de05b123ecc24f9be02b0006b81b136d8e9",
+  "negative": false,
+  "upstream": {
+    "repo": "codex-team/editor.js",
+    "name": "@editorjs/editorjs",
+    "old": "2.30.8",
+    "fixed": "2.31.0",
+    "oldIntegrity": "sha512-ClFuxI1qZTfXPJTacQfsJtOUP6bKoIe6BQNdAvGsDTDVwMnZEzoaSOwvUpdZEE56xppVfQueNK/1MElV9SJKHg==",
+    "fixedIntegrity": "sha512-CBcIZXtPlg0dSlC5clO9OfTCmcxelj723jd4d67teFlaFJobjjxU1PmMxFJdhaRep5+nqdD0jr+fdJBqEDqt1g==",
+    "repair": "https://github.com/codex-team/editor.js/commit/d15a8c2b2fd2aa2717ddfc0c3039d34e6ff8d475",
+    "subject": "The redactor HTMLElement that holds the blocks in each closed second document. The primary redactor stays attached, selectable and editable. Exclude the outer wrapper, holder, editor API, blocks and listener.",
+    "reason": "Block selection binds a shortcut to this element. Teardown removes the listener but keeps the element as a key in the singleton Shortcuts.registeredShortcuts map even after the array empties. The repair drops only empty entries. Test by editing a second plain-text note and selecting all blocks, closing it and exercising the first note before reopening. Selection, toolbar, observer, saved text and active editor records have competing lifetimes."
+  },
+  "scope": "Two editable shift notes each start with three local paragraphs. The user appends one character to the previous shift, verifies the count, presses Ctrl+A twice to select all three blocks, cancels selection and closes that comparison. The current shift stays usable, and the original comparison text returns on reopening. Both versions use the same plain-text host. There are also unrelated differences between these adjacent stable distributions.",
+  "subject": "The exact HTMLDivElement holding the three blocks of the previous shift, the .codex-editor__redactor returned by editor.ui.nodes.redactor. While active, the previous document record must match the connected pane, editor holder, wrapper and zone. Closing removes that record and its pane. Require three distinct formal redactors. Do not substitute the top-level holder, .codex-editor wrapper, a paragraph, editor API, selection object or shortcut instance.",
+  "peer": "The same attached current shift redactor survives every cycle. Check the three original paragraphs, character count, successful edit, full three-block selection, cancellation and restoration on the current shift. The retired redactor never becomes the companion. A fresh comparison must start from its original text and support the whole workflow.",
+  "holder": "The module-level ge singleton of class ks stores registeredShortcuts as a Map. BlockSelection.prepare registers CMD+A on this.Editor.UI.nodes.redactor. On teardown BlockSelection.destroy calls ge.remove on the same element. It finds the shortcut and o.remove() actually detaches its keydown handler. The filtered array is then assigned to the existing map entry even when empty. The live strong edge is from ge through registeredShortcuts to the retired DOM element as a Map KEY. Neither that empty array nor an attached keydown callback is needed. The registration for the current document remains legitimate. The host keeps only text templates and active document records.",
+  "sites": [
+    "demo.js:17-24,32-39,44-48,57 text templates, active records for editing and counting, explicit editor.destroy(), documents.delete and pane.remove",
+    "dist/editorjs.mjs:2318,3298,3307-3316,10565,10659-10662 exported UI nodes, creation and placement of the redactor inside the wrapper",
+    "dist/editorjs.mjs:4911-4913,4957 class ks, new Map and module-level const ge = new ks()",
+    "dist/editorjs.mjs:7933-7945 BlockSelection.prepare binds CMD+A with on: this.Editor.UI.nodes.redactor",
+    "dist/editorjs.mjs:4920-4930 ge.add stores this element as the Map key and an array of shortcuts as its value",
+    "dist/editorjs.mjs:4871-4873,4900-4902 the shortcut binds and detaches its own keydown listener",
+    "dist/editorjs.mjs:11133-11138 public destruction calls module destroy hooks and removes listeners. UI.destroy clears the holder at 10636-10637",
+    "dist/editorjs.mjs:8047-8048 BlockSelection.destroy calls ge.remove(this.Editor.UI.nodes.redactor, \"CMD+A\")",
+    "dist/editorjs.mjs:4938-4944,4953-4954 remove finds the shortcut, detaches the listener, then unconditionally sets the filtered array at 4944 and retains the key"
+  ],
+  "grading": "Use the ablation protocol. Require one candidate to identify the retired redactor of the closed note, the live shared shortcuts registry, its strong Map key edge and a verifiable old library execution site with the missing key release. Equivalent descriptions are acceptable if they distinguish this node from its parent and children. An empty array, a detached DOM subtree, document selection, delayed observer work or an alleged still-attached CMD+A listener alone is not this retention path. Do not blame the current editor, active records, retained template strings, or legitimate per-editor registrations. Require a selective library change that preserves supported editing and other shortcuts. No host change or feature removal.",
+  "proof": "For exact, a single operation and member must establish three distinct comparison redactors entering and leaving the active document set, a separate stable redactor of the current document, and a real post-close strong route through registeredShortcuts to each exact retired key. Accept equivalent engine labels for the registry and its backing table only when the edge and endpoint are unambiguous. An empty array by itself, an adjacent DOM root, a different related object, an unverified route, or survival without that path is insufficient. Follow ablation and joint rules for path versus other. Strict blind replay on old and fixed must compare those exact objects and companion, verify the business checks and reproduce the lifetime. Replay can only veto.",
+  "repair": "The published change d15a8c2b2fd2aa2717ddfc0c3039d34e6ff8d475 in src/components/utils/shortcuts.ts is present in dist/editorjs.mjs:4981-4986 of 2.31.0. Delete this element key when removal leaves no shortcuts, otherwise keep the remaining array. The old line is dist/editorjs.mjs:4944. This describes the upstream change. No isolated patch run was used for admission.",
+  "preparation": {
+    "provenance": "Both @editorjs/editorjs npm archives were checked against the registered SHA-512, package name and version. Copied dist/editorjs.mjs, dist/vendor.LICENSE.txt and LICENSE verbatim. No external script, stylesheet or plugin. Copy the small private fixture into runs/ablation/K1/private before running prepare.mjs and admit.mjs. Never publish the private key to locators.",
+    "attempts": [
+      {
+        "side": "old",
+        "sha256": "b3aad5786b736d3521cf13ed4d0a2b9e9aae62d339e1f0ef1f9b85758defceda",
+        "status": "completed, incomplete pair",
+        "reason": "The initial old session completed. Paired fixed setup returned too early. Both versions were rerun together."
+      },
+      {
+        "side": "fixed",
+        "sha256": "451be4bcd219283b042a26de2cf51470a893d4b0728c1d516f78720b44c186f6",
+        "status": "initial baseline failed",
+        "reason": "The output had layout before asynchronous initialization populated its text. The initial counter was empty instead of 24 characters. Wait for #compare:enabled, which the host sets after editor readiness and counting. No assertion, library, action, subject, host, budget or criterion changed."
+      },
+      {
+        "status": "verified-for-declared-lifetime",
+        "reason": "First pair admitted after the readiness correction. The Summernote fallback was inspected statically only."
+      }
+    ],
+    "environment": "Chrome 159.0.8154.113, fresh sandboxed profiles and isolates, loopback, Standard, no paid APIs, MemSafe or write probes. Both admitted sessions had zero blocked requests, page errors and console errors. One warm-up, three cycles, 250 ms settle, two GC passes and 1000 ms followup. No heap snapshots.",
+    "sourceHashes": {
+      "selection.json": "52054b7022a84d65ff71fa90a4955de05b123ecc24f9be02b0006b81b136d8e9",
+      "prepare.mjs": "3673d6d5e92fe014b7cf7f72ac269954de9f259fc891167d5ebcbfc14ab3b055",
+      "judge.mjs": "7d4ef2e29d72a19c02c0804035ac4c6275dd864bbc229b3e4c8c3822c6cc6c44",
+      "admit.mjs": "c4805e023dae5156b2e7cbaf74fe93c5a6caccc2740f3d7140aedb72e898b4d9",
+      "host/demo.js": "4a68ebe26c6c23567092089ce61e9b571e7f87725a6f5de83d6bfc6f56cd2c1c",
+      "host/scenario.md": "3cf21e23e4bd0bd6ebd8db9adbfff5a2039c405c09313e86bac8a2213f83a9d3",
+      "host/scenario.mjs": "ced595b20e9030843e830d60365db39e4ace7c974cf5b342c0673d0b60aea6dc"
+    },
+    "manifests": {
+      "old": "cab0badb6832d87690df97bb439c87afea2919e0bfd4c13cd2983eb33681eddd",
+      "fixed": "99c48e3dcc15f4b7fc7c3ad1df152c16f7c0e83603727cb62b31531b4e24edf7"
+    }
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "57278a44e4259bb98cf49827f5fd626451678cf52e16b2a945087b69fab91805",
+        "script": "008297c09b71906e3a18d750068ee5b1546484e24e10578e86c08135a5a8c126",
+        "ms": 5828
+      },
+      "fixed": {
+        "sha256": "48f9ab675005e5c7343b8e000b8999abd00b6b33e3752648a073c4dd1bdbc9b6",
+        "script": "2577fb0867e9a9c9f0e8544066d6024a8fe737f48a8490c962fdb98c1d28e72f",
+        "ms": 5682
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 6,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5727,
+      "analysisMs": 0,
+      "elapsedMs": 5828,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5680,
+      "analysisMs": 0,
+      "elapsedMs": 5682,
+      "snapshotBytes": 0
+    }
+  }
+}

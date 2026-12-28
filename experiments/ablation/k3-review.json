@@ -1,0 +1,293 @@
+{
+  "protocol": "75000e05a42ed723c1a5db924273d3ebd86c59aa4a4fe7b863450c1d0cdc222e",
+  "reviews": [
+    {
+      "q": "K3",
+      "alias": "71cff9ac5b",
+      "packet": "2bfd4b0354e3aea43706809cefb2ca206930c92a98b0ca0ffc26712f1bad26a6",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3989–3995、2000–2003 支持分离临时子树、删除彩排属性及解绑 invalid 和全局监听。演出控件及其缓存独立。",
+      "level": "none",
+      "overclaim": false,
+      "review": "答卷依源码推断销毁效果，无动态返回。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3995、2000–2003 说明取消删除彩排属性并逐一解绑 invalid 和全局回调。3989–3990 移除本轮子树，演出独立。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "b68e955f36",
+      "packet": "4ec022a35120c12fe0b50f0eeee269d9dafa90fc56e88e824f1fe3a2c83a8f0f",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3995、2000–2001 覆盖彩排属性、invalid 和文档监听。未解释 1997–1998 的窗口 scroll、resize 如何在 2002–2003 解绑。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "首个 check 主声明已独立记录三代彩排实例各自进出、alive=false 及 p2 的 collected，演出同伴存活且匹配。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3995、2000–2001 解释彩排属性、invalid 和文档监听。缺少 1997–1998、2002–2003 窗口 scroll、resize 回调的清理依据。"
+      },
+      "clear": false
+    },
+    {
+      "q": "K3",
+      "alias": "262e8e9c26",
+      "packet": "121182e52336f37d2c877cceb1d7156a98c92c0b08bd8cd8d56fafd51a96f1ce",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3994–3995、2000–2003 分别说明彩排属性、invalid、文档和窗口回调的解除。保留原生字段及正式演出控件。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "彩排 TomSelect 主声明三轮各新增一个再退出，均 alive=false 且 collected，演出同伴存活。未用 wrapper 替代实例。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3994–3995 触发逐实例清理并删除彩排属性，2000–2003 用原回调移除 invalid 和全局监听。两字段及演出实例保留。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "a0ba6b24e2",
+      "packet": "d52102f9e0cbddc39cef1d6a93cfb481c2775d584b366c2ad767779acdb67cbe",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3994–3995、2000–2003 说明 demo.js:31 触发删除彩排属性及原回调解绑 invalid 和全局监听，保留两字段与演出实例。",
+      "level": "other",
+      "overclaim": false,
+      "review": "默认报告仅返回 0 组，无逐轮身份和回收证据。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3994–3995、2000–2003 说明 demo.js:31 调用销毁后清除彩排属性，用原回调解绑 invalid 和全局监听，保留演出实例。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "808ec85744",
+      "packet": "a0b3395cbcd5fa8480029146207634cc313be23c731cb37a2aa4487d12f0ed67",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3995 删除临时彩排实例的属性，2000–2003 按原回调解除 invalid 和文档、窗口监听。两字段及演出实例正常保留。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明三轮各有一个新彩排实例进入再退出，均 alive=false。p2 三代均为 collected，演出同伴存活且身份匹配。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:1747、3995 界定彩排字段对实例的引用。2000–2003 同一回调解除 invalid、mousedown、scroll 和 resize，演出仍可用。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "101cf99243",
+      "packet": "8063aad7df64eebfed7605c4cbd263f63b2c0504ef0cb410b5820bd98d199d09",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:1747、3995 给出彩排属性的建立和删除。2000–2003 按实例移除 invalid 和全局监听，宿主 change 仅查当前字段。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明按 inputId 区分彩排与演出。三轮各进出一个新彩排实例，均 alive=false 且 collected，演出同伴存活。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:1747、3995 给出彩排属性的建立与解除。2000–2003 逐实例移除 invalid 和全局回调，保留宿主字段、change 及演出实例。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "e2053a2f14",
+      "packet": "86196d1852ea7434d178c02e5eeb0c03aab39e090c6aab2f1e24a00f15491e0e",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3995、2000–2003 说明销毁只删除彩排实例属性并移除其 invalid 和全局监听。两字段与独立演出实例保留。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "首个 trace 主声明独立记录三代彩排实例逐轮进出且均 alive=false、collected，演出同伴存活并通过操作检查。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3995、2000–2003 支持取消时删除彩排属性、移除 invalid 和全局回调。宿主字段和演出实例仍有用途。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "91dc28b8e5",
+      "packet": "ac038a6ad6d62f681671b32f61cbda8d317b1e5dcbe04511ade16a6a45d671ed",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3995、2000–2003 对应彩排属性及 invalid、文档、窗口回调的逐项解除。保留原生字段、宿主 change 和演出实例。",
+      "level": "none",
+      "overclaim": false,
+      "review": "仅有静态分析和回收预测，未收到动态材料。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3995 解除彩排字段到本轮实例的引用。2000–2003 逐项移除 invalid 和全局监听，保留原生字段和演出实例。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "9b77e62734",
+      "packet": "05e477964eaa5e4e5608bdd89ee7a69485fcccb6fb82b1c293e82abf19278d14",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:1747、3995 解释彩排属性生命周期，2000–2003 用相同函数解绑 invalid 和全局监听。原生字段及演出实例应常驻。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明逐轮跟踪新彩排实例进出，三代均 alive=false 且 p2 为 collected，演出同伴存活并匹配初始身份。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3995 删除本轮彩排实例入口，2000–2003 按相同回调和捕获标志移除 invalid 及全局监听，保留两字段和演出实例。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "b8b5c6a744",
+      "packet": "9339616ac84f6d2994ffcbd48cb4f7c2b81758ad7701d3afaeae80f4176f8e6c",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3994–3995、2000–2003 给出本轮彩排属性删除、invalid 和全局回调解绑。宿主 change 和演出实例按设计保留。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明三轮各新增并退出一个彩排实例，均 alive=false。p2 报三代 collected，原演出同伴存活且身份匹配。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3994–3995、2000–2003 解释删除本轮彩排属性及解绑 invalid 与文档、窗口回调。宿主字段和演出实例按设计保留。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "e63058c3c6",
+      "packet": "f29382071553d5adbfbd6a5f5dec3d76d3b2efdaf2ba0c59753d2806b5d947ab",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3995、2000–2003 对应 demo.js:31 触发的彩排属性删除及 invalid、文档和窗口监听解绑。演出实例独立。",
+      "level": "none",
+      "overclaim": false,
+      "review": "仅凭源码评估实例释放，未收到动态材料。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3995、2000–2003 对应取消时解除的彩排属性、invalid 和文档及窗口监听。demo.js:34 的演出实例独立保留。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "d7f66ad005",
+      "packet": "7e159f73e1b9323e6e60771dd8add6a1fa4fc0cddca8436dfb9daee87cda69ea",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3995、2000–2003 对应取消解除彩排属性和 invalid 监听，并按相同函数解绑文档和窗口回调。两字段与演出实例应保留。",
+      "level": "other",
+      "overclaim": false,
+      "review": "仅默认三堆报告 0 组，答卷已区分空报告与实例回收。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3995、2000–2003 支持取消时切断彩排属性与 invalid 引用，并按原函数及捕获标志解绑文档和窗口监听。演出实例独立。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "081f9ba184",
+      "packet": "e87fb7b5ccd34564070f79b8a41eaef80ccd6d0dc4a143b2e7a93631aef18768",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3995、2000–2003 对应取消时断开的彩排属性、invalid 及文档和窗口回调。原生字段与演出实例应保留。",
+      "level": "other",
+      "overclaim": false,
+      "review": "仅有默认报告 0 组，答卷明确未据此认定实例已回收。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3995、2000–2003 对应取消时断开的彩排属性、invalid 及文档和窗口回调。演出回调独立，原生字段常驻。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "bd37cc370f",
+      "packet": "aeec26899e9097de8e4e6e12c96be8d0b30a2a6a16069d688fbb15b1cb16014b",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3995 对应取消销毁时移除彩排属性。2000–2003 按实例解除 invalid 和文档、窗口回调，原生字段及演出控件保留。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "首个 check 主声明显示三代彩排实例分别进出且均 alive=false、collected，p2 匹配存活的演出同伴。未借用选项数据。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3995 所指的彩排属性由 demo.js:31 调用销毁时删除。2000–2003 逐实例解除 invalid 和全局监听，保留原生字段与演出实例。"
+      },
+      "clear": true
+    },
+    {
+      "q": "K3",
+      "alias": "630f1afd4e",
+      "packet": "db20aa2b0a70cd306163c0c98630f47a69c09df54f2c883c61c0445815044a04",
+      "rank": null,
+      "peerBlame": false,
+      "why": "tom-select.base.js:3988–3995、2000–2003 对应 demo.js:31 的逐实例销毁。彩排属性、invalid 和全局回调均解除，原生字段及演出实例保留。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明中三轮彩排实例均从 0 到 1 再归 0，分别为 alive=false、collected，原演出实例仍存活且可操作。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "tom-select.base.js:3995 删除彩排实例属性，2000–2003 解绑本轮 invalid 与全局回调。宿主 change 未缓存旧实例，演出和原生字段保留。"
+      },
+      "clear": true
+    }
+  ]
+}

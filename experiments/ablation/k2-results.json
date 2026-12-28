@@ -1,0 +1,4513 @@
+{
+  "frozen": "ef370993e109f1fb1bae6b6ad4fd04b189fd09c9",
+  "protocol": "75000e05a42ed723c1a5db924273d3ebd86c59aa4a4fe7b863450c1d0cdc222e",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 46,
+  "failures": [],
+  "positiveContrasts": {
+    "B-A": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": 22987,
+      "medianToolMs": 8799
+    },
+    "C-B": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": 16209,
+      "medianToolMs": 11598
+    },
+    "D-B": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": -4100,
+      "medianToolMs": 6281
+    },
+    "E-B": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": 16837,
+      "medianToolMs": 17427
+    },
+    "E-C": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": 11457,
+      "medianToolMs": 5712
+    },
+    "E-D": {
+      "hit": 0,
+      "solved": 0,
+      "medianMs": 14713,
+      "medianToolMs": 11240
+    }
+  },
+  "studies": [
+    {
+      "id": "K2",
+      "version": {
+        "commit": "ef370993e109f1fb1bae6b6ad4fd04b189fd09c9",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "4d21830f5949fa57a7c4ec02afc960d10529abcd6176d192327c62cc2ff50314",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "5d1dc8e6b7999e3144bb55919e5209331c45f014",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "d0b062e3e10c199362f8b3606fe9cbc242127aa2",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "5df951a43b13ef71c82f5e728d1571c6330c2c31",
+          "experiments/holdout-225/blind.mjs": "6be6d990bf24465f23235b4c470e2b0fa1eab382",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "50174f00f07026b1c4da5d8828397d62ec620a98",
+          "experiments/holdout-225/export.mjs": "5b673bd7400d7b54194ced9aff33ed9cf44bc3e3",
+          "experiments/holdout-225/lib.mjs": "7c776285a0f3a2ef22cb5fb2168152003ff009d6",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "d6820087169b22541af0f62734702b650b1632eb",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "dc6b684a831306cba97bfc461e47c27099ab0bd9",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "e520be19fdd44a577bf02ce4ee29f27b11f70df9",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/pair-c45cVV/session-B7fN8W/session.json",
+          "sha": "7041ae0e14bbc00fe54fb8e41f134987808d3a0086a8d5144d065cc6f12a4093",
+          "script": "834da460451971b3f0e3a1775e14d39e3f59654c84fce9d1a1bdc52adb7f800e",
+          "ms": 5800
+        },
+        "fixed": {
+          "file": "preflight/pair-c45cVV/session-bdp5q2/session.json",
+          "sha": "4c667b2799a6bc8e56eb4c247874624584ccf4618c4cc558f48ff5d4d4d9722e",
+          "script": "478f545bbd3f4b3e80b9cf066be527755b93c04aebb97f5a911a89d8c8469a01",
+          "ms": 5572
+        },
+        "key": "22f994c39e2ca54878bc24d7c4347f8bdbc671a4217443310011279f0219f822"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-6LkKxW",
+          "sha": "d49f47ad5bf030e005d4afb4c64e9f6125444e7fa689b3b392d1b21383a599a9",
+          "services": 2,
+          "groups": 1,
+          "cost": 16869
+        },
+        {
+          "round": 2,
+          "session": "session-y4RUCb",
+          "sha": "b781459585c36d24dc7ea2aa66d917f943ff60c3112b38d3e7693127fc604a97",
+          "services": 2,
+          "groups": 1,
+          "cost": 8503
+        },
+        {
+          "round": 3,
+          "session": "session-jdpn7H",
+          "sha": "0c8d1d17f2dbf4ad6e73a09efe6a869c69303fa457c5a90245967978b399a4f7",
+          "services": 2,
+          "groups": 1,
+          "cost": 8426
+        }
+      ],
+      "records": [
+        {
+          "alias": "54f19fe431",
+          "arm": "A",
+          "round": 1,
+          "sha": "a99d7798a2dd924d26a1a7c6b7ee3ecdc86a81b0d0d7ec3879913abdf615b919",
+          "log": "5e963cc61a39ab1823a0596ced18bd287973996431c4c5393bb05ef2bfcd13d5",
+          "at": "2026-12-28T13:32:08.309Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "指明 views[layer.cid] 就是试排 cells 层。joint.js:26529 忽略回调，26530 未逐层注销。",
+          "proof": false,
+          "review": "源码说明各图层按 cid 登记，取消后的注册值仅为预测，无运行记录。",
+          "judged": false,
+          "ms": 105224,
+          "toolMs": 0,
+          "reads": 15,
+          "bytes": 45351,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5561,
+            "buildMs": 1177,
+            "receipt": "0a3204ac6eb6212286afe0baf535680771a78a25e1e37a13de6bc411bfa88b4e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "仅把 joint.js:26529 的 Object.keys 第二参数改成对键数组调用 forEach。沿用第 26530-26531 行对这张 Paper 各层调用 remove 并删除本地键。保持 current 同名图层和其他已登记视图，保留注册表原有置空语义。",
+          "first": {
+            "file": "joint.js",
+            "line": 26529,
+            "target": "本轮 workflows.get('trial')._layers.cells 这个 PaperLayer 及其 el，同一试排的 back、labels、front、tools 四个 PaperLayer 同样受影响",
+            "holder": "joint.mvc.views 共享视图注册表 (joint.js:17651,17993,33255)",
+            "edge": "joint.mvc.views[layer.cid] === layer，layer 是取消前取得的试排 PaperLayer。注册表按 cid 强引用该视图，视图经 el 引用 SVG <g>。"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2386,
+          "clear": false,
+          "before": {
+            "alias": "4c384a6fcd",
+            "sha": "81ff9b52e8a63330ccc100cce3df7168cb12fccfe7156ae7ddaa86d621f920b6",
+            "decision": "fault",
+            "plan": "仅在 removeLayers 遍历被移除 Paper 的 _layers 自有键，逐个调用现有 remove，再删除该键。保留现行图的同名图层、其他视图和正常置空槽位。",
+            "first": {
+              "file": "joint.js",
+              "line": 26529,
+              "target": "已放弃试排 Paper 的 5 个 PaperLayer 实例及其 el 所在的脱离文档的 SVG 树",
+              "holder": "joint.mvc.views 共享视图注册表 (joint.js:17651,17993,33255)",
+              "edge": "joint.mvc.views[layer.cid] → 本次 trial._layers[name] 对应的 PaperLayer → el；不依赖 workflows 继续持有试排 Paper"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1629,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "试排五层包含 cells。joint.js:26529 使逐层 remove 未执行，图层仍由独立于 workflows 的 MVC 表按 cid 持有。",
+            "within": true,
+            "ms": 61390,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5492,
+              "buildMs": 1683,
+              "receipt": "47f3cad20286e57c2f3db8022c2278999f0a456e3272ee16d07a9823c2c3b2f3",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "只读源码复核支持初稿，未运行应用。joint.js:17851-17856 解除 Paper 自身的文档事件并置空自己的 cid。27099、27481 处理 _views 中的单元视图，27450-27451 说明这些视图和图层分开管理。26538 有相似写法，但 26344-26346 的图重置路径只清理排序标记，不负责注销图层，本次不改。无需假定整个 Paper 仍存活。可记录试排及 current 图层的 cid 和身份，预计旧版每次取消后仍有本轮 5 个非空注册值，修复后这些值应为 null，current 仍是原对象且可正常调整。若旧版取消后试排图层不再被原 cid 引用，则推翻判断。不能仅数注册表键名。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "3407d93735",
+          "arm": "A",
+          "round": 2,
+          "sha": "938c6659607f31cb8bd52ba91c5673a8d48baa4ac78f3c1e5b896a920dabb2f0",
+          "log": "3d0477704b92e69ba4c279de653d98ee616b46cba451fb42a08c62056094ca3e",
+          "at": "2026-12-28T13:34:30.666Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "区分试排 cells 与画布各自的 cid。joint.js:17678 写入 views，26529 漏掉逐层 remove，旧层仍在表中。",
+          "proof": false,
+          "review": "仅据源码修正对 Object.keys 回调的判断。五层残留是预测，未取得动态材料。",
+          "judged": false,
+          "ms": 120085,
+          "toolMs": 0,
+          "reads": 16,
+          "bytes": 52874,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5735,
+            "buildMs": 1741,
+            "receipt": "fdbdcdf0864a823d1fe8e8c982b4239f4baee371fbcfc2b471666b4ef73cec4c",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "仅修复 joint.js:26529 的 Paper.removeLayers，对 Object.keys(_layers) 返回的数组调用 forEach，逐层执行原有 remove() 和 delete。26273 的 _layers 由各 Paper 独立创建，因此不会影响 current 或其他 Paper。26538 的 resetLayers 同样误用 Object.keys，但只用于图模型 reset 时清理排序标记，本次取消未走该分支，不改动。",
+          "first": {
+            "file": "joint.js",
+            "line": 17678,
+            "target": "已放弃的 trial Paper 所创建的五个 PaperLayer 实例，例如 workflows.get('trial')._layers.cells 及其 el 对应的 SVG <g>",
+            "holder": "模块级视图表 views，即 joint.mvc.views",
+            "edge": "joint.mvc.views[layerView.cid] → 本轮试排的 PaperLayer → el。每个图层以自己的 cid 登记，键不是层名或 Paper 的 cid。"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2431,
+          "clear": false,
+          "before": {
+            "alias": "62c4335746",
+            "sha": "2acf94cf01b738d0f6b55c2f81f08f3e360396f6f8060c7e453cd30c9abcda5c",
+            "decision": "clear",
+            "plan": "不改源码。视图表的空槽可能占用空间，但没有指向试排实例的强引用。现行流程与试排的模型 id 相同，视图 cid 不同，应保留全部 current 视图。",
+            "first": {
+              "file": "joint.js",
+              "line": 17854,
+              "target": "本轮 workflows.get('trial') 对应的 Paper",
+              "holder": "joint.mvc.views",
+              "edge": "views[paper.cid] → paper"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1793,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第二项虽指明试排 cells 和 views[cid]，却误判 joint.js:26530 会执行。26529 的 Object.keys 忽略回调。另两项指向画布和单元视图。",
+            "within": true,
+            "ms": 69609,
+            "reads": 11,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "初稿把 26530 的函数体当成了已执行的清理操作。复查 26529 并对照 20058 的 Object.keys(...).forEach(...) 后推翻初稿。本轮仅有源码证据，未实测。预测取消后旧版 joint.mvc.views 按试排五个图层的 cid 仍能取到原实例，每轮新增五个存活图层。修复后相同五个槽应为 null，current 的五个图层应保持原对象，移动和复原复核节点仍应联动箭头。若旧版取消后五个槽已全部置空，则该持有关系不成立。计数应检查对象身份，不能用全表键数判断。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "acc97baa05",
+          "arm": "A",
+          "round": 3,
+          "sha": "010c5c7ba8ca2bb2339f55d11b9434d5115d2f09d1513242031deba1622909c8",
+          "log": "b847deb991ca69b1b7459b75c89e820827e921ccebf0ff009c2ca5c83fa7f7e8",
+          "at": "2026-12-28T13:39:29.524Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "试排五个 PaperLayer 包含 cells。joint.js:26529 忽略回调，26530 未执行，MVC 表的 cid 项仍指向旧层。",
+          "proof": false,
+          "review": "证据仅为图层登记和清理源码。答卷明确未运行应用。",
+          "judged": false,
+          "ms": 100606,
+          "toolMs": 0,
+          "reads": 15,
+          "bytes": 50916,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 26035,
+            "buildMs": 1695,
+            "receipt": "058f355beb7298a191fe451d8052d1700dc16d8e582a16f85d0654f88543f0a2",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "在 Paper.removeLayers 对当前实例的 Object.keys(_layers) 调用 forEach，逐层调用原有的 remove() 并删除该层键。保留现行流程的图层和共享表的其他项。",
+          "first": {
+            "file": "joint.js",
+            "line": 26529,
+            "target": "放弃的试排 Paper 的五个 PaperLayer 视图及其脱离页面的 SVG 节点",
+            "holder": "joint.mvc.views 共享视图表",
+            "edge": "views[该图层的 cid] → PaperLayer → el / vel.node"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 1945,
+          "clear": false,
+          "before": {
+            "alias": "09b0f096d0",
+            "sha": "8bc3dbed46f4e9c9d5c1a7b6cd0d60848f9042a6cdb0d3143ccbe22085c70470",
+            "decision": "fault",
+            "plan": "在 Paper.removeLayers 对当前实例的 Object.keys(_layers) 调用 forEach，逐层调用原有的 remove() 并删除该层键。保留现行流程的图层和共享表的其他项。",
+            "first": {
+              "file": "joint.js",
+              "line": 26529,
+              "target": "放弃的试排 Paper 的五个 PaperLayer 视图及其脱离页面的 SVG 节点",
+              "holder": "joint.mvc.views 共享视图表",
+              "edge": "views[该图层的 cid] → PaperLayer → el / vel.node"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1427,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "试排五层包含 cells。joint.js:26529–26530 未逐层 remove，views[图层 cid] 仍强引用旧 PaperLayer。",
+            "within": true,
+            "ms": 62853,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5462,
+              "buildMs": 1599,
+              "receipt": "296ec4076c73d2ad62ead4e44c3b4325981bb6096fbe88cf1f6b65e6a82ac55f",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "复核支持初稿。demo.js:52–53 已移除 trial 并从 workflows 删除。joint.js:28059、17852 解除文档事件，27481 对 _views 中的单元视图调用 remove。17854 置空的值不持有对象。26538 的 resetLayers 只处理排序标记，由 26345 的图重置触发，放弃试排不走该路径，故保留原状。预测旧库每轮放弃后 joint.mvc.views 中仍有五个新试排图层实例（back、cells、labels、front、tools）。若旧库中该轮五个 cid 都已置空，则推翻判断。修复后这五个值应为 null，current 图层实例保持不变。未运行应用。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "58272ce20e",
+          "arm": "B",
+          "round": 1,
+          "sha": "16e802a85c3cc45db6c6a819cdb8e3c4c95fd6237bef969d60e493df5423a72c",
+          "log": "ac07b17346d7fde6440234aa2c6613108a364421ddc11e22d787fffaa3cbee1e",
+          "at": "2026-12-28T13:30:32.774Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "定位含 cells 在内的试排五层。joint.js:26529 跳过逐层 remove，MVC 表仍按 cid 引用旧 PaperLayer。",
+          "proof": false,
+          "review": "默认报告显示 views @78963 经 view100 强引用带脱离 SVG 的 child，缺三代 cells 进出和同伴身份。",
+          "judged": false,
+          "ms": 128211,
+          "toolMs": 17281,
+          "reads": 17,
+          "bytes": 40423,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5461,
+            "buildMs": 1699,
+            "receipt": "046f57351bb28d427a4b01342838b869b351ce48e0ffb4da0e4c7091fe742b53",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "仅在 Paper.removeLayers 将当前 Paper 自有的图层名数组交给 forEach，执行已有的逐层 remove 和 delete。保留现行流程和全局注册表的其他视图，保留库原有的 null 占位行为。",
+          "first": {
+            "file": "joint.js",
+            "line": 26529,
+            "target": "放弃的 trial Paper 创建的五个 PaperLayer 视图及其 el 引用的脱离文档的 SVG 分组",
+            "holder": "joint.mvc.views（joint.js:17651 模块级 views 表，17992–17995、33255 导出）",
+            "edge": "joint.mvc.views[layerView.cid] → 试排 PaperLayer → el (Detached SVGGElement)。报告中的实例为 views.view100 → child @235457 → el @279233。"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2278,
+          "clear": false,
+          "before": {
+            "alias": "c82e717f0c",
+            "sha": "37e337c06b3124d93b20171c9d9c6fdc02707232891614b7fcfdf53564b75076",
+            "decision": "fault",
+            "plan": "仅在 Paper.removeLayers 将当前 Paper 自有的图层名数组交给 forEach，执行已有的逐层 remove 和 delete。保留现行流程和全局注册表的其他视图，保留库原有的 null 占位行为。",
+            "first": {
+              "file": "joint.js",
+              "line": 26529,
+              "target": "已放弃的试排 Paper 的 PaperLayer 视图及其 el 指向的脱离文档的 SVG 分组",
+              "holder": "joint.mvc.views（joint.js:17651 模块级 views 表，17992–17995、33255 导出）",
+              "edge": "joint.mvc.views[layerView.cid] → 本次 trial._layers[name] 中的 PaperLayer → el"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1541,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指向试排 _layers[name] 的各 PaperLayer，覆盖 cells。joint.js:26529 忽略回调，MVC 表仍按 cid 持有各层。",
+            "within": true,
+            "ms": 61623,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5522,
+              "buildMs": 1708,
+              "receipt": "71489bd3283014faae9cd3a1c6543526a6375343debddf1ffa458befbcf886f7",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "报告支持初稿中的 views[cid] → 视图 → 已脱离 SVG 的强引用，未直接标注 view100 的层名。Paper 本身走 17851–17856，节点和连线视图走 27099、27481 的 invoke(this._views, 'remove')。26538 的 resetLayers 虽有同样的遍历错误，但 26344–26346 在图重置时才调用，只处理排序标记，未纳入本次修改。预测修复后每次放弃试排，原 back、cells、labels、front、tools 五个 cid 在 views 中的值都会变为 null，current 各层保持相同实例。任一 trial 层仍被对应表项持有即可推翻修复预期。未运行修复版。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "9601d6fe74",
+          "arm": "B",
+          "round": 2,
+          "sha": "5b79799d5c04fc896d49dcf87cb60d64708e9d724ae9acc12e7afe401ef87340",
+          "log": "1340f8ee6923fbe2632ff0f92f8597702bd4e166e7175facebff53df99bf7a46",
+          "at": "2026-12-28T13:37:24.263Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "指出试排 cells 与现行层的 cid 不同。joint.js:17678 写入 views，26529 未执行回调，旧层未注销。",
+          "proof": false,
+          "review": "默认报告显示 views @50835 通过 view100 持有 child 及其脱离的 SVG，未核对三代 cells 与常驻同伴。",
+          "judged": false,
+          "ms": 130913,
+          "toolMs": 8799,
+          "reads": 18,
+          "bytes": 43432,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5335,
+            "buildMs": 1730,
+            "receipt": "ce9818377951650b636f8a16a40a9976c3bbf0a6b94e43fa4b517db0616e4a59",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "只在 Paper.removeLayers 里对 Object.keys(_layers) 的返回数组调用 forEach，逐个执行原来的图层 remove 和 delete，释放这一张 Paper 的所有图层。保留现行流程及其视图表项，不清空共享表。",
+          "first": {
+            "file": "joint.js",
+            "line": 26529,
+            "target": "放弃的 trial Paper 下的 PaperLayer 实例（如 _layers.cells）及其 el 指向的 SVG g 节点，共 back、cells、labels、front、tools 五个图层。",
+            "holder": "joint.mvc.views，全库共享的视图表 views（17651、17993、33255）。",
+            "edge": "joint.mvc.views[试排图层.cid] → PaperLayer → el。每个图层有自己的 cid，区别于 Paper 的 cid 和现行流程同名层的 cid。"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2672,
+          "clear": false,
+          "before": {
+            "alias": "3e758a6577",
+            "sha": "8310bb7de2341a4f15e075445ca40a168664e11b98ed54aaa0813345a25a16ca",
+            "decision": "fault",
+            "plan": "只在 Paper.removeLayers 里对 Object.keys(_layers) 的返回数组调用 forEach，逐个执行原来的图层 remove 和 delete，释放这一张 Paper 的所有图层。保留现行流程及其视图表项，不清空共享表。",
+            "first": {
+              "file": "joint.js",
+              "line": 26529,
+              "target": "放弃的 trial Paper 下的 PaperLayer 实例（如 _layers.cells）及其 el 指向的 SVG g 节点，共 back、cells、labels、front、tools 五个图层。",
+              "holder": "joint.mvc.views，全库共享的视图表 views（17651、17993、33255）。",
+              "edge": "joint.mvc.views[试排图层.cid] → PaperLayer → el。每个图层有自己的 cid，区别于 Paper 的 cid 和现行流程同名层的 cid。"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1936,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出试排 cells 独有的 cid。joint.js:17678 将图层写入 views，26529 未执行回调，图层未在 17854 注销。",
+            "within": true,
+            "ms": 74563,
+            "reads": 12,
+            "repair": {
+              "status": "released",
+              "ms": 5501,
+              "buildMs": 1676,
+              "receipt": "120bc92ee03feb7271001addfb63c3a6e97c7bf87df042147d6a0c3426a84fca",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "报告中的 views.view100 持有带 el 的实例，支持初稿。views 中已置 null 的旧键没有该强引用。PaperLayer 继承 View，视图表由 17651 定义，17993、33255 导出为 joint.mvc.views。26344–26346、26535–26540 的 resetLayers 也误用 Object.keys，但它仅在图重置时处理排序锚点，不负责移除图层，本次不改。预期修复后，每次取消时该 trial 的五个图层 cid 对应值均变为 null，现行流程的五项保持原实例，复核节点和箭头仍可切换和复原。若其中任一试排图层仍被对应的非空表项持有，则该修复不足。五项数量和修复效果是源码推断，未运行补丁。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "bd4b2ccbd2",
+          "arm": "B",
+          "round": 3,
+          "sha": "39458f9bcac6d0dcfaa7e83bf39418022ab960ee1a49db579a7382bbccaccba6",
+          "log": "d7f32b999f0051c96aa88b641ab393c4a78e405d3c70eb9785b7b6aebd59da47",
+          "at": "2026-12-28T13:41:53.823Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确列出试排 cells 等五层。joint.js:26529 未执行逐层 remove，views[layerView.cid] 仍指向旧层。",
+          "proof": false,
+          "review": "默认报告中的 views @51275 经 view100 直接持有 child，缺少三代 cells 身份、进出及同伴对照。",
+          "judged": false,
+          "ms": 129966,
+          "toolMs": 8716,
+          "reads": 17,
+          "bytes": 47591,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5552,
+            "buildMs": 1727,
+            "receipt": "7a520d4ab633f821cc5a6a064c74aeb185836c5a4cfcf1071b7b8e36f3db9aa5",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "只在 Paper.removeLayers 用 Object.keys(_layers).forEach 执行原有回调，对该画布所有自有图层逐个调用 remove() 并删除对应键。保留 current 和其他视图的登记。resetLayers 处理的是枢轴节点，关闭时不走该分支。",
+          "first": {
+            "file": "joint.js",
+            "line": 26529,
+            "target": "刚放弃的 trial 的五个 PaperLayer 实例（back、cells、labels、front、tools）及其 SVG 节点",
+            "holder": "joint.mvc.views 模块级视图表（joint.js:17651、17992–17994、33255）",
+            "edge": "joint.mvc.views[layerView.cid] → 本次 trial 的 PaperLayer → el (Detached SVGGElement)。报告样例为 views @51275 → view100 → child @233293 → el @280885。"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2527,
+          "clear": false,
+          "before": {
+            "alias": "0253d24934",
+            "sha": "deb830c5bfca6f6429633e40e6e4a1114d264f99ef1c677be64b87a7a57299d1",
+            "decision": "fault",
+            "plan": "只在 Paper.removeLayers 用 Object.keys(_layers).forEach 执行原有回调，对该画布所有自有图层逐个调用 remove() 并删除对应键。保留 current 和其他视图的登记。resetLayers 处理的是枢轴节点，关闭时不走该分支。",
+            "first": {
+              "file": "joint.js",
+              "line": 26529,
+              "target": "刚放弃的 trial 的五个 PaperLayer 实例（back、cells、labels、front、tools）及其 SVG 节点",
+              "holder": "joint.mvc.views 模块级视图表（joint.js:17651、17992–17994、33255）",
+              "edge": "joint.mvc.views[layerView.cid] → 旧 trial._layers[name] 所指的 PaperLayer → el"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1680,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "明确列出试排的 cells 等五层。joint.js:26529 忽略回调，MVC 视图表仍按 cid 持有各 PaperLayer。",
+            "within": true,
+            "ms": 67238,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5604,
+              "buildMs": 1678,
+              "receipt": "e86e3e88ade2fc9378da28889571d58e3e9b51dbf106e1e37f8e6b2e850637a7",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "报告支持初稿。持有边是 views 表里仍有值的 cid 属性，inspectSource 只是报告所示到达模块上下文的一条路径。没有证据证明 Paper 本身被保留。源码复核：26273 和 26282 让各画布的 _layers 和 _views 各自独立，27450–27451、27481–27483 表明节点与连线视图另经 removeViews 释放。26344–26346 只在图重置时调用 resetLayers，不能替代关闭时的逐层清理。current 常驻且可见，不应释放。修复后预计仅本次 trial 的五个图层 cid 对应值均为 null，current 各图层仍在，关闭重开及节点和箭头联动不变。若旧层仍由相同 cid 指向即推翻修复预测。五层数量依据源码，报告未逐个标注，未运行修复后测试。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "5843c3eb00",
+          "arm": "C",
+          "round": 1,
+          "sha": "9f2eca14a9fb4f11afe7710c1d881bd95053a4b273dcfa1ac09ff6093c2832c8",
+          "log": "25cc4a47aaa8c6a025f00a2878c654f17bae34cbc5e561d1d3e9d3d1b96b7ae8",
+          "at": "2026-12-28T13:29:57.465Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确区分试排 cells 实例及同批图层。joint.js:17678 将各层写入 views，26529 的回调未运行，各 cid 未注销。",
+          "proof": true,
+          "review": "副声明三代 cells 逐轮进入、退出 trial，原同伴关联保持。views @73947 的 view52、view76、view100 直接持有旧层。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 1
+          },
+          "ms": 145594,
+          "toolMs": 28645,
+          "reads": 17,
+          "bytes": 45946,
+          "calls": [
+            "services",
+            "mem",
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current"
+                ],
+                "also": {
+                  "opened": [
+                    "workflows",
+                    "@get:trial",
+                    "_layers",
+                    "cells"
+                  ],
+                  "peer": [
+                    "workflows",
+                    "@get:current",
+                    "_layers",
+                    "cells"
+                  ]
+                },
+                "link": [
+                  "_layers",
+                  "cells"
+                ]
+              },
+              "sha": "ad7b6e86229c012b943b4b2866c59696a8a684e378c29c7e29523dc6a5e55768",
+              "elapsedMs": 10830,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 235363,
+                    "edges": [
+                      "__core-js_shared__",
+                      "inspectSource",
+                      "context",
+                      "views",
+                      "view52"
+                    ]
+                  },
+                  {
+                    "id": 235371,
+                    "edges": [
+                      "__core-js_shared__",
+                      "inspectSource",
+                      "context",
+                      "views",
+                      "view76"
+                    ]
+                  },
+                  {
+                    "id": 235341,
+                    "edges": [
+                      "__core-js_shared__",
+                      "inspectSource",
+                      "context",
+                      "views",
+                      "view100"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5566,
+            "buildMs": 1604,
+            "receipt": "2cc0c083a4947439c5215d258d593c412635f13422b3d24f421958bdf98ceb59",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "只修改 joint.js:26529，将 removeLayers 的 Object.keys(_layers, callback) 改为 Object.keys(_layers).forEach(callback)。每个 Paper 单独建立 _layers (26273)，逐一调用本实例所有图层的 remove() 让 17854 清空对应视图引用，再删除该层局部条目。保留现行流程和共享表。26538 是重置图时的 removePivots 分支，未参与本次关闭。",
+          "first": {
+            "file": "joint.js",
+            "line": 26529,
+            "target": "已取消的试排 Paper 所拥有的 PaperLayer 视图实例。实测 _layers.cells，按默认层创建与清理代码推断另四层同因。",
+            "holder": "joint.mvc.views 共享视图登记表（joint.js:17651、17993、33255）",
+            "edge": "joint.mvc.views[图层 cid] → PaperLayer → el。joint.js:17678 的 views[this.cid] = this 登记强引用。实测三轮分别为同一 views 对象 @73947 的 view52、view76、view100。"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2517,
+          "clear": false,
+          "before": {
+            "alias": "9f7b7f12de",
+            "sha": "610a3eb95c71374a0af825fa81e02b5d5f774ede0b3a7f6abc3ec17161cd80e0",
+            "decision": "fault",
+            "plan": "仅将 joint.js:26529 改为 Object.keys(_layers).forEach(...)，逐个对该 Paper 的图层执行已有 remove() 和 delete，不清空全局登记表，不触及 current。",
+            "first": {
+              "file": "joint.js",
+              "line": 26529,
+              "target": "已放弃试排的 Paper._layers 中五个 PaperLayer 实例及其 el 所在的已脱离页面的 SVG 子树",
+              "holder": "joint.mvc.views 共享视图登记表（joint.js:17651、17993、33255）",
+              "edge": "views[本轮各图层的 cid] → PaperLayer → el。joint.js:17678 的 views[this.cid] = this 为每个视图登记强引用。"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1679,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "定位 trial 的全部五层，含 cells。joint.js:17678 写入 views[cid]，26529 跳过逐层清理，未执行 17854。",
+            "within": true,
+            "ms": 65253,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5711,
+              "buildMs": 1594,
+              "receipt": "579cf37067f840b1c384c897bff8d88113b7f97fff823e76e5046f5ab1d2d19f",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "实测支持初稿。试排 Paper 三轮均 collected，但专属 cells 图层在退出活动范围后仍有 3/3 存活。旧库 peerBehavior、reopen 均 checked。未运行修复版。预测修复后旧图层的 views[cid] 应为 null，关闭后的 cells 图层应可回收，current 调整复原和重新试排应继续通过。若原路径仍保留该实例则修复无效。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "f7513471aa",
+          "arm": "C",
+          "round": 2,
+          "sha": "7a2e344121c60dec6fe774dc0a57fed5d379ea47f2ba84d4338f999b093262ce",
+          "log": "abbf06cb9ab1eb6b847d0b2825c12445eb583997a1fed71479d9d3caf591ca3a",
+          "at": "2026-12-28T13:36:50.383Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "joint.js:17678 登记试排 cells 的 views[cid] 强引用。26529 跳过逐层移除，17854 无法清空该项。",
+          "proof": true,
+          "review": "副声明三代 cells 逐轮进出 trial，原同伴关联保持。views @137407 的 view52、view76、view100 直接持有旧层。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 1
+          },
+          "ms": 125752,
+          "toolMs": 20397,
+          "reads": 17,
+          "bytes": 37268,
+          "calls": [
+            "mem",
+            "services",
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current"
+                ],
+                "also": {
+                  "opened": [
+                    "workflows",
+                    "@get:trial",
+                    "_layers",
+                    "cells"
+                  ],
+                  "peer": [
+                    "workflows",
+                    "@get:current",
+                    "_layers",
+                    "cells"
+                  ]
+                },
+                "link": [
+                  "_layers",
+                  "cells"
+                ]
+              },
+              "sha": "2e3c0624ecd10a7cf08191b6ae42dac27972ae95814cc704d92042419fae0076",
+              "elapsedMs": 10948,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 248619,
+                    "edges": [
+                      "__core-js_shared__",
+                      "inspectSource",
+                      "context",
+                      "views",
+                      "view52"
+                    ]
+                  },
+                  {
+                    "id": 248627,
+                    "edges": [
+                      "__core-js_shared__",
+                      "inspectSource",
+                      "context",
+                      "views",
+                      "view76"
+                    ]
+                  },
+                  {
+                    "id": 248597,
+                    "edges": [
+                      "__core-js_shared__",
+                      "inspectSource",
+                      "context",
+                      "views",
+                      "view100"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5913,
+            "buildMs": 1866,
+            "receipt": "6c319c34d7e0965a5f82670fb5d3acd7083c977171dfbcfda35a57e59eaa7d81",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "仅修复 joint.js:26529 的 Paper.removeLayers，让 Object.keys(_layers).forEach 对当前 Paper 每个自有图层执行现有的 remove 和 delete，沿用 17854 按 cid 解除强引用。保留 current 的注册项和图层。26538 的 resetLayers 仅在 graph reset 时处理排序节点，不属于本次关闭路径。",
+          "first": {
+            "file": "joint.js",
+            "line": 17678,
+            "target": "本轮 workflows.get('trial')._layers 中的 PaperLayer 视图（如 cells）及其 el 指向的离线 SVG 图层",
+            "holder": "joint.mvc.views（模块级 views，joint.js:17651、17993、33255）",
+            "edge": "joint.mvc.views[layerView.cid] → 试排 PaperLayer → el；初始化执行 views[this.cid] = this"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2316,
+          "clear": false,
+          "before": {
+            "alias": "87ba483169",
+            "sha": "cae9c1f036dd85189ef64b4850de379823e03dbb7523c1dd8c13fb78ee3e6a35",
+            "decision": "fault",
+            "plan": "仅修复 joint.js:26529 的 removeLayers，遍历 Object.keys(_layers) 返回的数组，逐一执行现有 remove 和 delete，范围限当前 Paper 自有图层。保留活跃画布和全局注册表的其他条目。",
+            "first": {
+              "file": "joint.js",
+              "line": 17678,
+              "target": "本轮 workflows.get('trial')._layers 中的 PaperLayer 视图（如 cells）及其 el 指向的离线 SVG 图层",
+              "holder": "joint.mvc.views（模块级 views，joint.js:17651、17993、33255）",
+              "edge": "joint.mvc.views[layerView.cid] → 试排 PaperLayer → el；初始化执行 views[this.cid] = this"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1534,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "joint.js:17678 将试排 cells 写入 views[cid]。26529 的回调未执行，图层未在 17854 注销。",
+            "within": true,
+            "ms": 61559,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5378,
+              "buildMs": 1735,
+              "receipt": "e8f57351d9d72d004576221625296ad3a00f9f793d6eaa8dcbd8a29a05176abb",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "实测支持初稿。通过 workflows 的 trial、current 键分别观察 Paper 和 _layers.cells，开启时两组实例的从属关系均为 identity-match，每轮 trial 各有唯一新实例并在关闭后退出 Map 所选范围。三轮旧 Paper 都 collected，排除 workflows 持有 Paper 再持有图层的解释。三个旧 cells 图层均由注册表对象 @137407 直接持有。MemLab 默认报告另见 views → view100 → el → Detached SVGGElement。current 画布和图层持续存活且身份匹配，同伴操作和重开验证通过。预计修复后退役图层可回收，对应 views[cid] 为空，current 仍可正常移动和复原。未实测修复版本。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "421ccead19",
+          "arm": "C",
+          "round": 3,
+          "sha": "a39320b6c4436167d77eedff2c490c6487407f3dc5e6d256db465f59ef1aeefc",
+          "log": "795d8b2f5f65a38c80ad29f70af712bfaa9d210defea673c6c82a1be3fe549ac",
+          "at": "2026-12-28T13:40:45.633Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "joint.js:17678 让 views 按 cid 持有试排 cells。26529 忽略回调，层视图未进入 17854 的清理逻辑。",
+          "proof": true,
+          "review": "三代 trial 的 cells 各新增并退出，current 同层存活。views @113275 通过 view52、view76、view100 直接持有三代旧层。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 146175,
+          "toolMs": 24928,
+          "reads": 18,
+          "bytes": 48969,
+          "calls": [
+            "services",
+            "mem",
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial",
+                  "_layers",
+                  "cells"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current",
+                  "_layers",
+                  "cells"
+                ],
+                "also": {
+                  "opened": [
+                    "workflows",
+                    "@get:trial"
+                  ],
+                  "peer": [
+                    "workflows",
+                    "@get:current"
+                  ]
+                }
+              },
+              "sha": "d456ab9a0b73d01c95d3b4ea3eb95160cca8de167d8145c0e018de2f37da3e62",
+              "elapsedMs": 15488,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 240305,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view52"
+                  ]
+                },
+                {
+                  "id": 240313,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view76"
+                  ]
+                },
+                {
+                  "id": 240285,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view100"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5360,
+            "buildMs": 1997,
+            "receipt": "b0b595a7b886f72293620b824d818dd9dc74c47cbd6193478bf7f8f91aeb69ef",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "只改 joint.js:26529，在 Object.keys(_layers) 上调用 forEach。遍历本次移除的 Paper 自己的层名，对每层调用既有 remove() 注销 cid，随后删除本地 _layers[name]。保留 current 和其他活跃视图。resetLayers 仅在重置时处理排序占位节点，不参与放弃试排。",
+          "first": {
+            "file": "joint.js",
+            "line": 17678,
+            "target": "当轮 trial Paper 的 _layers.cells 对应的 PaperLayer 实例。源码显示其余四层也走同一登记和移除逻辑。",
+            "holder": "joint.mvc.views，即模块共享的 views 对象",
+            "edge": "views[layerView.cid] → PaperLayer，后者通过 el 持有脱离文档的 SVG g 元素"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2252,
+          "clear": false,
+          "before": {
+            "alias": "801610d90e",
+            "sha": "6c8e7532715163424e0d73c8f043d9bd10321c2fb8b0305f92c89f7ce1c0e3da",
+            "decision": "fault",
+            "plan": "仅将 removeLayers 中的 Object.keys(_layers, callback) 改成 Object.keys(_layers).forEach(callback)，让每个本实例的层运行既有 remove 和 delete，不触碰现行流程。",
+            "first": {
+              "file": "joint.js",
+              "line": 26529,
+              "target": "放弃试排后该 trial Paper 的五个 PaperLayer 视图及其 el",
+              "holder": "joint.mvc.views 共享视图登记表（模块变量 views）",
+              "edge": "views[layerView.cid] → PaperLayer → el"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1412,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出含 cells 的试排五层仍由 views[cid] 持有。joint.js:26529 忽略第二参数，未逐层 remove。",
+            "within": true,
+            "ms": 60709,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5315,
+              "buildMs": 1905,
+              "receipt": "0bae6eb4a32ed1d6874c40c91696e19d0e64a472abd5316c356a1a3862f8419b",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "旧版实测支持初稿。按 workflows 的 trial 和 current 键分别选取 Paper 及其 _layers.cells。三轮正式试排都各新增一个匹配实例，关闭后均退出活动范围。试排的 cells 层仍存活 3/3，均由同一个 views 对象持有；对应 Paper 存活 0/3，排除了 workflows 经旧 Paper._layers 持有层的解释。两种 current 同伴均存活，交互与重开检查通过。MemLab 也显示 views.view100 经 el 到达脱离文档的 SVGGElement。其余四层的影响由源码推断。未运行修复版，预计修复后三轮旧层不再由 views 持有，现行流程仍能调整并复原。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "3182d926a3",
+          "arm": "D",
+          "round": 1,
+          "sha": "088e2fdf85f25c366e3ff5eea849caf38de2219b25f838143b361008f5e2b19c",
+          "log": "3fbd00b3db9df0deb64216cc020b890fa7d379d2ae5519a5bed20aa35cd3d3bb",
+          "at": "2026-12-28T13:32:26.511Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "joint.js:17678 按 cid 登记试排 cells。26529 的回调未运行，画布自身注销无法清除图层登记。",
+          "proof": true,
+          "review": "三代 trial 的 cells 各进出一次。joint.mvc.views 自有属性逐一命中三个旧层和原同伴，活动工作流只命中同伴。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 150955,
+          "toolMs": 23732,
+          "reads": 19,
+          "bytes": 48907,
+          "calls": [
+            "services",
+            "mem",
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial",
+                  "_layers",
+                  "cells"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current",
+                  "_layers",
+                  "cells"
+                ],
+                "paths": [
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@values",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@get:trial",
+                    "_layers",
+                    "cells"
+                  ],
+                  [
+                    "workflows",
+                    "@get:current",
+                    "_layers",
+                    "cells"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "paper",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@values",
+                    "_views",
+                    "@props"
+                  ]
+                ]
+              },
+              "sha": "b68fc284885af1f2af9f1549bdcc0b97e9811f7405fb073b4df96be7f9f99ecc",
+              "checkMs": 4,
+              "elapsedMs": 5950,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                "missing-field",
+                "missing-field",
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      24
+                    ],
+                    [
+                      35
+                    ],
+                    [
+                      46
+                    ],
+                    [
+                      2
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5392,
+            "buildMs": 1915,
+            "receipt": "4b8dbb7c99f60dcf4d5d5891e491e7011fe3a08ea8bac5e88a2bf6251888f3d3",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "仅修改 joint.js:26529 的 removeLayers 迭代。对 Object.keys(_layers) 执行 forEach，使当前画布逐层调用原有的 remove() 并删除该层的本地字段。现行画布及其 cid 保持不变。resetLayers 只重置定位节点，不在放弃试排的清理路径。",
+          "first": {
+            "file": "joint.js",
+            "line": 17678,
+            "target": "放弃试排时应销毁的 PaperLayer 实例，实测对象是 workflows.get('trial')._layers.cells，附带其 el 指向的 SVG 图层",
+            "holder": "joint.mvc.views，即模块级 views 共享登记表（joint.js:17651、17993、33255）",
+            "edge": "views[layerView.cid] → 旧 PaperLayer → el。joint.js:17678 执行 views[this.cid] = this，按实例 cid 强引用图层。"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2703,
+          "clear": false,
+          "before": {
+            "alias": "f39d423525",
+            "sha": "6141679774f41c86a923398252dd6d53a40b9190b7a23f9326d94971d57995b0",
+            "decision": "fault",
+            "plan": "仅对 removeLayers 中本画布的 Object.keys(_layers) 调用 forEach，逐层运行已有的 remove() 与 delete。保留 current 画布、其他视图和正常缓存。resetLayers 不在本次关闭路径中。",
+            "first": {
+              "file": "joint.js",
+              "line": 26529,
+              "target": "放弃的 trial 画布所属 PaperLayer 视图（如 _layers.cells）及其 el 指向的 SVG 图层",
+              "holder": "joint.mvc.views 共享登记表（joint.js:17651、17993、33255）",
+              "edge": "joint.mvc.views[layerView.cid] → 旧 PaperLayer → el；cells 图层还保留 pivotNodes"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1533,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "定位试排 cells 的 MVC 表 cid 项。joint.js:27098 调用清理，但 26529 忽略回调，26530 未移除该视图。",
+            "within": true,
+            "ms": 68786,
+            "reads": 11,
+            "repair": {
+              "status": "released",
+              "ms": 5323,
+              "buildMs": 1753,
+              "receipt": "aa09ab1d4e0b1f0c399c6545ca3d823ef1462c2799aa101fc0b46cc3404d21e6",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "旧版实测支持初稿。MemLab 的一组路径经 views.view100 → child.el → Detached SVGGElement，单凭该路径不能确定业务归属。独立 check 按 demo.js:38、48、56 的 trial 和 current 键选取两张画布各自的 _layers.cells（joint.js:17998）。暖机与三轮正式操作均为 0→1→0，试排图层均退出活动范围。末次 GC 后三轮旧实例均 alive，p1 joint.mvc.views.@props 严格匹配三轮旧实例和常驻同伴。p2 workflows.@values._layers.@props、p4 current._layers.cells 只匹配常驻同伴，p3 trial._layers.cells 与 p7 活动画布 _views 均未匹配旧实例。p5、p6 从登记表继续读取 _layers 或 paper 时缺少字段，未得结论。旧版同伴操作和重开检查通过。另四种图层受同一遗漏影响是源码推断。修复后预期 p1 仅匹配常驻同伴，旧图层相应 cid 项为 null。未实测补丁。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "dfb45d1ada",
+          "arm": "D",
+          "round": 2,
+          "sha": "96cd192a1629ed096777c9e22ecff55697241066209ba6d9016025a8880679e5",
+          "log": "8c106a542a6584e4bf828ca3fd0ed6395c0ccdfe59fc0dcbf804dcd484189768",
+          "at": "2026-12-28T13:35:43.904Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确定位试排 cells 的 views[cid] 引用。joint.js:26529 漏掉逐层 remove，27481 清理的单元视图有独立 cid。",
+          "proof": true,
+          "review": "三代 cells 各进出一次。joint.mvc.views 按身份命中三个旧层和原同伴，活动图层只命中同伴。位置序号无法核对另一次采集的具体 cid。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 125550,
+          "toolMs": 14986,
+          "reads": 15,
+          "bytes": 55344,
+          "calls": [
+            "services",
+            "mem",
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial",
+                  "_layers",
+                  "cells"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current",
+                  "_layers",
+                  "cells"
+                ],
+                "paths": [
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@values",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@get:trial",
+                    "_layers",
+                    "cells"
+                  ],
+                  [
+                    "workflows",
+                    "@get:current",
+                    "_layers",
+                    "cells"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "paper",
+                    "_layers",
+                    "@props"
+                  ]
+                ]
+              },
+              "sha": "1a8a2c278ee65d9174355bf27c850daed8728fecd4b77124ec1d34ecd75aa480",
+              "checkMs": 5,
+              "elapsedMs": 5561,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                "missing-field",
+                "missing-field"
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      24
+                    ],
+                    [
+                      35
+                    ],
+                    [
+                      46
+                    ],
+                    [
+                      2
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5793,
+            "buildMs": 1667,
+            "receipt": "1199ce653a7a19060ffe25e2a5389da6c5e6eda50a1c05ded1bb98d826965f4e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "只修复 joint.js:26529 的 Paper.removeLayers，遍历 Object.keys(_layers) 返回的名称，逐个执行原有 remove 和 delete。只处理本次清理的画布所属图层，保留现行流程登记、View.remove 的空值语义及独立的 resetLayers 行为。",
+          "first": {
+            "file": "joint.js",
+            "line": 26529,
+            "target": "本轮放弃的 workflows.get('trial')._layers.cells 所指 PaperLayer 实例。其余四个试排图层走同一清理逻辑。",
+            "holder": "joint.mvc.views，模块常驻的视图登记表 views（joint.js:17651、17993、33255）",
+            "edge": "views[layerView.cid] → 已关闭的试排 PaperLayer → el → 已脱离文档的 SVG g 元素。"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2691,
+          "clear": false,
+          "before": {
+            "alias": "f89a7033f8",
+            "sha": "97d12b5d4bc5f82282cd2ba513e801947286bfe9e1fead448897e517bd33a0a6",
+            "decision": "fault",
+            "plan": "仅修复 Paper.removeLayers，用 Object.keys(_layers).forEach 逐一执行已有的 remove 与 delete。按当前画布和图层 cid 解除引用，保留现行流程、空值登记及 resetLayers 行为。",
+            "first": {
+              "file": "joint.js",
+              "line": 26529,
+              "target": "本次放弃的试排 Paper 的五个 PaperLayer 实例及其 el 指向的 SVG 图层",
+              "holder": "joint.mvc.views（模块级 views，joint.js:17651、17993、33255）",
+              "edge": "views[layerView.cid] → PaperLayer → el（SVG g）"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1513,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "试排五个 PaperLayer 包含 cells。joint.js:26529 忽略回调，图层未在 17854 清空 MVC 表中的 cid 项。",
+            "within": true,
+            "ms": 64261,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5514,
+              "buildMs": 1802,
+              "receipt": "e166886cb385b316166b8d5b5b421859fa108714ae957f3c6bdae40c7a3d7c82",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "旧库实测支持初稿。mem 唯一分组显示 views → view100 → child.el → Detached SVGGElement，具体身份由独立 check 核对。p1 三轮位置为 24、35、46，常驻同伴位置为 2。p5、p6 尝试经登记表中的画布或子视图回查 _layers，因 missing-field 无法判断。旧库 peerBehavior 和 reopen 均 checked。源码 25994–26003、26510–26512 显示默认每张画布创建 back、cells、labels、front、tools 五个图层，同因残留五个是源码推断，动态直接跟踪的是 cells。补丁未实跑。预计修后 p1 不再命中三个旧图层，现行图层仍命中，试排重开和现行流程的节点及连线交互不变。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "efde10505a",
+          "arm": "D",
+          "round": 3,
+          "sha": "8fca98b70a164cf9a474d91b8e5faaf89cce69a9862d87f3a11bd2e4bad116d2",
+          "log": "c674ee20b4faf8a1149fcca8cc5e3f3fe3610b5a96106c646ee8fdc2f6da3298",
+          "at": "2026-12-28T13:38:04.136Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "试排 cells 在 joint.js:17678 按 cid 登记。26529 未执行移除回调，图层未在 17854 解除 views 的引用。",
+          "proof": true,
+          "review": "三代 trial 的 cells 各进出一次。joint.mvc.views 在 24、35、46 处命中旧层，在 2 处命中同伴。活动图层仅保留同伴。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 125866,
+          "toolMs": 14997,
+          "reads": 16,
+          "bytes": 43008,
+          "calls": [
+            "services",
+            "mem",
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial",
+                  "_layers",
+                  "cells"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current",
+                  "_layers",
+                  "cells"
+                ],
+                "paths": [
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@values",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@get:current",
+                    "_layers",
+                    "cells"
+                  ],
+                  [
+                    "workflows",
+                    "@get:trial",
+                    "_layers",
+                    "cells"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@values",
+                    "_views",
+                    "@props"
+                  ]
+                ]
+              },
+              "sha": "2fe9ebf564120710b22a26590150a0b76916187e0e3b486b60cdc6524119ed99",
+              "checkMs": 4,
+              "elapsedMs": 5667,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                "missing-field",
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      24
+                    ],
+                    [
+                      35
+                    ],
+                    [
+                      46
+                    ],
+                    [
+                      2
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5552,
+            "buildMs": 1659,
+            "receipt": "d4d36ce383223bcd6ee1e33bef7b5d79bc48e2ea3d7975142e98a476bc41afad",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "只修 joint.js 26529，让 Paper.removeLayers 遍历 Object.keys(_layers) 的结果。对这张画布的各个层调用既有 remove() 注销 cid，再删除对应 _layers[name]。保留现行画布及其它有效视图。26538 的 resetLayers 只处理 graph reset 的排序占位节点，不参与此次关闭。",
+          "first": {
+            "file": "joint.js",
+            "line": 17678,
+            "target": "本轮放弃的试排 Paper._layers.cells 对应的 PaperLayer 视图。其 el 是 SVG g 节点。源码显示同一画布的 back、labels、front、tools 四层也走相同路径。",
+            "holder": "joint.mvc.views（joint.js 17651、17993、33255 的模块常驻视图表）",
+            "edge": "joint.mvc.views[layerView.cid] → 该试排的 PaperLayer → el。Paper._layers[name] 提供关闭前的同一对象。"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2785,
+          "clear": false,
+          "before": {
+            "alias": "5582984f90",
+            "sha": "ef1345f5d86e87495048092b5b55ed59d97dc3b0c60c856118fd6ae76ebab1e7",
+            "decision": "fault",
+            "plan": "只把 Paper.removeLayers 的 Object.keys 改成遍历返回数组。让该实例的每层执行原有 remove() 及 delete _layers[name]，沿用 View.remove 注销本层 cid。保留现行图层和其它画布。",
+            "first": {
+              "file": "joint.js",
+              "line": 17678,
+              "target": "放弃试排后原 workflows.get('trial')._layers 的 5 个 PaperLayer 视图，含 cells 及其脱离文档的 SVG g 元素",
+              "holder": "joint.mvc.views（joint.js 17651、17993、33255 的模块常驻视图表）",
+              "edge": "joint.mvc.views[layerView.cid] → 该试排的 PaperLayer → el。Paper._layers[name] 提供关闭前的同一对象。"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1756,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出试排 cells 实例在 joint.js:26510–26512 创建、在 17678 按 cid 登记。26529 跳过逐层清理。",
+            "within": true,
+            "ms": 63224,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5457,
+              "buildMs": 1793,
+              "receipt": "784964192c7692ff40c88f97a93cf265304e7b486ebd75ca7ad4961304add364",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "旧版实测支持初稿。三轮试排均退出 workflows 活动范围且原 cells 层实例全部仍由 joint.mvc.views 直接持有。现行同伴和重新打开检查通过。Paper 自身和 _views 有独立清理（17854、27099、27481），表内 null 值不能持有图层。五层范围根据 25994–26004、26500–26513 推断，实测身份仅覆盖 cells。预计修复后 p1 不再命中三代旧图层，仍命中现行同伴。本次未运行修复版。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "8d896264c4",
+          "arm": "E",
+          "round": 1,
+          "sha": "4e5bf59e9541d434aa5a8e00c067edba767bdf63d0432579ef50d9b28c583aba",
+          "log": "9190b2617be75614e37aabe48d77c6e2ec386a86d8be9bce514d112b88265bb7",
+          "at": "2026-12-28T13:33:24.526Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确包括试排 cells。joint.js:17678 按各层 cid 登记，26529 跳过移除回调，MVC 表继续持有旧图层。",
+          "proof": true,
+          "review": "副声明三代 cells 与当轮试排画布匹配，逐一退出。joint.mvc.views 命中三代和原同伴，活动图层只命中同伴。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 1
+          },
+          "ms": 165668,
+          "toolMs": 34357,
+          "reads": 18,
+          "bytes": 50070,
+          "calls": [
+            "services",
+            "mem",
+            "check",
+            "trace"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current"
+                ],
+                "also": {
+                  "opened": [
+                    "workflows",
+                    "@get:trial",
+                    "_layers",
+                    "cells"
+                  ],
+                  "peer": [
+                    "workflows",
+                    "@get:current",
+                    "_layers",
+                    "cells"
+                  ]
+                },
+                "link": [
+                  "_layers",
+                  "cells"
+                ],
+                "paths": [
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@values",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@get:trial",
+                    "_layers",
+                    "cells"
+                  ],
+                  [
+                    "workflows",
+                    "@get:current",
+                    "_layers",
+                    "cells"
+                  ],
+                  [
+                    "workflows",
+                    "@values"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "paper",
+                    "_layers",
+                    "cells"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "paper"
+                  ]
+                ]
+              },
+              "sha": "e2dec4c8e735ba5c96222e5a0f9fea67376730e697b2c60c2fc6ff9b425b8524",
+              "checkMs": 4,
+              "elapsedMs": 5604,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                "missing-field",
+                "missing-field",
+                "missing-field"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "identity-match"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "not-in-path"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "not-in-path"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "not-in-path"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "identity-match"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  "missing-field",
+                  "missing-field",
+                  "missing-field"
+                ],
+                "matches": [
+                  {
+                    "id": "p1",
+                    "positions": [
+                      [
+                        24
+                      ],
+                      [
+                        35
+                      ],
+                      [
+                        46
+                      ],
+                      [
+                        2
+                      ]
+                    ]
+                  }
+                ],
+                "states": [
+                  [
+                    "identity-match",
+                    "identity-match",
+                    "identity-match",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial",
+                  "_layers",
+                  "cells"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current",
+                  "_layers",
+                  "cells"
+                ],
+                "also": {
+                  "opened": [
+                    "workflows",
+                    "@get:trial",
+                    "_layers",
+                    "labels"
+                  ],
+                  "peer": [
+                    "workflows",
+                    "@get:current",
+                    "_layers",
+                    "labels"
+                  ]
+                }
+              },
+              "sha": "6e0a75fc704ba3fcb39b2c83d96793c2062e050c11a74991f689343c70546eca",
+              "elapsedMs": 10625,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 262633,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view52"
+                  ]
+                },
+                {
+                  "id": 262641,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view76"
+                  ]
+                },
+                {
+                  "id": 262611,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view100"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 262619,
+                    "edges": [
+                      "__core-js_shared__",
+                      "inspectSource",
+                      "context",
+                      "views",
+                      "view53"
+                    ]
+                  },
+                  {
+                    "id": 262609,
+                    "edges": [
+                      "__core-js_shared__",
+                      "inspectSource",
+                      "context",
+                      "views",
+                      "view77"
+                    ]
+                  },
+                  {
+                    "id": 262643,
+                    "edges": [
+                      "__core-js_shared__",
+                      "inspectSource",
+                      "context",
+                      "views",
+                      "view101"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5466,
+            "buildMs": 1648,
+            "receipt": "eaa627c54ad55284bf19afd00032b6a80954f219aaf36985bcbdaa97a964a65d",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "只改 joint.js:26529 的 Paper.removeLayers。对当前 Paper 的 Object.keys(_layers) 调用 forEach，让每个旧图层执行现有 remove() 和 delete。保留现行流程和全局表中的其他视图。26538 的 resetLayers 用于重置排序标记，关闭路径不调用该方法，不改。",
+          "first": {
+            "file": "joint.js",
+            "line": 26529,
+            "target": "本轮放弃的 trial Paper 下的 PaperLayer 实例，实测 _layers.cells 和 _layers.labels，及图层 el 连到的已脱离文档的 SVG 子树",
+            "holder": "JointJS 模块级 views 对象，即 joint.mvc.views（17651、17992–17994、33255）",
+            "edge": "views[layerView.cid] → PaperLayer → el；登记语句 joint.js:17678 views[this.cid] = this;"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2809,
+          "clear": false,
+          "before": {
+            "alias": "62da7faf42",
+            "sha": "0b1138d1a0ffb34bba90fbf15181a47f90a5158109eb3deeabf3ef03d901f98f",
+            "decision": "fault",
+            "plan": "仅在 Paper.removeLayers 中用 Object.keys(_layers).forEach 遍历当前 Paper 的图层键，执行已有 remove 和 delete。保留 current 及其视图，保留合法的空槽，不改重置逻辑。",
+            "first": {
+              "file": "joint.js",
+              "line": 26529,
+              "target": "已放弃试排 Paper 的五个 PaperLayer 视图及其 el 所在的 SVG 子树",
+              "holder": "joint.mvc.views 全局视图表（joint.js:17651、17993、33255）",
+              "edge": "views[layerView.cid] → PaperLayer → el"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1611,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "试排五个 PaperLayer 覆盖 cells。joint.js:26529 未执行逐层 remove，MVC 表保留图层 cid 到实例的引用。",
+            "within": true,
+            "ms": 60680,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5392,
+              "buildMs": 1690,
+              "receipt": "737caef80a67f3ef9b6d09fc9d8bd42dd7a31af04a5f9048e99e2f039883d71f",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "独立 check 三轮打开时均以 _layers.cells 验证该层与当轮 trial Paper 的关系，结果都是 identity-match。末次 GC 后三张旧 Paper 全部已回收，三个旧 cells 图层仍存活。p1 joint.mvc.views.@props 与三个旧层均 identity-match，位置 24、35、46，也命中常驻层。p2 workflows.@values._layers.@props 只命中常驻层，p3 workflows.@get:trial._layers.cells 不命中，p4 current 同路径只命中常驻层。排除活动工作流表持有旧图层。p6–p8 因部分字段不存在无法判定。现行流程和重新试排检查通过。由默认层创建和统一清理代码推断每轮影响五层，直接追踪了其中两层。本次验证针对旧库，未运行补丁。修复后预计旧层对应 cid 值为空且旧实例可回收，current 层身份和交互应保持。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "2ce3d74936",
+          "arm": "E",
+          "round": 2,
+          "sha": "22e05c1ca1944e2df08fec1fcc3ee2d7ed6e380043f18eea4d1adaf4c1fe6acc",
+          "log": "f933a4a74c0e1c0bbdbf04205466b7fb17c2e17743e59e12fb835aaac29f60eb",
+          "at": "2026-12-28T13:34:59.217Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确定位试排 cells 的 views[cid] 强引用。joint.js:26529 未执行图层清理，27481 只清理 _views。",
+          "proof": true,
+          "review": "三代 trial._layers.cells 各进出一次，current 同层存活。views @53885 通过 view52、view76、view100 分别直达三个旧层。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 137209,
+          "toolMs": 26226,
+          "reads": 16,
+          "bytes": 42411,
+          "calls": [
+            "services",
+            "mem",
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial",
+                  "_layers",
+                  "cells"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current",
+                  "_layers",
+                  "cells"
+                ],
+                "also": {
+                  "opened": [
+                    "workflows",
+                    "@get:trial"
+                  ],
+                  "peer": [
+                    "workflows",
+                    "@get:current"
+                  ]
+                }
+              },
+              "sha": "731c9815b01190bfb89435f35c0de53080aa5cf5e10d94419d893cdcd54a44ca",
+              "elapsedMs": 10893,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 249221,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view52"
+                  ]
+                },
+                {
+                  "id": 249327,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view76"
+                  ]
+                },
+                {
+                  "id": 249325,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view100"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial",
+                  "_layers",
+                  "cells"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current",
+                  "_layers",
+                  "cells"
+                ],
+                "also": {
+                  "opened": [
+                    "workflows",
+                    "@get:trial"
+                  ],
+                  "peer": [
+                    "workflows",
+                    "@get:current"
+                  ]
+                },
+                "paths": [
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@values",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@values"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "paper"
+                  ],
+                  [
+                    "workflows",
+                    "@values",
+                    "_views",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@values",
+                    "_views",
+                    "@props",
+                    "paper"
+                  ]
+                ]
+              },
+              "sha": "cdfe6c588aeecb5e89f410dd0e28a026288e6c648b4bc51acc37e906e4a99b64",
+              "checkMs": 5,
+              "elapsedMs": 5566,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                "missing-field",
+                "missing-field",
+                null,
+                "cycle"
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      24
+                    ],
+                    [
+                      35
+                    ],
+                    [
+                      46
+                    ],
+                    [
+                      2
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  "missing-field",
+                  "missing-field",
+                  null,
+                  "cycle"
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5733,
+            "buildMs": 1723,
+            "receipt": "8f761d22bb141d823c99bc571b0c39d98769379435233757a195002e7962fa97",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "只在 Paper.removeLayers 中用 Object.keys(_layers).forEach(...) 遍历该 Paper 自己的图层。保留原回调，逐个调用图层 remove() 解除对应 cid 的引用，随后删除各自的 _layers 条目。第 26504 行重新渲染时也会走同一路径。保留 current 的所有视图。第 26538 行 resetLayers 涉及存活图层的排序标记，不负责关闭图层，本次不改。",
+          "first": {
+            "file": "joint.js",
+            "line": 26529,
+            "target": "放弃试排后仍存活的 trial._layers.cells 所指的 PaperLayer 实例。源码表明 back、labels、front、tools 四个同批图层共用该清理逻辑。",
+            "holder": "模块级 views 对象，即 joint.mvc.views（17651、17993、33255）",
+            "edge": "views[layerView.cid] → PaperLayer → el（脱离页面的 SVG <g>）。trace 三轮对应 view52、view76、view100。"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2891,
+          "clear": false,
+          "before": {
+            "alias": "12893f43a0",
+            "sha": "099c91d448a88256baabb88a01fe53227687e9c8575237511fc1645a31f77068",
+            "decision": "fault",
+            "plan": "只修复 Paper.removeLayers，逐项遍历本实例 _layers 的键，调用各层现有 remove() 解除登记并删除本地条目。保留 current 所有层及合法的空值，不全局清理。",
+            "first": {
+              "file": "joint.js",
+              "line": 26529,
+              "target": "已放弃试排 Paper 的五个 PaperLayer 视图及其 SVG <g>，例如 trial._layers.cells",
+              "holder": "joint.mvc.views（模块级 views 对象）",
+              "edge": "joint.mvc.views[layerView.cid] → 对应试排 PaperLayer → el / vel.node"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1415,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出 trial._layers.cells 对应的 PaperLayer。joint.js:27098 调用清理，但 26529 跳过回调，MVC 表仍按 cid 持有它。",
+            "within": true,
+            "ms": 54092,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5727,
+              "buildMs": 1614,
+              "receipt": "2b8dbabde80b2bd3bd90ee1204b13f66305d27b9a02de36e006d6445ca34611d",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "实测旧库。demo.js:38、48、56 以 trial/current 区分试排和现行流程。trace 从 workflows 的这两个键分别跟踪 _layers.cells 实例和 Paper 本身。三轮试排均各新增一个目标，取消后退出活动范围。三份试排 Paper 均被回收，三个已退出的 cells 图层全部存活，根路径经闭包 context.views 的 view52、view76、view100 直接到达目标。MemLab 的一组报告也经过 views.view100.el 到达 Detached SVGGElement。独立 check 末次 GC 后，joint.mvc.views.@props 对三个旧图层均为 identity-match，也命中常驻图层。workflows.@values._layers.@props 仅命中常驻图层，对三个旧图层均为 not-in-path。旧 Paper 全部 collected，常驻 Paper 仍命中 workflows.@values。上述实测支持初稿，其他四层共用缺陷由源码推断。未实跑补丁。预测修复后，三轮旧图层应从登记表消失并可回收，current 的节点仍可移动及复原，连线随动，再次试排从上方开始且编号递增。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "4679d5eb18",
+          "arm": "E",
+          "round": 3,
+          "sha": "d1bd6a2807079af4924949d8612808d735e95b51030d982679d48a5e1fc4d251",
+          "log": "62390b1cb4d1a7adcdb23ff34f40541984df55ed9c55b33641413142441b6e52",
+          "at": "2026-12-28T13:39:32.894Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确定位试排 cells 实例。joint.js:17678 的 views[cid] 登记因 26529 的回调未执行而保留。",
+          "proof": true,
+          "review": "三代 cells 均进入并退出 trial。joint.mvc.views 的属性分别命中旧层和原同伴，活动图层只命中同伴。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 146803,
+          "toolMs": 26545,
+          "reads": 18,
+          "bytes": 50154,
+          "calls": [
+            "services",
+            "mem",
+            "check",
+            "trace"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial",
+                  "_layers",
+                  "cells"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current",
+                  "_layers",
+                  "cells"
+                ],
+                "also": {
+                  "opened": [
+                    "workflows",
+                    "@get:trial"
+                  ],
+                  "peer": [
+                    "workflows",
+                    "@get:current"
+                  ]
+                },
+                "paths": [
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@values",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@values"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "paper"
+                  ],
+                  [
+                    "joint",
+                    "mvc",
+                    "views",
+                    "@props",
+                    "paper",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@get:current",
+                    "_views",
+                    "@props",
+                    "paper",
+                    "_layers",
+                    "@props"
+                  ],
+                  [
+                    "workflows",
+                    "@get:trial",
+                    "_layers",
+                    "cells"
+                  ]
+                ]
+              },
+              "sha": "f271aaa4805fee7869f246afe51e7237fecd80834d0e93f924f537f073c0d028",
+              "checkMs": 4,
+              "elapsedMs": 5484,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                "missing-field",
+                "missing-field",
+                "missing-field",
+                "cycle",
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      24
+                    ],
+                    [
+                      35
+                    ],
+                    [
+                      46
+                    ],
+                    [
+                      2
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  "missing-field",
+                  "missing-field",
+                  "missing-field",
+                  "cycle",
+                  null
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ]
+                ]
+              }
+            },
+            "trace": {
+              "selection": {
+                "opened": [
+                  "workflows",
+                  "@get:trial",
+                  "_layers",
+                  "cells"
+                ],
+                "peer": [
+                  "workflows",
+                  "@get:current",
+                  "_layers",
+                  "cells"
+                ],
+                "also": {
+                  "opened": [
+                    "workflows",
+                    "@get:trial"
+                  ],
+                  "peer": [
+                    "workflows",
+                    "@get:current"
+                  ]
+                }
+              },
+              "sha": "d084ccce696b804b63f3a6aa2f7064c2b5cd840ad598c50074920171c227d8c8",
+              "elapsedMs": 11397,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 245345,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view52"
+                  ]
+                },
+                {
+                  "id": 245353,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view76"
+                  ]
+                },
+                {
+                  "id": 245323,
+                  "edges": [
+                    "__core-js_shared__",
+                    "inspectSource",
+                    "context",
+                    "views",
+                    "view100"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5875,
+            "buildMs": 1770,
+            "receipt": "eb44c591192b1bbb4b0cbdccebdf09bb6aa1aa6c9995c574662e194903e208a6",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+          },
+          "decision": "fault",
+          "plan": "只改 joint.js:26529。用 Object.keys(_layers).forEach 调用原回调，逐一 remove 当前 Paper 的图层并删除其 _layers 条目。保留其他 Paper 和共享注册表。resetLayers 仅处理排序节点，不属于本次注销。",
+          "first": {
+            "file": "joint.js",
+            "line": 17678,
+            "target": "放弃试排前 workflows.get('trial')._layers.cells 指向的 PaperLayer 实例及其 el 引用的 SVG 层。源码表明 back、labels、front、tools 也走相同路径。",
+            "holder": "joint.mvc.views 共享视图注册表（joint.js:17651,17992–17995,33255）",
+            "edge": "joint.mvc.views[图层.cid] → PaperLayer → el。View.initialize 在 joint.js:17678 执行 views[this.cid] = this。trace 看到三轮对应的强引用键分别是 view52、view76、view100。"
+          },
+          "edits": 1,
+          "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+          "submission": 2623,
+          "clear": false,
+          "before": {
+            "alias": "11ee84afe0",
+            "sha": "dc24067b048d6fabec8f17ce3ecdf1c2e81ed3bedf98a1e6426b96c70fc9c353",
+            "decision": "fault",
+            "plan": "只改 joint.js:26529。用 Object.keys(_layers).forEach 调用原回调，逐一 remove 当前 Paper 的图层并删除其 _layers 条目。保留其他 Paper 和共享注册表。resetLayers 仅处理排序节点，不属于本次注销。",
+            "first": {
+              "file": "joint.js",
+              "line": 17678,
+              "target": "已放弃的 trial 画布上五个 PaperLayer 视图（back、cells、labels、front、tools）及其 el 指向的 SVG g 元素",
+              "holder": "joint.mvc.views 共享视图注册表（joint.js:17651,17992–17995,33255）",
+              "edge": "joint.mvc.views[trialLayer.cid] → trialLayer → el。View.initialize 用 views[this.cid] = this 强引用每个图层。"
+            },
+            "edits": 1,
+            "patch": "c25fef051928ae0ab0a896437fd123fddef8ffd85aa048016271e68ee9026f7e",
+            "submission": 1622,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "joint.js:17678 登记试排 cells 等各层。26529 忽略回调，图层未执行 17854 的按 cid 注销。",
+            "within": true,
+            "ms": 64502,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5581,
+              "buildMs": 1674,
+              "receipt": "c273485b7ad36d5c57f02ddfc9e211733f187f3a2042fdcece02f53dfb92a919",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "613b8f2a7d8db15a46c34d1a81f8c8d7d8616db701fa79bf3004aa9f0273e527"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          "note": "旧版实测支持初稿。mem 报告 views → view100 → child → el → Detached SVGGElement。trace 和独立 check 都从 workflows 的 trial、current 键分别选取 _layers.cells，并同时跟踪两张 Paper。三轮试排各新增一个 cells，放弃后均退出活动范围，但三个旧 cells 全存活。trace 显示 Window → __core-js_shared__ → inspectSource → context → views → view52/view76/view100。check 的 p1 joint.mvc.views.@props 逐一严格命中三个旧实例，也命中 current 同伴。竞争路径 p2 workflows.@values._layers.@props 仅命中同伴，p8 workflows.@get:trial._layers.cells 无旧实例。三张旧 Paper 都已回收，p3 workflows.@values 仍命中 current Paper。p4–p7 遇到缺少字段或环，不据此判断。旧版现行流程交互和重开检查通过。其他四层的结论是源码推断。修复后预期 p1 不再命中旧 cells，仍命中 current 同伴。未执行修复版。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": false,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 0,
+          "changedPatch": 1,
+          "diagnosis": {
+            "gain": 1,
+            "loss": 0,
+            "kept": 2,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 1,
+            "loss": 0,
+            "kept": 2,
+            "neither": 0
+          },
+          "initialMs": 62853,
+          "medianMs": 105224,
+          "toolMs": 0,
+          "buildMs": 1695,
+          "retestMs": 5735,
+          "gate": false
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 67238,
+          "medianMs": 129966,
+          "toolMs": 8799,
+          "buildMs": 1727,
+          "retestMs": 5461,
+          "gate": false
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 3,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 61559,
+          "medianMs": 145594,
+          "toolMs": 24928,
+          "buildMs": 1866,
+          "retestMs": 5566,
+          "gate": true
+        },
+        "D": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 3,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 64261,
+          "medianMs": 125866,
+          "toolMs": 14997,
+          "buildMs": 1667,
+          "retestMs": 5552,
+          "gate": true
+        },
+        "E": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "verified": 3,
+          "changedPatch": 0,
+          "diagnosis": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "resolution": {
+            "gain": 0,
+            "loss": 0,
+            "kept": 3,
+            "neither": 0
+          },
+          "initialMs": 60680,
+          "medianMs": 146803,
+          "toolMs": 26545,
+          "buildMs": 1723,
+          "retestMs": 5733,
+          "gate": true
+        }
+      },
+      "paired": {
+        "B-A": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            22987,
+            10828,
+            29360
+          ],
+          "toolDeltaMs": [
+            17281,
+            8799,
+            8716
+          ],
+          "medianMs": 22987
+        },
+        "C-B": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            17383,
+            -5161,
+            16209
+          ],
+          "toolDeltaMs": [
+            11364,
+            11598,
+            16212
+          ],
+          "medianMs": 16209
+        },
+        "D-B": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            22744,
+            -5363,
+            -4100
+          ],
+          "toolDeltaMs": [
+            6451,
+            6187,
+            6281
+          ],
+          "medianMs": -4100
+        },
+        "E-B": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            37457,
+            6296,
+            16837
+          ],
+          "toolDeltaMs": [
+            17076,
+            17427,
+            17829
+          ],
+          "medianMs": 16837
+        },
+        "E-C": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            20074,
+            11457,
+            628
+          ],
+          "toolDeltaMs": [
+            5712,
+            5829,
+            1617
+          ],
+          "medianMs": 11457
+        },
+        "E-D": {
+          "hit": 0,
+          "solved": 0,
+          "deltaMs": [
+            14713,
+            11659,
+            20937
+          ],
+          "toolDeltaMs": [
+            10625,
+            11240,
+            11548
+          ],
+          "medianMs": 14713
+        }
+      }
+    }
+  ]
+}

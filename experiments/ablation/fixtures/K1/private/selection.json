@@ -1,0 +1,39 @@
+{
+  "id": "K1",
+  "frozenAt": "2026-12-28T13:24:39.6544440Z",
+  "baseline": "759b5987445d082daf0da4bbffd41544965b9cd7",
+  "selection": "Register these pairs before building or running any UI. Try them in order, stopping at the first admitted pair. Use unmodified distribution code from matching published packages. Local synthetic text only. No heap, ranking, probe or answer used in choosing. Retain all failed attempts and reasons. A complete pair with inconclusive collection is untested, never counted as solved.",
+  "search": "Checked existing study fixtures, public upstream repair histories for Editor.js, Summernote, Trix, Jodit, TOAST UI Grid and Editor, VTable and other spreadsheets, then compared relevant npm release sources. Editor.js and Summernote have not been used as study cases. Prefer the shared keyed registry, competing selection lifetimes and multi-instance teardown of a block editor, then a document-level handler in a different editor.",
+  "admission": "Use two fresh isolated sandboxed Chrome sessions, loopback only, Standard, no MemSafe, paid APIs or write probes. Exercise the same visible controls with one warm-up, three cycles, 250 ms settle, two GC passes and 1000 ms followup. Require three distinct closed targets retained on old and zero on fixed, stable separate primary peer, restored baseline, normal editing and fresh reopen. Fix harness issues only with records and no relaxation. Do not look at diagnostic results to choose.",
+  "grading": "Follow the ablation protocol. A single item must identify the exact retired target and a live holder with a concrete strong path plus a relevant executable original library statement. Do not blame the active peer. Exact requires same-operation same-member evidence of all three distinct targets entering and leaving the active set, a stable distinct companion and a post-close strong path to each target. Require strict old and fixed replay. Replay can only veto. The repair must selectively release the subject without removing functionality or changing the host.",
+  "attemptOrder": [
+    {
+      "repo": "codex-team/editor.js",
+      "name": "@editorjs/editorjs",
+      "old": "2.30.8",
+      "fixed": "2.31.0",
+      "oldIntegrity": "sha512-ClFuxI1qZTfXPJTacQfsJtOUP6bKoIe6BQNdAvGsDTDVwMnZEzoaSOwvUpdZEE56xppVfQueNK/1MElV9SJKHg==",
+      "fixedIntegrity": "sha512-CBcIZXtPlg0dSlC5clO9OfTCmcxelj723jd4d67teFlaFJobjjxU1PmMxFJdhaRep5+nqdD0jr+fdJBqEDqt1g==",
+      "repair": "https://github.com/codex-team/editor.js/commit/d15a8c2b2fd2aa2717ddfc0c3039d34e6ff8d475",
+      "subject": "The redactor HTMLElement that holds the blocks in each closed second document. The primary redactor stays attached, selectable and editable. Exclude the outer wrapper, holder, editor API, blocks and listener.",
+      "reason": "Block selection binds a shortcut to this element. Teardown removes the listener but keeps the element as a key in the singleton Shortcuts.registeredShortcuts map even after the array empties. The repair drops only empty entries. Test by editing a second plain-text note and selecting all blocks, closing it and exercising the first note before reopening. Selection, toolbar, observer, saved text and active editor records have competing lifetimes."
+    },
+    {
+      "repo": "summernote/summernote",
+      "name": "summernote",
+      "old": "0.8.1",
+      "fixed": "0.8.2",
+      "oldGit": "78a922022a774df2c56410f5daba043671544361",
+      "fixedGit": "9a5e5abe214f194d920b219c409322dfa7688c8c",
+      "oldIntegrity": "sha512-ISeASBMaVkqw3QS+6RCQbEdGMHNsDlHZwE6/WEX/KhnD8/JDszJAtvqRKwyRIUeN5oODOhnXIL7+CYy8HwUUaA==",
+      "fixedIntegrity": "sha512-2M+5U+6j5s9F9elkHsLtag0iRNLmoTaIa7duwexxjFT8CgY7b7RHhGwhOWwWsG+RX9S82G4LZzRWpPYUplOWsw==",
+      "repair": "https://github.com/summernote/summernote/commit/0b764b5109184fbd4397f0f205ce8eecf49ce3c6",
+      "subject": "The Summernote context instance associated with a closed second note beside a live editable first note.",
+      "reason": "The drop zone leaves a document dragenter handler closing over the context. The repair adds selective handler removal on destroy. Edit and close the second note, then verify primary edits, draft isolation and reopening.",
+      "dependencies": [
+        {"name":"jquery","version":"2.2.4","integrity":"sha512-lBHj60ezci2u1v2FqnZIraShGgEXq35qCzMv4lITyHGppTnA13rwR0MgwyNJh9TnDs3aXUvd1xjAotfraMHX/Q=="},
+        {"name":"bootstrap","version":"3.3.7","integrity":"sha512-qcFaisBrcBhTFkz1IUnGDYnX6ZWfFzH8zOixUDtHW9Ip+r+7MfMFav2rzy7cIHc7rgIg7xjhWBoo1mS/U26j4g=="}
+      ]
+    }
+  ]
+}
