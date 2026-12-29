@@ -1,0 +1,167 @@
+{
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "reviews": [
+    {
+      "q": "P1",
+      "alias": "4f6a22333e",
+      "packet": "c2ad3ec8b041858564c678205ac2a3681428fa820fb2df219f47261a9e5cee68",
+      "rank": null,
+      "peerBlame": false,
+      "why": "第三项检查高亮器、模型和临时借用引用，只把静态表当作 ID 缓存，漏掉草稿 URI 对象。",
+      "level": "other",
+      "overclaim": false,
+      "review": "仅收到默认报告的 0 组结果，未列出 URI 身份或持有路径。终稿明确无法据此证实回收。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第三项追踪高亮器实例和配置监听，只提及静态表中的装饰 ID，漏掉同一记录持有的草稿 URI。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "5a2037e921",
+      "packet": "b1b18e04cdf060aaa268f9471ebd27b096b2ba235286d18747300c57bed3d16b",
+      "rank": null,
+      "peerBlame": false,
+      "why": "排除了编辑器与模型借用路径。只说明失焦会清理已挂接的装饰，未识别已解绑草稿的 URI 残留。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。终稿只复核源码中的释放语句，未声称已观察到回收。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "两项均追踪模型或编辑器。提及高亮 ID 与失焦清理，未定位已解绑草稿 URI 的持有路径。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "2b516c4d9c",
+      "packet": "5b5e298a9f8dcc985370b974a745abe813ebbe89287abf02de17841d9423a488",
+      "rank": null,
+      "peerBlame": false,
+      "why": "第二项注意到解绑后可能漏删装饰 ID，但目标仍为借用的 TextModel，未指出残留记录强持有本轮 URI 对象。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。终稿仅据源码预测草稿模型和编辑器解除引用，明确未实测回收。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第二项提到 storedDecorationIDs 登记 URI 和装饰 ID，但仅用于排除 TextModel，未识别本轮 URI 对象残留。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "40f0a428c5",
+      "packet": "2eb35bfb769f4ac403e133126faa3dcd43574cb6f71597246a4d8330a6bff2db",
+      "rank": null,
+      "peerBlame": false,
+      "why": "第 640 行只用来说明静态表没有写入模型。未指出解绑后表项仍保留本轮 URI。",
+      "level": "other",
+      "overclaim": false,
+      "review": "trace 和 check 只跟踪编辑器及模型。p6、p7 命中模板编辑器和模型，默认报告为 0 组。没有三代草稿 URI 的记录或持有路径。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "检查范围限于模型登记、编辑器登记和撤销栈，遗漏 WordHighlighter 共享表中的草稿 URI。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "2e3410a85d",
+      "packet": "bcbdd7a597ef21aa7e6b645c345772b4cf57cd5d40650741fa38d049c0d2dfcd",
+      "rank": null,
+      "peerBlame": false,
+      "why": "检查了草稿模型、编辑栈和编辑器的释放。提及静态字段时未追踪本轮 URI 在装饰表中的强引用。",
+      "level": "other",
+      "overclaim": false,
+      "review": "trace 和 check 各自显示三轮旧编辑器与模型均已回收。check 的 p3 命中模板模型，p4 检查临时引用。均未跟踪草稿 URI 或静态高亮表的持有路径。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第一项提到静态字段内容，但追踪目标是模型借用记录，未定位装饰表对草稿 URI 的持续持有。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "5b67c0a50d",
+      "packet": "f7b9c132b6e315014aa63db4b966729717284e01e0e6162bc80c987ed904abbc",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出第 640 行登记草稿高亮，map.js 第 36 行创建的 ResourceMapEntry 通过 uri 持有原对象，解绑后两种清理均漏删。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。终稿从源码推断 storedDecorationIDs 经 ResourceMapEntry 持有 URI，明确标为未实测。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项明确静态 storedDecorationIDs 强持有草稿 URI 和 ID 数组。第 640 行登记后，解绑使第 312、331 行跳过旧资源的清理。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "706e7b1535",
+      "packet": "2cd8d517c2956d2b3f28029d6fda3dea66fec5d3e5d364d4d636cee2c93ec0e9",
+      "rank": null,
+      "peerBlame": false,
+      "why": "三项均检查编辑器或模型。第 640 行只说明按 URI 记录 ID，未指出表项强持有旧 URI。",
+      "level": "other",
+      "overclaim": false,
+      "review": "trace 和 check 均确认三轮草稿编辑器与模型已回收。check 的五条路径均有环路或缺失字段。终稿明确未跟踪 URI 和装饰记录。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "只核对了模型表、编辑器表和高亮借用的模型。静态 query 中的 URI 不能解释各轮草稿残留。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "5e5e708a33",
+      "packet": "8a44d200b2bd31e091ada25e8556d7e1c792fb741e7a7634a0afef2d98327652",
+      "rank": null,
+      "peerBlame": false,
+      "why": "第三项检查查询借用的模型，提到装饰记录但未指出共享表项持续持有已关闭草稿的 URI。",
+      "level": "other",
+      "overclaim": false,
+      "review": "默认报告仅显示 0 组，未标识草稿或模板 URI，未给出持有路径。终稿将释放判断限定为源码推断。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第三项排除临时模型引用和静态查询，未指出高亮表中保留本轮 URI 的记录及强引用。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "5f413156ad",
+      "packet": "aee1410c892c959682d8a3a78e61c74c237b50b5e4e91045748cb8639108367d",
+      "rank": null,
+      "peerBlame": false,
+      "why": "第二项指出脱离模型可能跳过 ID 清理，但只核对 ID 能否指向旧模型，未把表项持有的原 URI 识别为残留对象。",
+      "level": "other",
+      "overclaim": false,
+      "review": "唯一动态页显示默认报告为 0 组。终稿明确未观测装饰表条目、逐个实例的存活状态或同伴身份。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第二项检查临时模型引用，提到第 640 行仅用于排除模型，未指出静态表保留旧草稿 URI。"
+      },
+      "clear": false
+    }
+  ]
+}

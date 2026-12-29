@@ -10,8 +10,8 @@ import {median} from '../agent-blind/score.mjs';
 
 const at=(...parts)=>join(import.meta.dirname,...parts);
 const frozen=read(at('frozen.json'));
-export function verify(q,limit=false){
-  const item=(...parts)=>at(limit?'limits':'',...parts);
+export function verify(q,limit=false,base=import.meta.dirname){
+  const item=(...parts)=>join(base,limit?'limits':'',...parts);
   const report=read(item(q.toLowerCase()+'-results.json'));
   const replay=read(item(q.toLowerCase()+'-audit.json'));
   const review=read(item(q.toLowerCase()+'-review.json'));

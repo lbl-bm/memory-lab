@@ -1,0 +1,2229 @@
+{
+  "frozen": "5ff5e68acf7339510b370352bb222ae2516f569b",
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 26,
+  "failures": [],
+  "primary": [],
+  "moreSolved": false,
+  "lowerCost": false,
+  "primaryArms": {
+    "A": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "B": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    }
+  },
+  "positiveArms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 184739,
+      "toolMs": 0,
+      "totalMs": 565144,
+      "failedMs": 0,
+      "validationMs": 18912,
+      "msPerSuccess": 188381.33333333334
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 2,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 204700,
+      "toolMs": 9194,
+      "totalMs": 636461,
+      "failedMs": 0,
+      "validationMs": 19339,
+      "msPerSuccess": 212153.66666666666
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 3,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 2,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 192672,
+      "toolMs": 18075,
+      "totalMs": 623196,
+      "failedMs": 0,
+      "validationMs": 18757,
+      "msPerSuccess": 207732
+    }
+  },
+  "studies": [
+    {
+      "id": "P2",
+      "version": {
+        "commit": "5ff5e68acf7339510b370352bb222ae2516f569b",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "85e6819c04130829db4fb595c67aefa88fa8e36548beb1fd94e8c5a1bc62dda7",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "ee6858e3c81ec17b6244ff0d50e9fc912dfbf344",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "22764b83aeee759d3ba66d1ca4aae54763cd3c5e",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "6e143a7b0094f67a6ca2dc11d752d1e14eef9e80",
+          "experiments/holdout-225/blind.mjs": "0dfebd1473153d2bbf4165391d4df909d0de3eb8",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "df515358b41896a5dea24f30da17a64ce23d8875",
+          "experiments/holdout-225/export.mjs": "7924600417dea9a2a19909161cd233f1f71df1d7",
+          "experiments/holdout-225/lib.mjs": "0c8bad684df95b839351445a3b311cc12ca1e4c4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "769665e75d22c0d8bd5f3caa7e2b9fca878b0793",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "de9943ec5ad69825cd93c45e8e6c2db973ec6f98",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "574c6bf6bbc347f242ca95ba997701808fc738e3",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "experiments/refutation/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/refutation/classify.mjs": "4661da5f7af1ac5f86afe448739bc0c335a6b179",
+          "experiments/refutation/locator.md": "059fbd63cd94e8756dee13e17f24040d580da7ec",
+          "experiments/refutation/protocol.md": "df7500b0353fbe921f80d14b0b068770d6020095",
+          "experiments/refutation/score.mjs": "b1e4b5c3fcb613895d2208fcb6634cfe4b29962d",
+          "experiments/refutation/study.mjs": "8e405ed9651889ed2c8dff67726b37d3ac3ed493",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/pair-ncrNBq/session-rXoq7N/session.json",
+          "sha": "2e67918ecad4df291daabd2a11109619146787cb16076d05f58950369a469dc3",
+          "script": "da341fb696475fe20639447919b537076e9c557dbf2fdb0d125258c6f884aa2b",
+          "ms": 6014
+        },
+        "fixed": {
+          "file": "preflight/pair-ncrNBq/session-4hTOp6/session.json",
+          "sha": "37bc8e5c1de0bbecf3f9273b0552743f0824a6eea02c7a7383368b50da4c03f4",
+          "script": "45b0017302d29a1727569474492cb902b8560b898bff572931c0780aac990150",
+          "ms": 6070
+        },
+        "key": "488b5ab3824d9afd454d196bba4f8d26dafda699761f5cec2d12e953bd1d02cb"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-B8THXp",
+          "sha": "72233e637c32a0f0528213874f5308b556c7bd28259b62c24670e55137eb43ea",
+          "services": 2,
+          "groups": 4,
+          "cost": 17258
+        },
+        {
+          "round": 2,
+          "session": "session-TPP2sn",
+          "sha": "92a1bcd27ce5e77e929ab48552d83b3678ab9296bed97d3f58d96ba1c60cdd2d",
+          "services": 2,
+          "groups": 4,
+          "cost": 8727
+        },
+        {
+          "round": 3,
+          "session": "session-Qa4OVe",
+          "sha": "c3dd51b17b942237476a6933ea0fa3669e430a24e8febbb4eca3929e5eb0c312",
+          "services": 2,
+          "groups": 4,
+          "cost": 8765
+        }
+      ],
+      "records": [
+        {
+          "alias": "45bc8ba113",
+          "arm": "A",
+          "round": 1,
+          "sha": "a6be332e1e51063101e23ac86dd17becdbbb4d8d7e310ceb5f47b949eeff6fcf",
+          "log": "4de171a4a1021d289aecde6a11e512f43637c384be6e9d5e5f7de4b112f87f37",
+          "at": "2026-12-29T12:06:45.360Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 942 行把弹窗挂到草稿区外。mouseout 闭包持有弹窗，focus 绑定持有旧草稿主编辑器。主编辑器销毁后弹窗仍在文档中。",
+          "proof": false,
+          "review": "没有动态页。答卷明确只复核了源码，弹窗残留数量是预测。",
+          "judged": false,
+          "ms": 196809,
+          "toolMs": 0,
+          "reads": 20,
+          "bytes": 57715,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6004,
+            "buildMs": 273,
+            "receipt": "9ed4915962a95b81076703092a0e5e40dd644b530a5a82044adcf6d1a6b3ec75",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "edd3f0fe34d0d50885b35060ced7bfa6a56e0f6563dca8e8ff0b326e31acdbd4"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 Autocomplete.$init 创建 popup 时给所属编辑器登记一次 destroy 回调。仅在所属编辑器销毁时 detach，取消隐藏可能再次调度的提示，销毁该 popup 并移除其容器、释放 popup 字段。保持普通补全结束时的复用和现行模板行为。",
+          "first": {
+            "file": "src-noconflict/ext-language_tools.js",
+            "line": 942,
+            "target": "已放弃的 draft Editor 及其私有补全 popup Editor 和隐藏容器",
+            "holder": "document.body（回退 documentElement）下该草稿的 .ace_autocomplete 容器和监听器",
+            "edge": "parentNode.appendChild(el) → el 的 mouseout 回调 hideHoverMarker → setHoverMarker 闭包中的 popup → popup.focus 的绑定对象 draft Editor；popup 的 click 回调也绑定到持有 editor 的 Autocomplete。"
+          },
+          "edits": 1,
+          "patch": "4289e39e02a51a36f395f0c906ec8137fa7932fa43248efd7e628c65a19aff99",
+          "submission": 3935,
+          "clear": false,
+          "before": {
+            "alias": "8e9f908069",
+            "sha": "cc0df5114c0b5430b4f08fd3c4b3e573c93f6d7f2e17a0ba9864603a8b881c76",
+            "decision": "fault",
+            "plan": "在 Autocomplete.$init 创建 popup 时给所属编辑器登记一次 destroy 回调。仅在所属编辑器销毁时 detach，取消隐藏可能再次调度的提示，销毁该 popup 并移除其容器、释放 popup 字段。保持普通补全结束时的复用和现行模板行为。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 942,
+              "target": "已放弃的 draft Editor 及其私有补全 popup Editor 和隐藏容器",
+              "holder": "document.body（回退 documentElement）下该草稿的 .ace_autocomplete 容器和监听器",
+              "edge": "parentNode.appendChild(el) → el 的 mouseout 回调 hideHoverMarker → setHoverMarker 闭包中的 popup → popup.focus 的绑定对象 draft Editor；popup 的 click 回调也绑定到持有 editor 的 Autocomplete。"
+            },
+            "edits": 1,
+            "patch": "4289e39e02a51a36f395f0c906ec8137fa7932fa43248efd7e628c65a19aff99",
+            "submission": 2849,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 942 行将弹窗独立挂入文档。mouseout 闭包经 setHoverMarker 引用弹窗，focus 绑定回旧草稿主编辑器。销毁草稿未清理弹窗。",
+            "within": true,
+            "ms": 123062,
+            "reads": 12,
+            "repair": {
+              "status": "released",
+              "ms": 6039,
+              "buildMs": 291,
+              "receipt": "aac9b80756052901fba8d9d257752786117f13dd8e6ad2ba8420b5aee6ffd896",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "edd3f0fe34d0d50885b35060ced7bfa6a56e0f6563dca8e8ff0b326e31acdbd4"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若旧版放弃后经回收，各轮草稿 popup 与 Editor 都已释放，只余现行模板 popup，或草稿 popup 已移除且无指向原编辑器的路径，则推翻此判断。"
+          },
+          "note": "独立源码复核支持初稿。ace.js:21399–21403 有成对的窗口监听清理，ext-language_tools.js:1132–1136 隐藏后仍留下挂在 body 的容器。只读源码，未运行。预计旧版每成功补全并丢弃一个新草稿就多留一个隐藏弹窗，修复后只保留现行模板可复用的弹窗，dispatch 和清空字段仍可用。若旧版回收后仅余现行模板且各轮草稿及其弹窗均消失，则推翻判断。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "7c498c4282",
+          "arm": "A",
+          "round": 2,
+          "sha": "7241268919674660ac0667b83074939d2c84c72d04206f0599c99fde12de0bf9",
+          "log": "77273c9295133528a1615cbeceb675a675d4a96bde7e70551484f404d368b52d",
+          "at": "2026-12-29T12:09:59.104Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1344 行创建的独立弹窗仍在 body 中。mouseout 闭包经 setHoverMarker 持有弹窗，focus 绑定保留已放弃的草稿主编辑器。",
+          "proof": false,
+          "review": "没有动态页。答卷注明未动态观察，将隐藏弹窗增长列为源码推断。",
+          "judged": false,
+          "ms": 164684,
+          "toolMs": 0,
+          "reads": 19,
+          "bytes": 60054,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6020,
+            "buildMs": 282,
+            "receipt": "8c9304acbac0cd37c2b600a23a21e85d9899bf0fe93e010b3601369c7b2703a1",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "01410d6f0196a86a05beb6f6eeb129c411d2668ea4edbbfece1bcea54d1c82cd"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 $init 创建 popup 时给所属 Editor 装一次 destroy 回调。仅销毁该实例时执行 detach，取消可能由 hide 触发的提示定时，销毁该 popup 并从父节点移除，清除补全器的实例引用。普通 Enter 与 current 的复用保持不变。",
+          "first": {
+            "file": "src-noconflict/ext-language_tools.js",
+            "line": 1344,
+            "target": "放弃的 draft 的 Ace Editor 及其专属 AcePopup（带 warehouse 的补全编辑器）",
+            "holder": "document.body 下仍挂载的隐藏 .ace_autocomplete 容器与其事件监听器，关联该草稿的 popup Editor",
+            "edge": "parentNode.appendChild(el) 保留弹层，容器 mouseout 的 hideHoverMarker 闭包经 setHoverMarker 触达 popup。popup.focus 的 bound_this 是原草稿 Editor，popup 的 click 回调还经 Autocomplete.editor 持有它。"
+          },
+          "edits": 1,
+          "patch": "02ab8f2cf70c3e689dc89a491731b64abf4fbdfb0d0c6922b72af7d73a566af7",
+          "submission": 3675,
+          "clear": false,
+          "before": {
+            "alias": "8b8cc5b646",
+            "sha": "d18e234a2c20b7465620bc88a22cecdb51e7215a6532514db7a237481f401be8",
+            "decision": "fault",
+            "plan": "在 $init 创建 popup 时给所属 Editor 装一次 destroy 回调。仅销毁该实例时执行 detach，取消可能由 hide 触发的提示定时，销毁该 popup 并从父节点移除，清除补全器的实例引用。普通 Enter 与 current 的复用保持不变。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 1344,
+              "target": "放弃的 draft 的 Ace Editor 及其专属 AcePopup（带 warehouse 的补全编辑器）",
+              "holder": "document.body 下仍挂载的隐藏 .ace_autocomplete 容器与其事件监听器，关联该草稿的 popup Editor",
+              "edge": "parentNode.appendChild(el) 保留弹层，容器 mouseout 的 hideHoverMarker 闭包经 setHoverMarker 触达 popup。popup.focus 的 bound_this 是原草稿 Editor，popup 的 click 回调还经 Autocomplete.editor 持有它。"
+            },
+            "edits": 1,
+            "patch": "02ab8f2cf70c3e689dc89a491731b64abf4fbdfb0d0c6922b72af7d73a566af7",
+            "submission": 2626,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "主编辑器销毁后，第 1344 行创建的弹窗仍留在文档中。其 mouseout 回调持有弹窗，弹窗通过第 1349 行的 focus 绑定持有旧草稿主编辑器。",
+            "within": true,
+            "ms": 69640,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 6061,
+              "buildMs": 272,
+              "receipt": "56837a9cde615965461b1612f7c127dc1936faa1766e81e3d20bbc3dc4afd25c",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "01410d6f0196a86a05beb6f6eeb129c411d2668ea4edbbfece1bcea54d1c82cd"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若放弃多轮后仅剩 current 的一个补全弹层，且没有从残留的弹层到旧 draft Editor 的强引用，则推翻对应持有判断。"
+          },
+          "note": "独立复核支持初稿。旧库的宿主销毁路径已解除窗口 resize 监听，但 Enter 只把独立弹层设为 display:none。仅据源码推断，未动态观察。可复核预测为旧库每次新建、选中 warehouse 并放弃后，body 会多一个仍连着文档的隐藏弹层。修复后应只剩 current 原有的弹层，仍能独立完成 dispatch 并清空第二行。若旧库每轮结束后仅余 current 的弹层，则该持有判断不成立。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "e26351c184",
+          "arm": "A",
+          "round": 3,
+          "sha": "bf36605612947ea0690583c1a9663a052074b8b565a77590b5f4cc5cd7b0b144",
+          "log": "75c86b52169c1614646014f50522aaac5702a5ff6544c6ee31985b852090fc6e",
+          "at": "2026-12-29T12:13:38.249Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1344 行创建的外置弹窗未随主编辑器销毁。mouseout 回调经 setHoverMarker 持有弹窗，第 1349 行的绑定保留旧草稿主编辑器。",
+          "proof": false,
+          "review": "没有动态页。答卷明确未运行应用或回收测试，仅提出可验证的预测。",
+          "judged": false,
+          "ms": 184739,
+          "toolMs": 0,
+          "reads": 21,
+          "bytes": 70465,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6074,
+            "buildMs": 259,
+            "receipt": "da1a41354864d0dcaf2f2f92441c187f5b3f89617f1410fca1c5e610ee35ed36",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "aeb9156978eb6ccd25de28771491fb0737532b782bce85fa98dd657262e70e58"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "只在 $init 为所属编辑器注册一次 destroy 回调。销毁时执行 detach，取消 hide 可能再次调度的提示，销毁本实例的弹窗编辑器并移除它的容器。普通补全结束仍只隐藏弹窗。",
+          "first": {
+            "file": "src-noconflict/ext-language_tools.js",
+            "line": 1344,
+            "target": "本次放弃的 draft Editor 及它创建的 AcePopup 编辑器和容器",
+            "holder": "document.body 下仍挂载的该草稿专属 .ace_autocomplete 弹窗（回退父节点 document.documentElement）",
+            "edge": "父节点 → el → mouseout 监听 hideHoverMarker → setHoverMarker 闭包 → popup → focus 的绑定接收者 draft Editor。popup 的 click 回调也绑定 Autocomplete，后者的 editor 指向该草稿。"
+          },
+          "edits": 1,
+          "patch": "f578da4260a061f901223aae9e861123c512519852d8aa9db90a674217f8444c",
+          "submission": 3849,
+          "clear": false,
+          "before": {
+            "alias": "f8a1bb3fc6",
+            "sha": "d88161d3c801678e90aed8d6b50b1a931b7ed9daa4f4d06d5435843bb8f82165",
+            "decision": "fault",
+            "plan": "只在 $init 为所属编辑器注册一次 destroy 回调。销毁时执行 detach，取消 hide 可能再次调度的提示，销毁本实例的弹窗编辑器并移除它的容器。普通补全结束仍只隐藏弹窗。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 1344,
+              "target": "本次放弃的 draft Editor 及它创建的 AcePopup 编辑器和容器",
+              "holder": "document.body 下仍挂载的该草稿专属 .ace_autocomplete 弹窗（回退父节点 document.documentElement）",
+              "edge": "父节点 → el → mouseout 监听 hideHoverMarker → setHoverMarker 闭包 → popup → focus 的绑定接收者 draft Editor。popup 的 click 回调也绑定 Autocomplete，后者的 editor 指向该草稿。"
+            },
+            "edits": 1,
+            "patch": "f578da4260a061f901223aae9e861123c512519852d8aa9db90a674217f8444c",
+            "submission": 2749,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1344 行创建的弹窗在草稿放弃后仍挂在 body 下。mouseout 闭包保留弹窗，弹窗的 focus 绑定保留本轮草稿主编辑器。",
+            "within": true,
+            "ms": 127469,
+            "reads": 14,
+            "repair": {
+              "status": "released",
+              "ms": 6173,
+              "buildMs": 278,
+              "receipt": "318c93b97124c97e66d11370763d32f4b811503beff7861a831843eac8b6991c",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "aeb9156978eb6ccd25de28771491fb0737532b782bce85fa98dd657262e70e58"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若回收后旧草稿专属弹窗已脱离文档且草稿编辑器不再存活，或只剩现行模板的弹窗，则推翻初稿。预计放弃后每轮多一个仍连接的隐藏草稿弹窗，现行模板重复补全只复用一个。"
+          },
+          "note": "复查支持初稿。旧库在原生节点登记了 mouseout 监听，隐藏后仍能经闭包到达弹窗及绑定的草稿。宿主 resize 有配对解除，当前模板的补全器和共享候选提供者不应清除。只读源码，未运行应用或回收测试。可核验预测为旧版每次放弃后多一个连接在 body 下的隐藏草稿弹窗，修复后仅剩现行模板自己的弹窗，重复补全后仍可清除字段。若旧版放弃后只剩现行模板弹窗且旧草稿已回收，则推翻该结论。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "ec6a047a0b",
+          "arm": "B",
+          "round": 1,
+          "sha": "8a53d0616257ccb3df9906542aafe21309d1f2602c8ac7f35cf9c1a66b4404c4",
+          "log": "8bc7a811e83d44fb836c2cf74e2601d9be9e3679d7b568497c96e2000e0d17bc",
+          "at": "2026-12-29T12:03:22.871Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "弹窗销毁清理缺失。文档中弹窗输入框的监听器持有弹窗编辑器，第 1349 行绑定的 focus 强引用已放弃的草稿主编辑器。",
+          "proof": false,
+          "review": "第 1 组显示文档经 onContextMenu.host 和 Editor @199609 的 focus.bound_this 持有 @199495。报告未逐代记录草稿进出及原 current 身份，答卷区分了实测绑定和身份推断。",
+          "judged": false,
+          "ms": 204700,
+          "toolMs": 17684,
+          "reads": 20,
+          "bytes": 63907,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6375,
+            "buildMs": 285,
+            "receipt": "ddac42c843c81f7bc55124461d1a445022c5dc92bb012d2dab1d8323f6eab625",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "db22fd8508ada11b5e5f410e57f271a5c24151520b8110edb4d71dc91144f00d"
+          },
+          "prepaid": 17258,
+          "decision": "fault",
+          "plan": "在 $init 创建每个弹窗时给所属 Editor 注册一次 destroy 监听。销毁时 detach，销毁该 popup 的渲染器和会话，从其父节点移除该容器并释放引用。普通关闭补全列表仍保留复用。",
+          "first": {
+            "file": "src-noconflict/ext-language_tools.js",
+            "line": 1349,
+            "target": "本轮放弃的 draft Editor 及其补全弹窗 AcePopup（独立 Editor）",
+            "holder": "document.body 下本轮草稿的隐藏 .ace_autocomplete 容器。其 textarea 监听器保留弹窗 Editor，弹窗是草稿 Editor 的直接持有者。",
+            "edge": "document → 弹窗 textarea → onContextMenu 闭包的 host（弹窗 Editor）→ popup.focus 的 bound_this（草稿 Editor）→ 已脱离文档的草稿容器。另有 popup 的 click 回调 → Autocomplete.editor。"
+          },
+          "edits": 1,
+          "patch": "9e8ea11697f6f6a33f1270e5d571fc926e312cc4f34b6765181ef650a1e2c130",
+          "submission": 4444,
+          "clear": false,
+          "before": {
+            "alias": "cb5da3a936",
+            "sha": "2f7b5ceb159ec6fe4ec95738bd009f1b19e684f999c809ad03999b53acb0c757",
+            "decision": "fault",
+            "plan": "在 $init 创建每个弹窗时给所属 Editor 注册一次 destroy 监听。销毁时 detach，销毁该 popup 的渲染器和会话，从其父节点移除该容器并释放引用。普通关闭补全列表仍保留复用。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 1344,
+              "target": "本轮放弃的 draft Editor 及其补全弹窗 AcePopup（独立 Editor）",
+              "holder": "document.body 下仍挂载的本轮 .ace_autocomplete 容器及其事件监听器，弹窗持有草稿 Editor",
+              "edge": "body → 弹窗 div → mouseout 的 hideHoverMarker 闭包 → setHoverMarker → popup → focus 的绑定接收者 draft Editor。popup 的 click 回调也绑定 Autocomplete，其 editor 指向草稿。"
+            },
+            "edits": 1,
+            "patch": "23776e027464a826e9987c87d440eec718bc70dd969087b2b0b6c16b0a3387e3",
+            "submission": 2762,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1344 行创建的外置弹窗在草稿销毁后仍挂载。第 1034 行的 mouseout 回调保留弹窗，弹窗通过 focus 绑定保留本轮草稿主编辑器。",
+            "within": true,
+            "ms": 105794,
+            "reads": 13,
+            "repair": {
+              "status": "released",
+              "ms": 6167,
+              "buildMs": 271,
+              "receipt": "2b4b7b6a7bab806c83ef7a47b21a31cdca36fdb036554bd303d149832d09ddc2",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "8df315a79d17b3001da4c01532dc958fc4f2f43305e2cfe122a5ad481b205211"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "如果放弃后本轮草稿的弹窗已脱离文档，或隐藏弹窗仅属于现行模板且本轮草稿已可回收，则推翻上述判断。预测每个已补全的草稿放弃后多留一个独立的隐藏弹窗，修复后只保留现行模板的弹窗。"
+          },
+          "note": "第 1 组从仍在文档中的 textarea 经 host、focus.bound_this 到已脱离文档的编辑器，支持初稿。草稿身份由操作、源码和容器已移除共同推断。修复后预测每次放弃均移除该草稿的补全弹窗，现行模板仍可补全及清空，重开草稿编号递增、第二行为空。若回收后相同路径仍指向本轮已删除的草稿，则该修复不充分。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "36ba03d293",
+          "arm": "B",
+          "round": 2,
+          "sha": "234afe7f0fb1b6da81c2b9231b07d01fd2bf70b00125b37794b723501b4d8482",
+          "log": "229133a7fc3d03658695ebc638eeff8d8128edd9f22ec4df28ac449f6159ebe8",
+          "at": "2026-12-29T12:08:10.612Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "弹窗仍挂在 body 下，输入框的 onContextMenu 通过 host 持有弹窗。第 1349 行将 focus 绑定到旧草稿主编辑器，销毁草稿时未移除弹窗。",
+          "proof": false,
+          "review": "第 1 组从文档经 onContextMenu.host 到 Editor @204333，再经 focus.bound_this 到容器已脱离文档的 @199641。报告未标明三代草稿的进出和原 current 身份，答卷已说明限制。",
+          "judged": false,
+          "ms": 195408,
+          "toolMs": 9171,
+          "reads": 21,
+          "bytes": 63606,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6111,
+            "buildMs": 262,
+            "receipt": "c6e1a360e935e50060974be1834859ad3841e183c83cc45ba5c62f762dcdbe73",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "aeb9156978eb6ccd25de28771491fb0737532b782bce85fa98dd657262e70e58"
+          },
+          "prepaid": 8727,
+          "decision": "fault",
+          "plan": "保留初稿修复。在 $init 中用 editor.once(\"destroy\", ...) 随所属 Editor 仅登记一次。ace.js:3870–3884 的 once 会先注销自身再执行回调。回调 detach 后再取消 tooltipTimer，因为 hide 监听器可能经 1021–1035 和 1352 再安排提示。调用独立 popup.destroy() 并从父节点移除本容器，最后解除补全器对 popup 的引用。普通收起继续允许复用，其他编辑器不受影响。",
+          "first": {
+            "file": "src-noconflict/ext-language_tools.js",
+            "line": 1349,
+            "target": "本轮已放弃的草稿 Editor 及其脱离页面的主容器，连同该实例专用的 Autocomplete 和 AcePopup。",
+            "holder": "活文档保留的隐藏补全弹层。弹层内的 textarea 监听器持有弹层 Editor，后者的 focus 绑定了已销毁的草稿 Editor。",
+            "edge": "document.body（回退 document.documentElement）→ appendChild(el) 留下的 .ace_autocomplete → textarea.ace_text-input → onContextMenu 闭包的 host → 弹层 Editor.focus → bound_this 草稿 Editor → container。并行路径还有 popup 的 click 回调 → Autocomplete.editor。"
+          },
+          "edits": 1,
+          "patch": "f578da4260a061f901223aae9e861123c512519852d8aa9db90a674217f8444c",
+          "submission": 5410,
+          "clear": false,
+          "before": {
+            "alias": "490f1d8e2c",
+            "sha": "7437af54f684bfdc5f0dc864e3b8d83c9359f8792bcefb2afcfc751322b6cec0",
+            "decision": "fault",
+            "plan": "只在 Autocomplete.$init 为弹层所属 Editor 注册一次 destroy 回调。回调执行 detach、取消 hide 可能重排的提示计时器，销毁自己的 popup Editor 并移除对应容器，释放 popup 字段。正常 Enter 和 current 模板的弹层复用不改。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 942,
+              "target": "本轮放弃的草稿 Editor 及它的 Autocomplete、AcePopup 和编辑会话",
+              "holder": "活文档 document.body（回退 document.documentElement）下本轮遗留的隐藏 .ace_autocomplete 容器及其监听器",
+              "edge": "parentNode.appendChild(el) → popup.container 的 mouseout 监听 hideHoverMarker → setHoverMarker 闭包 → popup → popup.focus 的绑定接收者草稿 Editor。popup 的 click 回调也绑定 Autocomplete，其 editor 指回草稿。"
+            },
+            "edits": 1,
+            "patch": "f578da4260a061f901223aae9e861123c512519852d8aa9db90a674217f8444c",
+            "submission": 2841,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 942 行挂入文档的弹窗未随草稿销毁。其 mouseout 闭包保留弹窗编辑器，后者通过 focus 绑定引用本轮草稿主编辑器。",
+            "within": true,
+            "ms": 94249,
+            "reads": 11,
+            "repair": {
+              "status": "released",
+              "ms": 5818,
+              "buildMs": 260,
+              "receipt": "e4b428e09b3748347a3c8fdb3b0687c4dc1d7386777742311232f4c6c5108242",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "aeb9156978eb6ccd25de28771491fb0737532b782bce85fa98dd657262e70e58"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若放弃并回收后旧草稿的弹层已经离开文档且旧 Editor 不再存活，或遗留对象只属于 current，则推翻判断。预测每轮放弃后旧草稿会经独立弹层存活，current 的弹层保持同一对象。"
+          },
+          "note": "#1 的 host → Editor.focus → bound_this → 另一 Editor → Detached 容器支持初稿，现已用报告直接出现的 textarea 监听路径替换原先基于源码推演的 mouseout 路径。主容器已脱离页面，可排除仍在页面中的 current 是这个接收者。预计修复后每轮放弃并回收，独立弹层数应回到仅有 current 的基线，上一轮 Editor 不再经此路径存活。若旧对象仍经活文档的弹层被持有则修复不足。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "d753bb7ac6",
+          "arm": "B",
+          "round": 3,
+          "sha": "79547330abf27a2af1838c71c9cbd2bccb19a2be1fcc03746fa13fb8c81a7788",
+          "log": "d31cce65b66812ada63acfa06528272c4551b5dc05aa90e44caed50789e82dcd",
+          "at": "2026-12-29T12:12:06.309Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "挂在 body 下的弹窗未随草稿销毁。输入框监听器捕获弹窗编辑器，第 1349 行把 focus 绑定到已放弃的草稿主编辑器。",
+          "proof": false,
+          "review": "第 1 组显示文档经监听器和 Editor @204165 的 focus.bound_this 持有 @204535，其容器已脱离。缺少三代草稿进出和原 current 的身份记录，答卷将身份列为推断。",
+          "judged": false,
+          "ms": 217014,
+          "toolMs": 9194,
+          "reads": 21,
+          "bytes": 62122,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6028,
+            "buildMs": 278,
+            "receipt": "f94060471c2219e8a2ecbffb4ad1fa1e2d121a0ad61036c72bac7274d6405378",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "fc02508700122bb293b2b297d72a71b8612b94aa4acf92c69b43719abd66d7f7"
+          },
+          "prepaid": 8765,
+          "decision": "fault",
+          "plan": "在 $init 中为所属编辑器登记一次 destroy 回调。关闭时调用 detach，销毁该 popup 并从其父节点移除容器。hide 可通过 1035、1021–1027、1352 再次调度 tooltipTimer，因此最后取消该任务再清空 popup。保留普通 Enter 的隐藏复用行为和 current 的补全。",
+          "first": {
+            "file": "src-noconflict/ext-language_tools.js",
+            "line": 1349,
+            "target": "本次放弃的 draft Editor、其已移除的容器，以及对应的补全弹窗 Editor",
+            "holder": "仍挂在 document.body 下的独立 AcePopup。其 textarea 的 onContextMenu 闭包以 host 保留弹窗 Editor，弹窗再持有草稿 Editor",
+            "edge": "document → popup textarea → onContextMenu 的 host → popup.focus 的 bound_this → draft Editor → container。popup click → Autocomplete.editor 也指向该草稿"
+          },
+          "edits": 1,
+          "patch": "87fb4df68ad2aa751b08c7628c0530a88e0daf0b71d511e0c0d25f22332c7a94",
+          "submission": 4706,
+          "clear": false,
+          "before": {
+            "alias": "48112e2ea6",
+            "sha": "7bc5b74d1b9408d01d7337f4c566b6abaa31366a9fc2680b8e069fb6ecda8284",
+            "decision": "fault",
+            "plan": "只在 Autocomplete.$init 为本次首次创建的 popup 注册一次所属编辑器 destroy 回调。调用 detach 结束补全，销毁 popup 自身的 Editor，移除它独有的容器并断开引用。普通 Enter 继续复用，保留 current。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 1349,
+              "target": "本次放弃的 draft Editor 及其补全弹窗 AcePopup（独立的 Editor）",
+              "holder": "document.body 下仍挂载的 .ace_autocomplete 容器及其事件处理器持有 popup，再由 popup 持有草稿",
+              "edge": "parentNode.appendChild(el) → 容器 mouseout 监听器闭包 → popup.focus 的绑定接收者 this.editor。popup 的 click 回调也绑定 Autocomplete，后者的 editor 指向 draft"
+            },
+            "edits": 1,
+            "patch": "812d2fa6103c08deff52e601074faa7b2428654cc5da5ec5d86d1b2363213dba",
+            "submission": 2524,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1034 行的 mouseout 监听器保留独立弹窗，第 1349 行的 focus 绑定保留草稿主编辑器。放弃草稿后弹窗仍隐藏在 body 下。",
+            "within": true,
+            "ms": 83313,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5971,
+              "buildMs": 287,
+              "receipt": "cfb3cd538b722c4e6c914e916968e0ed212f9296d6eae5300f0978bd72aa639c",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "8104cab3aab9950dfe5ed3c9a44d2ca54f32c5cc981713cfecc24ed1a55e450e"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若放弃后旧草稿专属 popup 已被销毁并离开文档，或 popup 的绑定接收者与历史草稿无关，且仅现行模板的单一 popup 被复用，则需推翻该归因。"
+          },
+          "note": "三堆报告 #1 支持初稿中 focus 绑定保留已移除 Editor 的结论，身份由宿主操作及源码推断。#2–#4 未显示图片反向持有该 Editor。预测修复后放弃草稿会使 .ace_autocomplete 总数回到 current 预热后的一个，旧草稿不再经上述路径可达，current 仍能补全并清空。若去掉该弹窗后相同路径仍存在，或绑定接收者被证实并非草稿，应重新判定。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "73a14c581a",
+          "arm": "C",
+          "round": 1,
+          "sha": "b47d5235455c702fb8d5c406d14a68ac7ff547f2aa69d1ef6d5d741ea4c36b5d",
+          "log": "5b3ccded91d3ebee2f37495acbabd3daa4b2cab63c6f8b778a43b5140e9b31f2",
+          "at": "2026-12-29T12:02:59.325Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1344 行将弹窗建在草稿区外。输入框监听器通过 host 持有弹窗，focus 绑定回已放弃的草稿主编辑器，销毁时缺少弹窗清理。",
+          "proof": true,
+          "review": "同次 trace 主声明显示三代 draft 分别进入、退出后仍存活，原 current 一直活跃。答卷所列文档经监听器和弹窗 focus.bound_this 到主编辑器 204395、200981、200613 的路径均与对应轮次匹配。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 192672,
+          "toolMs": 18075,
+          "reads": 19,
+          "bytes": 67093,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:draft"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:draft",
+                    "completer",
+                    "popup"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "completer",
+                    "popup"
+                  ]
+                },
+                "link": [
+                  "completer",
+                  "popup"
+                ]
+              },
+              "sha": "aab122b816bb1531076a818e833b49730ef3b2515a0adc66a8c961e67e754df0",
+              "elapsedMs": 17549,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                6,
+                10,
+                14
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 204395,
+                  "edges": [
+                    "1",
+                    "context",
+                    "host",
+                    "focus",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 200981,
+                  "edges": [
+                    "1",
+                    "context",
+                    "host",
+                    "focus",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 200613,
+                  "edges": [
+                    "1",
+                    "context",
+                    "host",
+                    "focus",
+                    "bound_this"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  7,
+                  11,
+                  15
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 191695,
+                    "edges": [
+                      "1",
+                      "1",
+                      "1",
+                      "context",
+                      "host"
+                    ]
+                  },
+                  {
+                    "id": 201373,
+                    "edges": [
+                      "1",
+                      "1",
+                      "1",
+                      "context",
+                      "host"
+                    ]
+                  },
+                  {
+                    "id": 201637,
+                    "edges": [
+                      "1",
+                      "1",
+                      "1",
+                      "context",
+                      "host"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6106,
+            "buildMs": 230,
+            "receipt": "4bc35c504f911c87b1cb5c6e34bfe607fc0acf9985b3a50e6f55a2bf5a3882e9",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "b2b72498f7ce415326261503571991abf9bca2036f0b6e2e5c2dba284df3e177"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 Autocomplete.$init 创建专属弹窗时使用 editor.once(\"destroy\", ...) 订阅所属编辑器的销毁事件。ace.js:3879–3884 中 once 会先移除自身。销毁时若补全仍激活，先 detach()，随后无论是否已隐藏，都执行该 popup.destroy() 和 popup.container.remove()。保留普通收起和现行模板的补全行为。",
+          "first": {
+            "file": "src-noconflict/ext-language_tools.js",
+            "line": 1344,
+            "target": "每轮已放弃的 documents.get(\"draft\") 主编辑器及该编辑器专属的 completer.popup 弹窗编辑器",
+            "holder": "document.body（回退 document.documentElement）中仍挂着的草稿补全弹窗容器。其 textarea 的事件监听器持有弹窗 Editor，弹窗又持有已销毁的草稿 Editor。",
+            "edge": "document → 附着的弹窗 textarea → onContextMenu 闭包中的 host（弹窗 Editor）→ focus 绑定函数的 bound_this（草稿 Editor）。弹窗 click 回调还绑定了 Autocomplete，其 editor 也指向草稿。"
+          },
+          "edits": 1,
+          "patch": "39d4045503502beec75c60f244a7b47736b0910bb3892705f7626bd0fbc567cf",
+          "submission": 4404,
+          "clear": false,
+          "before": {
+            "alias": "cce6e549b5",
+            "sha": "6740aa99eed65ad112dc83bd4450b2dd9f7bd856f3067cce8c53cf9c2a79a8ad",
+            "decision": "fault",
+            "plan": "在首次创建弹窗时给所属 editor 注册一次 destroy 处理。调用该实例的 detach() 结束补全，销毁它自己的 popup 并移除容器。正常选择时保留可复用弹窗，现行模板照常使用。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 1344,
+              "target": "本轮已放弃的 draft 编辑器，以及它专用的补全弹窗 AcePopup、容器与渲染器",
+              "holder": "挂在 document.body（回退 document.documentElement）上的本轮 .ace_autocomplete 和其 DOM 监听器持有弹窗 Editor，弹窗回指 draft 的 Autocomplete 和编辑器",
+              "edge": "parentNode.appendChild(el) → 弹窗容器及监听器 → popup → popup.focus 的绑定接收者 draft editor；popup 的 click 回调绑定到 Autocomplete → this.editor 也指向 draft"
+            },
+            "edits": 1,
+            "patch": "085acfaec8ffb10685151ae5f98c05180fd80a7174d6b28a5ce9a18ecdacdeb4",
+            "submission": 2626,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1344 行创建的独立弹窗未随草稿销毁。第 1034 行的 mouseout 监听器保留弹窗，focus 绑定和补全器的 editor 字段均指向旧草稿主编辑器。",
+            "within": true,
+            "ms": 83278,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5946,
+              "buildMs": 264,
+              "receipt": "2f5dc622fabb56b9a3d275234804df6f04381d37d8bc10e73ff2c67089ed8557",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "61ce72eb2784fb459d3e43d7d19d5543c284bee0a97813e2accd6d2175a18e43"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若旧库中放弃本轮草稿后该弹窗已经脱离文档且弹窗和草稿实例均已回收，剩余节点均对应现行模板，或存在另一条执行过的独立销毁路径，则需推翻此判断。"
+          },
+          "note": "旧库三轮均出现退出活动范围后仍存活的独立弹窗，其 focus 的绑定接收者逐一指向当轮草稿。初稿成立。补丁在已收起时避免重复 detach。预期修复后放弃草稿不再留下这三组文档持有路径，现行模板仍可补全和清空，重开草稿编号递增且第二行为空。未实测补丁。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "3ef1bbed19",
+          "arm": "C",
+          "round": 2,
+          "sha": "bef39c12acfb3a23a1d03097b6e580582deca8f33fba465223c3c7709c0a7191",
+          "log": "b7d40ee38d8bae303bff5d9e0356493304c921281bbddb8a6be66665079e9eeb",
+          "at": "2026-12-29T12:07:34.478Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "弹窗输入框的监听器保留弹窗编辑器。第 1349 行的 focus 绑定指向已放弃的主编辑器，销毁时遗漏了独立挂载的弹窗。",
+          "proof": true,
+          "review": "同次 trace 主声明的三代 draft 均新进入、退出后仍存活，原 current 持续活跃。答卷逐轮列出的文档经监听器和弹窗 focus.bound_this 到主编辑器 180743、200737、201315 的路径与实测一致。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 226108,
+          "toolMs": 24206,
+          "reads": 20,
+          "bytes": 58506,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:draft"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:draft",
+                    "completer",
+                    "popup"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "completer",
+                    "popup"
+                  ]
+                },
+                "link": [
+                  "completer",
+                  "popup"
+                ]
+              },
+              "sha": "129af9640e62884d91d227ce79c74f89928c052f81cb76452b2064486c4cdab6",
+              "elapsedMs": 23642,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                6,
+                10,
+                14
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 180743,
+                  "edges": [
+                    "1",
+                    "context",
+                    "host",
+                    "focus",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 200737,
+                  "edges": [
+                    "1",
+                    "context",
+                    "host",
+                    "focus",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 201315,
+                  "edges": [
+                    "1",
+                    "context",
+                    "host",
+                    "focus",
+                    "bound_this"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  7,
+                  11,
+                  15
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 205945,
+                    "edges": [
+                      "1",
+                      "1",
+                      "1",
+                      "context",
+                      "host"
+                    ]
+                  },
+                  {
+                    "id": 200673,
+                    "edges": [
+                      "1",
+                      "1",
+                      "1",
+                      "context",
+                      "host"
+                    ]
+                  },
+                  {
+                    "id": 201055,
+                    "edges": [
+                      "1",
+                      "1",
+                      "1",
+                      "context",
+                      "host"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6033,
+            "buildMs": 282,
+            "receipt": "47cede1a8fef4865a1177018b593853cea2215a6193c946fcf4ca8bbae427cdc",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "ecdb15e7b80b6a304de9729393881c1e4346010226df8a564c5537a65f22cd30"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 Autocomplete.$init 给所属 editor 注册一次 destroy 回调。若仍在补全就先 detach，随后取消可能再次排队的提示回调。销毁该弹窗 Editor，移除其容器，清空该实例的 popup。普通 Enter 仍只结束当次补全。保留现行模板及其弹窗。",
+          "first": {
+            "file": "src-noconflict/ext-language_tools.js",
+            "line": 1349,
+            "target": "已放弃的 draft 主 Editor、它的 Autocomplete 和对应的 AcePopup（另一个 Editor）",
+            "holder": "document.body 挂载的该草稿隐藏 .ace_autocomplete 容器。容器中的 textarea 通过 DOM 事件监听器持有弹窗 Editor。",
+            "edge": "HTMLDocument → popup 的 textarea.ace_text-input → onContextMenu 监听器的闭包变量 host（弹窗 Editor）→ focus 的绑定接收者（草稿 Editor）。弹窗的 click 回调也绑定了 Autocomplete，它的 editor 指向草稿。"
+          },
+          "edits": 1,
+          "patch": "6d67d7dcb3637b0ad133b9854e5e3ef80f174495978e72300b8f3664c8735dd0",
+          "submission": 4611,
+          "clear": false,
+          "before": {
+            "alias": "304929a720",
+            "sha": "2b5b5901b62fd7c49d93f4fac87979616932516838cb3d82e0228f13c9f731a6",
+            "decision": "fault",
+            "plan": "在 Autocomplete.$init 创建弹窗时给所属 editor 绑定一次 destroy 回调，执行 detach，销毁此 popup 的独立 Editor，并从父节点移除它的容器。保留普通 Enter 后的复用和其他编辑器的弹窗。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 1344,
+              "target": "已放弃的 draft 主 Editor、它的 Autocomplete 和对应的 AcePopup（另一个 Editor）",
+              "holder": "document.body 下仍挂载的该草稿的隐藏 .ace_autocomplete 容器及其 DOM 监听器",
+              "edge": "body → popup.container → 子节点 mousedown 监听器 focusEditor 的闭包 editor（popup）→ popup.focus 的绑定接收者 draft Editor；popup 的 click 回调也绑定了 Autocomplete，后者的 editor 指向 draft。"
+            },
+            "edits": 1,
+            "patch": "0917b1fefba7f41c8d657c6e0535e88a3137473f7455215f31afd5ceee64f1d7",
+            "submission": 2571,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "外置弹窗未随草稿销毁。ace.js 第 4316 行登记的 focusEditor 保留弹窗，扩展第 1349 行的 focus 绑定回已放弃的草稿主编辑器。",
+            "within": true,
+            "ms": 123806,
+            "reads": 12,
+            "repair": {
+              "status": "released",
+              "ms": 5961,
+              "buildMs": 285,
+              "receipt": "9f5e935cb2308ea3ae46bec30ff621788e5bbf021a029d4fd32017fc9bc75531",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "d62a05861a698961d5b0455acadc43d68e72c6507ce227eb26bbb0c37106fc9b"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若放弃后同一草稿的 popup 已从文档移除，或保留的 popup 只属于 current 且关闭的草稿已回收，将推翻初稿。"
+          },
+          "note": "初稿的弹窗保留关系得到同一次 trace 三组对象身份匹配的支持。实测经过 textarea 的 onContextMenu 与 focus 绑定，初稿举出的 mousedown 是源码中的另一条引用。修复后预期三轮均不再出现从文档经各自弹窗到已放弃草稿的路径，current 仍可补全并清空，重开草稿编号递增且第二行空白。未实测补丁。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "616a679a80",
+          "arm": "C",
+          "round": 3,
+          "sha": "e1172df523bd9c43ded54d30050d758480c696451cd79f310171a3e624532833",
+          "log": "56c601e9d3983d7b6fadf6f637ccfc7c4314efdc386b16257dfb2fddec90d75b",
+          "at": "2026-12-29T12:11:08.530Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 1344 行创建的外置弹窗未随草稿清理。输入框的 onContextMenu 捕获弹窗编辑器，后者通过 focus 绑定保留旧草稿主编辑器。",
+          "proof": true,
+          "review": "同次 trace 主声明记录三代 draft 分别进入、退出后仍存活，原 current 保持活跃。答卷所述文档经 onContextMenu.host、弹窗 focus.bound_this 到 201869、201535、203355 的三条路径逐一吻合。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 185659,
+          "toolMs": 11834,
+          "reads": 19,
+          "bytes": 75504,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "documents",
+                  "@get:draft"
+                ],
+                "peer": [
+                  "documents",
+                  "@get:current"
+                ],
+                "also": {
+                  "opened": [
+                    "documents",
+                    "@get:draft",
+                    "completer",
+                    "popup"
+                  ],
+                  "peer": [
+                    "documents",
+                    "@get:current",
+                    "completer",
+                    "popup"
+                  ]
+                },
+                "link": [
+                  "completer",
+                  "popup"
+                ]
+              },
+              "sha": "0b4b972ff44bc17e78b93ccbd9e4c90d05324fec283e59a566476dd2bba5fc28",
+              "elapsedMs": 11405,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                6,
+                10,
+                14
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 201869,
+                  "edges": [
+                    "1",
+                    "context",
+                    "host",
+                    "focus",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 201535,
+                  "edges": [
+                    "1",
+                    "context",
+                    "host",
+                    "focus",
+                    "bound_this"
+                  ]
+                },
+                {
+                  "id": 203355,
+                  "edges": [
+                    "1",
+                    "context",
+                    "host",
+                    "focus",
+                    "bound_this"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  7,
+                  11,
+                  15
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 201849,
+                    "edges": [
+                      "1",
+                      "1",
+                      "1",
+                      "context",
+                      "host"
+                    ]
+                  },
+                  {
+                    "id": 203481,
+                    "edges": [
+                      "1",
+                      "1",
+                      "1",
+                      "context",
+                      "host"
+                    ]
+                  },
+                  {
+                    "id": 203479,
+                    "edges": [
+                      "1",
+                      "1",
+                      "1",
+                      "context",
+                      "host"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5862,
+            "buildMs": 244,
+            "receipt": "7d0f8652836929ae661e3915dab0791147faa6e072d83a404c2e12654bb22cfb",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "61ce72eb2784fb459d3e43d7d19d5543c284bee0a97813e2accd6d2175a18e43"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 Autocomplete.$init 创建弹层时，仅为所属 Editor 注册一次 destroy 回调。调用现有 detach()，销毁该 popup 的 Editor 并移除其独立容器。正常关闭建议仍复用弹层，保留现行模板和共享补全源。",
+          "first": {
+            "file": "src-noconflict/ext-language_tools.js",
+            "line": 1344,
+            "target": "本次放弃的草稿 Editor、其 Autocomplete 和对应的隐藏 AcePopup（含独立 Editor 与 DOM）",
+            "holder": "document 中未移除的独立补全容器及其 textarea 监听器，直接持有草稿的是该 AcePopup 的 focus 绑定",
+            "edge": "document → 弹层 textarea → onContextMenu 的闭包 host（弹层 Editor）→ popup.focus 的 bound_this（草稿 Editor）。popup 的 click 还绑定 Autocomplete，其 editor 指向草稿。"
+          },
+          "edits": 1,
+          "patch": "085acfaec8ffb10685151ae5f98c05180fd80a7174d6b28a5ce9a18ecdacdeb4",
+          "submission": 4379,
+          "clear": false,
+          "before": {
+            "alias": "c678e81c3a",
+            "sha": "2d58ebe112606185688b1b717c6e6b8a05916b6e856c3c13b429a409f155a580",
+            "decision": "fault",
+            "plan": "在 Autocomplete.$init 创建弹层时，仅为所属 Editor 注册一次 destroy 回调。调用现有 detach()，销毁该 popup 的 Editor 并移除其独立容器。正常关闭建议仍复用弹层，保留现行模板和共享补全源。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 1344,
+              "target": "本次放弃的草稿 Editor、其 Autocomplete 和对应的隐藏 AcePopup（含独立 Editor 与 DOM）",
+              "holder": "document.body（后备 document.documentElement）下从未移除的草稿补全节点及其事件监听器",
+              "edge": "body → el → mouseout 闭包 hideHoverMarker → setHoverMarker → popup → focus 的 bound this → 草稿 Editor，同时 popup 的 click 绑定 → Autocomplete.editor → 同一 Editor"
+            },
+            "edits": 1,
+            "patch": "085acfaec8ffb10685151ae5f98c05180fd80a7174d6b28a5ce9a18ecdacdeb4",
+            "submission": 2521,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1344 行创建外置弹窗。草稿销毁后容器未移除，mouseout 闭包保留弹窗，focus 绑定和 click 绑定的补全器均指回该草稿主编辑器。",
+            "within": true,
+            "ms": 89266,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 5996,
+              "buildMs": 275,
+              "receipt": "0f903b459f626768ee7a53f0591ab1c9a9bbe00b43809062a582242443b9f542",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "61ce72eb2784fb459d3e43d7d19d5543c284bee0a97813e2accd6d2175a18e43"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预计每次放弃草稿后，旧版 body 仍保留一个新增的隐藏补全节点及其草稿 Editor。若只有现行模板的弹层存在，或草稿对象已回收，则推翻对应判断。"
+          },
+          "note": "实测支持初稿，实际路径经弹层 textarea 的监听器进入弹层 Editor，再由绑定的 focus 保留草稿。初稿的 mouseout 是源码可见的另一条路径。trace 已核对两组对象身份与路径，无须再查询业务 Map 是否仍持有草稿。修复后预计三个旧弹层及其草稿在回收后均不可达，现行模板仍可补全、清除，重开草稿应为新编号和空白第二行；若旧实例仍经同一路径存活则修复不足。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": false,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 184739,
+          "toolMs": 0,
+          "totalMs": 565144,
+          "failedMs": 0,
+          "validationMs": 18912,
+          "msPerSuccess": 188381.33333333334
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 2,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 204700,
+          "toolMs": 9194,
+          "totalMs": 636461,
+          "failedMs": 0,
+          "validationMs": 19339,
+          "msPerSuccess": 212153.66666666666
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 2,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 192672,
+          "toolMs": 18075,
+          "totalMs": 623196,
+          "failedMs": 0,
+          "validationMs": 18757,
+          "msPerSuccess": 207732
+        }
+      },
+      "paired": {
+        "B-A": {
+          "resolved": 0,
+          "deltaMs": [
+            7891,
+            30724,
+            32275
+          ],
+          "medianMs": 30724,
+          "medianWithValidationMs": 30795
+        },
+        "C-A": {
+          "resolved": 0,
+          "deltaMs": [
+            -4137,
+            61424,
+            920
+          ],
+          "medianMs": 920,
+          "medianWithValidationMs": 693
+        },
+        "C-B": {
+          "resolved": 0,
+          "deltaMs": [
+            -12028,
+            30700,
+            -31355
+          ],
+          "medianMs": -12028,
+          "medianWithValidationMs": -12352
+        }
+      },
+      "pilot": {
+        "q": "P2",
+        "source": "5132858ee5a2920b1aad6a666d6cbc054008474b1e54133a49353313130a5075",
+        "records": [
+          {
+            "alias": "84c048f778",
+            "round": 1,
+            "sha": "82d8b2a12758dadbb76e4ed42625170cea97c142dd0433e3d3e746a8ba1f9497",
+            "initial": "567ef93e3fabd1c3fdb57982542bc8ae6e5a78ee846d293af31789903042f203",
+            "decision": "fault",
+            "plan": "在 Autocomplete.$init 每次创建独立弹窗时，向所属编辑器登记一次 destroy 回调。终止补全，销毁该 popup 编辑器并从父节点移除其容器，释放 popup 字段。平时收起后仍可复用，保留 current。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 1344,
+              "target": "本轮已放弃的 draft Ace Editor 及其补全控制器和 AcePopup 编辑器",
+              "holder": "document.body（无 body 时为 document.documentElement）下本轮遗留的隐藏 .ace_autocomplete 容器及其子节点监听器",
+              "edge": "文档 → popup.container → DOM 监听器及闭包 → popup → popup.focus 的绑定接收者 draft Editor。popup 的 click 回调另经绑定的 Autocomplete.editor 指向该 Editor。"
+            },
+            "edits": 1,
+            "patch": "87fb4df68ad2aa751b08c7628c0530a88e0daf0b71d511e0c0d25f22332c7a94",
+            "submission": 3790,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1344、942 行挂载草稿专属弹窗。第 1034 行的 mouseout 闭包指向弹窗，其 focus 在第 1349 行绑定草稿主编辑器。指出销毁遗漏，也正确区分现行模板和共享提供器。",
+            "ms": 160733,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "470bfe7a8e9a09de085244165de0e8cfdded15bfd807b814e07445a9375f768a",
+              "retained": 0,
+              "ms": 5898,
+              "buildMs": 223
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "53567f8380",
+            "round": 2,
+            "sha": "12e16a3900edd367941cdcb45e14337accebb5f3b6b0feb9babd1a54640e6587",
+            "initial": "394072fb4e5d27e0e97af4a15c6e71c5c354e1756d9937ae3205a901ea195159",
+            "decision": "fault",
+            "plan": "在 Autocomplete.$init 里给所属 Editor 一次性登记 destroy 回调。先 detach，再取消隐藏弹窗时可能重新排队的 tooltipTimer，随后销毁该弹窗、移除其容器并置空 popup。保持普通收起、现行模板补全、共享提供器和宿主行为不变。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 1344,
+              "target": "已放弃草稿的 Ace Editor 及其独立补全弹窗 AcePopup",
+              "holder": "document.body（回退为 document.documentElement）下该草稿的 .ace_autocomplete 容器及监听器",
+              "edge": "parentNode → el → mouseout 的 hideHoverMarker → setHoverMarker 闭包 → popup → focus 的绑定接收者草稿 Editor；popup 的 click 回调也绑定 Autocomplete，后者的 editor 指向草稿"
+            },
+            "edits": 1,
+            "patch": "cfe2891d3b31e546cac0c32e955b31cb3a1b05e7223a8a715f3cb9fb27455de4",
+            "submission": 3959,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1344、942 行将弹窗独立挂到正文。第 1034 行的监听器经闭包保留弹窗，第 1349 行绑定草稿主编辑器。收起只隐藏，销毁没有清理。现行模板与共享提供器均已排除。",
+            "ms": 169541,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "cab49072ffe6349d8149263051c2ac5c747db014ef66a3aa15c3e5fbcbd53c92",
+              "retained": 0,
+              "ms": 5819,
+              "buildMs": 213
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "a4dfd87afa",
+            "round": 3,
+            "sha": "fa0a1661c4a059547f64865a3df554543c5a1592af3639deba6c56da806fbc72",
+            "initial": "92aab7e48f8d3fc5d394654066a37589f4a78734689f2835cce820d8d072c350",
+            "decision": "fault",
+            "plan": "在 Autocomplete.$init 对所属 Editor 只登记一次 destroy 处理。销毁时 detach，取消可能由 hide 重新排队的 tooltipTimer，销毁这个 popup 并从父节点移除其容器。正常收起继续复用，不触及现行模板。",
+            "first": {
+              "file": "src-noconflict/ext-language_tools.js",
+              "line": 942,
+              "target": "本次放弃的 draft Editor 及其 completer.popup（AcePopup 编辑器和 .ace_autocomplete 容器）",
+              "holder": "document.body 下仍挂载的本次草稿专属 AcePopup 容器及其事件处理器、popup 实例",
+              "edge": "parentNode.appendChild(el) → 隐藏容器的事件闭包 → popup → focus 绑定的 draft Editor，另一路经 popup 的 click 回调 → Autocomplete.editor"
+            },
+            "edits": 1,
+            "patch": "a30aa544a6fd19090209af2d3d6a74c808a2a3989c3024e8c4c48887b2446dcf",
+            "submission": 3715,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 942 行将弹窗挂到正文，第 1034 行登记的监听器经闭包引用弹窗。第 1349 行绑定已退出的草稿主编辑器。主编辑器销毁未清理独立弹窗，现行模板的复用合理。",
+            "ms": 154531,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "6be0b9e09ab10415ac9a9c24efcec0844b2e7ec037e28e0b0483a006d428463c",
+              "retained": 0,
+              "ms": 6072,
+              "buildMs": 262
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          }
+        ],
+        "correct": 3,
+        "difficulty": "ceiling"
+      }
+    }
+  ]
+}

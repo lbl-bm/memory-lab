@@ -1,0 +1,2994 @@
+{
+  "frozen": "5ff5e68acf7339510b370352bb222ae2516f569b",
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 28,
+  "failures": [],
+  "primary": [],
+  "moreSolved": false,
+  "lowerCost": false,
+  "primaryArms": {
+    "A": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "B": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    }
+  },
+  "positiveArms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 1,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 204251,
+      "toolMs": 0,
+      "totalMs": 661239,
+      "failedMs": 0,
+      "validationMs": 27429,
+      "msPerSuccess": 220413
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 1,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 199583,
+      "toolMs": 10741,
+      "totalMs": 634816,
+      "failedMs": 0,
+      "validationMs": 26811,
+      "msPerSuccess": 211605.33333333334
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 3,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 1,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 214890,
+      "toolMs": 25783,
+      "totalMs": 678699,
+      "failedMs": 0,
+      "validationMs": 27235,
+      "msPerSuccess": 226233
+    }
+  },
+  "studies": [
+    {
+      "id": "P3",
+      "version": {
+        "commit": "5ff5e68acf7339510b370352bb222ae2516f569b",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "85e6819c04130829db4fb595c67aefa88fa8e36548beb1fd94e8c5a1bc62dda7",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "ee6858e3c81ec17b6244ff0d50e9fc912dfbf344",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "22764b83aeee759d3ba66d1ca4aae54763cd3c5e",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "6e143a7b0094f67a6ca2dc11d752d1e14eef9e80",
+          "experiments/holdout-225/blind.mjs": "0dfebd1473153d2bbf4165391d4df909d0de3eb8",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "df515358b41896a5dea24f30da17a64ce23d8875",
+          "experiments/holdout-225/export.mjs": "7924600417dea9a2a19909161cd233f1f71df1d7",
+          "experiments/holdout-225/lib.mjs": "0c8bad684df95b839351445a3b311cc12ca1e4c4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "769665e75d22c0d8bd5f3caa7e2b9fca878b0793",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "de9943ec5ad69825cd93c45e8e6c2db973ec6f98",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "574c6bf6bbc347f242ca95ba997701808fc738e3",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "experiments/refutation/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/refutation/classify.mjs": "4661da5f7af1ac5f86afe448739bc0c335a6b179",
+          "experiments/refutation/locator.md": "059fbd63cd94e8756dee13e17f24040d580da7ec",
+          "experiments/refutation/protocol.md": "df7500b0353fbe921f80d14b0b068770d6020095",
+          "experiments/refutation/score.mjs": "b1e4b5c3fcb613895d2208fcb6634cfe4b29962d",
+          "experiments/refutation/study.mjs": "8e405ed9651889ed2c8dff67726b37d3ac3ed493",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/pair-mwwdZo/session-EL7aAs/session.json",
+          "sha": "ee6b1ff9149ae0b4af7b133baac5bf53ebe7e2904cc66dc8afb5a6bf1361e0f5",
+          "script": "a215a346017993bc624733f80d5067e6923af7703a5689302b0390af0f766d5a",
+          "ms": 6231
+        },
+        "fixed": {
+          "file": "preflight/pair-mwwdZo/session-zERVwz/session.json",
+          "sha": "b2cc03bb895806045c872df1be8f420cf91591e834621453b1b1bad853904e04",
+          "script": "f5e8fedc49a677df86baa975e784af383d8f8c9484ee69e7abb40435293e600d",
+          "ms": 5746
+        },
+        "key": "99d8a61d6f006d2cf50dac0f71b60604c073fe5a09b4c5f73b74ef2b5d40afc0"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-bKJagS",
+          "sha": "99908f635e5b1789cff0ebb3e419ad97e22e72d3fbf6a4209033c3853be893c1",
+          "services": 2,
+          "groups": 0,
+          "cost": 10191
+        },
+        {
+          "round": 2,
+          "session": "session-Ftr0ji",
+          "sha": "2f992586bad52b75c152c70b633877b63c4f9499cc37106858aa81c51376ae56",
+          "services": 2,
+          "groups": 0,
+          "cost": 10237
+        },
+        {
+          "round": 3,
+          "session": "session-6GSGcp",
+          "sha": "6a3f720c34149fda00b148dabd809822545e9868104f22dc00041ee1e3a079cd",
+          "services": 2,
+          "groups": 0,
+          "cost": 9799
+        }
+      ],
+      "records": [
+        {
+          "alias": "4f94b4b28e",
+          "arm": "A",
+          "round": 1,
+          "sha": "b45ad0fbc47a1ac226777f2d32ce1293f0689b6490934e99a9845e1116eaed91",
+          "log": "d7f5ce9fd05cd810b68de3c7a822da50c4e1caa9a7e8f791badc95cf8f7c04f2",
+          "at": "2026-12-29T12:15:09.368Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "区分了已替换的发车预览 lineData 和复用的图元。第 4316 行保存的逐帧回调与默认延时函数共享上下文，使前者可保留旧数据。",
+          "proof": false,
+          "review": "未收到动态页。答卷将回调保留旧数据列为源码预测。",
+          "judged": false,
+          "ms": 204251,
+          "toolMs": 0,
+          "reads": 21,
+          "bytes": 86866,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6370,
+            "buildMs": 3050,
+            "receipt": "991fdbfc3e925a06bbae18317fd3ff6477559e4252ef7e495a2606fd0f94a4e3",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "abdbc5495ad527fd4a3a5349e03cb32025e4ea3d413551aec8b71143a30a9eeb"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "仅修改 EffectLine._updateEffectAnimation。将缺省延迟的计算移到原先求值点，按当时的 period、idx 和 lineData.count() 同步求值，避免回调上下文捕获 lineData。保留 0、函数延迟、恒速换算、循环及动画复用。",
+          "first": {
+            "file": "echarts.js",
+            "line": 67865,
+            "target": "发车图每次已确认的橙色预览所用的旧 lineData（SeriesData），以及它经 hostModel 指向的旧系列和模型",
+            "holder": "发车图上持续运行的各加急线路 EffectLine 的 symbol.animators 中的 Animator（亦由 zr.animation 的循环 Clip 保活）",
+            "edge": "Animator._onframeCbs[] → during 回调 → 与默认 delay 函数共享的函数上下文 → lineData → hostModel。问题是上下文中的 lineData 槽。"
+          },
+          "edits": 2,
+          "patch": "727c94c228610bcf04b8c6426138cbef887ddc0c3f8e76f660d8db2297d5623c",
+          "submission": 3862,
+          "clear": false,
+          "before": {
+            "alias": "beabf3b1de",
+            "sha": "6c153fe091a71b27062ae360f505d586410e9f92a2604824b9a4f92ba2c95836",
+            "decision": "fault",
+            "plan": "仅修改 EffectLine._updateEffectAnimation。将缺省延迟的计算移到原先求值点，按当时的 period、idx 和 lineData.count() 同步求值，避免回调上下文捕获 lineData。保留 0、函数延迟、恒速换算、循环及动画复用。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67865,
+              "target": "发车图每次已确认的橙色预览所用的旧 lineData（SeriesData），以及它经 hostModel 指向的旧系列和模型",
+              "holder": "发车图上持续运行的各加急线路 EffectLine 的 symbol.animators 中的 Animator（亦由 zr.animation 的循环 Clip 保活）",
+              "edge": "Animator._onframeCbs[] → during 回调 → 与默认 delay 函数共享的函数上下文 → lineData → hostModel。问题是上下文中的 lineData 槽。"
+            },
+            "edits": 2,
+            "patch": "727c94c228610bcf04b8c6426138cbef887ddc0c3f8e76f660d8db2297d5623c",
+            "submission": 2876,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出发车线路确认后不再更换动画。第 67895 行的 during 由车辆 Animator 保存，可经与默认延时函数共享的上下文保留该代旧 SeriesData。",
+            "within": true,
+            "ms": 140601,
+            "reads": 14,
+            "repair": {
+              "status": "released",
+              "ms": 5892,
+              "buildMs": 3079,
+              "receipt": "85b3f5dced82a092fe333fc0aca52aa09c8733aae34ff42f58826fe1805598d0",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "abdbc5495ad527fd4a3a5349e03cb32025e4ea3d413551aec8b71143a30a9eeb"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若确认后旧橙色预览数据不存活，或旧预览的强路径中没有发车图持续动画回调共享上下文的 lineData 槽，则应复核或否定该判断。预计每条已确认路线各保留其预览数据，返程不随之增加。"
+          },
+          "note": "源码复核支持初稿。566–76 的 retrieve 选取第一个非 null/undefined 值，故可在原求值位置用 == null 判断默认值，保留显式 0 和函数，仍在 67872–74 恒速换算后用最终周期计算。预计旧版每个已加急的线路各保留启动时的预览数据，数量受线路数约束。若旧预览在回收后已消失，或 during 的闭包上下文不含 lineData，则该解释不成立。本轮只读源码，未实测堆或补丁。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "9062a84dc6",
+          "arm": "A",
+          "round": 2,
+          "sha": "661e85e90844719b1c4190e6f99805a9bf5a488fd990cf4af616b75e45ad3a7f",
+          "log": "6bb4b96f1a84acaec2df81d12b2daeb4e347e3490d0635d5484b248f92b890a7",
+          "at": "2026-12-29T12:22:52.701Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 6422 行将 Animator 加入发车车辆，第 4316 行保存 during。确认沿用动画，回调可通过与默认延时函数共享的上下文保留该次预览数据。",
+          "proof": false,
+          "review": "未收到动态页。答卷说明闭包留存尚待实测。",
+          "judged": false,
+          "ms": 194352,
+          "toolMs": 0,
+          "reads": 21,
+          "bytes": 77937,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6101,
+            "buildMs": 3093,
+            "receipt": "8f982582ad1f8abdad6f7033d7ed204d7e0138bd7dc5aa8d5490bc39525791c0",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "abdbc5495ad527fd4a3a5349e03cb32025e4ea3d413551aec8b71143a30a9eeb"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 EffectLine._updateEffectAnimation 中去掉捕获 lineData 的默认延迟函数。在恒速换算后原取延迟处，delay 为空才直接计算默认数值。保留函数延迟、显式 0、循环播放和按线路更新。",
+          "first": {
+            "file": "echarts.js",
+            "line": 67865,
+            "target": "发车图中已确认且已被替换的预览 SeriesData（lineData），以及其 hostModel 指向的旧 LinesSeriesModel 和 GlobalModel",
+            "holder": "发车图中保留的 EffectLine 车辆 symbol 的循环 Animator，特别是本轮从 3 秒变为 1.5 秒的那一条",
+            "edge": "symbol.animators[] → Animator._onframeCbs[] → during 回调的共享闭包上下文 → lineData → hostModel → ecModel。Animation 的 Clip.onframe 也经 Animator 到同一回调。"
+          },
+          "edits": 2,
+          "patch": "727c94c228610bcf04b8c6426138cbef887ddc0c3f8e76f660d8db2297d5623c",
+          "submission": 3476,
+          "clear": false,
+          "before": {
+            "alias": "d69679ef55",
+            "sha": "e11d657939e6e157341888f87a83ef9b1b45f4256309ae11ce3dede0d870102c",
+            "decision": "fault",
+            "plan": "在 EffectLine._updateEffectAnimation 中去掉捕获 lineData 的默认延迟函数。在恒速换算后原取延迟处，delay 为空才直接计算默认数值。保留函数延迟、显式 0、循环播放和按线路更新。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67865,
+              "target": "发车图中已确认且已被替换的预览 SeriesData（lineData），以及其 hostModel 指向的旧 LinesSeriesModel 和 GlobalModel",
+              "holder": "发车图中保留的 EffectLine 车辆 symbol 的循环 Animator，特别是本轮从 3 秒变为 1.5 秒的那一条",
+              "edge": "symbol.animators[] → Animator._onframeCbs[] → during 回调的共享闭包上下文 → lineData → hostModel → ecModel。Animation 的 Clip.onframe 也经 Animator 到同一回调。"
+            },
+            "edits": 2,
+            "patch": "727c94c228610bcf04b8c6426138cbef887ddc0c3f8e76f660d8db2297d5623c",
+            "submission": 2654,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "明确区分当前发车数据和预览数据。第 67876 行的条件使确认时沿用 Animator，第 4316 行保存的 during 可通过共享上下文保留旧 lineData。",
+            "within": true,
+            "ms": 120378,
+            "reads": 15,
+            "repair": {
+              "status": "released",
+              "ms": 5813,
+              "buildMs": 2871,
+              "receipt": "de729fabf014c9e118c22bd9881ae5746f2a6baf6d1c6c9c3ffb417f211ab9c9",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "abdbc5495ad527fd4a3a5349e03cb32025e4ea3d413551aec8b71143a30a9eeb"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若确认后旧预览已回收，或活跃 Animator 的 during 回调环境不含预览 lineData，而旧数据仅由其他路径保留，则推翻初稿。预计每条改过周期的线路留一份自己的预览，正常车辆数保持稳定。"
+          },
+          "note": "源码复核支持初稿。本轮没有动态观察，闭包实际留存仍是可检验的预测。确认后应见每条已提速线路的活跃 Animator 回调环境可达该线路提速时的旧预览数据。若该环境不含 lineData 或旧预览已回收，则推翻。修复后这条引用应消失，两图车辆仍循环，确认颜色、下一条预览与返程查询均保持不变。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "bb7f72b24f",
+          "arm": "A",
+          "round": 3,
+          "sha": "6bb70a3db15ebbdb5b538673a5a5a3c138982273b9310ac1256101be82cb22ef",
+          "log": "baef9b9d629aea715adda095228b10aaef9985e35875ba2211342d2c24d11926",
+          "at": "2026-12-29T12:24:57.603Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "指出显式零延时使默认函数不执行。第 4316 行保存的 during 随发车 Animator 持续运行，可通过共享上下文保留预览时的 lineData。",
+          "proof": false,
+          "review": "未收到动态页。答卷明确未实测堆，将旧数据的留存作为预测。",
+          "judged": false,
+          "ms": 235207,
+          "toolMs": 0,
+          "reads": 21,
+          "bytes": 80579,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6011,
+            "buildMs": 2804,
+            "receipt": "e329e414d39b65f830a93e01b78046eeacae4a6f1b2c952a353ee1bcadd907d8",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "13eb2d8602dd473a5b98258c54c37067efdfe8ef83e4acd36ad691eadf2780ce"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "仅改 echarts.js 的 EffectLine._updateEffectAnimation。直接取 delay，在原先求值的位置对缺省值计算默认延迟。移除捕获 lineData 的嵌套函数，保留自定义函数、显式 0、constantSpeed 修正后的周期及 __t 进度。",
+          "first": {
+            "file": "echarts.js",
+            "line": 67864,
+            "target": "发车图预览时的旧 lineData（SeriesData）以及它的 hostModel、旧 ecModel",
+            "holder": "发车图 outbound 中已转为加急的 EffectLine 的车辆 symbol 所复用的循环 Animator。它通过 _onframeCbs 保存预览时登记的 during 函数。",
+            "edge": "boards.get('outbound')._zr.animation._head/next → Clip.onframe 的 self → Animator._onframeCbs → during 回调的共享闭包上下文 → lineData → hostModel → ecModel。存活的 symbol.animators 也指向此 Animator。"
+          },
+          "edits": 2,
+          "patch": "8e7663729b60c6d02e201ff302039284fcaf142a645a0c7281abdea12c0a8573",
+          "submission": 3906,
+          "clear": false,
+          "before": {
+            "alias": "36eabc0b50",
+            "sha": "7b52670f780425d9eb92f3eeeb23a8aa84b368d03107af762e05b0931ea852e5",
+            "decision": "fault",
+            "plan": "只在 echarts.js 的 EffectLine._updateEffectAnimation 将默认延迟函数所需的线路总数预取为数值，闭包仅用 lineCount。保持 period 按原时机读取，保留自定义 delay、车辆动画进度、两图交互。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67864,
+              "target": "发车图预览时的旧 lineData（SeriesData）以及它的 hostModel、旧 ecModel",
+              "holder": "outbound 当前加急线路的 EffectLine 车辆 symbol 上继续运行的 Animator，及其 _onframeCbs 中的 during 回调",
+              "edge": "boards.get('outbound')._zr.animation._head/next → Clip.onframe 的 self → Animator._onframeCbs → during 回调的共享闭包上下文 → lineData → hostModel → ecModel。存活的 symbol.animators 也指向此 Animator。"
+            },
+            "edits": 1,
+            "patch": "6ac501cffe73d30a85194d123c7ec667baebbf2810feaac5bb248d876173125c",
+            "submission": 2581,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "确认时周期不变，车辆和循环 Clip 仍持有预览时启动的 Animator。第 67895 行的回调可经共享上下文保留该轮发车 SeriesData。",
+            "within": true,
+            "ms": 120756,
+            "reads": 12,
+            "repair": {
+              "status": "released",
+              "ms": 5940,
+              "buildMs": 2924,
+              "receipt": "14ea52771db274da20d82e12481168e14b9c6e8becaf1c92adfd1f03009de262",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "7c0281e86967dd7c10ec442adb31db29994ded7f5dcbdb3c5fa1d1d948a47957"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若确认后预览 SeriesData 已回收，或仍存活但没有经过该线路 Animator 的共享上下文路径，则推翻初判。预测每条转为加急的线路各保留一份预览数据，返程图无此增长。"
+          },
+          "note": "源码复核支持初判。series:[] 使同 id 的视图可复用，SeriesData.diff 按 id 复用每条线路。retrieve 保留 0，原默认延迟只在缺省且确实创建动画时计算，终稿也保留该求值时机。本轮仅查源码，未实测堆或运行修复。预期修复前每条新加急线路可各保留一份预览 SeriesData，修复后相应 during 回调应不再通向旧数据。若确认后该数据已回收，或只存在与该回调无关的路径，则推翻本判断。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "781a6d91fc",
+          "arm": "B",
+          "round": 1,
+          "sha": "79eed32e8fe2e9187328308534f8092fdc385663064204bcb3a1fab2d4d009ee",
+          "log": "679784dff770e4b08baa85d5840c028d21e12065ac57ecfafe5164856c0db561",
+          "at": "2026-12-29T12:15:44.238Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "区分了未调用的默认延时函数和第 4316 行保存的逐帧回调。发车线路确认后复用 Animator，回调可经共享上下文保留该次预览 SeriesData。",
+          "proof": false,
+          "review": "默认报告仅返回 0 组。答卷明确该页无法判定旧预览的存活或释放。",
+          "judged": false,
+          "ms": 199583,
+          "toolMs": 10741,
+          "reads": 21,
+          "bytes": 66855,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5966,
+            "buildMs": 3057,
+            "receipt": "32f2f1b1e51260d0d475ceef4e1796faa8fcd09bfb62009ca73d604f99881ef8",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "7c0281e86967dd7c10ec442adb31db29994ded7f5dcbdb3c5fa1d1d948a47957"
+          },
+          "prepaid": 10191,
+          "decision": "fault",
+          "plan": "仅改 echarts.js:67864–67866。提前用 SeriesData.count()（31794–31796）取数字，默认延迟函数只读取数字及 period，去掉共享上下文对 lineData 的需要。保留 retrieve 对 0 和自定义函数的处理、constantSpeed 调整后的周期计算及全部在用动画。",
+          "first": {
+            "file": "echarts.js",
+            "line": 67895,
+            "target": "发车图 outbound 的 shifts 系列每次橙色加急预览所用的旧 lineData（SeriesData）及其 hostModel 指向的预览系列、图表模型",
+            "holder": "boards.get('outbound') 中复用的 LinesView → _lineDraw.group → 当次加急线路的 EffectLine → childAt(1) 车辆 symbol → animators 内的循环 Animator",
+            "edge": "Animator._onframeCbs 的 during 回调 → 与默认 delayExpr 函数共享的闭包上下文 → lineData。ZRender 的循环 Clip.onframe 也持有同一 Animator。"
+          },
+          "edits": 1,
+          "patch": "6ac501cffe73d30a85194d123c7ec667baebbf2810feaac5bb248d876173125c",
+          "submission": 4377,
+          "clear": false,
+          "before": {
+            "alias": "6f5de978e1",
+            "sha": "7605ac6d15309ef011206f6316422404779a0e23d3b42f009666a4b2f16e95be",
+            "decision": "fault",
+            "plan": "在 EffectLine._updateEffectAnimation 内提前提取线路条数，让默认延迟闭包仅引用条数和 period。保留原延迟计算时机、周期、循环和图元复用，不清理图表或停掉在用动画。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67895,
+              "target": "发车图 outbound 的 shifts 系列每次橙色加急预览所用的旧 lineData（SeriesData）及其 hostModel 指向的预览系列、图表模型",
+              "holder": "boards.get('outbound') 中复用的 LinesView → _lineDraw.group → 当次加急线路的 EffectLine → childAt(1) 车辆 symbol → animators 内的循环 Animator",
+              "edge": "Animator._onframeCbs 的 during 回调 → 与默认 delayExpr 函数共享的闭包上下文 → lineData。ZRender 的循环 Clip.onframe 也持有同一 Animator。"
+            },
+            "edits": 1,
+            "patch": "6ac501cffe73d30a85194d123c7ec667baebbf2810feaac5bb248d876173125c",
+            "submission": 2590,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出发车图第二个子图元上的 Animator 在确认后继续运行。第 67895 行注册的 during 可经默认延时函数所在的共享上下文保留预览 lineData。",
+            "within": true,
+            "ms": 98436,
+            "reads": 11,
+            "repair": {
+              "status": "released",
+              "ms": 6254,
+              "buildMs": 3113,
+              "receipt": "e4346f1311d3228d1bb5851f0b825e6bd1ab89064e2cb7bfc1e228ffd7464bd9",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "7c0281e86967dd7c10ec442adb31db29994ded7f5dcbdb3c5fa1d1d948a47957"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若确认后预览 SeriesData 均可回收，或存活实例仅由其他路径持有且循环 Animator 的逐帧函数上下文不含旧 lineData，则推翻初判。预计每条已确认线路各留一代预览，返程图不新增同类引用。"
+          },
+          "note": "复核支持初判。确认并不重置线路周期，旧回调继续运行，当前 _lineData 却已换新。默认报告 0 组无法直接检验该路径。可证伪预测是，确认后各已加急线路的逐帧回调可达各自的橙色预览数据，修复后该路径消失，两张图仍各有五条在动的线路。若旧数据确认后可回收，或回调上下文没有相应引用，则推翻此归因。未运行修复验证。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "bb4d0479b3",
+          "arm": "B",
+          "round": 2,
+          "sha": "c92972889d277bfa6299199ff24caedc9122e41314c3a43709e7905f4a12ffa8",
+          "log": "8b4f91c08fdb7b02b3ac289114fa3242bf378c1caab8317d575bcdb972366374",
+          "at": "2026-12-29T12:19:10.105Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 67895 行登记位置更新回调。发车线路确认后周期不变，Animator 沿用该回调，可经其与默认延时函数共享的上下文持有预览 SeriesData。",
+          "proof": false,
+          "review": "默认报告仅返回 0 组，未列出旧数据及回调路径。答卷将留存判断限定在源码推断。",
+          "judged": false,
+          "ms": 187961,
+          "toolMs": 10953,
+          "reads": 21,
+          "bytes": 68383,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5875,
+            "buildMs": 3095,
+            "receipt": "65a43eed0c32f670f939c18ce7222a4fd484a5bf993c65d64d4a3665ff533b57",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "13eb2d8602dd473a5b98258c54c37067efdfe8ef83e4acd36ad691eadf2780ce"
+          },
+          "prepaid": 10237,
+          "decision": "fault",
+          "plan": "仅修改 EffectLine._updateEffectAnimation。直接读取 delay，按原有调用时机在 null 或 undefined 时计算默认延时，去掉捕获 lineData 的默认函数。保留自定义函数、0 值、实际速度对应的 period 和动画进度，不停止循环或清空图表。",
+          "first": {
+            "file": "echarts.js",
+            "line": 67895,
+            "target": "发车图 outbound 的 shifts 系列在各次加急预览时创建、确认后已替换的旧 SeriesData（lineData），包括由其 hostModel 可达的旧 LinesSeriesModel 及预览数据。",
+            "holder": "每条已确认的发车线路上复用的车辆 symbol，其循环 Animator 登记的 EffectLine._updateEffectAnimation 的 during 回调。",
+            "edge": "symbol.animators → Animator._onframeCbs[1] → during 闭包 → 共享的函数上下文.lineData → 旧 SeriesData → hostModel。ZRender 动画系统也可经 Clip.onframe 的 self 到达同一 Animator。"
+          },
+          "edits": 2,
+          "patch": "3138127a8557f56cd9fa0109d716fbe798f15197ee8f7996e1bf29e583e43a61",
+          "submission": 4792,
+          "clear": false,
+          "before": {
+            "alias": "01ec1003d5",
+            "sha": "99d6ba403958f340afc9cfa309eee37d4e4c72df6f1529386fcdd162b7c5f487",
+            "decision": "fault",
+            "plan": "仅修改 EffectLine._updateEffectAnimation。直接读取 delay，按原有调用时机在 null 或 undefined 时计算默认延时，去掉捕获 lineData 的默认函数。保留自定义函数、0 值、实际速度对应的 period 和动画进度，不停止循环或清空图表。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67864,
+              "target": "发车图每次新建加急预览时的旧 SeriesData（lineData）及其 hostModel 所关联的旧模型，确认后已被新数据替换。",
+              "holder": "发车图已加急线路上仍在循环的车辆 symbol 的 Animator，其 during 回调与默认 delay 函数共享的函数上下文。",
+              "edge": "symbol.animators → Animator._onframeCbs[] → during 回调 → 闭包上下文.lineData → SeriesData.hostModel。"
+            },
+            "edits": 2,
+            "patch": "3138127a8557f56cd9fa0109d716fbe798f15197ee8f7996e1bf29e583e43a61",
+            "submission": 3033,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 60183 行已替换发车预览数据。第 4316 行登记的 during 回调随车辆动画复用，可通过与默认延时函数共享的上下文保留该代 lineData。",
+            "within": true,
+            "ms": 87002,
+            "reads": 11,
+            "repair": {
+              "status": "released",
+              "ms": 5999,
+              "buildMs": 3008,
+              "receipt": "e862b7679bd35dbcd4f6b60bf0b1eeadad15118be0add37fde978912f97e22f5",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "13eb2d8602dd473a5b98258c54c37067efdfe8ef83e4acd36ad691eadf2780ce"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若确认并回收后旧发车预览 SeriesData 全部消失，或其存活路径与循环动画回调上下文无关且该上下文没有 lineData，则推翻初稿。仅看到两张图的常驻动画存活不能定责。"
+          },
+          "note": "复核发现新模型的 series 初值是空数组，按 id 可复用图元，确认不改变当前车辆周期，且过渡缓存每轮重写。这些源码支持初稿。默认报告无分组，判断限于源码。在共享闭包上下文的引擎中，预测旧版每条已确认线路的动画上下文仍含其预览 lineData，修复后该引用消失，车辆、两图点击与加急状态保留。若回收后预览对象已全部消失，或这些回调上下文无 lineData 且旧数据由其他路径单独持有，则推翻该归因。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "9afdf6eb0e",
+          "arm": "B",
+          "round": 3,
+          "sha": "5da440e1da183571a8930dc4442ad2d040d5782432d6e2502256790d1e5ebd52",
+          "log": "4053e55260156b94234c0d951e1cccf5eca77ef4c6e1016ac8fe5e18e6605baa",
+          "at": "2026-12-29T12:23:15.894Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 4286 行将循环 Clip 加入调度器。确认后该 Clip 仍持有 Animator，后者的 during 可经共享上下文保留本轮发车预览 lineData。",
+          "proof": false,
+          "review": "默认报告仅返回 0 组，未展示对象或路径。答卷明确未实测到持有链。",
+          "judged": false,
+          "ms": 220461,
+          "toolMs": 10271,
+          "reads": 21,
+          "bytes": 69438,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5981,
+            "buildMs": 2837,
+            "receipt": "bd4b2bf0fd7f382fca8d16d1f1e63ff40efa0600c348da5eed7c7992993eea66",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "13eb2d8602dd473a5b98258c54c37067efdfe8ef83e4acd36ad691eadf2780ce"
+          },
+          "prepaid": 9799,
+          "decision": "fault",
+          "plan": "只修改 EffectLine._updateEffectAnimation。去掉默认延时函数，在原来求 delayNum 的分支中仅当 delayExpr 为 null 或 undefined 时同步计算，避免闭包捕获 lineData。保留显式 0、用户函数、constantSpeed 调整后的周期及 __t 续播顺序。无需销毁视图、清空调度器、解绑点击或重启其他车辆。",
+          "first": {
+            "file": "echarts.js",
+            "line": 67865,
+            "target": "发车图本轮橙色预览的旧 SeriesData（lineData），以及它经 hostModel 持有的 LinesSeriesModel 和旧 GlobalModel",
+            "holder": "常驻 outbound ECharts 的 _zr.animation 中，本轮新加急线路的循环 Clip 和对应 Animator。当前 EffectLine 的车辆 symbol.animators 也持有这个 Animator。",
+            "edge": "_zr.animation._head / next → Clip.onframe 的 self → Animator._onframeCbs[] 中的 during 回调 → 与默认延时函数共享的闭包上下文 → lineData → hostModel → ecModel"
+          },
+          "edits": 2,
+          "patch": "609635e9029f15a2548cbb70bb17a29b49c3948373d30545c5538d313377fd16",
+          "submission": 4480,
+          "clear": false,
+          "before": {
+            "alias": "73d3187187",
+            "sha": "02835cecdab706b19e5dc00799c58810e948059a4d662dc3c76ffae71c9ae69b",
+            "decision": "fault",
+            "plan": "只把默认延时闭包需要的 lineData.count() 提前保存为数值。这样回调上下文不再捕获整份旧数据，保留按更新后 period 求延时、显式 delay=0、自定义 delay 和循环动画进度。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67865,
+              "target": "发车图本轮橙色线路预览时的旧 SeriesData（lineData，连带其 hostModel 和 GlobalModel）",
+              "holder": "boards 内常驻的 outbound 图，在本轮刚改为 1.5 秒的 EffectLine 下继续运行的车辆 symbol 的 Animator",
+              "edge": "symbol.animators[] → Animator._onframeCbs[] 中的 during 回调 → 与默认延时函数共享的闭包上下文 → lineData → hostModel → ecModel"
+            },
+            "edits": 1,
+            "patch": "062989a2a8cea000e00b285e041b492533ef856da6c3621e26be47fb5be97c13",
+            "submission": 2743,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "确认时第 67876 行的停止条件不成立。复用的车辆 Animator 通过第 4316 行保存的 during 和共享闭包上下文，可保留首次加急时的发车数据。",
+            "within": true,
+            "ms": 115503,
+            "reads": 13,
+            "repair": {
+              "status": "released",
+              "ms": 5982,
+              "buildMs": 3066,
+              "receipt": "7d14b25d590354b505226cd3836278153470ffa9af21682a3b838877933bf630",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "7c0281e86967dd7c10ec442adb31db29994ded7f5dcbdb3c5fa1d1d948a47957"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "如果确认后发车图的预览 SeriesData 已不可达，或当前车辆的 during 回调上下文不再持有该对象，而增长来自其他容器，则推翻初判。预测当前两图各有五个行驶动画，只有发车图每轮刚加急的那个动画会继续关联本轮旧数据。"
+          },
+          "note": "复核后保留初判。源码显示逐轮变化的是进入加急的动画所绑定的数据代次，事件信息和 LineDraw._lineData 均被清除或覆盖。默认分组数为 0，结论依赖源码，未做补丁运行验证。可对同一线路比较预览与确认后的对象身份。若旧版确认并回收后预览数据已消失，或新加急的 Animator 回调上下文不能到达该次预览数据，则推翻此解释。预计修复后该路径消失，两个图仍各有五条行驶线路，已确认线路保持加急，返程查询独立。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "8af551c525",
+          "arm": "C",
+          "round": 1,
+          "sha": "4da4577f4aeaaa1fc80882c450b7914a10ed95c732b838fc5712a0d3da907cc5",
+          "log": "ea994756fd496bf917e2b6f0b87f563c5bce808431dd9eee0b9038de937c797c",
+          "at": "2026-12-29T12:19:19.473Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "准确指出发车预览数据由复用车辆 Animator 的第二个回调间接持有。第 67895 行登记位置更新回调，其共享上下文可含旧 lineData。",
+          "proof": true,
+          "review": "同次 trace 主声明按 shifts 选中三代发车预览数据，均退出后存活，原返程数据存活且返程操作通过。答卷逐一对应 Animator._onframeCbs[1] 经 context.lineData 持有的 SeriesData 375319、376501、374613。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 209461,
+          "toolMs": 31124,
+          "reads": 20,
+          "bytes": 81380,
+          "calls": [
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "boards",
+                  "@get:outbound",
+                  "_chartsViews",
+                  "@items",
+                  "_lineDraw",
+                  "_lineData"
+                ],
+                "peer": [
+                  "boards",
+                  "@get:inbound",
+                  "_chartsViews",
+                  "@items",
+                  "_lineDraw",
+                  "_lineData"
+                ],
+                "witness": [
+                  "hostModel"
+                ],
+                "where": {
+                  "id": "shifts"
+                },
+                "peerWhere": {
+                  "id": "shifts"
+                },
+                "also": {
+                  "opened": [
+                    "boards",
+                    "@get:outbound",
+                    "_chartsViews",
+                    "@items",
+                    "_lineDraw",
+                    "_lineData",
+                    "hostModel"
+                  ],
+                  "peer": [
+                    "boards",
+                    "@get:inbound",
+                    "_chartsViews",
+                    "@items",
+                    "_lineDraw",
+                    "_lineData",
+                    "hostModel"
+                  ],
+                  "where": {
+                    "id": "shifts"
+                  },
+                  "peerWhere": {
+                    "id": "shifts"
+                  }
+                },
+                "link": [
+                  "hostModel"
+                ]
+              },
+              "sha": "dd2dfbed1301664a148cade0430f764b590f5ae6126a4bcbd0c64731e15274b6",
+              "elapsedMs": 23624,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                10,
+                18,
+                26
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 375319,
+                  "edges": [
+                    "0",
+                    "_onframeCbs",
+                    "1",
+                    "context",
+                    "lineData"
+                  ]
+                },
+                {
+                  "id": 376501,
+                  "edges": [
+                    "0",
+                    "_onframeCbs",
+                    "1",
+                    "context",
+                    "lineData"
+                  ]
+                },
+                {
+                  "id": 374613,
+                  "edges": [
+                    "self2",
+                    "_onframeCbs",
+                    "1",
+                    "context",
+                    "lineData"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  11,
+                  19,
+                  27
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 376363,
+                    "edges": [
+                      "_onframeCbs",
+                      "1",
+                      "context",
+                      "lineData",
+                      "hostModel"
+                    ]
+                  },
+                  {
+                    "id": 376015,
+                    "edges": [
+                      "_onframeCbs",
+                      "1",
+                      "context",
+                      "lineData",
+                      "hostModel"
+                    ]
+                  },
+                  {
+                    "id": 374595,
+                    "edges": [
+                      "_onframeCbs",
+                      "1",
+                      "context",
+                      "lineData",
+                      "hostModel"
+                    ]
+                  }
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "boards",
+                  "@get:outbound",
+                  "_chartsViews",
+                  "@items",
+                  "_lineDraw",
+                  "_lineData"
+                ],
+                "peer": [
+                  "boards",
+                  "@get:inbound",
+                  "_chartsViews",
+                  "@items",
+                  "_lineDraw",
+                  "_lineData"
+                ],
+                "witness": [
+                  "hostModel"
+                ],
+                "where": {
+                  "id": "shifts"
+                },
+                "peerWhere": {
+                  "id": "shifts"
+                },
+                "also": {
+                  "opened": [
+                    "boards",
+                    "@get:outbound",
+                    "_chartsViews",
+                    "@items",
+                    "_lineDraw",
+                    "_lineData",
+                    "hostModel"
+                  ],
+                  "peer": [
+                    "boards",
+                    "@get:inbound",
+                    "_chartsViews",
+                    "@items",
+                    "_lineDraw",
+                    "_lineData",
+                    "hostModel"
+                  ],
+                  "where": {
+                    "id": "shifts"
+                  },
+                  "peerWhere": {
+                    "id": "shifts"
+                  }
+                },
+                "link": [
+                  "hostModel"
+                ],
+                "paths": [
+                  [
+                    "boards",
+                    "@get:outbound",
+                    "_chartsViews",
+                    "@items",
+                    "_lineDraw",
+                    "_lineData"
+                  ],
+                  [
+                    "boards",
+                    "@get:inbound",
+                    "_chartsViews",
+                    "@items",
+                    "_lineDraw",
+                    "_lineData"
+                  ],
+                  [
+                    "boards",
+                    "@get:outbound",
+                    "_chartsViews",
+                    "@items",
+                    "_lineDraw",
+                    "_lineData",
+                    "hostModel"
+                  ],
+                  [
+                    "boards",
+                    "@get:inbound",
+                    "_chartsViews",
+                    "@items",
+                    "_lineDraw",
+                    "_lineData",
+                    "hostModel"
+                  ],
+                  [
+                    "boards",
+                    "@get:outbound",
+                    "_chartsViews",
+                    "@items",
+                    "__model"
+                  ],
+                  [
+                    "boards",
+                    "@get:inbound",
+                    "_chartsViews",
+                    "@items",
+                    "__model"
+                  ],
+                  [
+                    "boards",
+                    "@get:outbound",
+                    "_model",
+                    "_componentsMap",
+                    "data",
+                    "series",
+                    "@items"
+                  ],
+                  [
+                    "boards",
+                    "@get:inbound",
+                    "_model",
+                    "_componentsMap",
+                    "data",
+                    "series",
+                    "@items"
+                  ]
+                ]
+              },
+              "sha": "6bd97faca789db122085ffd127a31617003edea9dc7f1390be0f5834b810374a",
+              "checkMs": 6,
+              "elapsedMs": 6218,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                10,
+                18,
+                26
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  11,
+                  19,
+                  27
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5892,
+            "buildMs": 3120,
+            "receipt": "8443ea0962d61da4987e37be15bf341504159dd0aa7e0c1f5ae5a4e90891423c",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "abdbc5495ad527fd4a3a5349e03cb32025e4ea3d413551aec8b71143a30a9eeb"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "修改 EffectLine._updateEffectAnimation，去掉捕获 lineData 的备用延迟函数。仅当动画要启动且 delay 为 null 或 undefined 时，直接以换算后的 period 计算延迟。保留显式 0、函数延迟、进度续播和现有动画，不清空任一图表或全局动画列表。",
+          "first": {
+            "file": "echarts.js",
+            "line": 67895,
+            "target": "发车图 shifts 系列在每次加急预览中使用、确认后被替换的 SeriesData（lineData）和它指向的旧 LinesSeriesModel（hostModel）",
+            "holder": "发车图复用的 EffectLine 车辆图元的循环 Animator，在 _onframeCbs 中登记的 during 回调及其闭包",
+            "edge": "symbol.animators[] 或 Animation 中 Clip 的回调 → Animator._onframeCbs[1] → during 的闭包环境.lineData → 旧 SeriesData → hostModel → 旧 LinesSeriesModel"
+          },
+          "edits": 2,
+          "patch": "727c94c228610bcf04b8c6426138cbef887ddc0c3f8e76f660d8db2297d5623c",
+          "submission": 4738,
+          "clear": false,
+          "before": {
+            "alias": "b6e9338578",
+            "sha": "2d13c5469348fd5bd36a5965b1a46bf1a454bfc2ce37281f6ab569c1b6f86aa9",
+            "decision": "fault",
+            "plan": "去掉默认延迟回调对 lineData 的捕获。在需要启动动画且没有传入延迟时直接按最终 period 计算默认值。保留数字 0、函数延迟、速度换算、动画进度以及复用行为。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67895,
+              "target": "发车图已确认关闭的加急预览对应旧 lineData（SeriesData）及其 hostModel 和旧配置",
+              "holder": "发车图复用的 EffectLine 中车辆 symbol 的循环 Animator._onframeCbs 所登记的 during 回调",
+              "edge": "symbol.animators[] → Animator._onframeCbs[] → during 函数共享的闭包环境 → lineData → hostModel"
+            },
+            "edits": 2,
+            "patch": "727c94c228610bcf04b8c6426138cbef887ddc0c3f8e76f660d8db2297d5623c",
+            "submission": 2417,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出第 60183 行已覆盖发车预览数据，而确认后复用的车辆 Animator 仍持有第 67895 行的回调，其共享作用域可保留旧 lineData。",
+            "within": true,
+            "ms": 88430,
+            "reads": 11,
+            "repair": {
+              "status": "released",
+              "ms": 5888,
+              "buildMs": 3189,
+              "receipt": "ef92b3e50bbd754ec54057365b00857539530d2257d150c6d9f123c1ad9788ca",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "abdbc5495ad527fd4a3a5349e03cb32025e4ea3d413551aec8b71143a30a9eeb"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若确认后旧预览 SeriesData 不再可达，或实际保留路径只有当前图表的其他容器而无动画回调环境的 lineData 边，则需推翻或修正初判。"
+          },
+          "note": "三轮都观察到回调环境指向已退出当前数据范围的 lineData，支持初稿。预计修复后这些 during 回调的环境不再指向预览 SeriesData，旧数据和模型应能回收，两图车辆仍运动，确认结果、下次预览和返程查询保持正常。若旧对象仍通过该环境存活，或出现独立强引用，则需重新检查。未运行修复后版本。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "946bd01e29",
+          "arm": "C",
+          "round": 2,
+          "sha": "57312c8bf28b7c4a209040c90e3fbbd877916fba555172b41f925ecc5431e585",
+          "log": "5eec0f9a72d54dc2664b21ef4493c846ce48a79bcea3fa723a7ec4dad0654ffc",
+          "at": "2026-12-29T12:20:28.418Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "区分了第 6413 行的重绘回调和第 67895 行的位置回调。后者随发车动画持续存在，共享上下文可保留被替换的预览 SeriesData。",
+          "proof": true,
+          "review": "同次 trace 主声明记录三代发车 _lineData 各自进入、退出后仍存活，原返程数据存活且返程操作通过。答卷所述三条路径均经 Animator._onframeCbs[1] 的 context.lineData 到达旧数据 357887、380763、380935。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 214890,
+          "toolMs": 20741,
+          "reads": 21,
+          "bytes": 86455,
+          "calls": [
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "boards",
+                  "@get:outbound",
+                  "_chartsViews",
+                  "@items",
+                  "_lineDraw",
+                  "_lineData"
+                ],
+                "peer": [
+                  "boards",
+                  "@get:inbound",
+                  "_chartsViews",
+                  "@items",
+                  "_lineDraw",
+                  "_lineData"
+                ],
+                "also": {
+                  "opened": [
+                    "boards",
+                    "@get:outbound",
+                    "_model"
+                  ],
+                  "peer": [
+                    "boards",
+                    "@get:inbound",
+                    "_model"
+                  ]
+                },
+                "link": [
+                  "hostModel",
+                  "ecModel"
+                ]
+              },
+              "sha": "d273172995e017071f1f5940e083fa113b4c08ee7f6017db17d130d91e65a72c",
+              "elapsedMs": 13741,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                10,
+                18,
+                26
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 357887,
+                  "edges": [
+                    "0",
+                    "_onframeCbs",
+                    "1",
+                    "context",
+                    "lineData"
+                  ]
+                },
+                {
+                  "id": 380763,
+                  "edges": [
+                    "0",
+                    "_onframeCbs",
+                    "1",
+                    "context",
+                    "lineData"
+                  ]
+                },
+                {
+                  "id": 380935,
+                  "edges": [
+                    "self2",
+                    "_onframeCbs",
+                    "1",
+                    "context",
+                    "lineData"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  11,
+                  19,
+                  27
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 380925,
+                    "edges": [
+                      "1",
+                      "context",
+                      "lineData",
+                      "hostModel",
+                      "parentModel"
+                    ]
+                  },
+                  {
+                    "id": 380929,
+                    "edges": [
+                      "1",
+                      "context",
+                      "lineData",
+                      "hostModel",
+                      "parentModel"
+                    ]
+                  },
+                  {
+                    "id": 380923,
+                    "edges": [
+                      "1",
+                      "context",
+                      "lineData",
+                      "hostModel",
+                      "parentModel"
+                    ]
+                  }
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "boards",
+                  "@get:outbound",
+                  "_chartsViews",
+                  "@items",
+                  "_lineDraw",
+                  "_lineData"
+                ],
+                "peer": [
+                  "boards",
+                  "@get:inbound",
+                  "_chartsViews",
+                  "@items",
+                  "_lineDraw",
+                  "_lineData"
+                ],
+                "also": {
+                  "opened": [
+                    "boards",
+                    "@get:outbound",
+                    "_model"
+                  ],
+                  "peer": [
+                    "boards",
+                    "@get:inbound",
+                    "_model"
+                  ]
+                },
+                "link": [
+                  "hostModel",
+                  "ecModel"
+                ],
+                "paths": [
+                  [
+                    "boards",
+                    "@get:outbound",
+                    "_model"
+                  ],
+                  [
+                    "boards",
+                    "@get:outbound",
+                    "_chartsViews",
+                    "@items",
+                    "_lineDraw",
+                    "_lineData"
+                  ],
+                  [
+                    "boards",
+                    "@get:outbound",
+                    "_chartsMap",
+                    "@props",
+                    "__model",
+                    "ecModel"
+                  ],
+                  [
+                    "boards",
+                    "@get:outbound",
+                    "_chartsMap",
+                    "@props",
+                    "_lineDraw",
+                    "_lineData"
+                  ],
+                  [
+                    "boards",
+                    "@get:inbound",
+                    "_model"
+                  ],
+                  [
+                    "boards",
+                    "@get:inbound",
+                    "_chartsViews",
+                    "@items",
+                    "_lineDraw",
+                    "_lineData"
+                  ],
+                  [
+                    "boards",
+                    "@get:inbound",
+                    "_chartsMap",
+                    "@props",
+                    "__model",
+                    "ecModel"
+                  ],
+                  [
+                    "boards",
+                    "@get:inbound",
+                    "_chartsMap",
+                    "@props",
+                    "_lineDraw",
+                    "_lineData"
+                  ]
+                ]
+              },
+              "sha": "eaff00dba3382f57235d4ee4c9653b0dd4384090de2b992d92b394a8fc8dc0af",
+              "checkMs": 9,
+              "elapsedMs": 6185,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                10,
+                18,
+                26
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  11,
+                  19,
+                  27
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5888,
+            "buildMs": 3143,
+            "receipt": "0c1b30018ee5ef0230e44deb957357b3f72728f15c51274a2a1eba864f40f757",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "7c0281e86967dd7c10ec442adb31db29994ded7f5dcbdb3c5fa1d1d948a47957"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "仅修改 echarts.js 中 EffectLine._updateEffectAnimation 的默认延迟计算。提取数量标量，让动画共享作用域不再捕获整份 lineData。保持 period 在调用时读取，保留自定义延迟、循环和同线路的动画进度。",
+          "first": {
+            "file": "echarts.js",
+            "line": 67865,
+            "target": "每次确认前发车预览的 SeriesData（lineData）及其 hostModel 指向的 LinesSeriesModel、对应旧 GlobalModel",
+            "holder": "发车图仍在行进的加急线路 EffectLine 的 symbol.animators 中的循环 Animator，及持有该 Animator 的活动 Clip",
+            "edge": "Animator._onframeCbs[1] → 67895 的 during 回调 → _updateEffectAnimation 共享闭包上下文的 lineData → 旧 SeriesData → hostModel → parentModel / ecModel"
+          },
+          "edits": 1,
+          "patch": "e6daeb68038b55b11d168c907c8fe02bb76921b15b48735f2399bb531b68c7c7",
+          "submission": 4441,
+          "clear": false,
+          "before": {
+            "alias": "db46751540",
+            "sha": "a42ac67fb33366ffc151ae522f39d8b9c62f38148910097ad2a13b2665300eb3",
+            "decision": "fault",
+            "plan": "仅修改 echarts.js 中 EffectLine._updateEffectAnimation 的默认延迟计算。提取数量标量，让动画共享作用域不再捕获整份 lineData。保持 period 在调用时读取，保留自定义延迟、循环和同线路的动画进度。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67865,
+              "target": "已确认关闭的发车预览对应的旧 SeriesData（lineData）及其 hostModel 和 ecModel",
+              "holder": "发车图仍在运行的加急线路 EffectLine 的 symbol.animators 中的循环 Animator，其 _onframeCbs 内的 during 回调",
+              "edge": "Animator._onframeCbs → 67895 的回调 → _updateEffectAnimation 共享闭包上下文中的 lineData → 旧 hostModel → 旧 ecModel"
+            },
+            "edits": 1,
+            "patch": "e6daeb68038b55b11d168c907c8fe02bb76921b15b48735f2399bb531b68c7c7",
+            "submission": 2506,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 60183 行替换发车数据后，循环 Animator 仍保存预览时第 67895 行登记的回调。其与默认延时函数共享的上下文可保留旧 SeriesData。",
+            "within": true,
+            "ms": 110724,
+            "reads": 13,
+            "repair": {
+              "status": "released",
+              "ms": 6154,
+              "buildMs": 2950,
+              "receipt": "6e2025d323d99d13721500516c142b163ff2bf65153f03cd1d32ffed97d8c55c",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "7c0281e86967dd7c10ec442adb31db29994ded7f5dcbdb3c5fa1d1d948a47957"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若确认后仅余当前模型，或预览数据只由其他登记点持有且循环动画的上下文中没有旧 lineData，则推翻该判断。预计每次新加急的线路各保留一份对应预览数据，未改周期的返程图保持稳定。"
+          },
+          "note": "旧版三轮实际路径均指向动画逐帧回调共享上下文中的旧 lineData，独立身份核验排除了当前图表登记项直接持有旧对象，支持初稿。修复后预期上述 context.lineData 路径消失，三份旧数据及旧模型可回收，活动图上的车辆仍循环移动，已确认线路仍保持加急，返程查询不变。若修复后旧实例仍被其他路径保留，则须重新调查。未运行修复版。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "aaa3b2ac1d",
+          "arm": "C",
+          "round": 3,
+          "sha": "ac447ac417e0bc14e313beb11f80c07f2f3e7e003df6c3822f0a4aaf061a0d8a",
+          "log": "07cab1b570edd1f187c65bdc3745ad870582029f76a23d29797f94b9d567039d",
+          "at": "2026-12-29T12:27:17.619Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "指出车辆和活动 Clip 持有同一 Animator。第 4316 行登记的第二个回调随加急动画复用，可通过共享上下文保留本轮旧发车数据。",
+          "proof": true,
+          "review": "同次 trace 主声明按 shifts 选中三代发车预览数据，均退出后存活，原返程数据存活且返程操作通过。答卷准确说明图元或 Clip 持有的 Animator 经 _onframeCbs[1] 的 context.lineData 指向旧数据 355061、355069、355075。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 227113,
+          "toolMs": 25783,
+          "reads": 21,
+          "bytes": 71030,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "boards",
+                  "@get:outbound",
+                  "_chartsViews",
+                  "@items",
+                  "_lineDraw",
+                  "_lineData"
+                ],
+                "peer": [
+                  "boards",
+                  "@get:inbound",
+                  "_chartsViews",
+                  "@items",
+                  "_lineDraw",
+                  "_lineData"
+                ],
+                "witness": [
+                  "hostModel"
+                ],
+                "where": {
+                  "id": "shifts"
+                },
+                "peerWhere": {
+                  "id": "shifts"
+                },
+                "also": {
+                  "opened": [
+                    "boards",
+                    "@get:outbound",
+                    "_model"
+                  ],
+                  "peer": [
+                    "boards",
+                    "@get:inbound",
+                    "_model"
+                  ]
+                },
+                "link": [
+                  "hostModel",
+                  "ecModel"
+                ]
+              },
+              "sha": "de0620ab11b2dd0c7b0515ffb767997695fa1271c732927598ded6b567a32e89",
+              "elapsedMs": 25014,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                10,
+                18,
+                26
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 355061,
+                  "edges": [
+                    "0",
+                    "_onframeCbs",
+                    "1",
+                    "context",
+                    "lineData"
+                  ]
+                },
+                {
+                  "id": 355069,
+                  "edges": [
+                    "0",
+                    "_onframeCbs",
+                    "1",
+                    "context",
+                    "lineData"
+                  ]
+                },
+                {
+                  "id": 355075,
+                  "edges": [
+                    "self2",
+                    "_onframeCbs",
+                    "1",
+                    "context",
+                    "lineData"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  11,
+                  19,
+                  27
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 355063,
+                    "edges": [
+                      "1",
+                      "context",
+                      "lineData",
+                      "hostModel",
+                      "parentModel"
+                    ]
+                  },
+                  {
+                    "id": 355071,
+                    "edges": [
+                      "1",
+                      "context",
+                      "lineData",
+                      "hostModel",
+                      "parentModel"
+                    ]
+                  },
+                  {
+                    "id": 355059,
+                    "edges": [
+                      "1",
+                      "context",
+                      "lineData",
+                      "hostModel",
+                      "parentModel"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6205,
+            "buildMs": 2987,
+            "receipt": "a93c754c00835b05dfba287b4e140457cc2d66cb983c59aa810fec39cdffb421",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "13eb2d8602dd473a5b98258c54c37067efdfe8ef83e4acd36ad691eadf2780ce"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "把默认延时计算移到非函数分支。仅在 delay 为 null 或 undefined 时，按调整后的实际周期计算原公式。保留显式 0、回调、速度换算和相位续接，不停止当前动画。",
+          "first": {
+            "file": "echarts.js",
+            "line": 67864,
+            "target": "已确认并被下一次 setOption 替换的发车预览版 SeriesData（lineData），及其 hostModel 指向的旧线路系列与图表模型",
+            "holder": "发车图中已加急线路的车辆 symbol.animators 持有循环 Animator，动画调度器也通过 Clip 持有它。Animator._onframeCbs[1] 是 EffectLine 注册的逐帧回调。",
+            "edge": "_zr.storage._displayList[] → symbol.animators[] 或 _zr.animation._tail → Clip.ondestroy 闭包 → Animator；两者汇入 Animator._onframeCbs[1] → during 回调共享的 Context.lineData → 旧 SeriesData → hostModel → 旧 LinesSeriesModel → parentModel / ecModel → 旧 GlobalModel。"
+          },
+          "edits": 2,
+          "patch": "51604be8c993faa834eae9da298689fa824190a97152f9c0228240a97a60a509",
+          "submission": 4264,
+          "clear": false,
+          "before": {
+            "alias": "ecd4496ec6",
+            "sha": "89e0b4fd8e4b0ee1cc20ba8365455383cb752550caf62fe736bf5b422ad4340b",
+            "decision": "fault",
+            "plan": "消除默认延时闭包，在已算出实际周期后按需算数值。保留显式 0、自定义函数、速度换算、动画相位及其他图表。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67864,
+              "target": "已确认并被下一次 setOption 替换的发车预览版 SeriesData（lineData），及其 hostModel 指向的旧线路系列与图表模型",
+              "holder": "发车图仍在运行的各条已加急线路的 EffectLine 车辆 symbol 所用 Animator，经 _onframeCbs 中的 during 回调持有旧数据",
+              "edge": "boards.get('outbound')._zr.animation._head/next → Clip.onframe → Animator._onframeCbs[] → during 回调与默认 delay 函数共享的词法环境 → lineData；同一 Animator 也在当前 symbol.animators 中。"
+            },
+            "edits": 2,
+            "patch": "d24894155c76438d028f4903c0cf44e5fbba42774ca615dd7e82f868a18c4b5d",
+            "submission": 2599,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出第 4316 行将 during 存入 Animator。发车线路确认后周期不变，循环动画继续持有回调，其共享词法环境可保留本次预览 lineData。",
+            "within": true,
+            "ms": 115516,
+            "reads": 13,
+            "repair": {
+              "status": "released",
+              "ms": 6166,
+              "buildMs": 2925,
+              "receipt": "f586ec7ff6058680a8a7504241123ec1a34119e3dbe87b5af8d2aaa9778a3635",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "13eb2d8602dd473a5b98258c54c37067efdfe8ef83e4acd36ad691eadf2780ce"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若确认后旧预览数据已不可达，或仅有其他持有者且现有车辆的 during 上下文没有旧 lineData，则推翻初稿。预测每条加急线路保留当初切换周期时的预览，而非每次刷新都多一套动画。"
+          },
+          "note": "三轮关闭后不再是当前数据的预览实例均可沿逐帧回调的 lineData 到达，支持初稿。trace 已解析闭包并核验对象身份，check 的自有属性路径不能进入闭包。修复后预计这些回调不再持有对应的旧数据，车辆和返程查询继续工作。未实测修复版。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": false,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 1,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 204251,
+          "toolMs": 0,
+          "totalMs": 661239,
+          "failedMs": 0,
+          "validationMs": 27429,
+          "msPerSuccess": 220413
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 1,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 199583,
+          "toolMs": 10741,
+          "totalMs": 634816,
+          "failedMs": 0,
+          "validationMs": 26811,
+          "msPerSuccess": 211605.33333333334
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 1,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 214890,
+          "toolMs": 25783,
+          "totalMs": 678699,
+          "failedMs": 0,
+          "validationMs": 27235,
+          "msPerSuccess": 226233
+        }
+      },
+      "paired": {
+        "B-A": {
+          "resolved": 0,
+          "deltaMs": [
+            -4668,
+            -6391,
+            -14746
+          ],
+          "medianMs": -6391,
+          "medianWithValidationMs": -6615
+        },
+        "C-A": {
+          "resolved": 0,
+          "deltaMs": [
+            5210,
+            20538,
+            -8094
+          ],
+          "medianMs": 5210,
+          "medianWithValidationMs": 4802
+        },
+        "C-B": {
+          "resolved": 0,
+          "deltaMs": [
+            9878,
+            26929,
+            6652
+          ],
+          "medianMs": 9878,
+          "medianWithValidationMs": 9867
+        }
+      },
+      "pilot": {
+        "q": "P3",
+        "source": "5afec1ab131b5d154637f9cf61a3ef14366d2c27a470751e3b8757d7d7eadb0d",
+        "records": [
+          {
+            "alias": "9a3fffc213",
+            "round": 1,
+            "sha": "89712b6706314b558e7ab480768c17fc70b4b6c08c4234937657f48c7ef82f48",
+            "initial": "75b7ddc6a765dccc3fd870db826090f0ff7fd0343caeee6f6d78b2851c2f9577",
+            "decision": "fault",
+            "plan": "仅在 EffectLine._updateEffectAnimation 中取消捕获 lineData 的默认 delay 函数。按原有空值语义，在恒速修正 period 后直接计算默认数值。保留自定义函数、显式 0 及 __t 进度补偿，不重启有效动画，不清空服务或图表。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67895,
+              "target": "本次确认前发车图 shifts 的旧预览 SeriesData（lineData），连同其 hostModel（LinesSeriesModel）与 ecModel（GlobalModel）。不含当前已确认数据、在用车辆或返程图。",
+              "holder": "发车图当前加急线路的 EffectLine 子图元 symbol 所绑定的循环 Animator。发车图的 ZRender Animation 也通过仍在运行的 Clip 持有该 Animator。",
+              "edge": "symbol.animators[] → Animator._onframeCbs[] → 67895 的 during 回调 → 共享词法环境中的 lineData → 旧预览 SeriesData → hostModel.ecModel。另一路为 zr.animation._head/next → Clip.onframe → self（同一 Animator）。"
+            },
+            "edits": 2,
+            "patch": "727c94c228610bcf04b8c6426138cbef887ddc0c3f8e76f660d8db2297d5623c",
+            "submission": 4417,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出第 60183 行已覆盖当前数据。复用车辆的循环 Animator 经第 4316 行保存 during 回调，回调可通过共享环境的 lineData 引用旧预览 SeriesData。",
+            "ms": 166756,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "c2bc93153c86bd37878730bcd513c39e0af34cbf4ef8ed6768e064ad85e7759e",
+              "retained": 0,
+              "ms": 6186,
+              "buildMs": 2975
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "aec2e64e82",
+            "round": 2,
+            "sha": "e66cebe6c0cdb50a1d0f4e1bd073bf8a020eeae5832414ed74fdaf368d70d36e",
+            "initial": "ae5b9b21783fa975a9dbe921c7766c28c3add6e5b4547613e3d320b7a6ba4890",
+            "decision": "fault",
+            "plan": "仅修改 echarts.js:67864–66。在当前调用中取出数值 lineCount，再让默认延迟函数读取这个数值和 period，去掉对整份 lineData 的闭包引用。保留常速调整后再计算延迟的原时序、显式 0、用户延迟函数、动画相位和当前图元。无需停止动画、删除图表、清空缓存或改动返程图。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67865,
+              "target": "确认后已被替换的发车图橙线预览那一版 SeriesData（lineData，整组五条线路），以及它经 hostModel 引用的旧系列模型",
+              "holder": "发车图继续使用的 EffectLine 车辆 symbol 的循环 Animator。symbol.animators 及发车图 ZRender 的 Animation 中的 Clip 均可到达这个 Animator。",
+              "edge": "zr.animation._head / next → Clip.onframe → self (Animator) → _onframeCbs[1] → during 回调的共享 Context.lineData → 旧 SeriesData → hostModel。symbol.animators 也直接指向同一 Animator。"
+            },
+            "edits": 1,
+            "patch": "e6daeb68038b55b11d168c907c8fe02bb76921b15b48735f2399bb531b68c7c7",
+            "submission": 4306,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "区分了第 67865 行未执行的延迟计算和第 67895 行实际登记的 during 回调。复用车辆的循环 Animator 通过第二个帧回调的共享环境可保留整份旧预览 SeriesData。",
+            "ms": 171798,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "84d4466d1b570bb333dce2afb7e2f326b6944a32cae9e30d69188f7d3dcb6957",
+              "retained": 0,
+              "ms": 6166,
+              "buildMs": 3167
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "a3906bd81f",
+            "round": 3,
+            "sha": "03096a73fd7ab8894f2eb1cc1e79bc69b28218f611d28e5975a83d3659797b3b",
+            "initial": "7c08bd6163cd8a22be479c57b56a5311c0f898b5fb3724e65a6202e756252c45",
+            "decision": "fault",
+            "plan": "在 _updateEffectAnimation 内直接读取 delay，移除捕获 lineData 的默认函数，仅在需要启动且 delay 为空时按已算好的 period 计算同一默认值。保留数值 0、自定义函数、负延时续播和循环动画，不重启现有车辆，不清图。",
+            "first": {
+              "file": "echarts.js",
+              "line": 67895,
+              "target": "发车图中已确认、已被新数据替换的加急预览 lineData（旧 SeriesData）及其 hostModel 等，而非当前车辆图元或返程图。",
+              "holder": "发车图复用的 EffectLine 的车辆 symbol 上仍在循环的 Animator，其 _onframeCbs 中的 during 回调共享 _updateEffectAnimation 调用的词法环境。",
+              "edge": "symbol.animators[] → Animator._onframeCbs[] → during 闭包的 Context.lineData → 旧预览 SeriesData。另有 zr.animation 的 Clip.onframe 经 self 指向同一 Animator。"
+            },
+            "edits": 2,
+            "patch": "727c94c228610bcf04b8c6426138cbef887ddc0c3f8e76f660d8db2297d5623c",
+            "submission": 4536,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出发车图确认后未替换循环 Animator。第 67895 行登记的帧回调可与第 67864 行创建的默认延迟函数共享 lineData，因而保留旧预览 SeriesData。",
+            "ms": 157016,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "39d7e170234b80fdaf96f447e0c80012125f3e39f95e407cf8c59d4ab8a910e6",
+              "retained": 0,
+              "ms": 5978,
+              "buildMs": 3139
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          }
+        ],
+        "correct": 3,
+        "difficulty": "ceiling"
+      }
+    }
+  ]
+}

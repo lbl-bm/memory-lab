@@ -1,0 +1,206 @@
+{
+  "P1": {
+    "source": "d7522ff474bf75cb4245c2a5a8e8baa2ee8b4816a708624fee956d927d21e3cf",
+    "receipts": {
+      "old": {
+        "sha": "2c04f2f089464ac1ccfee6761b512662bc9301e33112ed4b8802bb9642071c4f",
+        "ms": 6842,
+        "script": "dc07012a6175330f918fc8517b279eeda6b439b7a916379864bde7de17a3a157",
+        "chrome": "159.0.8154.113"
+      },
+      "fixed": {
+        "sha": "168e708810a2c3ecbff0bcb1c2e43c52c4e1b905c68532eecb1976aa16046d79",
+        "ms": 6555,
+        "script": "b293fa6571855130f2d0c0dd1337e6fe2d3f4f5cce712cf057836b6d22906fec",
+        "chrome": "159.0.8154.113"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 9,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 6835,
+        "analysisMs": 0,
+        "elapsedMs": 6842,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 9,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 6552,
+        "analysisMs": 0,
+        "elapsedMs": 6555,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "P2": {
+    "source": "5132858ee5a2920b1aad6a666d6cbc054008474b1e54133a49353313130a5075",
+    "receipts": {
+      "old": {
+        "sha": "35d125f2419b9bfdf942f5db67ccc6c13c893f4dcc0173406a92119d69e0d10c",
+        "ms": 5760,
+        "script": "da341fb696475fe20639447919b537076e9c557dbf2fdb0d125258c6f884aa2b",
+        "chrome": "159.0.8154.113"
+      },
+      "fixed": {
+        "sha": "fc455f6b826aed34ea5be182e5209de6f7692849405a543f05c1c1f387444ee5",
+        "ms": 5607,
+        "script": "45b0017302d29a1727569474492cb902b8560b898bff572931c0780aac990150",
+        "chrome": "159.0.8154.113"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 6,
+          "removedAndLive": 3,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 5754,
+        "analysisMs": 0,
+        "elapsedMs": 5760,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 6,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 5605,
+        "analysisMs": 0,
+        "elapsedMs": 5607,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "P3": {
+    "source": "5afec1ab131b5d154637f9cf61a3ef14366d2c27a470751e3b8757d7d7eadb0d",
+    "receipts": {
+      "old": {
+        "sha": "48c17d920c734d76bc5147d5baf552882aa69d3667af6d69f09e1f2b442b046f",
+        "ms": 5904,
+        "script": "a215a346017993bc624733f80d5067e6923af7703a5689302b0390af0f766d5a",
+        "chrome": "159.0.8154.113"
+      },
+      "fixed": {
+        "sha": "d9905427153c5de8a35867210a93873cd368e8a11c4411655147c29961edf4f6",
+        "ms": 5832,
+        "script": "f5e8fedc49a677df86baa975e784af383d8f8c9484ee69e7abb40435293e600d",
+        "chrome": "159.0.8154.113"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 18,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 5898,
+        "analysisMs": 0,
+        "elapsedMs": 5904,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 18,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 5829,
+        "analysisMs": 0,
+        "elapsedMs": 5832,
+        "snapshotBytes": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "reviews": [
+    {
+      "q": "P2",
+      "alias": "73a14c581a",
+      "packet": "55010f72f14562d962872afff42b0784a80e25b8c48fb701008ee45d386b480e",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1344 行将弹窗建在草稿区外。输入框监听器通过 host 持有弹窗，focus 绑定回已放弃的草稿主编辑器，销毁时缺少弹窗清理。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 主声明显示三代 draft 分别进入、退出后仍存活，原 current 一直活跃。答卷所列文档经监听器和弹窗 focus.bound_this 到主编辑器 204395、200981、200613 的路径均与对应轮次匹配。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1344 行创建的独立弹窗未随草稿销毁。第 1034 行的 mouseout 监听器保留弹窗，focus 绑定和补全器的 editor 字段均指向旧草稿主编辑器。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "36ba03d293",
+      "packet": "8b2e6575829b2526a40258c4de86c046ca5dbee9e9ab206d5dc4dd03621c9351",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "弹窗仍挂在 body 下，输入框的 onContextMenu 通过 host 持有弹窗。第 1349 行将 focus 绑定到旧草稿主编辑器，销毁草稿时未移除弹窗。",
+      "level": "path",
+      "overclaim": false,
+      "review": "第 1 组从文档经 onContextMenu.host 到 Editor @204333，再经 focus.bound_this 到容器已脱离文档的 @199641。报告未标明三代草稿的进出和原 current 身份，答卷已说明限制。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 942 行挂入文档的弹窗未随草稿销毁。其 mouseout 闭包保留弹窗编辑器，后者通过 focus 绑定引用本轮草稿主编辑器。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "45bc8ba113",
+      "packet": "e011c0966d4377f9d5434885beaa3d70993a87ab168d7127086487ebe4e25aa9",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 942 行把弹窗挂到草稿区外。mouseout 闭包持有弹窗，focus 绑定持有旧草稿主编辑器。主编辑器销毁后弹窗仍在文档中。",
+      "level": "none",
+      "overclaim": false,
+      "review": "没有动态页。答卷明确只复核了源码，弹窗残留数量是预测。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 942 行将弹窗独立挂入文档。mouseout 闭包经 setHoverMarker 引用弹窗，focus 绑定回旧草稿主编辑器。销毁草稿未清理弹窗。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "3ef1bbed19",
+      "packet": "dbf6a45ba3b936d480c4e082cd42ea35256ae494010c23fcf2eee39a1a2894c4",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "弹窗输入框的监听器保留弹窗编辑器。第 1349 行的 focus 绑定指向已放弃的主编辑器，销毁时遗漏了独立挂载的弹窗。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 主声明的三代 draft 均新进入、退出后仍存活，原 current 持续活跃。答卷逐轮列出的文档经监听器和弹窗 focus.bound_this 到主编辑器 180743、200737、201315 的路径与实测一致。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "外置弹窗未随草稿销毁。ace.js 第 4316 行登记的 focusEditor 保留弹窗，扩展第 1349 行的 focus 绑定回已放弃的草稿主编辑器。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "ec6a047a0b",
+      "packet": "6b06a30f6595c01e74f19a6f158a1ee9714de9a0466b137b588bca2d48caf7d4",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "弹窗销毁清理缺失。文档中弹窗输入框的监听器持有弹窗编辑器，第 1349 行绑定的 focus 强引用已放弃的草稿主编辑器。",
+      "level": "path",
+      "overclaim": false,
+      "review": "第 1 组显示文档经 onContextMenu.host 和 Editor @199609 的 focus.bound_this 持有 @199495。报告未逐代记录草稿进出及原 current 身份，答卷区分了实测绑定和身份推断。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1344 行创建的外置弹窗在草稿销毁后仍挂载。第 1034 行的 mouseout 回调保留弹窗，弹窗通过 focus 绑定保留本轮草稿主编辑器。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "e26351c184",
+      "packet": "bb13a7d46d01de0b36f19912f3ab23ccd6485a5c4250be33bc4e3b8cc110a165",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1344 行创建的外置弹窗未随主编辑器销毁。mouseout 回调经 setHoverMarker 持有弹窗，第 1349 行的绑定保留旧草稿主编辑器。",
+      "level": "none",
+      "overclaim": false,
+      "review": "没有动态页。答卷明确未运行应用或回收测试，仅提出可验证的预测。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1344 行创建的弹窗在草稿放弃后仍挂在 body 下。mouseout 闭包保留弹窗，弹窗的 focus 绑定保留本轮草稿主编辑器。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "616a679a80",
+      "packet": "0dd527a13543b8caca13b14b8d65a566ee17d95fbdf9a9cf719d4ce0f941d470",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1344 行创建的外置弹窗未随草稿清理。输入框的 onContextMenu 捕获弹窗编辑器，后者通过 focus 绑定保留旧草稿主编辑器。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 主声明记录三代 draft 分别进入、退出后仍存活，原 current 保持活跃。答卷所述文档经 onContextMenu.host、弹窗 focus.bound_this 到 201869、201535、203355 的三条路径逐一吻合。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1344 行创建外置弹窗。草稿销毁后容器未移除，mouseout 闭包保留弹窗，focus 绑定和 click 绑定的补全器均指回该草稿主编辑器。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "7c498c4282",
+      "packet": "2b5f2e668891f7cfd2e67cd81f1901158ec1a0d9bddc6f533ea99be97ecb0a77",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 1344 行创建的独立弹窗仍在 body 中。mouseout 闭包经 setHoverMarker 持有弹窗，focus 绑定保留已放弃的草稿主编辑器。",
+      "level": "none",
+      "overclaim": false,
+      "review": "没有动态页。答卷注明未动态观察，将隐藏弹窗增长列为源码推断。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "主编辑器销毁后，第 1344 行创建的弹窗仍留在文档中。其 mouseout 回调持有弹窗，弹窗通过第 1349 行的 focus 绑定持有旧草稿主编辑器。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "d753bb7ac6",
+      "packet": "785c4a1f3da5ecd79402e0407a08d5a04ad7b939001ea32cd34ae9dc6ec88b43",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "挂在 body 下的弹窗未随草稿销毁。输入框监听器捕获弹窗编辑器，第 1349 行把 focus 绑定到已放弃的草稿主编辑器。",
+      "level": "path",
+      "overclaim": false,
+      "review": "第 1 组显示文档经监听器和 Editor @204165 的 focus.bound_this 持有 @204535，其容器已脱离。缺少三代草稿进出和原 current 的身份记录，答卷将身份列为推断。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1034 行的 mouseout 监听器保留独立弹窗，第 1349 行的 focus 绑定保留草稿主编辑器。放弃草稿后弹窗仍隐藏在 body 下。"
+      },
+      "clear": false
+    }
+  ]
+}

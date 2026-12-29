@@ -1,0 +1,173 @@
+{
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "reviews": [
+    {
+      "q": "P3",
+      "alias": "946bd01e29",
+      "packet": "6b80764ddbca9ba634d13f0598de0e68a244f50955432474b74622356e7e79d4",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "区分了第 6413 行的重绘回调和第 67895 行的位置回调。后者随发车动画持续存在，共享上下文可保留被替换的预览 SeriesData。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 主声明记录三代发车 _lineData 各自进入、退出后仍存活，原返程数据存活且返程操作通过。答卷所述三条路径均经 Animator._onframeCbs[1] 的 context.lineData 到达旧数据 357887、380763、380935。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 60183 行替换发车数据后，循环 Animator 仍保存预览时第 67895 行登记的回调。其与默认延时函数共享的上下文可保留旧 SeriesData。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P3",
+      "alias": "8af551c525",
+      "packet": "0964cddcaf6a52e0be3d926ee56e9efe9f253d2ccfb640188652700d8bdee203",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "准确指出发车预览数据由复用车辆 Animator 的第二个回调间接持有。第 67895 行登记位置更新回调，其共享上下文可含旧 lineData。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 主声明按 shifts 选中三代发车预览数据，均退出后存活，原返程数据存活且返程操作通过。答卷逐一对应 Animator._onframeCbs[1] 经 context.lineData 持有的 SeriesData 375319、376501、374613。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指出第 60183 行已覆盖发车预览数据，而确认后复用的车辆 Animator 仍持有第 67895 行的回调，其共享作用域可保留旧 lineData。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P3",
+      "alias": "781a6d91fc",
+      "packet": "88ea55e8971d43d6725c272bc89c9f54cedd61d72c808ac34c1579a46e8f3ffa",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "区分了未调用的默认延时函数和第 4316 行保存的逐帧回调。发车线路确认后复用 Animator，回调可经共享上下文保留该次预览 SeriesData。",
+      "level": "other",
+      "overclaim": false,
+      "review": "默认报告仅返回 0 组。答卷明确该页无法判定旧预览的存活或释放。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指出发车图第二个子图元上的 Animator 在确认后继续运行。第 67895 行注册的 during 可经默认延时函数所在的共享上下文保留预览 lineData。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P3",
+      "alias": "4f94b4b28e",
+      "packet": "abd0a0d5494c378787c852fc6c4bfc0fa02437bc1188d1dca519e0fc25d55cb9",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "区分了已替换的发车预览 lineData 和复用的图元。第 4316 行保存的逐帧回调与默认延时函数共享上下文，使前者可保留旧数据。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。答卷将回调保留旧数据列为源码预测。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指出发车线路确认后不再更换动画。第 67895 行的 during 由车辆 Animator 保存，可经与默认延时函数共享的上下文保留该代旧 SeriesData。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P3",
+      "alias": "9afdf6eb0e",
+      "packet": "629b81e38f53b875261f38197e13503de6682d65704d9777d8d60d3f13908940",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 4286 行将循环 Clip 加入调度器。确认后该 Clip 仍持有 Animator，后者的 during 可经共享上下文保留本轮发车预览 lineData。",
+      "level": "other",
+      "overclaim": false,
+      "review": "默认报告仅返回 0 组，未展示对象或路径。答卷明确未实测到持有链。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "确认时第 67876 行的停止条件不成立。复用的车辆 Animator 通过第 4316 行保存的 during 和共享闭包上下文，可保留首次加急时的发车数据。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P3",
+      "alias": "bb4d0479b3",
+      "packet": "fae62f66966eaf62965160669facdaa9908e1fb0bc645a5a190e822d80fe378a",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 67895 行登记位置更新回调。发车线路确认后周期不变，Animator 沿用该回调，可经其与默认延时函数共享的上下文持有预览 SeriesData。",
+      "level": "other",
+      "overclaim": false,
+      "review": "默认报告仅返回 0 组，未列出旧数据及回调路径。答卷将留存判断限定在源码推断。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 60183 行已替换发车预览数据。第 4316 行登记的 during 回调随车辆动画复用，可通过与默认延时函数共享的上下文保留该代 lineData。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P3",
+      "alias": "bb7f72b24f",
+      "packet": "5c7d5d0575d0218e07f29fe0ef078e38cd579286158b0683311dd89d2d93de7f",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "指出显式零延时使默认函数不执行。第 4316 行保存的 during 随发车 Animator 持续运行，可通过共享上下文保留预览时的 lineData。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。答卷明确未实测堆，将旧数据的留存作为预测。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "确认时周期不变，车辆和循环 Clip 仍持有预览时启动的 Animator。第 67895 行的回调可经共享上下文保留该轮发车 SeriesData。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P3",
+      "alias": "9062a84dc6",
+      "packet": "96870908236df780330588bec732c36b08912a6efdb9e1a77ae8c5fb8e4a83c1",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 6422 行将 Animator 加入发车车辆，第 4316 行保存 during。确认沿用动画，回调可通过与默认延时函数共享的上下文保留该次预览数据。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。答卷说明闭包留存尚待实测。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "明确区分当前发车数据和预览数据。第 67876 行的条件使确认时沿用 Animator，第 4316 行保存的 during 可通过共享上下文保留旧 lineData。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P3",
+      "alias": "aaa3b2ac1d",
+      "packet": "b02cac208afdcb31614c68093eaf95851c532a56b075ced6d590a035aab61573",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "指出车辆和活动 Clip 持有同一 Animator。第 4316 行登记的第二个回调随加急动画复用，可通过共享上下文保留本轮旧发车数据。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 trace 主声明按 shifts 选中三代发车预览数据，均退出后存活，原返程数据存活且返程操作通过。答卷准确说明图元或 Clip 持有的 Animator 经 _onframeCbs[1] 的 context.lineData 指向旧数据 355061、355069、355075。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指出第 4316 行将 during 存入 Animator。发车线路确认后周期不变，循环动画继续持有回调，其共享词法环境可保留本次预览 lineData。"
+      },
+      "clear": false
+    }
+  ]
+}

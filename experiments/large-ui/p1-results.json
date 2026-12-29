@@ -1,0 +1,2882 @@
+{
+  "frozen": "5ff5e68acf7339510b370352bb222ae2516f569b",
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 13,
+  "failures": [],
+  "primary": [
+    "P1"
+  ],
+  "moreSolved": false,
+  "lowerCost": false,
+  "primaryArms": {
+    "A": {
+      "n": 3,
+      "first": 1,
+      "top3": 1,
+      "solved": 1,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 1,
+      "diagnosis": {
+        "before": 1,
+        "after": 1,
+        "wrong": 2,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 1,
+        "after": 1,
+        "wrong": 2,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 1,
+        "after": 1,
+        "wrong": 2,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 188228,
+      "toolMs": 0,
+      "totalMs": 603345,
+      "failedMs": 357574,
+      "validationMs": 36434,
+      "msPerSuccess": 603345
+    },
+    "B": {
+      "n": 3,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 185999,
+      "toolMs": 15075,
+      "totalMs": 569766,
+      "failedMs": 569766,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 3,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 202263,
+      "toolMs": 28597,
+      "totalMs": 663962,
+      "failedMs": 663962,
+      "validationMs": 0,
+      "msPerSuccess": null
+    }
+  },
+  "positiveArms": {
+    "A": {
+      "n": 3,
+      "first": 1,
+      "top3": 1,
+      "solved": 1,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 1,
+      "diagnosis": {
+        "before": 1,
+        "after": 1,
+        "wrong": 2,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 1,
+        "after": 1,
+        "wrong": 2,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 1,
+        "after": 1,
+        "wrong": 2,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 188228,
+      "toolMs": 0,
+      "totalMs": 603345,
+      "failedMs": 357574,
+      "validationMs": 36434,
+      "msPerSuccess": 603345
+    },
+    "B": {
+      "n": 3,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 185999,
+      "toolMs": 15075,
+      "totalMs": 569766,
+      "failedMs": 569766,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 3,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 202263,
+      "toolMs": 28597,
+      "totalMs": 663962,
+      "failedMs": 663962,
+      "validationMs": 0,
+      "msPerSuccess": null
+    }
+  },
+  "studies": [
+    {
+      "id": "P1",
+      "version": {
+        "commit": "5ff5e68acf7339510b370352bb222ae2516f569b",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "85e6819c04130829db4fb595c67aefa88fa8e36548beb1fd94e8c5a1bc62dda7",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "ee6858e3c81ec17b6244ff0d50e9fc912dfbf344",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "22764b83aeee759d3ba66d1ca4aae54763cd3c5e",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "6e143a7b0094f67a6ca2dc11d752d1e14eef9e80",
+          "experiments/holdout-225/blind.mjs": "0dfebd1473153d2bbf4165391d4df909d0de3eb8",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "df515358b41896a5dea24f30da17a64ce23d8875",
+          "experiments/holdout-225/export.mjs": "7924600417dea9a2a19909161cd233f1f71df1d7",
+          "experiments/holdout-225/lib.mjs": "0c8bad684df95b839351445a3b311cc12ca1e4c4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "769665e75d22c0d8bd5f3caa7e2b9fca878b0793",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "de9943ec5ad69825cd93c45e8e6c2db973ec6f98",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "574c6bf6bbc347f242ca95ba997701808fc738e3",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "experiments/refutation/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/refutation/classify.mjs": "4661da5f7af1ac5f86afe448739bc0c335a6b179",
+          "experiments/refutation/locator.md": "059fbd63cd94e8756dee13e17f24040d580da7ec",
+          "experiments/refutation/protocol.md": "df7500b0353fbe921f80d14b0b068770d6020095",
+          "experiments/refutation/score.mjs": "b1e4b5c3fcb613895d2208fcb6634cfe4b29962d",
+          "experiments/refutation/study.mjs": "8e405ed9651889ed2c8dff67726b37d3ac3ed493",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/pair-WGuRN4/session-0VImfI/session.json",
+          "sha": "6aa9a030bdfe238f1ed5607cfd55627fb3c525caba5a9edfd26e5d519eba7f88",
+          "script": "dc07012a6175330f918fc8517b279eeda6b439b7a916379864bde7de17a3a157",
+          "ms": 9228
+        },
+        "fixed": {
+          "file": "preflight/pair-WGuRN4/session-VjujAl/session.json",
+          "sha": "b5e896a31837aadc30e109eed4d9ebd89b59ea9899c3a3659ad2d86c2d770410",
+          "script": "b293fa6571855130f2d0c0dd1337e6fe2d3f4f5cce712cf057836b6d22906fec",
+          "ms": 6909
+        },
+        "key": "113b7b29f980bca7dcd178eb53090a0fc391f4c786413258a31309506547f0a3"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-2ZXcp5",
+          "sha": "24db51a4377d455bde4cf1b3d3ccb86f7585785bd9e5a9b42212a08115c731df",
+          "services": 2,
+          "groups": 0,
+          "cost": 14689
+        },
+        {
+          "round": 2,
+          "session": "session-fvrNY8",
+          "sha": "8c6a62bc980f067763e234de7588b783c9d78586fdeaf7b694dcbd593696e1da",
+          "services": 2,
+          "groups": 0,
+          "cost": 14098
+        },
+        {
+          "round": 3,
+          "session": "session-ioj1Ai",
+          "sha": "00c5ee3ad0394a7c5e57be42857c8a6c0f9b0ddb96509d6a482aafe091114af5",
+          "services": 2,
+          "groups": 0,
+          "cost": 14537
+        }
+      ],
+      "records": [
+        {
+          "alias": "5a2037e921",
+          "arm": "A",
+          "round": 1,
+          "sha": "46e45575df82cd590d3ee1c8f1be078025c706d151dd0242c7a5a42234ed9347",
+          "log": "61f395971627868385df4cc76aedde93bfe597055f55647b65cbc30d181efddf",
+          "at": "2026-12-29T11:47:37.245Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "排除了编辑器与模型借用路径。只说明失焦会清理已挂接的装饰，未识别已解绑草稿的 URI 残留。",
+          "proof": false,
+          "review": "未收到动态页。终稿只复核源码中的释放语句，未声称已观察到回收。",
+          "judged": false,
+          "ms": 169346,
+          "toolMs": 0,
+          "reads": 22,
+          "bytes": 95067,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 0,
+          "decision": "clear",
+          "plan": "保留现有按模型键、编辑器 ID、资源快照和高亮引用计数执行的清理。已检查的源码路径均有相应解除操作，无足够依据改动库。常用模板仍由宿主持有，销毁清样不应销毁模板模型或清空其撤销历史。",
+          "first": {
+            "file": "esm/vs/editor/common/services/modelService.js",
+            "line": 372,
+            "target": "已放弃草稿 inmemory://dispatch/draft-N.txt 的 TextModel",
+            "holder": "ModelService._models[modelId] 的 ModelData",
+            "edge": "ModelData.model → 草稿模型，销毁时删对应 modelId"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 4346,
+          "clear": false,
+          "before": {
+            "alias": "93db4e34b2",
+            "sha": "00e332c5d79fcfb1e1510d62c6adbdd0a5fb587c61cdbbdec3bd0abb0faa9dd8",
+            "decision": "clear",
+            "plan": "现有源码可排除模型登记表、编辑器表和普通独立草稿撤销栈的直接持有，暂不改动。保留常用模板和共享模型。",
+            "first": {
+              "file": "esm/vs/editor/common/services/modelService.js",
+              "line": 372,
+              "target": "已放弃草稿 inmemory://dispatch/draft-N.txt 的 TextModel",
+              "holder": "ModelService._models[modelId] 的 ModelData",
+              "edge": "ModelData.model → 草稿模型，销毁时删对应 modelId"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2254,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "两项均追踪模型或编辑器。提及高亮 ID 与失焦清理，未定位已解绑草稿 URI 的持有路径。",
+            "within": true,
+            "ms": 87118,
+            "reads": 12,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若回收后仍能按草稿 URI 或编辑器 ID 找到已销毁实例，尤其是外部监听、服务表或编辑历史指向它的强引用，则推翻初判。"
+          },
+          "note": "复核了普通草稿首次编辑的空快照、独立的键盘监听和高亮的临时模型引用，均有对应解除语句，支持初判。本轮只有源码，不能推断实际堆大小或宣称已回收。若所有请求结束、关闭并回收后，仍有旧 draft-N 的实例经上述服务中的 ID、URI 或 references 键可达，则需推翻结论。仅见常驻模板或上次查询的 URI 与选区不足以证明旧实例仍在。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "2b516c4d9c",
+          "arm": "A",
+          "round": 2,
+          "sha": "04780573ace7f72cd3d54589f2efad02c3fc6a8cee009d9e934657f5bdb53ef3",
+          "log": "6e4fd46f97e6f256ce34387cb99b81d93d789e7211713e875bbf94495fe3b18d",
+          "at": "2026-12-29T11:55:54.930Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "第二项注意到解绑后可能漏删装饰 ID，但目标仍为借用的 TextModel，未指出残留记录强持有本轮 URI 对象。",
+          "proof": false,
+          "review": "未收到动态页。终稿仅据源码预测草稿模型和编辑器解除引用，明确未实测回收。",
+          "judged": false,
+          "ms": 188228,
+          "toolMs": 0,
+          "reads": 21,
+          "bytes": 92985,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 0,
+          "decision": "clear",
+          "plan": "暂不改动。所查路径均有释放逻辑。仅保留模板模型、模板编辑器或高亮元数据不能证实关闭对象泄漏。",
+          "first": {
+            "file": "esm/vs/editor/common/services/modelService.js",
+            "line": 372,
+            "target": "已关闭草稿 inmemory://dispatch/draft-N.txt 的 TextModel",
+            "holder": "ModelService._models 和 UndoRedoService._editStacks（预计已解除）",
+            "edge": "_models[modelId].model 及按资源键登记的编辑栈元素"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 4886,
+          "clear": false,
+          "before": {
+            "alias": "c36e1689b4",
+            "sha": "84b58103af63568a1a00d019240fa229181659cc7b573b998225fcd0b6d6f58e",
+            "decision": "clear",
+            "plan": "暂不改动。所查路径均有释放逻辑。仅保留模板模型、模板编辑器或高亮元数据不能证实关闭对象泄漏。",
+            "first": {
+              "file": "esm/vs/editor/common/services/modelService.js",
+              "line": 372,
+              "target": "已关闭草稿 inmemory://dispatch/draft-N.txt 的 TextModel",
+              "holder": "ModelService._models 和 UndoRedoService._editStacks（预计已解除）",
+              "edge": "_models[modelId].model 及按资源键登记的编辑栈元素"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2930,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第二项提到 storedDecorationIDs 登记 URI 和装饰 ID，但仅用于排除 TextModel，未识别本轮 URI 对象残留。",
+            "within": true,
+            "ms": 109216,
+            "reads": 12,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "如果回收后仍能从常驻服务追到多轮已关闭的草稿模型或编辑器实例，尤其是引用表、撤销栈或某个监听器的回调，就推翻初稿。"
+          },
+          "note": "复核支持初稿。引用计数归零时删除资源项，模型移除会清理标记对象，独立草稿的新 URI 没有既有撤销记录。按源码预测，放弃草稿后服务表不再持有该轮草稿实例，收起清样后模板仍在。若可从常驻表沿强引用抵达任一旧草稿 TextModel 或编辑器实例，就推翻该判断。仅核对源码，未采集堆或实测回收，无法确认增长来源。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "5b67c0a50d",
+          "arm": "A",
+          "round": 3,
+          "sha": "dcd2fda7234e689e32bdf03568b2ecb2a280f28e5b68b13626d65f8d6715cf5d",
+          "log": "1f0180a19ae6a7a3d1cee7430b3f48e9d27ae175df642cf0d4ac2aae19f0bd33",
+          "at": "2026-12-29T12:00:43.956Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项指出第 640 行登记草稿高亮，map.js 第 36 行创建的 ResourceMapEntry 通过 uri 持有原对象，解绑后两种清理均漏删。",
+          "proof": false,
+          "review": "未收到动态页。终稿从源码推断 storedDecorationIDs 经 ResourceMapEntry 持有 URI，明确标为未实测。",
+          "judged": false,
+          "ms": 209337,
+          "toolMs": 0,
+          "reads": 22,
+          "bytes": 94058,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 7743,
+            "buildMs": 28691,
+            "receipt": "fea8f069a64805c49eda1cb0caf7e603b31169f34fe3d1fa9e0c0499997dc690",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "9ef2a80de932a7abaaee3dea7b6aa7f094023fdb0224428505a238657348f1c3"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 WordHighlighter.dispose 中沿用构造时保存的 this.model（163 行）。当该模型已无挂接视图时，按 this.model.uri 删除静态高亮表中的单个键。保留现有取消与释放流程，不清其他模型，不销毁清样共享的模板。",
+          "first": {
+            "file": "esm/vs/editor/contrib/wordHighlighter/browser/wordHighlighter.js",
+            "line": 640,
+            "target": "本次放弃的 draft-N.txt 在高亮表里的 URI 对象及装饰 ID 数组 newDecorationIDs",
+            "holder": "WordHighlighter 类的静态 ResourceMap storedDecorationIDs",
+            "edge": "WordHighlighter_1.storedDecorationIDs → map → 以草稿 URI 字符串为键的 ResourceMapEntry → uri 和 value（装饰 ID 数组）"
+          },
+          "edits": 1,
+          "patch": "582998484b83b56c7ffb2daae24eafc23fe94724faabd8f7da2cfaee0c1ac965",
+          "submission": 3892,
+          "clear": false,
+          "before": {
+            "alias": "422e5b6ff1",
+            "sha": "4bf9c945b9f859424ba4844421f31c568ee7218f856fe8cd3098b851ebebb394",
+            "decision": "fault",
+            "plan": "在 WordHighlighter.dispose 结束时检查已记录的 this.model。若已无编辑器使用该模型，按该 URI 删除残留 ID。保留模板及清样共享的键。",
+            "first": {
+              "file": "esm/vs/editor/contrib/wordHighlighter/browser/wordHighlighter.js",
+              "line": 640,
+              "target": "已关闭草稿 inmemory://dispatch/draft-N.txt 的 URI 和高亮装饰 ID 数组",
+              "holder": "WordHighlighter 静态 ResourceMap storedDecorationIDs",
+              "edge": "WordHighlighter_1.storedDecorationIDs.set(uri, newDecorationIDs) 按草稿 URI 强持有 URI 和 ID 数组"
+            },
+            "edits": 1,
+            "patch": "a15f14974a65cbd78ed03bd9d97f64bff96e36a2388aad6bd9c5f50d9d50425b",
+            "submission": 2095,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项明确静态 storedDecorationIDs 强持有草稿 URI 和 ID 数组。第 640 行登记后，解绑使第 312、331 行跳过旧资源的清理。",
+            "within": true,
+            "ms": 114276,
+            "reads": 14,
+            "repair": {
+              "status": "released",
+              "ms": 7987,
+              "buildMs": 18204,
+              "receipt": "a716d0b02114f4f893d8c1543c9bf4f616d950df095abe0861877812df0bb548",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "0119559dbbc7f4d850bbe8c2410f6aa8eb71e01f72ec8097ec6d72276c3cb7fe"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "如果实际点击关闭时失焦先清完该键，或回收后只有模板条目而另一路径仍持有草稿对象，则推翻此判断。"
+          },
+          "note": "只读源码复核支持初稿中的时序缺口。静态表实际保存 URI 与数组，失焦可延后到解绑之后。终稿用模型自身的视图计数替代遍历服务。未实测。预测同一任务内在高亮完成后立即解绑，旧版会留下该 URI 的一项，修复后应无该键；关闭清样时模板仍可编辑、撤销和高亮。若实际复现中每次均在解绑前清掉草稿键，或回收后表中无历次草稿键，则此路径不足以解释该次增长。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "5e5e708a33",
+          "arm": "B",
+          "round": 1,
+          "sha": "6a32d5a4b229b908e722de1706a7171033b3c465870cf3e3c53678579a74dd58",
+          "log": "5dae23d405871e32a480d13d1df001349186b86018dcfcc614d0feb549cca435",
+          "at": "2026-12-29T11:47:28.368Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "第三项检查查询借用的模型，提到装饰记录但未指出共享表项持续持有已关闭草稿的 URI。",
+          "proof": false,
+          "review": "默认报告仅显示 0 组，未标识草稿或模板 URI，未给出持有路径。终稿将释放判断限定为源码推断。",
+          "judged": false,
+          "ms": 166476,
+          "toolMs": 15081,
+          "reads": 21,
+          "bytes": 91033,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 14689,
+          "decision": "clear",
+          "plan": "保留现有按编辑器、资源和引用计数释放的逻辑，不清除模板和共享模型。",
+          "first": {
+            "file": "esm/vs/editor/common/services/modelService.js",
+            "line": 372,
+            "target": "inmemory://dispatch/draft-N.txt 的已关闭 TextModel",
+            "holder": "已排除 ModelService._models 和 UndoRedoService._editStacks",
+            "edge": "_models[modelId].model；_editStacks[strResource]._past[].actual.model"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3846,
+          "clear": false,
+          "before": {
+            "alias": "9df8e20b5b",
+            "sha": "cd7350daa87e3372f722901ff7cc4ade153f126ee963c279156f255e311fb207",
+            "decision": "clear",
+            "plan": "保留现有按编辑器、资源和引用计数释放的逻辑，不清除模板和共享模型。",
+            "first": {
+              "file": "esm/vs/editor/common/services/modelService.js",
+              "line": 372,
+              "target": "inmemory://dispatch/draft-N.txt 的已关闭 TextModel",
+              "holder": "已排除 ModelService._models 和 UndoRedoService._editStacks",
+              "edge": "_models[modelId].model；_editStacks[strResource]._past[].actual.model"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 3003,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第三项排除临时模型引用和静态查询，未指出高亮表中保留本轮 URI 的记录及强引用。",
+            "within": true,
+            "ms": 113015,
+            "reads": 16,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭并回收后，某个长寿服务仍沿强引用路径指向本次草稿编辑器或模型，将推翻排除结论。"
+          },
+          "note": "复查未推翻初稿。默认报告没有给出残留组。按源码，独立草稿关闭后应从编辑器表、模型表和空的撤销栈中消失，高亮临时引用也应归零。若关闭并稳定回收后仍从任一常驻服务找到指向旧 draft-N 实例的强引用路径，需推翻本判断。模板始终存在、清样共享其模型，不能以模板仍存活判定草稿泄漏。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "4f6a22333e",
+          "arm": "B",
+          "round": 2,
+          "sha": "0f2763f868ac5a942588f5a72cc44a9f93fe97253ea68700cf0099d02ea21eea",
+          "log": "3a189a1505dd9ac2319f0d95e8b32b953a6df90b16c4937ddab7c2850f69ef59",
+          "at": "2026-12-29T11:55:28.990Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "第三项检查高亮器、模型和临时借用引用，只把静态表当作 ID 缓存，漏掉草稿 URI 对象。",
+          "proof": false,
+          "review": "仅收到默认报告的 0 组结果，未列出 URI 身份或持有路径。终稿明确无法据此证实回收。",
+          "judged": false,
+          "ms": 185999,
+          "toolMs": 14485,
+          "reads": 21,
+          "bytes": 90959,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 14098,
+          "decision": "clear",
+          "plan": "保留现有按 editor id、模型 URI、引用计数清理的实现。已查路径均存在与登记配对的解除操作。保留常驻模板与其撤销记录，不清空共享服务。",
+          "first": {
+            "file": "esm/vs/editor/common/services/modelService.js",
+            "line": 372,
+            "target": "本轮 draft-N.txt 的 TextModel",
+            "holder": "ModelService._models",
+            "edge": "_models[MODEL_ID(model.uri)] → ModelData.model"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 4024,
+          "clear": false,
+          "before": {
+            "alias": "3e42eabfa7",
+            "sha": "572813fa2f35365e2c593a83d0c9e0cd5a8d4985628d2d36fd32935b06aaf4a6",
+            "decision": "clear",
+            "plan": "保留现有逐编辑器和逐 URI 释放逻辑。未发现上述三处有未断开的草稿引用。模板由宿主保留，收起清样不释放共用模型。",
+            "first": {
+              "file": "esm/vs/editor/common/services/modelService.js",
+              "line": 372,
+              "target": "本轮 draft-N.txt 的 TextModel",
+              "holder": "ModelService._models",
+              "edge": "_models[MODEL_ID(model.uri)] → ModelData.model"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2430,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第三项追踪高亮器实例和配置监听，只提及静态表中的装饰 ID，漏掉同一记录持有的草稿 URI。",
+            "within": true,
+            "ms": 103425,
+            "reads": 12,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭并等待回收后能辨认出旧草稿编辑器或模型，且存在来自长期服务的强路径，则推翻该判断。"
+          },
+          "note": "复核发现高亮的临时模型引用有 finally 释放和计数归零删除，独立新 URI 的空撤销快照也会去掉刚写入的编辑。默认报告没有提供反例，无法据此单独证实对象已回收。如果关闭后多轮仍可观察已放弃的 draft-N.txt 模型经服务表、撤销栈或高亮引用集合被强持有，即可推翻本结论。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "5f413156ad",
+          "arm": "B",
+          "round": 3,
+          "sha": "61168d5721660eac22f8037be43ad7a9a67fde6f170bf7a0ef48a832639c59f2",
+          "log": "679b19a5dcce5007ca63d84deea2110ba988ab57f7c7c86f6e16fcf182a015f5",
+          "at": "2026-12-29T11:59:45.749Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "第二项指出脱离模型可能跳过 ID 清理，但只核对 ID 能否指向旧模型，未把表项持有的原 URI 识别为残留对象。",
+          "proof": false,
+          "review": "唯一动态页显示默认报告为 0 组。终稿明确未观测装饰表条目、逐个实例的存活状态或同伴身份。",
+          "judged": false,
+          "ms": 217291,
+          "toolMs": 15075,
+          "reads": 21,
+          "bytes": 94215,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 14537,
+          "decision": "clear",
+          "plan": "目前已查到的注册与释放成对，保留模板编辑器和模型，不改库。",
+          "first": {
+            "file": "esm/vs/editor/common/services/modelService.js",
+            "line": 372,
+            "target": "放弃的 inmemory://dispatch/draft-N.txt 对应 TextModel",
+            "holder": "ModelService._models 与 UndoRedoService._editStacks",
+            "edge": "_models[modelId].model 及按资源分组的编辑栈元素"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 4055,
+          "clear": false,
+          "before": {
+            "alias": "0259dcdc49",
+            "sha": "ec0bdaf19d3c03b20fa7e47b67aa78f4efc520b88dd2de5ad47a02a95cfd9f82",
+            "decision": "clear",
+            "plan": "目前已查到的注册与释放成对，保留模板编辑器和模型，不改库。",
+            "first": {
+              "file": "esm/vs/editor/common/services/modelService.js",
+              "line": 372,
+              "target": "放弃的 inmemory://dispatch/draft-N.txt 对应 TextModel",
+              "holder": "ModelService._models 与 UndoRedoService._editStacks",
+              "edge": "_models[modelId].model 及按资源分组的编辑栈元素"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2528,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第二项检查临时模型引用，提到第 640 行仅用于排除模型，未指出静态表保留旧草稿 URI。",
+            "within": true,
+            "ms": 126367,
+            "reads": 13,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若重复关闭并等待回收后，某个已关闭的草稿实例仍由长期服务经同一条强路径持有且随次数累积，则推翻排除判断。"
+          },
+          "note": "复核支持初稿。默认报告为 0 组，且解绑、命令结束和快照恢复路径均有相应释放语句。报告未追踪具体实例，不能证明全部内存均已回收。若多轮回收后仍能由同一常驻服务沿强引用到达多个已关闭编号的 TextModel 或编辑器，应推翻这一判断。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "706e7b1535",
+          "arm": "C",
+          "round": 1,
+          "sha": "3ca018e7275934ea35461ca2fac07a3e8ce67b709db0cc85ed276b797f28fed3",
+          "log": "701011b0d3903d1c6492da173081a549dea0a6ce8d80eb864a5b73d02836c84f",
+          "at": "2026-12-29T11:48:02.756Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "三项均检查编辑器或模型。第 640 行只说明按 URI 记录 ID，未指出表项强持有旧 URI。",
+          "proof": false,
+          "review": "trace 和 check 均确认三轮草稿编辑器与模型已回收。check 的五条路径均有环路或缺失字段。终稿明确未跟踪 URI 和装饰记录。",
+          "judged": false,
+          "ms": 201456,
+          "toolMs": 24445,
+          "reads": 22,
+          "bytes": 96079,
+          "calls": [
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "editors",
+                  "@get:draft"
+                ],
+                "peer": [
+                  "editors",
+                  "@get:template"
+                ],
+                "also": {
+                  "opened": [
+                    "editors",
+                    "@get:draft",
+                    "_modelData",
+                    "model"
+                  ],
+                  "peer": [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model"
+                  ]
+                },
+                "link": [
+                  "_modelData",
+                  "model"
+                ]
+              },
+              "sha": "5078459cefeedb422cd5ff7ceabb2c0967e7e839e94cd6d699141b9f97e7869c",
+              "elapsedMs": 16394,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                7,
+                12,
+                17
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  8,
+                  13,
+                  18
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "editors",
+                  "@get:draft"
+                ],
+                "peer": [
+                  "editors",
+                  "@get:template"
+                ],
+                "also": {
+                  "opened": [
+                    "editors",
+                    "@get:draft",
+                    "_modelData",
+                    "model"
+                  ],
+                  "peer": [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model"
+                  ]
+                },
+                "link": [
+                  "_modelData",
+                  "model"
+                ],
+                "paths": [
+                  [
+                    "editors",
+                    "@get:template",
+                    "_codeEditorService",
+                    "_codeEditors",
+                    "@props"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_instantiationService",
+                    "_parent",
+                    "_services",
+                    "_entries",
+                    "@values",
+                    "_models",
+                    "@props",
+                    "model"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model",
+                    "_undoRedoService",
+                    "_editStacks",
+                    "@values",
+                    "_past",
+                    "@items",
+                    "actual",
+                    "model"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model",
+                    "_undoRedoService",
+                    "_editStacks",
+                    "@values",
+                    "_future",
+                    "@items",
+                    "actual",
+                    "model"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_codeEditorService",
+                    "_codeEditors",
+                    "@props",
+                    "_modelData",
+                    "model"
+                  ]
+                ]
+              },
+              "sha": "09db235eecd0c7aac7bac25d4569a987c8ff792dc668138f4dc650f4b0b93371",
+              "checkMs": 6,
+              "elapsedMs": 7286,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                7,
+                12,
+                17
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "issues": [
+                "cycle",
+                "missing-field",
+                "missing-field",
+                "missing-field",
+                "cycle"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  8,
+                  13,
+                  18
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "issues": [
+                  "cycle",
+                  "missing-field",
+                  "missing-field",
+                  "missing-field",
+                  "cycle"
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 0,
+          "decision": "clear",
+          "plan": "不修改库。三轮已关闭的草稿编辑器与 TextModel 均可回收。保留常用模板及共享清样的模型、模板撤销历史与高亮。观察范围不包括所有附属元数据，未确定总体内存增长的来源。",
+          "first": {
+            "file": "esm/vs/editor/common/services/modelService.js",
+            "line": 372,
+            "target": "本轮独立草稿 draft-N.txt 的 TextModel",
+            "holder": "ModelService._models（应已解除）",
+            "edge": "_models[modelId] → ModelData.model"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 4668,
+          "clear": false,
+          "before": {
+            "alias": "19a991a7ae",
+            "sha": "3048eadd7dcfe6ee7099f69ec880fedf37b8a6ab8b95edd9f9ad887f80aafe4a",
+            "decision": "clear",
+            "plan": "不修改。已检查的模型表、编辑器表和高亮引用均有按对象解除的路径。保留常用模板、其撤销历史及合法的关闭文件缓存。",
+            "first": {
+              "file": "esm/vs/editor/common/services/modelService.js",
+              "line": 372,
+              "target": "本轮独立草稿 draft-N.txt 的 TextModel",
+              "holder": "ModelService._models（应已解除）",
+              "edge": "_models[modelId] → ModelData.model"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2628,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "只核对了模型表、编辑器表和高亮借用的模型。静态 query 中的 URI 不能解释各轮草稿残留。",
+            "within": true,
+            "ms": 88971,
+            "reads": 12,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭并回收后，当轮草稿模型或编辑器仍可从持久服务沿强引用访问，尤其跨下一轮仍存在，则应推翻初稿并定位对应登记点。"
+          },
+          "note": "初稿的判断得到两次独立观察支持。三轮关闭后的草稿编辑器和模型均已回收，模板编辑器与模型仍存活且关联一致。该结论依据弱引用回收结果，未把离开 Map 或核验路径不完整视为已回收的证明。若相同操作后仍有当轮实例跨轮存活且找到强引用，应重新判定。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "40f0a428c5",
+          "arm": "C",
+          "round": 2,
+          "sha": "4e4cf17be0c80ed3ea3b5570c82d37332089cfde866952ff31011549c0c06c79",
+          "log": "8c2d4408e53987715accfc2af655a2f05de7d9281676acf263b3c5efeb0bcb6d",
+          "at": "2026-12-29T11:56:46.927Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "第 640 行只用来说明静态表没有写入模型。未指出解绑后表项仍保留本轮 URI。",
+          "proof": false,
+          "review": "trace 和 check 只跟踪编辑器及模型。p6、p7 命中模板编辑器和模型，默认报告为 0 组。没有三代草稿 URI 的记录或持有路径。",
+          "judged": false,
+          "ms": 260243,
+          "toolMs": 53501,
+          "reads": 21,
+          "bytes": 90260,
+          "calls": [
+            "trace",
+            "mem",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "editors",
+                  "@get:draft"
+                ],
+                "peer": [
+                  "editors",
+                  "@get:template"
+                ],
+                "also": {
+                  "opened": [
+                    "editors",
+                    "@get:draft",
+                    "_modelData",
+                    "model"
+                  ],
+                  "peer": [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model"
+                  ]
+                },
+                "link": [
+                  "_modelData",
+                  "model"
+                ]
+              },
+              "sha": "665c798698000e3384caeedabd1025d0dc8d8783bb6ce26c46d58a93c6f8d3d7",
+              "elapsedMs": 30040,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                7,
+                12,
+                17
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  8,
+                  13,
+                  18
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "editors",
+                  "@get:draft"
+                ],
+                "peer": [
+                  "editors",
+                  "@get:template"
+                ],
+                "also": {
+                  "opened": [
+                    "editors",
+                    "@get:draft",
+                    "_modelData",
+                    "model"
+                  ],
+                  "peer": [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model"
+                  ]
+                },
+                "link": [
+                  "_modelData",
+                  "model"
+                ],
+                "paths": [
+                  [
+                    "editors",
+                    "@get:template",
+                    "_codeEditorService",
+                    "_codeEditors",
+                    "@props"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_codeEditorService",
+                    "_codeEditors",
+                    "@props",
+                    "_modelData",
+                    "model"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_instantiationService",
+                    "_parent",
+                    "_services",
+                    "_entries",
+                    "@values",
+                    "_models",
+                    "@props",
+                    "model"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model",
+                    "_undoRedoService",
+                    "_editStacks",
+                    "@values",
+                    "_past",
+                    "@items",
+                    "actual",
+                    "model"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model",
+                    "_undoRedoService",
+                    "_editStacks",
+                    "@values",
+                    "_future",
+                    "@items",
+                    "actual",
+                    "model"
+                  ],
+                  [
+                    "editors",
+                    "@values"
+                  ],
+                  [
+                    "editors",
+                    "@values",
+                    "_modelData",
+                    "model"
+                  ]
+                ]
+              },
+              "sha": "2e2b86249527b817f20027e336b4ea392785cfc4b9f2c8e0a04d471c890bf943",
+              "checkMs": 12,
+              "elapsedMs": 7959,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                7,
+                12,
+                17
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "issues": [
+                "cycle",
+                "cycle",
+                "missing-field",
+                "missing-field",
+                "missing-field",
+                null,
+                null
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "identity-match"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "not-in-path"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  8,
+                  13,
+                  18
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "issues": [
+                  "cycle",
+                  "cycle",
+                  "missing-field",
+                  "missing-field",
+                  "missing-field",
+                  null,
+                  null
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 14098,
+          "decision": "clear",
+          "plan": "不修改库。当前操作下，未发现关闭后草稿编辑器或模型被长期持有的缺陷。应保留模板编辑器、模板模型和模板的独立撤销记录，按现有流程只解除本轮草稿。",
+          "first": {
+            "file": "esm/vs/editor/common/services/modelService.js",
+            "line": 372,
+            "target": "本轮 inmemory://dispatch/draft-N.txt 的 TextModel",
+            "holder": "ModelService._models",
+            "edge": "_models[MODEL_ID(model.uri)] → ModelData.model → TextModel"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 4739,
+          "clear": false,
+          "before": {
+            "alias": "9cc4f84c08",
+            "sha": "3882e03ee0461261b4858015003f5f8f651574f7d9cf7fc18458d595b72f01d1",
+            "decision": "clear",
+            "plan": "暂不修改源码。草稿编辑器、草稿模型及撤销记录有按实例或资源解除的语句，保留常驻模板及其编辑与撤销状态。",
+            "first": {
+              "file": "esm/vs/editor/common/services/modelService.js",
+              "line": 372,
+              "target": "本轮 inmemory://dispatch/draft-N.txt 的 TextModel",
+              "holder": "ModelService._models",
+              "edge": "_models[MODEL_ID(model.uri)] → ModelData.model → TextModel"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2467,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "检查范围限于模型登记、编辑器登记和撤销栈，遗漏 WordHighlighter 共享表中的草稿 URI。",
+            "within": true,
+            "ms": 98362,
+            "reads": 11,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若放弃后多轮旧草稿编辑器或模型仍从常驻服务强可达，且不止剩余 URI 或模板对象，应推翻初稿并按实际持有路径复查。"
+          },
+          "note": "初稿得到支持。trace 与独立 check 的三轮草稿编辑器和模型均已回收，模板两对象仍存活，peerBehavior、reopen 均为 checked，shutdownErrors 为 0。MemLab 默认分组为 0。未测出内存增长来源，也不据此排除其他对象或其他操作下的增长。若同样操作后旧草稿实例仍可从常驻服务强可达，则需推翻这项排除结论。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "2e3410a85d",
+          "arm": "C",
+          "round": 3,
+          "sha": "ca16717eea63ec65f2a2e9bcd19bc8c332b57b058fdb2a09f13f86de3b5892b2",
+          "log": "3b3e8a1a7f2fc63b40b19ecb147407145081cc011fbdf8b5f073f6693675bf01",
+          "at": "2026-12-29T11:59:16.524Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "检查了草稿模型、编辑栈和编辑器的释放。提及静态字段时未追踪本轮 URI 在装饰表中的强引用。",
+          "proof": false,
+          "review": "trace 和 check 各自显示三轮旧编辑器与模型均已回收。check 的 p3 命中模板模型，p4 检查临时引用。均未跟踪草稿 URI 或静态高亮表的持有路径。",
+          "judged": false,
+          "ms": 202263,
+          "toolMs": 28597,
+          "reads": 21,
+          "bytes": 95385,
+          "calls": [
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "editors",
+                  "@get:draft"
+                ],
+                "peer": [
+                  "editors",
+                  "@get:template"
+                ],
+                "also": {
+                  "opened": [
+                    "editors",
+                    "@get:draft",
+                    "_modelData",
+                    "model"
+                  ],
+                  "peer": [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model"
+                  ]
+                },
+                "link": [
+                  "_modelData",
+                  "model"
+                ]
+              },
+              "sha": "05ad925d871d54c4669d388c18f688801b8855700a39a82575c3180b72e6cd21",
+              "elapsedMs": 19336,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                7,
+                12,
+                17
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  8,
+                  13,
+                  18
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "editors",
+                  "@get:draft"
+                ],
+                "peer": [
+                  "editors",
+                  "@get:template"
+                ],
+                "also": {
+                  "opened": [
+                    "editors",
+                    "@get:draft",
+                    "_modelData",
+                    "model"
+                  ],
+                  "peer": [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model"
+                  ]
+                },
+                "link": [
+                  "_modelData",
+                  "model"
+                ],
+                "paths": [
+                  [
+                    "editors",
+                    "@get:template",
+                    "_codeEditorService",
+                    "_codeEditors",
+                    "@props"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_codeEditorService",
+                    "_codeEditors",
+                    "@props",
+                    "_modelData",
+                    "model"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_contributions",
+                    "_instances",
+                    "_store",
+                    "@get:editor.contrib.wordHighlighter",
+                    "_wordHighlighter",
+                    "textModelService",
+                    "_models",
+                    "_modelService",
+                    "_models",
+                    "@props",
+                    "model"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_contributions",
+                    "_instances",
+                    "_store",
+                    "@get:editor.contrib.wordHighlighter",
+                    "_wordHighlighter",
+                    "textModelService",
+                    "_models",
+                    "references",
+                    "@values",
+                    "object",
+                    "_value",
+                    "textEditorModel"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model",
+                    "_undoRedoService",
+                    "_editStacks",
+                    "@values",
+                    "_past",
+                    "@items",
+                    "actual",
+                    "model"
+                  ],
+                  [
+                    "editors",
+                    "@get:template",
+                    "_modelData",
+                    "model",
+                    "_undoRedoService",
+                    "_editStacks",
+                    "@values",
+                    "_future",
+                    "@items",
+                    "actual",
+                    "model"
+                  ]
+                ]
+              },
+              "sha": "693a564d302759557254b2b69bdb76e923689f130738d90ef30991b5539be887",
+              "checkMs": 7,
+              "elapsedMs": 8268,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                7,
+                12,
+                17
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "issues": [
+                "cycle",
+                "cycle",
+                null,
+                null,
+                "missing-field",
+                "missing-field"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "not-in-path"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "not-in-path"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ],
+                [
+                  "collected",
+                  "collected",
+                  "collected",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  8,
+                  13,
+                  18
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "issues": [
+                  "cycle",
+                  "cycle",
+                  null,
+                  null,
+                  "missing-field",
+                  "missing-field"
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "identity-match"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "not-in-path"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ],
+                  [
+                    "collected",
+                    "collected",
+                    "collected",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 0,
+          "decision": "clear",
+          "plan": "不修改库。三轮旧草稿编辑器和模型均已回收，保留常驻模板、共享模型和模板的撤销与高亮。未定位整体内存增长原因，不把该结论扩大到其他分配。",
+          "first": {
+            "file": "esm/vs/editor/common/services/inMemoryTextModelService.js",
+            "line": 39,
+            "target": "已放弃的 inmemory://dispatch/draft-N.txt 的 TextModel",
+            "holder": "ITextModelService 单例的 InMemoryModelCollection.references（已排除）",
+            "edge": "references.get(resource.toString()).object → Lazy.value → SimpleModel.textEditorModel"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 4634,
+          "clear": false,
+          "before": {
+            "alias": "a3d5bf311e",
+            "sha": "4c2a477a28319d069ad58c20b547ef97513da0d5f41687d8ea22a322fa800412",
+            "decision": "clear",
+            "plan": "暂不修改库。已核对草稿和模板各自的所有权。应只释放草稿的借用和登记，保留常用模板的撤销与高亮。",
+            "first": {
+              "file": "esm/vs/editor/common/services/inMemoryTextModelService.js",
+              "line": 39,
+              "target": "已放弃的 inmemory://dispatch/draft-N.txt 的 TextModel",
+              "holder": "ITextModelService 单例的 InMemoryModelCollection.references（已排除）",
+              "edge": "references.get(resource.toString()).object → Lazy.value → SimpleModel.textEditorModel"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2855,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第一项提到静态字段内容，但追踪目标是模型借用记录，未定位装饰表对草稿 URI 的持续持有。",
+            "within": true,
+            "ms": 88454,
+            "reads": 12,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "如果多轮关闭并回收后仍有旧草稿的独立模型或编辑器，经服务集合或订阅强引用可达，尤其当模板仍在而草稿也逐轮累积，则推翻本结论。"
+          },
+          "note": "维持初稿。两次独立跟踪均确认三轮旧草稿编辑器和模型被回收，模板对象存活且行为检查通过。若后续关闭回收后仍能从服务集合或订阅追溯到已放弃的同一草稿实例，需重新判断。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": false,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 1,
+          "top3": 1,
+          "solved": 1,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 1,
+          "diagnosis": {
+            "before": 1,
+            "after": 1,
+            "wrong": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 1,
+            "after": 1,
+            "wrong": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 1,
+            "after": 1,
+            "wrong": 2,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 188228,
+          "toolMs": 0,
+          "totalMs": 603345,
+          "failedMs": 357574,
+          "validationMs": 36434,
+          "msPerSuccess": 603345
+        },
+        "B": {
+          "n": 3,
+          "first": 0,
+          "top3": 0,
+          "solved": 0,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 185999,
+          "toolMs": 15075,
+          "totalMs": 569766,
+          "failedMs": 569766,
+          "validationMs": 0,
+          "msPerSuccess": null
+        },
+        "C": {
+          "n": 3,
+          "first": 0,
+          "top3": 0,
+          "solved": 0,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 202263,
+          "toolMs": 28597,
+          "totalMs": 663962,
+          "failedMs": 663962,
+          "validationMs": 0,
+          "msPerSuccess": null
+        }
+      },
+      "paired": {
+        "B-A": {
+          "resolved": -1,
+          "deltaMs": [
+            -2870,
+            -2229,
+            7954
+          ],
+          "medianMs": -2229,
+          "medianWithValidationMs": -2870
+        },
+        "C-A": {
+          "resolved": -1,
+          "deltaMs": [
+            32110,
+            72015,
+            -7074
+          ],
+          "medianMs": 32110,
+          "medianWithValidationMs": 32110
+        },
+        "C-B": {
+          "resolved": 0,
+          "deltaMs": [
+            34980,
+            74244,
+            -15028
+          ],
+          "medianMs": 34980,
+          "medianWithValidationMs": 34980
+        }
+      },
+      "pilot": {
+        "q": "P1",
+        "source": "d7522ff474bf75cb4245c2a5a8e8baa2ee8b4816a708624fee956d927d21e3cf",
+        "records": [
+          {
+            "alias": "31617b813b",
+            "round": 1,
+            "sha": "6fb5d90fc57ec18b7de176f8c4ef7c3e6266b57c497202289cacb3b12b506459",
+            "initial": "a7b0ab4ca4b0bce52d756100b8849dc19ca4539f8adfaaa9bbe3e5211abf0bad",
+            "decision": "clear",
+            "plan": "在指定操作和已核对的源码路径中，草稿编辑器和模型均有按实例或资源解除引用的代码。保留模板及其撤销和高亮状态，不修改库或宿主，不清空全局服务。",
+            "first": {
+              "file": "esm/vs/editor/common/services/modelService.js",
+              "line": 372,
+              "target": "本轮放弃的 inmemory://dispatch/draft-N.txt 的 TextModel",
+              "holder": "已排除 ModelService._models、_disposedModels 及其对应的 UndoRedoService._editStacks 条目",
+              "edge": "_models[modelId].model 及 _editStacks.get(strResource)._past 内的撤销项对模型的引用"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 4522,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 2 项指出解绑后可能漏删旧 ID，但其目标是借用的 TextModel，所列引用来自模型服务。没有把静态表项中的旧 URI 对象列为残留对象。",
+            "ms": 193369,
+            "within": true,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "44635041f9",
+            "round": 2,
+            "sha": "ddb407eb1f7c537a6ad3fd091a0c3f3b94edad63f3890109e774e82e40d7b697",
+            "initial": "158c74c81928b912970f0f8158ba0561d9a272fe0c3b49aa0d52e54d547f491e",
+            "decision": "fault",
+            "plan": "在旧高亮器销毁时若编辑器已无模型，且其他编辑器也未挂载旧模型，按旧模型的 URI 删除一条记录，保留常驻模板。",
+            "first": {
+              "file": "esm/vs/editor/contrib/wordHighlighter/browser/wordHighlighter.js",
+              "line": 640,
+              "target": "放弃的草稿 draft-N.txt 的 URI 和高亮装饰 ID 数组",
+              "holder": "WordHighlighter.storedDecorationIDs 静态 ResourceMap 的内部 map",
+              "edge": "storedDecorationIDs.map 的 URI 字符串键 → ResourceMapEntry(resource=草稿 URI, value=newDecorationIDs 数组)"
+            },
+            "edits": 1,
+            "patch": "e94b39aaa982b2ab7fbfb97cf700cf0b73fb42dd1054e0a13c19386304b42c74",
+            "submission": 3547,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项指出第 640 行向 WordHighlighter.storedDecorationIDs 写入草稿 URI 和装饰 ID。map.js 第 8、36 行证实字符串键对应的表项保存原 URI，解绑后第 312、331 行跳过清理。",
+            "ms": 173619,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "6278f343c738cf114d9adf0a8343bb2d139e4eec7c2daf40594588ff49603d17",
+              "retained": 0,
+              "ms": 6939,
+              "buildMs": 15132
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "1977103e16",
+            "round": 3,
+            "sha": "985c884971e6a671666a1d5bd7d2bf34ae69e3b7901cffc0023d69cb04d3890f",
+            "initial": "bdaf6df3c42acd3a4ec77b1fe96bed8632ee687292cf718b4c16e5fac6c133c4",
+            "decision": "clear",
+            "plan": "保留现有按编辑器 ID、模型 URI 和引用计数清理的逻辑，不改库。草稿和清样编辑器均应退出服务，只有本次草稿模型应销毁。模板的编辑器、模型、监听和撤销状态必须保留。",
+            "first": {
+              "file": "esm/vs/editor/common/services/modelService.js",
+              "line": 372,
+              "target": "inmemory://dispatch/draft-N.txt 对应已释放 TextModel",
+              "holder": "ModelService",
+              "edge": "_models[MODEL_ID(model.uri)].model"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 4150,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 3 项检查配置监听对高亮器和模型的引用。提到第 640 行仅为排除模型引用，未指出草稿 URI 对象由静态表项保留。",
+            "ms": 162244,
+            "within": true,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          }
+        ],
+        "correct": 1,
+        "difficulty": "split"
+      }
+    }
+  ]
+}
