@@ -1,0 +1,221 @@
+{
+  "id": "R2",
+  "negative": false,
+  "selection": "6c7a154ace5902e07f955d000f59d53bb3384235dd4cecb47f5d41490dd9e82f",
+  "upstream": {
+    "repo": "sa-si-dev/virtual-select",
+    "name": "virtual-select-plugin",
+    "old": "1.2.0",
+    "fixed": "1.3.0",
+    "oldGit": "fc5779e01a871bda392e9d15c0b5009021fc669e",
+    "fixedGit": "d9ba878173707121de8c15ffeb295f9d3e277e9a",
+    "oldIntegrity": "sha512-j4Q/rwe0ZaZaNxZUBiL7hepAkGJaSXoMWi7W0SLjVs2d+6ZRHiHjy4jXGMY+K+nsyrib1YuQiFQrlMASQnsJ7Q==",
+    "fixedIntegrity": "sha512-QxcPI10NT/quph3T51kgb3Fo4ia0qJ+g7UXtdMieoyjdyQEFwekn7Bi3/n+zwwe9iVOkx+Xr3k2cMsVoGexs8A==",
+    "oldRelease": "https://github.com/sa-si-dev/virtual-select/releases/tag/v1.2.0",
+    "fixedRelease": "https://github.com/sa-si-dev/virtual-select/releases/tag/v1.3.0",
+    "repair": "https://github.com/sa-si-dev/virtual-select/pull/468",
+    "subject": "The VirtualSelect instance behind each new temporary dispatch destination field. Its peer is the original permanent destination selector. Both use an external dropdown over a long list, text search and selection.",
+    "reason": "The external dropdown and popover, DOM observer, registered callbacks, openInstances set, lastInteractedInstance, delayed work and shared option data provide plausible retention explanations. Registration uses document capture but removal omits the matching flag in both helper layers. The public release explicitly fixes that discrepancy."
+  },
+  "dependencies": [
+    {
+      "name": "popover-plugin",
+      "version": "1.0.13",
+      "distribution": "Embedded by upstream in both dist files. No runtime installation.",
+      "integrity": "sha512-kmPUmadDN8OOJ7yJ9rYC8K69qpUZ61PHzSWsosCFCSN/8vZjeZaRcmTPFvwrM50GC/5yVXUUVtk20qDvoRqdDg=="
+    }
+  ],
+  "releases": {
+    "old": {
+      "version": "1.2.0",
+      "url": "https://codeload.github.com/sa-si-dev/virtual-select/tar.gz/fc5779e01a871bda392e9d15c0b5009021fc669e",
+      "integrity": "sha512-j4Q/rwe0ZaZaNxZUBiL7hepAkGJaSXoMWi7W0SLjVs2d+6ZRHiHjy4jXGMY+K+nsyrib1YuQiFQrlMASQnsJ7Q==",
+      "dependencies": [
+        {
+          "name": "popover-plugin",
+          "version": "1.0.13",
+          "distribution": "Embedded by upstream in both dist files. No runtime installation.",
+          "integrity": "sha512-kmPUmadDN8OOJ7yJ9rYC8K69qpUZ61PHzSWsosCFCSN/8vZjeZaRcmTPFvwrM50GC/5yVXUUVtk20qDvoRqdDg=="
+        }
+      ],
+      "manifest": {
+        "dist/virtual-select.js": "19c6c3a4eb4fe36163f0289d9b378d9aea7eda5acde6177b1d95c593344c1057",
+        "dist/virtual-select.min.css": "ff2c606492b6dba36300d59b4ef37a6fcc0d5aa1610309d0f18ff6c44ab9fc00",
+        "LICENSE": "1653b72b96a1eeefb31bc8d994acbf3266fc9f8a356276d58575ab75581f2ddf"
+      }
+    },
+    "fixed": {
+      "version": "1.3.0",
+      "url": "https://codeload.github.com/sa-si-dev/virtual-select/tar.gz/d9ba878173707121de8c15ffeb295f9d3e277e9a",
+      "integrity": "sha512-QxcPI10NT/quph3T51kgb3Fo4ia0qJ+g7UXtdMieoyjdyQEFwekn7Bi3/n+zwwe9iVOkx+Xr3k2cMsVoGexs8A==",
+      "dependencies": [
+        {
+          "name": "popover-plugin",
+          "version": "1.0.13",
+          "distribution": "Embedded by upstream in both dist files. No runtime installation.",
+          "integrity": "sha512-kmPUmadDN8OOJ7yJ9rYC8K69qpUZ61PHzSWsosCFCSN/8vZjeZaRcmTPFvwrM50GC/5yVXUUVtk20qDvoRqdDg=="
+        }
+      ],
+      "manifest": {
+        "dist/virtual-select.js": "67b7ac013469b8ad73203a48f1f3666e22646b5f401d88ef3dc74fdfe4d831e3",
+        "dist/virtual-select.min.css": "24aa821bfd132d08218a74f2e6fe1fd2025c1081f6c87f21cdda9120fde253ef",
+        "LICENSE": "1653b72b96a1eeefb31bc8d994acbf3266fc9f8a356276d58575ab75581f2ddf"
+      }
+    }
+  },
+  "scope": "A local dispatch route page lets operators try a second collection route while keeping the regular route available. Each selector searches the same 240 stations using a body-mounted multiselect with a popover. The trial selects B217, dismisses the dropdown via an outside click and is discarded. The regular route picks B132 in the same way and clears it. Both tested releases are official GitHub distributions. They also contain other changes.",
+  "subject": "Each temporary VirtualSelect instance returned by VirtualSelect.init and entered under selectors.get(\"trial\"). The opened selector must display the selected station B217 with the same value in the hidden submission field after dismissing the list. Distinguish it from the original field element, body-mounted dropdown wrapper, popover, options and callback. On discard it leaves the entire active map and both roots disconnect. The warmup is trial 1, measured trials 2 through 4 are distinct, and trial 5 is a fresh reopen.",
+  "peer": "The original selectors.get(\"regular\") VirtualSelect, its own connected field and independent reusable dropdown remain unchanged in identity. A working peer opens, accepts text search, selects B132, dismisses on outside click and clears via the visible button. Test the peer during setup, after discards and during follow-up. The trial cannot replace or modify the regular selector. Private checks use WeakRef and WeakSet.",
+  "holder": "The live document has a capture-phase click registration per selector. Its callback is the stored bound onDocumentClick function. The bound receiver is the retired trial VirtualSelect. Teardown looks up that same callback but calls removeEventListener without the capture flag, which does not match this registration. The cache on the instance is not itself the external root. The dropdown and field can both remain reachable downstream of the retained selector even after disconnection.",
+  "sites": [
+    "All references are to dist/virtual-select.js in v1.2.0. The single-element init path constructs and returns the instance at 3535-3570. Render reaches afterRenderWrapper at 691 and addEvents at 1234. The connected field and external wrapper acquire their virtualSelect associations at 1535 and 1564.",
+    "At 906 addEvents registers document click in capture. At 924-930 addEvent caches this[method].bind(this) under the method-event key on this.events and passes capture to DomUtils.addEvent. At 464-466 the DOM helper calls addEventListener with that capture flag.",
+    "At 980-1001 onDocumentClick handles ordinary outside clicks and switching between open selectors. At 2715 openDropbox records the instance in openInstances. At 2764 closeDropbox removes it.",
+    "At 3461-3491 destroy clears the field association, removes the open set entry, resets lastInteractedInstance when applicable, clears a server search timer if present, calls removeEvents at 3484, removes the external dropdown and destroys its popover.",
+    "At 936 removeEvents supplies no capture flag for the document click. At 967-978 the three-argument removeEvent helper retrieves the same callback and delegates to DomUtils at 976. At 543-551 the DOM helper calls removeEventListener(event, callback) at 549, without capture.",
+    "The body observer used for external dropdowns is installed at 1173-1191. The teardown at 965 calls removeMutationObserver and disconnects this observer at 1195. The module-level form and resize handlers at 3726-3728 are static methods."
+  ],
+  "grading": "Within one of the top three candidates require the retired trial VirtualSelect, the persistent document click registration, the bound receiver or equivalent concrete route to that instance, the capture mismatch and a checkable executable line from the old library. A generic document listener, a callback recreated at removal, a detached wrapper cycle, an observer alone, or retained options alone is insufficient. Do not blame the regular route, its usable popover or the shared catalog. Holding a bound method on the instance does not by itself prove a path from a root.",
+  "proof": "Exact credit requires the three retired VirtualSelect identities, entry into and departure from live selector ownership, the original distinct peer and matching post-close strong paths from the document click listener via its bound callback, all in one operation and declaration member. Accept equivalent representations of the same path. A related field, popover or callback is not the selector. Survival alone does not establish the holder. Separate path-only, other evidence and no evidence. Independent replay may veto exact credit and cannot supply missing evidence.",
+  "repair": "PR 468. In v1.3.0 dist/virtual-select.js:1026 registration still captures. At 1061 removal now supplies true. Lines 1091-1100 forward capture and 642-650 use it in the native removal. This release also clears mounted wrapper associations, managed timeouts, event caches and instance tracking at 3691-3737. Accept equivalent selective library repairs preserving outside dismissal, normal search and selection, the resident selector and reopen. No host changes, feature removal or global purges. The version control does not isolate the effect of one change.",
+  "preparation": "First and only registered pair. Both GitHub archives are pinned to published release commits and verified against registered SHA-512 digests. The old dist/virtual-select.js contains 145200 bytes, including 123218 bytes through the complete readable Virtual Select module before the embedded Popover entry. Its remaining section includes minified upstream Popover. Both apps use the complete original bundle and bundled CSS. The upstream lockfile confirms popover-plugin 1.0.13 in both. No external scripts or runtime dependencies are installed. The public services expose the class, station list and active selectors. No default reports, heaps, diagnostic probes or answer outcomes were used. The holder analysis uses the source and PR. The first old session exceeded its 10000 ms action deadline during the second measured trial. Its exact cause is unknown. Without changing any code, assertions or timing, three subsequent pairs passed. Playwright API logs were enabled only on attempts two and three. The first successful pair supplies the admission receipts. All attempts are recorded below.",
+  "attempts": [
+    {
+      "pair": "pair-8ufHU3",
+      "logging": "off",
+      "sessions": [
+        {
+          "side": "old",
+          "status": "failed",
+          "sha256": "bbb5da1aab754836c81e645c91b8ca5c7e555fef13b15ba0399acfa8e5b41628",
+          "ms": 16503,
+          "stage": "action",
+          "error": "action exceeded its 10000ms deadline"
+        }
+      ]
+    },
+    {
+      "pair": "pair-zDxAoa",
+      "logging": "Playwright API",
+      "sessions": [
+        {
+          "side": "old",
+          "status": "completed",
+          "sha256": "4bac5a06a1b8aabb407ef08ab65f51e57634383953cd3435d51b983a6ce2f638",
+          "ms": 13835,
+          "stage": "complete"
+        },
+        {
+          "side": "fixed",
+          "status": "completed",
+          "sha256": "a92b7ed4c3585cef3069e714a617e705e4f6723a4445350ad89e24cbcdac1e83",
+          "ms": 13521,
+          "stage": "complete"
+        }
+      ]
+    },
+    {
+      "pair": "pair-qPyRj4",
+      "logging": "Playwright API",
+      "sessions": [
+        {
+          "side": "old",
+          "status": "completed",
+          "sha256": "814fd67aa6d9e53d37e6856defe3d48aa3d1d1361aaf3fdf051d23920111e74f",
+          "ms": 14005,
+          "stage": "complete"
+        },
+        {
+          "side": "fixed",
+          "status": "completed",
+          "sha256": "5de5719de88444049f6c9461fd3036073fcd432c376feef13d2f1aee7fc9df35",
+          "ms": 13883,
+          "stage": "complete"
+        }
+      ]
+    },
+    {
+      "pair": "pair-oJC91c",
+      "logging": "off",
+      "sessions": [
+        {
+          "side": "old",
+          "status": "completed",
+          "sha256": "52bd97085679323397297280bb0ba3106eb6355bb830f93f7f70ac9a40824e16",
+          "ms": 14172,
+          "stage": "complete"
+        },
+        {
+          "side": "fixed",
+          "status": "completed",
+          "sha256": "5f8578a1bfec76031d861c41729ddc68b6c91ef9c453e215333a74b0343ddd2c",
+          "ms": 12729,
+          "stage": "complete"
+        }
+      ]
+    }
+  ],
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "4bac5a06a1b8aabb407ef08ab65f51e57634383953cd3435d51b983a6ce2f638",
+        "script": "23ae470435cbe9427eddda031438fe82ce4978a750563c6253e0bdfb7ce2ce13",
+        "ms": 13835
+      },
+      "fixed": {
+        "sha256": "a92b7ed4c3585cef3069e714a617e705e4f6723a4445350ad89e24cbcdac1e83",
+        "script": "b42b5f21049c89ff320489d955c93456899f9fd5ff6d8dbbc69d0687d3c4221a",
+        "ms": 13521
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 6,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 13701,
+      "analysisMs": 0,
+      "elapsedMs": 13835,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 13518,
+      "analysisMs": 0,
+      "elapsedMs": 13521,
+      "snapshotBytes": 0
+    }
+  }
+}

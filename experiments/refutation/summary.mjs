@@ -10,7 +10,7 @@ import {median} from '../agent-blind/score.mjs';
 
 const at=(...parts)=>join(import.meta.dirname,...parts);
 const frozen=read(at('frozen.json'));
-export function verify(q,limit=false,base=import.meta.dirname){
+export function verify(q,limit=false,base=import.meta.dirname,{protocol=at('protocol.md'),armFor=a=>a}={}){
   const item=(...parts)=>join(base,limit?'limits':'',...parts);
   const report=read(item(q.toLowerCase()+'-results.json'));
   const replay=read(item(q.toLowerCase()+'-audit.json'));
@@ -19,7 +19,7 @@ export function verify(q,limit=false,base=import.meta.dirname){
   assert.equal(report.studies.length,1);
   assert.equal(s.id,q);
   assert.equal(replay.q,q);
-  assert.equal(report.protocol,digest(at('protocol.md')));
+  assert.equal(report.protocol,digest(protocol));
   assert.equal(review.protocol,report.protocol);
   assert.deepEqual(report.budget,frozen.budget);
   assert.deepEqual(s.version,frozen);
@@ -43,9 +43,10 @@ export function verify(q,limit=false,base=import.meta.dirname){
     assert.deepEqual([r.rank,r.clear,r.peerBlame],[v.rank,v.clear,v.peerBlame]);
     assert.deepEqual([r.before.rank,r.before.peerBlame,r.before.clear],[v.before.rank,v.before.peerBlame,v.before.clear]);
     const calls=r.calls.map(op=>({op}));
-    assert(r.calls.every(op=>toolsFor(r.arm,true).includes(op)));
-    const prepay=r.arm==='A'?0:s.groups.find(g=>g.round===r.round).cost;
-    assert.equal(r.prepaid,charge({arm:r.arm,prepay},calls,true));
+    const arm=armFor(r.arm);
+    assert(r.calls.every(op=>toolsFor(arm,true).includes(op)));
+    const prepay=arm==='A'?0:s.groups.find(g=>g.round===r.round).cost;
+    assert.equal(r.prepaid,charge({arm,prepay},calls,true));
     assert(r.ms>=r.before.ms+r.toolMs&&r.toolMs>=r.prepaid);
     assert(r.reads<=reads&&r.bytes<=bytes&&r.before.submission+r.submission<=submission);
     for(const a of [r.before,r]){

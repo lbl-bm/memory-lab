@@ -1,0 +1,145 @@
+{
+  "id": "R3",
+  "negative": false,
+  "selection": "4b547cd4f1232af72d54bc8d3dc0b242800c1186909e5e3cb8c3d511cb8b8649",
+  "upstream": {
+    "repo": "vega/vega",
+    "name": "vega",
+    "old": "5.20.0",
+    "fixed": "5.20.1",
+    "oldGit": "f262105e75449760b0f35fda70e6b576a31d68a4",
+    "fixedGit": "fa2028c00b859c4485cac836c5a314fd37b7f109",
+    "oldIntegrity": "sha512-L2hDaTH2gz9DFbu7l1B8fR637HzctViuosFCo/Db5aBe93fCJ/w/oJu+vQNfQELzfm9sntkS/+A4u+39xrDCNA==",
+    "fixedIntegrity": "sha512-n75Ji48Hhw02sxPVOYDzojYhTjPRwJYE2+ObTBEcNaHyfB4MZk63/2wRSg4ED0TI6ZoUQ+6x+jAHuTGT/822Bw==",
+    "registry": "https://registry.npmjs.org/vega",
+    "changelog": "https://github.com/vega/vega/releases/tag/v5.20.1",
+    "issue": "https://github.com/vega/vega/issues/2920",
+    "repair": "https://github.com/vega/vega/pull/2921",
+    "commit": "34170a5a74af1be49c8de359ddeb253571bdba95",
+    "subject": "The local runtime context of a temporary comparison bar chart in a single persistent faceted sales view. Add and remove the comparison records with the ordinary View API. Use actual clicks to show independent selections in the comparison and resident charts. The original resident chart and its runtime must stay interactive and retain their own selection across changes. Each temporary chart must be new.",
+    "reason": "The view and its top-level click stream persist while groups are added and removed. A per-group event filter can keep the detached runtime reachable after its active registration has ended. The facet target array, detached operators, scene items and the last clicked datum are plausible competing owners. The upstream fix changes stream detach, operator detach and facet cleanup together."
+  },
+  "subject": "The local runtime context of a temporary comparison bar chart in a single persistent faceted sales view. Add and remove the comparison records with the ordinary View API. Use actual clicks to show independent selections in the comparison and resident charts. The original resident chart and its runtime must stay interactive and retain their own selection across changes. Each temporary chart must be new.",
+  "grading": "Require a retiring comparison group runtime, a real long-lived holder and strong chain retaining that runtime, and a verifiable executed library statement. One specific member of that population is sufficient. Do not blame the permanent group, the functioning view or the active source data. For empirical proof require one declaration and session identifying all three generations, active exit, the same peer and the actual strong path. Targeted library repairs must preserve independent selections, chart removal, same peer, and reopen.",
+  "scope": "Single published Vega SVG view. Start with the resident shop and a regional benchmark. Hide the benchmark, compare a branch, select both independently, close the branch, then restore and use the benchmark. Count queries across the whole dashboard. See selection-2 through selection-4 for all earlier control outcomes and the change to a two-pane baseline before issuing tickets.",
+  "peer": "The same resident shop subcontext throughout, distinct from the benchmark and from every branch. The peer must retain its selection and support new queries after closure. Do not mistake a recreated benchmark or an active pane for a branch.",
+  "holder": "The persistent parent event stream has a target for each scoped branch. Its stored _filter is a bound expression whose receiver.context is the retired Subcontext. Removing the child from the active subcontext array and clearing its outgoing targets alone does not sever this path. The primary root click handler and the resident group are intended to stay.",
+  "sites": [
+    "vega.js 41581–41649 creates a scoped filter. 39214–39249 resolves it with eventExpression and installs the filtered EventStream. 38916–38923 binds to ctx.functions. 39368–39377 links functions.context to the group.",
+    "4793–4798 and 4843–4846 store filter and attach the new child to parent targets. 4898–4900 detach is a no-op. 39381–39391 clears the detached nodes’ targets and calls detach, after dropping child ownership."
+  ],
+  "proof": "One declaration in one session must identify the exact three temporary branch contexts entering and leaving scope, original resident context and a strong path. Do not infer a persistent route using a surviving chart mark alone.",
+  "repair": "Evaluate targeted removal of stale filters, receivers or equivalent cleanup. Respect live handlers on the same view. The upstream version also changes operator and facet cleanup. Actual repair is scored by collection and behavior, not matching a patch.",
+  "authorTrace": {
+    "sha": "04e7f88a39e9a741b258453de440ddfdc2c1b2cab517b7b4895666b73fcc395a",
+    "measured": 3,
+    "route": "GroupItem.context.nodes[14] > EventStream._targets[5,7,9] > EventStream._filter > bound_this.context > Subcontext"
+  },
+  "earlier": [
+    {
+      "name": "pair-29JdOG",
+      "status": "completed",
+      "stage": "complete",
+      "sha": "7f64e963fd74ec75a4632aa617eddbc17f0bee7939c769c5e4858b5b84a108aa",
+      "removed": true
+    },
+    {
+      "name": "pair-29JdOG",
+      "status": "completed",
+      "stage": "complete",
+      "sha": "b380392e36aa06059f31f4c9bbc4e952586c5dcb543939f25963d6ffe11e7a3f",
+      "removed": true
+    },
+    {
+      "name": "pair-steVGI",
+      "status": "completed",
+      "stage": "complete",
+      "sha": "546c5c416a9aa266c33275b8cc3cbc72f9ee2459d2e01e1ff6b8cb69f76c2272",
+      "removed": true
+    },
+    {
+      "name": "pair-steVGI",
+      "status": "completed",
+      "stage": "complete",
+      "sha": "e7d4918ead8e4a491649ee08e287331c014794b0ab2270fe54cbcb06707615b7",
+      "removed": true
+    },
+    {
+      "name": "pair-T7XE0M",
+      "status": "completed",
+      "stage": "complete",
+      "sha": "520d93d9b03e056fb97cef165b7b588352831aebee4338afd83e395d13222e47",
+      "removed": true
+    },
+    {
+      "name": "pair-T7XE0M",
+      "status": "completed",
+      "stage": "complete",
+      "sha": "1148612ed322d0b538bd7608ffd48b58c3e442a3dbd0a99f507ad19dafd3cfb7",
+      "removed": true
+    }
+  ],
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "23b9c8e73f184b60671b2319a9d8ffac63ffc6478e72b45b6e21e1cf683a8456",
+        "script": "a27a2711d9175c4b721154acda0a420b297b92de72d0f39bf0548919c07a3aea",
+        "ms": 6874
+      },
+      "fixed": {
+        "sha256": "180a2451ccabd6a58762ca0e945795827315a34e5b181dbf625aee6707e5b213",
+        "script": "5486ed49f2e10ae2b5dcaf3aa3d02f0da5beb5ace632c898a7a60a75767834e1",
+        "ms": 6331
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6715,
+      "analysisMs": 0,
+      "elapsedMs": 6874,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6328,
+      "analysisMs": 0,
+      "elapsedMs": 6331,
+      "snapshotBytes": 0
+    }
+  }
+}

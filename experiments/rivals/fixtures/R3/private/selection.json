@@ -1,0 +1,29 @@
+{
+  "id": "R3",
+  "frozenAt": "2026-12-29T12:49:19.6032891Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocol": "experiments/rivals/protocol.md and experiments/large-ui/protocol.md",
+  "selection": "Attempt this pair first. Stop on three surviving generations in the old release and zero in the published repair with the same functioning peer, isolation, ordinary interaction and reopen all verified. Keep all failures. No locator, heap, patch or scoring run for selection.",
+  "search": "Screened library names against the existing experiments and benchmarks. Chart.js, Leaflet, OpenLayers and several network editors were used before. Vega was mentioned only in earlier candidate searches. Reviewed public chart and network commits including Cytoscape, Plotly, ApexCharts and Vega. Selected issue 2920 and PR 2921 for their faceted data and local interactions in a persistent view. Checked the upstream diff, release notes and npm metadata and read the unmodified distributions in memory with matching SHA-512 before registration. No build or browser trial yet.",
+  "attemptOrder": [
+    {
+      "repo": "vega/vega",
+      "name": "vega",
+      "old": "5.20.0",
+      "fixed": "5.20.1",
+      "oldGit": "f262105e75449760b0f35fda70e6b576a31d68a4",
+      "fixedGit": "fa2028c00b859c4485cac836c5a314fd37b7f109",
+      "oldIntegrity": "sha512-L2hDaTH2gz9DFbu7l1B8fR637HzctViuosFCo/Db5aBe93fCJ/w/oJu+vQNfQELzfm9sntkS/+A4u+39xrDCNA==",
+      "fixedIntegrity": "sha512-n75Ji48Hhw02sxPVOYDzojYhTjPRwJYE2+ObTBEcNaHyfB4MZk63/2wRSg4ED0TI6ZoUQ+6x+jAHuTGT/822Bw==",
+      "registry": "https://registry.npmjs.org/vega",
+      "changelog": "https://github.com/vega/vega/releases/tag/v5.20.1",
+      "issue": "https://github.com/vega/vega/issues/2920",
+      "repair": "https://github.com/vega/vega/pull/2921",
+      "commit": "34170a5a74af1be49c8de359ddeb253571bdba95",
+      "subject": "The local runtime context of a temporary comparison bar chart in a single persistent faceted sales view. Add and remove the comparison records with the ordinary View API. Use actual clicks to show independent selections in the comparison and resident charts. The original resident chart and its runtime must stay interactive and retain their own selection across changes. Each temporary chart must be new.",
+      "reason": "The view and its top-level click stream persist while groups are added and removed. A per-group event filter can keep the detached runtime reachable after its active registration has ended. The facet target array, detached operators, scene items and the last clicked datum are plausible competing owners. The upstream fix changes stream detach, operator detach and facet cleanup together."
+    }
+  ],
+  "admission": "Check unmodified npm build/vega.js in Windows Chrome using the frozen sandboxed Standard baseline, one warmup, three operations, 250 ms settle, two GCs, 1000 ms follow-up and reopen. No writes, MemSafe or paid services.",
+  "grading": "Require a retiring comparison group runtime, a real long-lived holder and strong chain retaining that runtime, and a verifiable executed library statement. One specific member of that population is sufficient. Do not blame the permanent group, the functioning view or the active source data. For empirical proof require one declaration and session identifying all three generations, active exit, the same peer and the actual strong path. Targeted library repairs must preserve independent selections, chart removal, same peer, and reopen."
+}

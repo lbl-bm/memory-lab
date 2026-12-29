@@ -1,0 +1,119 @@
+{
+  "id": "R1",
+  "negative": false,
+  "selection": "1b4deabe86c9471527380bdad4af6a93f1d3815eb7b20cd3dd33cf2be22e6ef3",
+  "upstream": {
+    "repo": "VisActor/VTable",
+    "name": "@visactor/vtable",
+    "old": "1.23.2",
+    "fixed": "1.23.3",
+    "oldGit": "7e68133ed343386ad37636341a5e7a107b864447",
+    "fixedGit": "1fb7c286eb6eafaf9b00f8bfeaca2bad7e6ac8e5",
+    "oldIntegrity": "sha512-u4UWL0egEjg8ijGqpNjjC4MrNDcM+ecf9TPq6VAS6Y9kaLJph55qc/RegMcu0lPp7rZ5DgoTHYcuu39gIqE88w==",
+    "fixedIntegrity": "sha512-pvYv9hocmoua/xovWKKMNc7YASU0CK7yXhCV+gZGEbFvw7GydThATLwNOACSfFXENsa4jdSz4fjPpW3NNncXfw==",
+    "registry": "https://registry.npmjs.org/@visactor%2fvtable",
+    "commit": "bc89ec82609474435b9f21b5b53bd356adf9b65a",
+    "repair": "https://github.com/VisActor/VTable/commit/bc89ec82609474435b9f21b5b53bd356adf9b65a",
+    "related": "https://github.com/VisActor/VRender/commit/29dc8a811275e1b093f438204fab9bf2957b4d8a",
+    "subject": "One distinct ListTable instance for each temporary report. The permanent report has its own ListTable, data and canvas. Closing removes the temporary instance from active ownership and detaches its view after release().",
+    "reason": "A grid using VRender has interactive stage and scrollbar lifetimes, event wrappers, timers and independent table managers. The public repair changes cleanup of scrollbars and tickers, and upgrades bundled VRender. Distinguishing a rooted retention chain from links in the local scenegraph matters."
+  },
+  "subject": "One distinct ListTable instance for each temporary report. The permanent report has its own ListTable, data and canvas. Closing removes the temporary instance from active ownership and detaches its view after release().",
+  "grading": "Require one top-three candidate identifying the discarded ListTable, a real live owner, concrete strong path into that instance, missing library cleanup and a verifiable old execution site. Accept equivalent substantiated routes. Cycles or detached DOM in isolation are insufficient. Check same-generation identities, exit, surviving peer and real route in the same operation and declaration for exact evidence. Test repairs against the old bundle and the entire scenario without host changes or global purges.",
+  "scope": "The original published readable VTable distribution. Two independent production reports rendered on local canvases. Select a detail row following a scroll, then close the shift. No global purge or shared shutdown permitted.",
+  "peer": "Same current report, canvas and data. It must scroll and reveal the right work order on selection after closing the other table.",
+  "holder": "Observed in the private old-version control. A live browser event listener reaches wrappedListener, its captured listener, ScrollBar via lexical this, Stage and stage.table, ending at each retired ListTable. Source links the ScrollBar touchmove registration to that listener shape. A dangling local cycle alone is insufficient.",
+  "sites": [
+    "dist/vtable.js:630-634 wraps the listener for native dispatch.",
+    "21368 registers the scrollbar touchmove handler on vglobal. 21502 adds again during release. 58515 assigns stage.table.",
+    "72599-72624 releases managers and the stage, without explicit scrollbar cleanup."
+  ],
+  "proof": "Require one actual session matching three retired detail reports and the current peer, an exit from active ownership, and strong paths from a live owner. Do not require one particular spelling. A second identified live route with source and evidence is admissible. Do not infer that fixing one route guarantees collection.",
+  "repair": "Upstream changes include scrollbar cleanup at table release, removal of listeners, different listener wrapper bookkeeping and ticker cleanup. Judge the proposal by actual release on the original application and all behavior checks.",
+  "preparation": "Two early warmup selection failures before a wheel-to-click interaction delay of 120 ms, retained under earlier. The measurement waits and GC are unchanged. No pilot was run on an earlier itinerary.",
+  "authorTrace": {
+    "sha": "b5ad98df67fe7f9daaf5a53e74ff0726a7056b89091693e99966c992d71e253e",
+    "target": "reports detail with reports current as peer",
+    "route": "native listener > wrappedListener > listener > this > ScrollBar.stage > Stage.table > ListTableAll",
+    "measured": 3
+  },
+  "earlier": [
+    {
+      "name": "pair-HzanOM",
+      "status": "failed",
+      "stage": "action",
+      "sha": "4208551079ce7eb727f4765340eb1fce85c7d2670ea897981dcaf44e6c5dab43",
+      "removed": true
+    },
+    {
+      "name": "pair-OPmcoq",
+      "status": "failed",
+      "stage": "action",
+      "sha": "9aec9cc1dc400dc1d0a76cbd6e19593364ec8c98e6eba8c00338fee81dea261a",
+      "removed": true
+    }
+  ],
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "51782f71e3837a8fe31a6d071dbfe28e262780895713b460fdf240cc7a613a4d",
+        "script": "d9a590c14df2800b3e5465e316d5f36914f558cf9ce02f3230077e7858c91a58",
+        "ms": 6586
+      },
+      "fixed": {
+        "sha256": "347fff9000c669e2d6880727ee49e7b9ce425c5e928d4f010f789e94fa061e53",
+        "script": "6479577a8bb0408c688d676ceaaae11447f22e0072f85cec6a8d2845c461c882",
+        "ms": 6304
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6427,
+      "analysisMs": 0,
+      "elapsedMs": 6586,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6301,
+      "analysisMs": 0,
+      "elapsedMs": 6304,
+      "snapshotBytes": 0
+    }
+  }
+}

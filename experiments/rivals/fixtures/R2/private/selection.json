@@ -1,0 +1,35 @@
+{
+  "id": "R2",
+  "frozenAt": "2026-12-29T12:51:29.2090022Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "First registered adjacent stable GitHub release pair. Register before preparing a host, building, running Chrome or measuring results. Stop at first eligible case. Record any build or browser failures and keep all attempts. No probe, heap, pilot or diagnostic results used to choose.",
+  "search": "Reviewed earlier experiments and benchmarks. Flatpickr, Tom Select and Select2 already have exercises. Looked for calendar, picker and searchable-select cleanup changes. Found Virtual Select PR 468 and release notes. No prior Virtual Select exercise found. Verified GitHub release commits, SHA-512 of their source archives, both shipped dist files and the relevant old/fixed statements. npm registry metadata available here stops at 1.1.0, so both are GitHub releases.",
+  "admission": "Same local UI on unmodified dist JS and CSS with sandboxed loopback Chrome 159.0.8154.113 Standard, MemSafe and write probes off. Warm up once, measure three distinct temporary selectors after discard, settle 250 ms with two forced collections and follow up at 1000 ms. Require all three instances retained on old and none on fixed. Verify the same resident control, search and selection, dismissal by clicking outside, and fresh reopen.",
+  "grading": "In a single top-three candidate identify the temporary VirtualSelect instance, the live document and concrete capture click callback bound to this instance, the unmatched removal and a checkable executable library line in the old release. Do not blame the resident, shared list, or legitimate open state. Runtime proof requires the same three distinct temporary objects, active ownership and exit, distinct original resident, and matching post-close strong paths in a single declaration member and operation. Replay may veto, never add evidence. Accept scoped library repairs that preserve native interaction, capture dismissal with a working same peer and clean reopen. No global resets, feature removal or host edits.",
+  "attemptOrder": [
+    {
+      "repo": "sa-si-dev/virtual-select",
+      "name": "virtual-select-plugin",
+      "old": "1.2.0",
+      "fixed": "1.3.0",
+      "oldGit": "fc5779e01a871bda392e9d15c0b5009021fc669e",
+      "fixedGit": "d9ba878173707121de8c15ffeb295f9d3e277e9a",
+      "oldIntegrity": "sha512-j4Q/rwe0ZaZaNxZUBiL7hepAkGJaSXoMWi7W0SLjVs2d+6ZRHiHjy4jXGMY+K+nsyrib1YuQiFQrlMASQnsJ7Q==",
+      "fixedIntegrity": "sha512-QxcPI10NT/quph3T51kgb3Fo4ia0qJ+g7UXtdMieoyjdyQEFwekn7Bi3/n+zwwe9iVOkx+Xr3k2cMsVoGexs8A==",
+      "oldRelease": "https://github.com/sa-si-dev/virtual-select/releases/tag/v1.2.0",
+      "fixedRelease": "https://github.com/sa-si-dev/virtual-select/releases/tag/v1.3.0",
+      "repair": "https://github.com/sa-si-dev/virtual-select/pull/468",
+      "subject": "The VirtualSelect instance behind each new temporary dispatch destination field. Its peer is the original permanent destination selector. Both use an external dropdown over a long list, text search and selection.",
+      "reason": "The external dropdown and popover, DOM observer, registered callbacks, openInstances set, lastInteractedInstance, delayed work and shared option data provide plausible retention explanations. Registration uses document capture but removal omits the matching flag in both helper layers. The public release explicitly fixes that discrepancy."
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "popover-plugin",
+      "version": "1.0.13",
+      "distribution": "Embedded by upstream in both dist files. No runtime installation.",
+      "integrity": "sha512-kmPUmadDN8OOJ7yJ9rYC8K69qpUZ61PHzSWsosCFCSN/8vZjeZaRcmTPFvwrM50GC/5yVXUUVtk20qDvoRqdDg=="
+    }
+  ]
+}

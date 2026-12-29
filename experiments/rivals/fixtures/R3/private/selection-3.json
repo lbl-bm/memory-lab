@@ -1,0 +1,81 @@
+{
+  "frozenAt": "2026-12-29T12:57:07.375Z",
+  "previous": "pair-T7XE0M",
+  "digest": "06cd691674ee2dd89f0e7532697f9c26dbc3aec7e3052988db94deca3e64ccb3",
+  "comparison": {
+    "receipts": {
+      "old": {
+        "sha256": "520d93d9b03e056fb97cef165b7b588352831aebee4338afd83e395d13222e47",
+        "script": "eb0c83dd44db6f0b6b134b271372df5fd72074ee46b7f75136a66d5e17463729",
+        "ms": 6148
+      },
+      "fixed": {
+        "sha256": "1148612ed322d0b538bd7608ffd48b58c3e442a3dbd0a99f507ad19dafd3cfb7",
+        "script": "54b04bd3e28646aa7e992f4d45af00efe495d085866080967e16199ab677746c",
+        "ms": 8948
+      }
+    },
+    "status": "not-verified",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [
+      "release-not-confirmed"
+    ],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6025,
+      "analysisMs": 0,
+      "elapsedMs": 6148,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 1,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 1,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 8944,
+      "analysisMs": 0,
+      "elapsedMs": 8948,
+      "snapshotBytes": 0
+    }
+  },
+  "diagnostic": {
+    "sha": "6c76239a837752a71e3c57f4d0c530dd939b749699f0fe93acfae7887947e63e",
+    "version": "fixed",
+    "route": "SVGGElement > __data__ > mark > source > Collect.pulse > rem[0] > context > Subcontext",
+    "alive": [
+      false,
+      false,
+      true
+    ]
+  },
+  "revision": "The fixed chart kept its last removal pulse in the live renderer. Add a normal refresh of the resident sales data with a visible capture time after removing the temporary chart. Verify that the selection and original resident context stay unchanged at every step. No changes to the library, scoring identity, GC or wait policy."
+}

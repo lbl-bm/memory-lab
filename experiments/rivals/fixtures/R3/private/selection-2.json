@@ -1,0 +1,72 @@
+{
+  "frozenAt": "2026-12-29T12:55:59.013Z",
+  "initial": {
+    "receipts": {
+      "old": {
+        "sha256": "b380392e36aa06059f31f4c9bbc4e952586c5dcb543939f25963d6ffe11e7a3f",
+        "script": "18ea57e4fecc702a4826e56fe6e2872165a28efe5f3a6bffaf75c870a9b4680b",
+        "ms": 5881
+      },
+      "fixed": {
+        "sha256": "7f64e963fd74ec75a4632aa617eddbc17f0bee7939c769c5e4858b5b84a108aa",
+        "script": "fa8c08946df56db4a6482d98f3b766181d454d690e519f15bc793886a52cc641",
+        "ms": 5865
+      }
+    },
+    "status": "not-verified",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [
+      "retention-not-reproduced",
+      "release-not-confirmed"
+    ],
+    "before": {
+      "subjects": 3,
+      "retained": 1,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 1,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5760,
+      "analysisMs": 0,
+      "elapsedMs": 5881,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 1,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 1,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5862,
+      "analysisMs": 0,
+      "elapsedMs": 5865,
+      "snapshotBytes": 0
+    }
+  },
+  "initialDigest": "6489e8e67f2b2fcab966823d4e3dd4b6372f051508b886e67b62c23139af8d62",
+  "reason": "1/1 on group-only interaction. vega.js 44565 and 44781-44794 inherit a parent stream only when the parent declares that event. Otherwise each group can own its source and lose all targets during detach. Last item retention is not an adequate test.",
+  "revision": "Show the total number of sales queries in the persistent dashboard using a root click signal alongside the individual store selections. Check that queries continue being counted after removal. Keep the named retiring context, actions, versions, timing and GC unchanged. No suppression of data or calls to private cleanup."
+}

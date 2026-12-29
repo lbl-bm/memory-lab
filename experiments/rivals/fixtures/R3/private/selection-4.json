@@ -1,0 +1,81 @@
+{
+  "frozenAt": "2026-12-29T12:58:57.998Z",
+  "previous": "pair-steVGI",
+  "digest": "4667a85c3259889b408d35c8cc2a50f82be4385ca69b3bb0613957f9cfb434f0",
+  "comparison": {
+    "receipts": {
+      "old": {
+        "sha256": "546c5c416a9aa266c33275b8cc3cbc72f9ee2459d2e01e1ff6b8cb69f76c2272",
+        "script": "a1f2b7e65589fdfbbc21fb259040b1988b9df0cda19ec2cb8e43e6a2bff89f1d",
+        "ms": 6738
+      },
+      "fixed": {
+        "sha256": "e7d4918ead8e4a491649ee08e287331c014794b0ab2270fe54cbcb06707615b7",
+        "script": "a29523675467998527357800b32c8e02f9058267f32199ea891c6b53da332e84",
+        "ms": 6456
+      }
+    },
+    "status": "not-verified",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [
+      "release-not-confirmed"
+    ],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6583,
+      "analysisMs": 0,
+      "elapsedMs": 6738,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 1,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 1,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6453,
+      "analysisMs": 0,
+      "elapsedMs": 6456,
+      "snapshotBytes": 0
+    }
+  },
+  "diagnostic": {
+    "sha": "159b0605e81b1f3f7cc83289a5febf35cc4873c4e21ae9318938fbee87b28f17",
+    "version": "fixed",
+    "route": "SVGGElement > __data__ > GroupItem.context > nodes[27] > Encode.pulse.rem[0].context > Subcontext",
+    "alive": [
+      false,
+      false,
+      true
+    ]
+  },
+  "revision": "Refreshing the resident records does not update the facet encoding pulse. Instead the ordinary dashboard starts in two-pane mode with a resident store and a network benchmark. Hide the benchmark, compare a temporary store and close it, then restore and use the network benchmark. Keep and test the resident identity and selection. Verify the benchmark is a usable distinct group and is visible at every baseline. Do not score the per-render benchmark or an active chart. Same paired versions, event counter, store identity, time and GC. Retire this candidate if no contrast."
+}

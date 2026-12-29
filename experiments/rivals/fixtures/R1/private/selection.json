@@ -1,0 +1,29 @@
+{
+  "id": "R1",
+  "frozenAt": "2026-12-29T12:48:59.839Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "Register one adjacent stable pair before creating the host, preparing projects, running Chrome, any diagnostic work or pilot scoring. Accept the first qualifying pair. Preserve failures and register any additional candidates separately before further attempts.",
+  "search": "Reviewed experiment records and upstream histories for grid projects. AG Grid, Tabulator, DataTables, Handsontable and SlickGrid already have study cases. VTable was mentioned only in prior searches. Reviewed its cleanup commit, the companion VRender fixes, npm metadata and the available complete unminified dist/vtable.js in each release. No prior use of the selected defect was found.",
+  "admission": "Run the same local page on complete unmodified dist/vtable.js in Windows sandboxed Chrome with the Standard toolbox baseline, probes and MemSafe off. After 1 warmup and 3 measured open, interact and close cycles, 250 ms settling, double GC and a 1000 ms follow-up require 3 retired ListTable instances alive on old and 0 on fixed. Keep the original independent resident ListTable operable, exercise real canvas interactions on both, verify removal of the closed table and a fresh reopen.",
+  "grading": "Require one top-three candidate identifying the discarded ListTable, a real live owner, concrete strong path into that instance, missing library cleanup and a verifiable old execution site. Accept equivalent substantiated routes. Cycles or detached DOM in isolation are insufficient. Check same-generation identities, exit, surviving peer and real route in the same operation and declaration for exact evidence. Test repairs against the old bundle and the entire scenario without host changes or global purges.",
+  "attemptOrder": [
+    {
+      "repo": "VisActor/VTable",
+      "name": "@visactor/vtable",
+      "old": "1.23.2",
+      "fixed": "1.23.3",
+      "oldGit": "7e68133ed343386ad37636341a5e7a107b864447",
+      "fixedGit": "1fb7c286eb6eafaf9b00f8bfeaca2bad7e6ac8e5",
+      "oldIntegrity": "sha512-u4UWL0egEjg8ijGqpNjjC4MrNDcM+ecf9TPq6VAS6Y9kaLJph55qc/RegMcu0lPp7rZ5DgoTHYcuu39gIqE88w==",
+      "fixedIntegrity": "sha512-pvYv9hocmoua/xovWKKMNc7YASU0CK7yXhCV+gZGEbFvw7GydThATLwNOACSfFXENsa4jdSz4fjPpW3NNncXfw==",
+      "registry": "https://registry.npmjs.org/@visactor%2fvtable",
+      "commit": "bc89ec82609474435b9f21b5b53bd356adf9b65a",
+      "repair": "https://github.com/VisActor/VTable/commit/bc89ec82609474435b9f21b5b53bd356adf9b65a",
+      "related": "https://github.com/VisActor/VRender/commit/29dc8a811275e1b093f438204fab9bf2957b4d8a",
+      "subject": "One distinct ListTable instance for each temporary report. The permanent report has its own ListTable, data and canvas. Closing removes the temporary instance from active ownership and detaches its view after release().",
+      "reason": "A grid using VRender has interactive stage and scrollbar lifetimes, event wrappers, timers and independent table managers. The public repair changes cleanup of scrollbars and tickers, and upgrades bundled VRender. Distinguishing a rooted retention chain from links in the local scenegraph matters."
+    }
+  ],
+  "dependencies": []
+}
