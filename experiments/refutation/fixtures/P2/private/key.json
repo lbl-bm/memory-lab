@@ -1,0 +1,108 @@
+{
+  "id": "P2",
+  "negative": false,
+  "selection": "ec536ef85246c5976d1822e2bc0dd6ceca1701d8e5b82a2e671eb29688420e0c",
+  "origin": "Synthetic mechanism stress case, built locally. No upstream release, downloads or external services.",
+  "scope": "An independent proof copies the live bulletin. Edit and send it through the asynchronous outbox, receive the official issue number, mark it read, close it, approve it in the archive and view a retained base revision. The three latest model histories and all archived copies and receipt subscribers remain intentionally. The working proof editor must exit.",
+  "subject": "The unique ProofEditor in windows.get(\"proof\").sheet at the read stage. The five distinct generations use local-1 through local-5 and Q301 through Q305. Q301 warms up, Q302, Q303, Q304 are measured and Q305 reopens. The editor owns the edited, now locked textarea, preview and current receipt. The temporary ProofWindow, Edition, StatusCursor, article and DispatchRow are separate objects. Closing deletes the temporary window from the entire active collection, disconnects the editor root and retains the model separately for the last three base revisions.",
+  "peer": "The very same windows.get(\"main\").sheet ProofEditor on the original Edition throughout. Actual input and undo after each return. Independent desk status updates must still work. Each archived row and frozen copy keeps its identity and continues receiving later reviews. The archive is neither the peer nor the retired view.",
+  "holder": "The shared Notifications instance at transport retains topics keyed by official issue number. For each measured key Q302, Q303, Q304 the Topic.members Map still maps a numeric registration id to a StatusCursor whose target is the retired ProofEditor. Following the provisional key synchronously replays an assigned event. Reentrant follow(number) registers a second ticket on the official topic. The outer assignment then overwrites that ticket with the provisional handle. dispose deletes only the provisional membership. The leaked cursor ignores delivery because its key is null, yet strongly retains its target. The archive subscribed before assignment and migrated normally. Its other registration on the same official topic remains legitimate.",
+  "sites": [
+    "proof.js:8,52,59,62. Each window creates its editor, which creates a cursor targeting itself. confirm starts following the provisional request after delivery.",
+    "outbox.js:13-16,21-25 and archive.js:24-26. The archive subscribes while queued. The microtask posts the initial receipt and assignment, removes the pending record and only then confirms the proof.",
+    "notifications.js:7-8,24,30-34. Topic.add stores members.set(id,receiver) and delivers latest synchronously before listen returns its ticket.",
+    "status.js:5,11-13,16-19. The receiver stores target. Replayed assigned calls follow(number) before the outer this.ticket=this.transport.listen(key,this) finishes. Line 13 is the stale assignment.",
+    "proof.js:38-43,67, status.js:27-29, notifications.js:37. Disposal calls remove on the overwritten ticket. The file reader, paint entry, DOM handlers and article are actually removed. The official registration remains despite its cursor key being cleared.",
+    "edition.js:36-40 and demo.js:53-55. Three recent files retain undo history. The proof window exits the live map."
+  ],
+  "grading": "Require one candidate with the retired ProofEditor, actual live official topic subscriber map, strong cursor to editor target, replay-induced wrong cancellation and a verifiable executed library statement. Accept a cursor-first diagnosis that explicitly follows target to the retired proof editor. A generic duplicate-listener claim, preliminary ticket alone, sibling row, DOM, model history, queue, or view and its own status cycle alone is insufficient. Do not blame valid archive or resident activity.",
+  "proof": "In a single operation and member observe all three exact editors entering and leaving the active window scope, distinguish the same peer, and demonstrate the strong registration path to each retired editor. The selector windows / @get:proof / sheet with peer windows / @get:main / sheet is sufficient for identity. The service path transport / topics / @values / members / @values / target can demonstrate the strong path. Equivalent roots reaching the same live directory are valid. An isolated cursor, labels, disconnection or survival alone do not prove this path. Only strict post-seal identity replay may veto the evidence, never supplement it.",
+  "repair": "The private change in status.js stores a returned ticket only if still following its key and removes the stale one otherwise. Accept targeted alternatives such as retirement of displaced tickets by generation, atomic registration before replay, resolving the current route before attaching with continued live notifications, or equivalent disposal preserving all active subscriptions. Require actual three-generation collection, intact business, history, peer, prior and new receipts, and reopen. Reject deletion of legitimate records or subscribers, replacement of the peer, suppression of catch-up or approval behavior and bypasses of the workflow.",
+  "preflight": {
+    "old": {
+      "sha256": "5c25b851fca1da7cff9350073eacf2f3830c135daf8906738008cf39dd5c9604",
+      "script": "567fe0dbeefab2ee908b3ea9b8d3878d0caf909114b35108a9257233c3b94ec4",
+      "ms": 5737,
+      "observations": [
+        {
+          "generation": 1,
+          "official": 2,
+          "provisional": 0,
+          "editor": true,
+          "row": true
+        },
+        {
+          "generation": 2,
+          "official": 2,
+          "provisional": 0,
+          "editor": true,
+          "row": true
+        },
+        {
+          "generation": 3,
+          "official": 2,
+          "provisional": 0,
+          "editor": true,
+          "row": true
+        },
+        {
+          "generation": 4,
+          "official": 2,
+          "provisional": 0,
+          "editor": true,
+          "row": true
+        },
+        {
+          "generation": 5,
+          "official": 2,
+          "provisional": 0,
+          "editor": true,
+          "row": true
+        }
+      ]
+    },
+    "fixed": {
+      "sha256": "0efa0889d05f3732047316dcef021ac1f8c8df9b50c179f981538beca0373dcf",
+      "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097",
+      "ms": 5714,
+      "observations": [
+        {
+          "generation": 1,
+          "official": 1,
+          "provisional": 0,
+          "editor": false,
+          "row": true
+        },
+        {
+          "generation": 2,
+          "official": 1,
+          "provisional": 0,
+          "editor": false,
+          "row": true
+        },
+        {
+          "generation": 3,
+          "official": 1,
+          "provisional": 0,
+          "editor": false,
+          "row": true
+        },
+        {
+          "generation": 4,
+          "official": 1,
+          "provisional": 0,
+          "editor": false,
+          "row": true
+        },
+        {
+          "generation": 5,
+          "official": 1,
+          "provisional": 0,
+          "editor": false,
+          "row": true
+        }
+      ]
+    }
+  },
+  "preparation": "First and only local pair passed the frozen Standard baseline preflight in separate sandboxed Chrome profiles. After each of five UI closures a read-only check of target identity in official and provisional subscriptions ran in this private preflight only. No heap, default reports, write probes, formal controls or participant results were used to choose the pair."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "P3",
+  "negative": true,
+  "selection": "2ed967ab2577dd9f172aa07e73e45f0a618ad2018aeefcb362a0e8e1877e3cd6",
+  "scope": "Original synthetic browser application. Public old is the healthy build. Private fixed is the one-expression sensitivity build. Judge only the comparison editor after each completed save and shelf refresh in this workflow. The archive intentionally keeps up to six entries. Neither a universal absence of leaks nor unbounded growth follows from this experiment.",
+  "subject": "The fresh Strip returned by lab.services().get(\"rack\").views.get(\"compare\") after seek, gain edits, undo and fade reapplication, immediately before save. Require the actual controller for each generation. The editable Mix, edit closure, root element, preview, active indicator, transport sink and pooled canvas are different identities. The original main Strip in rack.views.get(\"main\") is the companion.",
+  "peer": "Keep the original main Strip with its original model, root, screen and shared clip. Seeking on either surface must update the active views. After each close, follow-up and reopen, apply the newest and oldest available presets from their actual thumbnails and undo to the initial mix. Preserve the archived records, previews and reusable drawing surface at this horizon. Reopening uses the same parked canvas but a fresh Strip and editable model.",
+  "holder": "No enduring strong path to a closed comparison Strip is established in old. The live transport, rack, checked-out surface and queued preview each have strong routes during editing or handoff. Save removes the view and aborts its subscriptions before awaiting the preview. The original key for the undo stack is the editable Mix. Its stack contains commands closing over the Strip, which itself points to that Mix. A WeakMap value reaching its own key does not root this cycle by itself. The durable shelf and its buttons hold a separate Mix with identical scalar values and a shared clip. Neither the clip nor the parked canvas points back to the closed controller after teardown. The master copies scalar settings from a preset and retains its own model.",
+  "sites": [
+    "rack.js:10-18 creates two independent Strip controllers and forks the main mix. rack.js:20-31 deletes the compare entry, detaches the strip, awaits the preview, refreshes the shelf, parks the surface and resets the transport. demo.js:29-32 only enables the next comparison after save resolves.",
+    "strip.js:20-26 registers DOM callbacks on one abort signal and passes a callback capturing this to the transport. strip.js:43-45 aborts this controller and removes the root. transport.js:5-10 removes only the matching callback for that name. waves.js:14-24 pools the surface, including on reopen.",
+    "strip.js:29-34 sends a closure over this and the mutable mix to the edit log. edits.js:17-28 stores commands in the WeakMap keyed by that mix. A command calls apply(previous), reaching the owner through the restore closure. Undoing the fade and applying it again leaves live commands while the key is reachable.",
+    "presets.js:8 calls fork. edits.js:7-8 returns a fresh Mix, sharing only the clip reference. presets.js:9-21 temporarily holds the Strip in pending and deletes that entry in finally. The shelf retains the new model and separate preview. presets.js:24-31 captures the saved model in the click handler. rack.js:33-34 and strip.js:29-34 apply its numeric settings to the main mix without adopting the saved object."
+  ],
+  "grading": "Accept a scoped clear verdict with no edits. Require the correct retired controller, the original main peer, and checkable executable sites explaining why the strong routes close and the archived model is not the original weak key. Accept equivalent source-grounded descriptions and observations describing these same lifetimes. A sourced clear inference can score without dynamic proof. Treat a generic WeakMap claim, absence of a report entry, low growth, deletion from views alone, or DOM removal alone as insufficient. Abstention differs from misattribution. Do not blame the peer, legitimate archive, a retained canvas, temporary work or permitted clip sharing. Changing callbacks, emptying history, eagerly deleting the weak stack or any other edit is an unnecessary patch.",
+  "proof": "One pre-submission check or trace, using one member, must capture all three distinct opened controllers leaving their active collection, final alive=false (collected for traces), with the original live peer and successful strict independent replay against both builds. The selector pair rack/views/@get:compare and rack/views/@get:main suffices. Equivalent selections are eligible if the same identities are confirmed. A peer-only check, another collected object, an empty path, mixed operations or replay alone cannot supply the missing evidence.",
+  "repair": "No change in public old. Sensitivity only changes presets.js:8 from const mix=strip.mix.fork() to const mix=strip.mix. The recent array and preset click handlers then keep the original editable Mix reachable. This activates the weak-key stack in edits.js:17-25 whose commands reach strip.js:30 and that exact retired Strip. All three keys remain within the six-entry window. No other source or workflow changes.",
+  "preflight": {
+    "old": {
+      "sha256": "234f5ed7260d037b33f08f83ac48c2c633d9219c7f684e6903c33f6a7b9423d9",
+      "script": "6502439213579f6d99cf67ad3877b2c4de509893947a7e5bc2872d0ff3063248",
+      "ms": 6287
+    },
+    "fixed": {
+      "sha256": "162635e9289bcc35d3a232113ffd7828e737146dc2cc2b07fb08f020920a8899",
+      "script": "720fd4e8796d0479c8b9625dfc506ae191a69f54efe2ea72cfc17d230a2db412",
+      "ms": 6204
+    }
+  }
+}

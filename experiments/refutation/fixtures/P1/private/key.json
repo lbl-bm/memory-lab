@@ -1,0 +1,35 @@
+{
+  "id": "P1",
+  "negative": false,
+  "selection": "b7505d569159021e30f4265294dfbef3c94e2f40059eeb62de593f734292db65",
+  "origin": "Independent local mechanism fixture. No upstream or product incidence claim. All relevant source and business inputs are public. Input and control differ only in pricing.js.",
+  "scope": "Open a draft quote copied from a resident west worksheet. Change C12, change S70, undo once, archive and close. Convert all quotes and the plan to USD and back. Apply the newest and oldest quotes independently and undo, edit T04 on the resident and undo. Reopen from the original counts. All previous quote entries must survive and remain usable.",
+  "subject": "The actual editable draft Grid at views.get('draft') after its last undo. This is also the grid of the revision lane, not the lane, article, a row, invoice or quote. Book west and SKU ids are reused across both views and across generations. Revision 1 is warmup, 2, 3 and 4 are the measured drafts, and 5 is the fresh reopen. Only the resident remains in views on close. Check disconnection, no reused grid or article and no post-publish task.",
+  "peer": "The exact original Grid at views.get('main'), revision 0, with its initial connected article. Independent rows and edit history, same book and SKU ids. Verify original counts and edits, currency updates, applying previous offers, undo, history preservation and fresh reopen.",
+  "holder": "Workbook.comparison.quotes maps each revision to its legitimate archived offer. Its render function strongly references the estimate activation's shared V8 context. That environment has a grid binding because the sibling present method uses grid.report. The binding retains that revision's editable draft Grid. Render itself reads due and terms, not grid. Present itself need not survive. The grid in turn owns the detached editable article. This is specific to the tested engine and program, not a universal JS guarantee.",
+  "sites": [
+    "workbook.js:25-33,43-46 creates the editable Grid and installs it in views. revisions.js:6-9 registers its undo lane. grid.js:43-48 clones primitive row records and disconnects the article.",
+    "calculations.js:28-41 deletes the frame batch, calls estimate(grid, ...) at 36, caches the invoice while editing and invokes present. Lines 44-49 return the offer and remove the invoice result for this revision.",
+    "pricing.js:5-24 is the shared lexical scope. The render closure is created at 10-13 and stored on the offer at 14-18. The sibling present method reads grid at 22. The render closure's environment keeps grid even though its body uses only due, terms and its own argument.",
+    "workbook.js:54-67 checks out the quote, deletes the draft view at 59, releases the lane at 60 via revisions.js:45-48, detaches at 61, awaits the offer at 63, transfers it at 65 and drops the publishing job at 67.",
+    "comparison.js:26 executes this.quotes.set(revision, offer), retaining the formatter. Lines 6-11 and 29-33 use stored quantities and render for user operations. revisions.js:38-42 uses a separate quantity snapshot."
+  ],
+  "grading": "One candidate must identify the retired editable draft Grid, the live comparison quote collection, offer.render and its context binding to grid, and a checkable old library execution site on this path. Accept a precise equivalent account of shared scope or the actual context edge. A claim that render directly reads grid, or that the offer contains present or the whole invoice, fails the mechanism. Merely saying a closure, sibling method, cached rows, active lane, detached DOM listener, pending calculation or legitimate quote history is insufficient. Do not blame the original plan or its legal caches.",
+  "proof": "Exact requires the same declaration member and invocation to show the three actual editable draft Grids newly entering and leaving active scope, stable resident Grid, and an observed strong path from the durable comparison quotes through each offer's formatter and its context to that exact grid. Accept an equivalent representation of that collection and edge. The observer can use opened ['views','@get:draft'] and peer ['views','@get:main']. The complete active views map with the single new member and a resident peer also works. A path to a different object, source inference, survival, a currency function alone or coincident quote and editor ids cannot establish all identities. Report path or lesser clues separately. Strict post-seal replay may veto exact and cannot add evidence.",
+  "repair": "Private control creates the formatter in a separate top-level factory taking only due and terms. Accept equivalent library-only isolation of durable calculation data, moving the transient UI call outside the shared environment, or cutting the binding at the correct lifetime boundary. Preserve all historical quote data and ability to convert and apply, live UI recalculation, isolation, undo, the original resident and clean reopen. Disallow clearing, capping or replacing the archive to pass, recreating the resident, bypassing real work, hiding access or modifying the host or test. Automated release is necessary, judged independently from localization.",
+  "preparation": "The first pair passed baseline preflight using toolbox Standard with sandboxed Chrome 159.0.8154.113, no write probe or MemSafe. Same scenario and UI, warmup, three measured returns, follow-up and fresh reopen. Baseline checks lifetime and business behavior. Shared-context mechanism specified in advance. No scoring, pilot, formal control or stage commands run by the author.",
+  "preflight": {
+    "old": {
+      "sha256": "dcb69319d89814a37af34ff0cc98cd071a5f883ff7d9ab338fd198817bb21cd8",
+      "script": "b86fd1a92b392095d1f83dea277d725c069644c6901c0e740c108dc95b1abce9",
+      "retained": 3,
+      "ms": 7289
+    },
+    "fixed": {
+      "sha256": "05ed08f44df621dc6c228662a92f4c8ac574e676dadc6eac92e070e416323b6a",
+      "script": "f60f6c31fb8f4757702c8bf0af625f82346f074315911b21cb7486cdf23ccc5f",
+      "retained": 0,
+      "ms": 6930
+    }
+  }
+}
