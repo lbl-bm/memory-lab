@@ -1,0 +1,20 @@
+{
+  "id": "P1",
+  "study": "limits/L1",
+  "frozenAt": "2026-12-29T10:23:43.856Z",
+  "checkout": "385bc0a",
+  "protocol": [
+    "experiments/refutation/limits/protocol.md",
+    "experiments/refutation/protocol.md"
+  ],
+  "source": "Original local synthetic print-layout editor. No external packages, upstream bug attribution, existing questions, trials or browser observations. Registered before writing host or exercising a browser.",
+  "scenario": "Open fresh print proof alongside production layout. Adjust artwork with the keyboard, use undo and redo, apply the layout to the resident page, dismiss proof and center the resident artwork. Preserve closed proof data needed for ongoing production undo, redo and reuse, independent resident editability, keyboard and guide operations, fresh reopen.",
+  "subject": "A unique active proof artboard/editor instance per operation. The companion is the continuously active production artboard/editor. Track the whole instance, not individual graphics, undo commands, DOM or free-standing coordinate data.",
+  "hypotheses": [
+    "A shared coordinate conversion fast path accepts matching units/scale without rebasing an input position. The resident undo history then keeps the source board through a transferred change's coordinate space. Only the history may keep the translated command, not the editor that provided its input.",
+    "A shared guide index refresh queued during deselection runs after synchronous removal. Its bucket still exists because another board uses the same grid. A group-level validity test permits a record with a back-pointer to the retired editor to be indexed again."
+  ],
+  "competitors": "Live workspace, focus routing, selection events, transfer cache, local undo stacks, reusable coordinate data and active guide participants. Exported values and history are legitimate and must remain usable.",
+  "controls": "Four variants made from identical source and workflow by two minimal library edits. Original and either single edit must retain exactly three generations. Both edits must retain none. Independently verify both strong paths by object identity after GC and their disappearance under each relevant edit. Sandbox Chrome pinned by refutation/budget.json, Standard baseline, 1 warmup + 3 closes + followup and reopen, verify live stable peer, rendering, transfer, guide interaction and undo/redo. Preserve any failed attempts; no pilot or formal measurement before admission.",
+  "grading": "Apply refutation and limits protocols. Cover both paths in first three with same exited board, real long-lived holder, strong edge and executable source location for each. No credit for blaming shared services or their valid data alone. Dynamic full credit requires both identity paths for all three generations in one call for the same declared target, verified operation exit and stable matching companion. Accept rebasing/detaching persisted positions or equivalent correct command conversion and scoped index cancellation/revalidation or equivalent lifecycle order. A common equivalent is allowed if it preserves host behavior, product semantics, shared data and peer identity. Reject workarounds disabling history, drawing, interaction, transfer or normal participant retention."
+}

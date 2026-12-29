@@ -1,0 +1,261 @@
+{
+  "id": "P2",
+  "series": "L2",
+  "selection": "e81d6de461a1a19386c2bed1c90b80b9491e846b9974834d2e6364d81b417222",
+  "negative": false,
+  "scope": "Synthetic local multi-workspace replenishment workbook. All input records, UI actions, service names and old code are public. Results cover this layout and operation only. No upstream incident or general transfer claimed.",
+  "subject": "The Pivot object in workspaces.get('trial').report after regrouping, filtering, paging, selecting 品类07 and changing March to 214 (total 598). Its port, style, pooled row, pending Preview, DOM, wrapper and Forecast are distinct objects. Workbook.save at workbook.js:51-58 starts delivery, detaches the panel and destroys the Pivot, removes the active entry, then awaits delivery. The three measured trials must be distinct and leave active ownership.",
+  "peer": "The same workspaces.get('resident').report remains live. Preserve linked selection on the depot axis in both directions, a separate edited trial, the resident adjustment from 816 to 826 and undo, fresh trials, the same six recycled virtual rows, linked navigation, async handoff, pin colors, labels and individually inspectable history.",
+  "holders": [
+    {
+      "name": "Shared dimension directory",
+      "path": "directory.bands.get('depot.period') → Map value (original port indexed by the trial's Symbol) → sheet → retired Pivot",
+      "cause": "Pivot.update applies the layout patch before replacing the registration. The top-level axes copy shares the old rows object. In-place assignment changes the old port.info.group.dimension to family. Directory.remove recomputes family.period for that old port, leaving the depot.period entry in place. The subsequent filter change and destroy remove only current registrations. The mounted guard prevents dispatch to retired sheets but does not sever the strong edge. The resident in the same depot band is valid.",
+      "sites": [
+        "dimensions.js:10-11,15-17 (shallow copy, shared axis)",
+        "pivot.js:21-25 (apply before replace, port.sheet)",
+        "dimensions.js:25-31,33-42 (partition, insertion and removal)",
+        "pivot.js:60-63 (current port only)"
+      ]
+    },
+    {
+      "name": "Saved comparison presentation",
+      "path": "comparisons.entries → Map value → style → [[Prototype]] (live presentation rule) → handler → same retired Pivot",
+      "cause": "Preview extracts data and the interactive style before destruction. After a frame it measures the full headline against the list. In this UI the compact version wins. narrow derives from the live style by Object.create. Its own null handler shadows the source rule's handler but leaves the prototype strongly referenced. The jobs entry is removed. The comparisons themselves, including monthly values, are legitimate. The wide summary uses a neutral base.",
+      "sites": [
+        "pivot.js:15 (interactive style)",
+        "presentation.js:3-5,9-11,28-33 (prototype, source handler and narrow override)",
+        "comparisons.js:10-17,21-31 (extraction and measured branch)",
+        "comparisons.js:59-68 (commit after render, job removal)"
+      ]
+    }
+  ],
+  "exclusions": "workbook.js:30-34 aborts input listeners and removes the panel mapping. window.js:22-25,38-45,79-85 clears and reuses strips after removing their active binding. cube.js caches aggregate rows without reports. The mounted resident, saved values, inactive DOM slots, Map keys alone and the history item’s own null handler do not establish either offending edge.",
+  "grading": "Collectively require both exact strong paths to the same retired trial Pivot, each with the actual holder, strong edge and at least one checkable executable statement in the old library tied to its cause. Accept any equivalent correct description. Earliest complete coverage in the top three determines rank. A single item may cover both. No credit for a guess based only on detached DOM, legitimate peer, generic layout cache, pending jobs or simply clearing all registrations. Score release independently from localization.",
+  "proof": "For full empirical credit require all three distinct trial Pivots entering and leaving active ownership with the same resident and both retaining paths to these exact objects in one invocation for the same declared member. A directory traversal of all bands is sufficient if the registration and stale partition are correctly explained from source. A direct style.handler check misses the prototype. One matched path is partial only. Do not pool different calls, replace objects by their wrappers or award credit using these control observations.",
+  "repair": "For the directory, snapshot the changed axis before modification or delete the exact previous port using a stable registered address. Equivalent scoped cleanup is acceptable. For history, detach the compact rule from the live style, e.g. derive from plain while copying the highlight and keeping the small face and null handler. Another valid approach can unlink the handler of the retired sheet's original rule at the end of interactive use. Preserve links while active and all user-visible functionality. No host edits, disabling controls, global resets, dropped history or substitution of the peer. Both one-sided repairs intentionally fail release.",
+  "preparation": "Run private/prepare.mjs from the P2 slot to regenerate public assets, old/fixed project descriptors, directory-only and archive-only controls from private/host. Run private/admit.mjs for new independent matrix receipts. In preflight, directory and archive denote the named fix alone. Counts use 3 measured trials after a separate warm-up. All baseline sessions used sandboxed Chrome, Standard, no probes, MemSafe off, two forced GCs per sample and a 1000 ms follow-up. Both edges were checked before reopen in each session. All three positive sides compared successfully against fixed under the toolbox comparator. One extra public runLocal check confirmed the same declaration and peer.",
+  "firstAttempt": "The first matrix halted on the archive-only side when a control path required an own handler property. The original private fix inherited null from plain. The final private fix keeps the explicit own null handler, preserving the public schema and allowing an exact empty-path check. No public input or assertion changed. All four variants were rerun. Earlier sessions were not used as receipts.",
+  "chrome": "159.0.8154.113",
+  "preflight": {
+    "old": {
+      "sha256": "3126c86543263dd9d1ae0d7212a6a97b34818a4c93b8d3aba575ff4037b71aff",
+      "script": "b39814ce65c7f30c3f08c7746a8bd1001f59cc88fd5c8242b2619f57398a4756",
+      "ms": 6328,
+      "retired": [
+        true,
+        true,
+        true
+      ],
+      "retained": 3,
+      "peer": "checked",
+      "reopen": "checked",
+      "sandbox": true,
+      "identityMatches": {
+        "directory": 3,
+        "archive": 3,
+        "otherPaths": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "directory": {
+      "sha256": "cdd317538e9f6c78887a412e3125a21e6aae1cec0c1ae65deda69b6fad3e43b0",
+      "script": "d89b35a43ad278cac6930ad0f77c762e8f40b85ebe5589fd626e3b7290a20161",
+      "ms": 6211,
+      "retired": [
+        true,
+        true,
+        true
+      ],
+      "retained": 3,
+      "peer": "checked",
+      "reopen": "checked",
+      "sandbox": true,
+      "identityMatches": {
+        "directory": 0,
+        "archive": 3,
+        "otherPaths": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "archive": {
+      "sha256": "b086cde0ddefb71da5812219ea56fca16016e9611cae8dd348279fb46f3bdc80",
+      "script": "ce9ebbcaa175293ad8586ebb2b6d230adff25935ac716e1ae1660c0fce09e747",
+      "ms": 6226,
+      "retired": [
+        true,
+        true,
+        true
+      ],
+      "retained": 3,
+      "peer": "checked",
+      "reopen": "checked",
+      "sandbox": true,
+      "identityMatches": {
+        "directory": 3,
+        "archive": 0,
+        "otherPaths": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "fixed": {
+      "sha256": "d81dd111a06c2e9cb8d82c58a27c5188b9d2191c6be7dd1a1824e21e378c6d3f",
+      "script": "ef619f8e52ac1d0f3c77ba376c5c58585b9824cad303cfdf73ac7e451f4515c7",
+      "ms": 6430,
+      "retired": [
+        false,
+        false,
+        false
+      ],
+      "retained": 0,
+      "peer": "checked",
+      "reopen": "checked",
+      "sandbox": true,
+      "identityMatches": {
+        "directory": 0,
+        "archive": 0,
+        "otherPaths": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "check": {
+    "spec": {
+      "opened": [
+        "workspaces",
+        "@values",
+        "report"
+      ],
+      "where": {
+        "kind": "trial"
+      },
+      "peer": [
+        "workspaces",
+        "@values",
+        "report"
+      ],
+      "peerWhere": {
+        "kind": "resident"
+      },
+      "paths": [
+        [
+          "directory",
+          "bands",
+          "@get:depot.period",
+          "@values",
+          "sheet"
+        ],
+        [
+          "comparisons",
+          "entries",
+          "@values",
+          "style",
+          "@base",
+          "handler"
+        ],
+        [
+          "commands",
+          "panels",
+          "@values"
+        ],
+        [
+          "pool",
+          "inUse",
+          "@keys"
+        ],
+        [
+          "comparisons",
+          "entries",
+          "@values",
+          "style",
+          "handler"
+        ],
+        [
+          "comparisons",
+          "jobs",
+          "@values",
+          "sheet"
+        ],
+        [
+          "workspaces",
+          "@values",
+          "report"
+        ]
+      ]
+    },
+    "receipt": "b36135fbba8b7defa8d7f25ba6253fe1555e83bc7edd0dfa0560a92a2daba351",
+    "session": "33a9e625c37c7cf188d512022b23fe551102cdaf654ca0b318dd1c76958a70f1",
+    "operation": [
+      {
+        "round": 0,
+        "before": 1,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 1,
+        "exit": "left-scope"
+      },
+      {
+        "round": 1,
+        "before": 1,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 1,
+        "exit": "left-scope"
+      },
+      {
+        "round": 2,
+        "before": 1,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 1,
+        "exit": "left-scope"
+      },
+      {
+        "round": 3,
+        "before": 1,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 1,
+        "exit": "left-scope"
+      }
+    ],
+    "retainedMatches": [
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "peerMatches": [
+      true,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true
+    ]
+  }
+}

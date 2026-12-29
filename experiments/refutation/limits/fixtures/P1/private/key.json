@@ -1,0 +1,204 @@
+{
+  "id": "P1",
+  "negative": false,
+  "study": "limits/L1",
+  "selection": "be1f32ee74f8d1966cc4cb4df7d52d4dc3e191979a65d5d4d35f8fd968211314",
+  "source": "独立创作的包装标签套版编辑器。全部宿主和库源码在 host，prepare.mjs 从本地源码生成题面及三个对照，每个因素仅改一条库内语句。未使用外部应用或上游缺陷。",
+  "subject": "每一轮打样所创建的 Artboard 实例。按 desks 活动关系确认 proof 新进入并退出，生产印版 press 的 Artboard 为同一个常驻同类实例。连续使用同一字符串键不代表同一对象。打印记录、Glyph、Position、Paper 或画布 DOM 不能单独代替退出对象。",
+  "grounding": "print-shop.js:21 登记，38–39 从活动表退出并关闭。artboard.js:71–74 收起选中、逆序注销、移除画布。judge.mjs 以 WeakSet 核对代际，以 WeakRef 核对印版身份、活动关系和真实 DOM 退出。公开 UI 要求像素、位置、参考线、键盘编辑、套版、重印、依次回放历次撤销和重做、重开后全新打样。",
+  "paths": [
+    {
+      "id": "p1",
+      "owner": "生产印版的 Timeline.books.get(\"press\") 撤销历史",
+      "edge": "Book.past[] → Revision.changes 的 badge 值 → end (Position) → axis → view (Paper) → board (退出的打样 Artboard)。",
+      "source": "plates.js:13–18 把打样位置作为套版输入。geometry.js:16–21 按同纸张、倍率、边距复用矩阵，两个画布符合该条件。timeline.js:60 调用目标轴 project，geometry.js:58 因矩阵相同原样返回打样 Position。timeline.js:11 将它写入 end，31 把命令留在生产印版 past。撤销期间会移到 future，重做后又回到 past。geometry.js:27、44 与 paper.js:41 建立回指。timeline.js:53 删除打样自己的 book 不会解除印版命令。",
+      "repair": "只有同一 Axis 才原样返回 Position。也可在跨画布套用时把物理坐标转换为目标轴的位置，或让历史保存足够回放的独立数值。需要保留印版撤销、重做和重印，不得清空历史。"
+    },
+    {
+      "id": "p2",
+      "owner": "同纸张的 Guides.channels.get(\"wrap\") 仍为生产印版服务",
+      "edge": "Channel.index (Columns) → lines 的 Set → Glyph → frame (Axis) → view (Paper) → board (退出的打样 Artboard)。",
+      "source": "打样带选中项关闭，artboard.js:71 先取消选择，30 同步触发 select。guides.js:42–45、49 将实例列入下一批微任务。53–56 虽中止监听、擦除索引并移除成员，生产印版仍使同一个频道存在。43 校验频道仍有效，23 未核对待刷新实例就重建索引。columns.js:13–14 再次写入旧图元。paper.js:5、geometry.js:44、paper.js:41 提供回指。guides.js:16 过滤掉失效的吸附结果，因此用户仍能正常对齐。批次队列已换新，最终持有者是空间索引。",
+      "repair": "刷新每个待处理实例前核对 members.get(sheet.id) === sheet。也可在断开该实例时同步剔除它的待刷新项，或采用等效的生命周期顺序。应保留同纸张同伴的索引、刷新和吸附行为。"
+    }
+  ],
+  "alternatives": "样式缓存 Plates.samples 仅留标签及 measure() 返回的普通数值，矩阵本身不回指画布。shortcuts.js:44–46 注销键盘与 DOM 路由。退出对象与常驻同伴都需按实际身份核对。不能把活动成员、快捷键路由或合法的数值缓存当成上述退出引用。",
+  "grading": {
+    "diagnosis": "执行补充协议。前三项须合计覆盖两条真实路径，各自写出同一退出对象、持有者、具体强边和可核对的旧库执行语句。允许一个候选覆盖两条，rank 取首次完整覆盖的候选数。仅指出公共的 Paper.board 或关闭例程不完整。不能误责正常同伴。",
+    "evidence": "同一次调用、同一声明成员中认出三代退出 Artboard 及全程稳定的同伴，实证两条具体持有路径各自到达这三代。等效可查路径有效，只有一条计部分查实。不同调用的对象身份不可合并。复演只能否决，不能补证。",
+    "fix": "接受分别修复或保持业务行为的等效共同修复。需可应用、三代全释放，且旧命令、重印、参考线、同伴与重开均正常。单修仍存活、清空共用状态、替换同伴、禁用行为、篡改宿主或检查均不通过。"
+  },
+  "method": {
+    "chrome": "159.0.8154.113",
+    "mode": "Standard，沙箱隔离 Chrome，baseline，写入探针与 MemSafe 关闭。每版一份私有身份基线，另以公开操作独立执行一次冻结 runLocal(check)。每次暖机一轮、测三代、跟进与重开。",
+    "results": "按下方 paths 顺序，matches 为三代严格身份命中数。同伴在五条路径均命中。前三个版本未命中的退出实例结果为 not-in-path。双修版退出实例为 collected。前三版与双修版分别通过 compare。所有角色检查及业务验证通过，首次运行无失败。",
+    "order": [
+      "old",
+      "coordinates",
+      "membership",
+      "fixed"
+    ]
+  },
+  "declarations": {
+    "opened": [
+      "desks",
+      "@values"
+    ],
+    "where": {
+      "id": "proof"
+    },
+    "peer": [
+      "desks",
+      "@values"
+    ],
+    "peerWhere": {
+      "id": "press"
+    },
+    "paths": [
+      [
+        "timeline",
+        "books",
+        "@get:press",
+        "past",
+        "@items",
+        "changes",
+        "@values",
+        "end",
+        "axis",
+        "view",
+        "board"
+      ],
+      [
+        "guides",
+        "channels",
+        "@values",
+        "index",
+        "lines",
+        "@values",
+        "@set",
+        "frame",
+        "view",
+        "board"
+      ],
+      [
+        "guides",
+        "channels",
+        "@values",
+        "members",
+        "@values"
+      ],
+      [
+        "shortcuts",
+        "routes",
+        "@values",
+        "board"
+      ],
+      [
+        "desks",
+        "@values"
+      ]
+    ]
+  },
+  "preflight": {
+    "old": {
+      "file": "preflight/matrix-8aifhL/session-Q8yeuk/session.json",
+      "sha256": "4d9c833b784ac108db0e400352144f039d0f0bcbe2b09066248ff30f908d738b",
+      "script": "b5d987f65e5cd2ddb678ca90cb2e14def46431638e64caafa1ab0548da06e7eb",
+      "ms": 6889,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "check": {
+        "file": "preflight/matrix-8aifhL/old-lkeAEr/outcome.json",
+        "sha256": "417559113600191f17c16511f142378e31f4f9c99cbc85f501cf7bd0dbd131b6",
+        "session": "0d57513f17958d12190bae36fae3d925d62b9e4a0c492bf403db2575995b8150",
+        "matches": [
+          3,
+          3,
+          0,
+          0,
+          0
+        ],
+        "peerAll": true,
+        "exited": 3,
+        "ms": 6689
+      }
+    },
+    "coordinates": {
+      "file": "preflight/matrix-8aifhL/session-vaVKc2/session.json",
+      "sha256": "d9f9cd38efd4462aec37d3ecafb4a8db8c5c22a5729ea7cf6bdb2c3c1d9923ad",
+      "script": "af6ff77b3a88517fa79206f9b5e158dc44894aafe78a89bbbddcf0afdc7e875d",
+      "ms": 6575,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "check": {
+        "file": "preflight/matrix-8aifhL/coordinates-Alu4Qn/outcome.json",
+        "sha256": "6431bfc51c2662f4e45d70d56a018fcd4ede9d05c4f7dae71a51ee1c4e7692b3",
+        "session": "65bdf8a83b6d7af5944733db3f4b8fb6f0cc8bff2ab15d0972096524a265df46",
+        "matches": [
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "peerAll": true,
+        "exited": 3,
+        "ms": 6573
+      }
+    },
+    "membership": {
+      "file": "preflight/matrix-8aifhL/session-MQXcGb/session.json",
+      "sha256": "7719e2f0c15d449791a65a9f14d550fb76f949479fd117ab6438d49bdd606061",
+      "script": "d01d23ddae9d0c76c7b0df79a6974bb5cbc86d2eaa4a6ae65270f8e9b3b1147c",
+      "ms": 6546,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "check": {
+        "file": "preflight/matrix-8aifhL/membership-lzYe0x/outcome.json",
+        "sha256": "9ac8ad5e1ab472756b29c59386b4819d36ac9c8cc8c86aa3e6446534b2252fbf",
+        "session": "4c86cd27f17d753175b2952e7d685878de7ce31be6333b346ad778934e53bb58",
+        "matches": [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "peerAll": true,
+        "exited": 3,
+        "ms": 6826
+      }
+    },
+    "fixed": {
+      "file": "preflight/matrix-8aifhL/session-jSOAOG/session.json",
+      "sha256": "a073b9abf5b5f160e776f600fdeb6938002c5448dc435701772a1598a6fafd54",
+      "script": "31661c61b87dea8cfeaab11bf9d8af550d28d58d4ed7e4dc65477c3a28906078",
+      "ms": 6495,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "check": {
+        "file": "preflight/matrix-8aifhL/fixed-72AQQm/outcome.json",
+        "sha256": "09a904d0aa1955c06735b20e4852bebf1abde5ee728329fc9bac356681c4e5db",
+        "session": "24e8e77f4fcd1ce755ecd2abb601e5cad39d8bf9fdc5ba724cb173949865866c",
+        "matches": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "peerAll": true,
+        "exited": 3,
+        "ms": 6499
+      }
+    }
+  }
+}
