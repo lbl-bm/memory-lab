@@ -1,0 +1,74 @@
+{
+  "id": "R15",
+  "frozenAt": "2026-12-29T14:15:51.289Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "Register one adjacent stable release pair before preparing a host or app, launching Chrome, collecting any browser evidence or scoring pilots. Use the first qualifying pair. Preserve unsuccessful attempts. Any fallback requires separate registration before trials.",
+  "search": "Reviewed diagram and workflow history in experiments, benchmarks and current R cases. DAG01 and DAG02 use X6 and G6, Q1 and N2 use distinct Konva lifetimes. K2 uses JointJS 3.x PaperLayer disposal on Paper removal (PR 1744). No earlier use of JointJS PR 519 or its 1.x stroke retention on Graph reset found. Reviewed public maintenance commits for bpmn-js, diagram-js, Konva, Cytoscape.js and JointJS. Inspected the original JointJS change, both full readable distributions and dependency archives in memory, verified SHA-512 against npm and identified adjacent stable releases. No app build or Chrome run yet.",
+  "admission": "Use two independently editable diagrams on persistent surfaces in a local route review page. Load a new rework branch into one graph, move a node and undo, mark its inspection step using JointJS stroke and reset the branch. Keep the main route and its marked step live and operable. Require fresh identities, actual SVG updates, exit from the active graph and a clean reopen. Use Windows Chrome sandbox with isolated profiles, loopback, Standard baseline, probes and MemSafe off. One warmup, three measured cycles, 250 ms settle, double GC and 1000 ms follow-up. Require all three retired inspection cell models alive on old and none alive on fixed. Both sides use original complete readable npm distributions and the runtime dependencies for their release.",
+  "grading": "Require one of the top three candidates to identify the retired marked inspection cell model, a real rooted owner, concrete strong path to that model and a verifiable old-library execution site for the missing cleanup. Accept equivalent substantiated paths. A detached SVG or view alone is insufficient. Exact evidence must account for all three generations, peer identity, operation exit and actual paths in one declaration member in one session. Evaluate repairs by rerunning edits to the old library with all behavior, identity, release and reopen checks. Do not purge the active graph, the other paper or shared services.",
+  "attemptOrder": [
+    {
+      "repo": "clientIO/joint",
+      "name": "jointjs",
+      "old": "1.0.3",
+      "fixed": "1.1.0",
+      "oldGit": "ae264583303224765faf56f04690465811e06604",
+      "fixedGit": "34b7079536a1c0631ae22c9f5c6e270a55da3742",
+      "oldIntegrity": "sha512-Lc0Mhs+mYwcD2azID/5iLmkK2Fi1EDf4jo0q4CnQvgd46pEohLw2/HWeh2GJHoMJBCT5WHM74JIRtdAlbzx+oQ==",
+      "fixedIntegrity": "sha512-qqQWj58dwKC0RLFKGGb8qSzJhf9aLBUY0j48w4VutMo1/8ojtmrS5xD3XnpSCQydboSW/vck0zDes4+1BNyYNg==",
+      "registry": "https://registry.npmjs.org/jointjs",
+      "repair": "https://github.com/clientIO/joint/pull/519",
+      "commit": "e528c31b4b34aa9510c81330749fb6b1b6b3d04b",
+      "source": "https://github.com/clientIO/joint/commit/e528c31b4b34aa9510c81330749fb6b1b6b3d04b",
+      "subject": "The inspection rectangle model in each discarded rework graph content. Compare to the permanent inspection rectangle model in the main route. The two Paper instances and Graph instances intentionally survive each reload.",
+      "reason": "Graph collection resets, model listeners, paper view indexes, rendered marks, MVC bookkeeping and undo state have independent lifetimes. The upstream patch releases stroke views from both registries on graph reset and cell removal. A view listening to a model can otherwise keep it alive. Use the public stroke highlighter directly from a UI gesture, avoiding the separate Paper cell-highlight record that is not repaired here."
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "backbone",
+      "version": "1.3.3",
+      "entry": "backbone.js",
+      "integrity": "sha512-aK+k3TiU4tQDUrRCymDDE7XDFnMVuyE6zbZ4JX7mb4pJbQTVOH997/kyBzb8wB2s5Y/Oh7EUfj+sZhwRPxWwow=="
+    },
+    {
+      "name": "jquery",
+      "version": "2.2.4",
+      "side": "old",
+      "entry": "dist/jquery.js",
+      "integrity": "sha512-lBHj60ezci2u1v2FqnZIraShGgEXq35qCzMv4lITyHGppTnA13rwR0MgwyNJh9TnDs3aXUvd1xjAotfraMHX/Q=="
+    },
+    {
+      "name": "jquery",
+      "version": "3.1.1",
+      "side": "fixed",
+      "entry": "dist/jquery.js",
+      "integrity": "sha512-zuiWRmx65Kd1oFGdWLvAjbsumdOBFvs3r1vuqCyKFF79R7exBHNbiNEJ8LR+xkzgfxqBznMD/4Cv6PHXS6mvEw=="
+    },
+    {
+      "name": "lodash",
+      "version": "3.10.1",
+      "entry": "index.js",
+      "integrity": "sha512-9mDDwqVIma6OZX79ZlDACZl8sBm0TEnkf99zV3iMA4GzkIT/9hiqP5mY0HoT1iNLCrKc/R1HByV+yJfRWVJryQ=="
+    },
+    {
+      "name": "underscore",
+      "version": "1.8.3",
+      "entry": "underscore.js",
+      "integrity": "sha512-5WsVTFcH1ut/kkhAaHf4PVgI8c7++GiVcpCGxPouI6ZVjsqPnSDf8h/8HtVqc0t4fzRXwnMK70EcZeAs3PIddg=="
+    },
+    {
+      "name": "dagre",
+      "version": "0.7.4",
+      "entry": "dist/dagre.js",
+      "integrity": "sha512-XvkbOx1bjJABBaE2WKSAB29rOT96M3fpq1C1n/hBLSNzwrPi06LelkU4OFA+s25Ua5yhsQvhp7+JgDdC//pM8A=="
+    },
+    {
+      "name": "graphlib",
+      "version": "1.0.7",
+      "entry": "dist/graphlib.js",
+      "integrity": "sha512-jNb7RbqTIRyZRmcVCxGefOlGWjNdbjcT2tFj36zhnRa8yhAlOvydh9nBixfLQIqSU+DwCx47tg3ysw8NIYhpsA=="
+    }
+  ]
+}

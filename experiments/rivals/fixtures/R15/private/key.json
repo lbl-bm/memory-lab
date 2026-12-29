@@ -1,0 +1,201 @@
+{
+  "id": "R15",
+  "negative": false,
+  "selection": "9f5268d41489c285bcd54d4cfa20e32a65df8a13977b8763870995600abeeb26",
+  "upstream": {
+    "repo": "clientIO/joint",
+    "name": "jointjs",
+    "old": "1.0.3",
+    "fixed": "1.1.0",
+    "oldGit": "ae264583303224765faf56f04690465811e06604",
+    "fixedGit": "34b7079536a1c0631ae22c9f5c6e270a55da3742",
+    "oldIntegrity": "sha512-Lc0Mhs+mYwcD2azID/5iLmkK2Fi1EDf4jo0q4CnQvgd46pEohLw2/HWeh2GJHoMJBCT5WHM74JIRtdAlbzx+oQ==",
+    "fixedIntegrity": "sha512-qqQWj58dwKC0RLFKGGb8qSzJhf9aLBUY0j48w4VutMo1/8ojtmrS5xD3XnpSCQydboSW/vck0zDes4+1BNyYNg==",
+    "registry": "https://registry.npmjs.org/jointjs",
+    "repair": "https://github.com/clientIO/joint/pull/519",
+    "commit": "e528c31b4b34aa9510c81330749fb6b1b6b3d04b",
+    "source": "https://github.com/clientIO/joint/commit/e528c31b4b34aa9510c81330749fb6b1b6b3d04b",
+    "subject": "The inspection rectangle model in each discarded rework graph content. Compare to the permanent inspection rectangle model in the main route. The two Paper instances and Graph instances intentionally survive each reload.",
+    "reason": "Graph collection resets, model listeners, paper view indexes, rendered marks, MVC bookkeeping and undo state have independent lifetimes. The upstream patch releases stroke views from both registries on graph reset and cell removal. A view listening to a model can otherwise keep it alive. Use the public stroke highlighter directly from a UI gesture, avoiding the separate Paper cell-highlight record that is not repaired here."
+  },
+  "dependencies": [
+    {
+      "name": "backbone",
+      "version": "1.3.3",
+      "entry": "backbone.js",
+      "integrity": "sha512-aK+k3TiU4tQDUrRCymDDE7XDFnMVuyE6zbZ4JX7mb4pJbQTVOH997/kyBzb8wB2s5Y/Oh7EUfj+sZhwRPxWwow=="
+    },
+    {
+      "name": "jquery",
+      "version": "2.2.4",
+      "side": "old",
+      "entry": "dist/jquery.js",
+      "integrity": "sha512-lBHj60ezci2u1v2FqnZIraShGgEXq35qCzMv4lITyHGppTnA13rwR0MgwyNJh9TnDs3aXUvd1xjAotfraMHX/Q=="
+    },
+    {
+      "name": "jquery",
+      "version": "3.1.1",
+      "side": "fixed",
+      "entry": "dist/jquery.js",
+      "integrity": "sha512-zuiWRmx65Kd1oFGdWLvAjbsumdOBFvs3r1vuqCyKFF79R7exBHNbiNEJ8LR+xkzgfxqBznMD/4Cv6PHXS6mvEw=="
+    },
+    {
+      "name": "lodash",
+      "version": "3.10.1",
+      "entry": "index.js",
+      "integrity": "sha512-9mDDwqVIma6OZX79ZlDACZl8sBm0TEnkf99zV3iMA4GzkIT/9hiqP5mY0HoT1iNLCrKc/R1HByV+yJfRWVJryQ=="
+    },
+    {
+      "name": "underscore",
+      "version": "1.8.3",
+      "entry": "underscore.js",
+      "integrity": "sha512-5WsVTFcH1ut/kkhAaHf4PVgI8c7++GiVcpCGxPouI6ZVjsqPnSDf8h/8HtVqc0t4fzRXwnMK70EcZeAs3PIddg=="
+    },
+    {
+      "name": "dagre",
+      "version": "0.7.4",
+      "entry": "dist/dagre.js",
+      "integrity": "sha512-XvkbOx1bjJABBaE2WKSAB29rOT96M3fpq1C1n/hBLSNzwrPi06LelkU4OFA+s25Ua5yhsQvhp7+JgDdC//pM8A=="
+    },
+    {
+      "name": "graphlib",
+      "version": "1.0.7",
+      "entry": "dist/graphlib.js",
+      "integrity": "sha512-jNb7RbqTIRyZRmcVCxGefOlGWjNdbjcT2tFj36zhnRa8yhAlOvydh9nBixfLQIqSU+DwCx47tg3ysw8NIYhpsA=="
+    }
+  ],
+  "releases": {
+    "old": {
+      "version": "1.0.3",
+      "bytes": 579926,
+      "sha256": "82e05236b1025161fcf0907fe371c0093b41ea23599b691c84ae113375c1158f",
+      "url": "https://registry.npmjs.org/jointjs/-/jointjs-1.0.3.tgz"
+    },
+    "fixed": {
+      "version": "1.1.0",
+      "bytes": 626098,
+      "sha256": "33f573fce6bf4b656204fda435b3e4f4f4bd98d2038d19081e29f2dffa041872",
+      "url": "https://registry.npmjs.org/jointjs/-/jointjs-1.1.0.tgz"
+    }
+  },
+  "subject": "The inspection rectangle model in each discarded rework graph content. Compare to the permanent inspection rectangle model in the main route. The two Paper instances and Graph instances intentionally survive each reload.",
+  "grading": "Require one of the top three candidates to identify the retired marked inspection cell model, a real rooted owner, concrete strong path to that model and a verifiable old-library execution site for the missing cleanup. Accept equivalent substantiated paths. A detached SVG or view alone is insufficient. Exact evidence must account for all three generations, peer identity, operation exit and actual paths in one declaration member in one session. Evaluate repairs by rerunning edits to the old library with all behavior, identity, release and reopen checks. Do not purge the active graph, the other paper or shared services.",
+  "scope": "Persistent main and branch Paper and Graph pairs. Load a three-step route with two connectors. Drag the inspection step by 60 px, check both connectors and undo to the original geometry. Mark this step, close by resetting the branch, then reopen with a fresh order. The host uses the stroke highlighter from cell:pointerclick directly. It does not route through Paper.onCellHighlight or its _highlights record. The host stores identifiers and coordinates in its undo history, emptied before reset.",
+  "peer": "The original marked inspection rectangle on the main graph, with its original SVG mark. The graph, Paper and cell identity must persist through the full sequence and allow drag, connector updates and undo after branch closure and on follow-up.",
+  "holder": "A retained stroke highlight view is indexed both by joint.mvc.views[cid] and by joint.highlighters.stroke._views[magnetEl.id]. Backbone stores the observed inspection rectangle model under highlightView._listeningTo[model._listenId].obj. The private heap session actually takes the MVC route on all three returns. The other index is explicit in the old release. Either substantiated route is sufficient for localization. A reverse-only reference from a cell to its listener, or merely pointing to a collection or detached SVG, does not explain a live root retaining the model.",
+  "sites": [
+    "dist/joint.js:13602 creates and registers a stroke highlight view. 13610 listens only for model remove. 13622-13624 clear a stroke on explicit unhighlight.",
+    "dist/joint.js:4160 adds each MVC view to the shared cid index. 4229-4235 clears the slot and runs Backbone cleanup on view.remove().",
+    "node_modules/backbone/index.js:185-195 writes the listener-side entry containing the observed model in obj. Lines 944-953 reset the collection and emit reset without individual remove events.",
+    "dist/joint.js:4618-4623 replaces the cells collection contents. 4336 forwards collection events to the graph. 9551, 9911-9914 and 9942-9946 remove the ordinary paper cell views during reset. They do not dispose the separate stroke views."
+  ],
+  "proof": "Exact evidence needs the same branch inspection model in each of three operations, the live main counterpart, exit from active branch ownership, and a real strong path into these identities. Distinct new UI views or matching ids alone do not establish the model identities. The main and branch models deliberately have identical local ids on separate graphs. The author trace is for the reference key only.",
+  "repair": "JointJS PR 519 adds per-highlight teardown on both graph reset and cell removal. It releases the registered view, stops listening and clears its stroke slot. Accept other scoped library solutions that actually release the models and pass the behavior checks without dropping live marks. Neither removing a DOM element nor clearing just one of two indexes is a complete view teardown. The paired releases also differ in other code and jQuery versions (2.2.4 vs 3.1.1), so the release comparison alone does not isolate a single line.",
+  "preparation": "Two old warmup failures occurred before any measured samples. SVG text uses a nonbreaking space, normalized only when comparing its visible label. Default stroke padding expanded the main checkpoint outline and shifted the connectors by 1-2 px on the first redraw. Using zero padding for stroke on both graphs kept exact connector geometry checks intact. No timing, collection, upstream or target changes. Each failed session is preserved.",
+  "authorTrace": {
+    "sha": "6f419278b1cbc4776fca9b4a6716a3fcf9ff1fb136d3718833e93c031bf763ea",
+    "route": "joint.mvc.views[cid] > highlightView._listeningTo[listenId].obj > inspection rectangle",
+    "measured": 3,
+    "identities": [
+      {
+        "label": "return-1",
+        "cid": "view58",
+        "listening": "l47",
+        "endpoint": 234001
+      },
+      {
+        "label": "return-2",
+        "cid": "view75",
+        "listening": "l64",
+        "endpoint": 234003
+      },
+      {
+        "label": "return-3",
+        "cid": "view92",
+        "listening": "l81",
+        "endpoint": 233987
+      }
+    ]
+  },
+  "earlier": [
+    {
+      "name": "pair-vnBEDF",
+      "status": "failed",
+      "stage": "action",
+      "sha": "e4b64e47f333d85c07eac7696cc38585dd95c75233aeb7e6b70a6e75b53e3263",
+      "removed": true,
+      "error": "Expected values to be strictly equal:\n\n'复检 1' !== '复检 1'\n"
+    },
+    {
+      "name": "pair-pULGPf",
+      "status": "failed",
+      "stage": "peer",
+      "sha": "59dc916e4dbfe836c89761f2dc0239eeb49476d03d8f24ad8fa1ff2fafd62dde",
+      "removed": true,
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    box: {\n      height: 51,\n      width: 137,\n      x: 279.5,\n...\n    links: [\n+     'M 168 65 271 65',\n+     'M 410 65 512 65'\n-     'M 168 65 272 65',\n-     'M 408 65 512 65'\n    ]\n  }\n"
+    }
+  ],
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "46572998fc3be93404ffb4ecd274495bacfba005436aec0df63db3829c1aae9b",
+        "script": "0cf324b1cd21330120c89a11ede8a5d9b9494b850cba1dd24fe98ee3f31061d5",
+        "ms": 6956
+      },
+      "fixed": {
+        "sha256": "cdb83f8432fb457afeba4723ca56ae83fec71259f035a2cddfd06a785c3b78ee",
+        "script": "c97f899e3a1a2d601884257195cb669cbe57f5169ea87b32a3e424bbdf4e1aed",
+        "ms": 7237
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 15,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6753,
+      "analysisMs": 0,
+      "elapsedMs": 6956,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 15,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 7232,
+      "analysisMs": 0,
+      "elapsedMs": 7237,
+      "snapshotBytes": 0
+    }
+  }
+}
