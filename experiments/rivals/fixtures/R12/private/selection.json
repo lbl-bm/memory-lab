@@ -1,0 +1,29 @@
+{
+  "id": "R12",
+  "frozenAt": "2026-12-29T13:52:07.859Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "One adjacent stable pair registered before any app preparation, browser work or score. Keep all attempts and use the first eligible pair. Further pairs require separate registration.",
+  "search": "Checked previous studies, benchmarks and live R1-R9 registrations. Three.js render queues and PixiJS text lifetimes are already used. Searched public graphics and design app histories including Babylon.js, Cesium, GrapesJS and Excalidraw. No matching Babylon.js study found. Read the upstream regression test, verified both release tarballs in memory against npm SHA-512 and checked the changed code in the published ESM source. No UI or trial prepared.",
+  "admission": "Use the same WebGL product preview on original @babylonjs/core JS releases under sandboxed Windows Chrome with the frozen Standard toolbox, no write instrumentation or MemSafe. Exercise independent swatches in a live scene using real input. After one warmup and three measured preview and close operations expect 3 retained retired NodeMaterial objects on old and 0 on fixed, with the same working reference material and a fresh reopen. Keep normal scene functionality and avoid global teardown.",
+  "grading": "Require a top-three candidate naming the retired material, its live owner, a strong path into that instance and verifiable library execution sites that explain why disposal misses the owner. Check peer, exit and true identities in all three generations in the same declaration and session. Verify proposed library changes against the full old workflow including the active material. Do not accept disabling parsing, rendering or live updates.",
+  "attemptOrder": [
+    {
+      "repo": "BabylonJS/Babylon.js",
+      "name": "@babylonjs/core",
+      "old": "9.6.0",
+      "fixed": "9.6.1",
+      "oldGit": "39e0126b5ad91d54b30fa0eff6831dc4d4dfde7e",
+      "fixedGit": "de3cf650519b004177b2a0e23836048f7d5d29a3",
+      "oldIntegrity": "sha512-4WoYkdrStnszS2qKy44sDRQA8ibVlJ9YbbO9mFrOZYAAY0p2VWfQaC/qwwQJ7hrHXpoayltaaXhkK3aNiol5aA==",
+      "fixedIntegrity": "sha512-7oEiOIl9jw1oXvW+lw1rem3s7bvchZqdXH1IPOZFH93I/lNjp69NQPmOfsZZKLcTMaoXT3t+AuetxQIJ5Jp+tg==",
+      "registry": "https://registry.npmjs.org/@babylonjs/core",
+      "commit": "4b0b676c5b85a5981b028ca628f56fbb57c7d0dd",
+      "repair": "https://github.com/BabylonJS/Babylon.js/commit/4b0b676c5b85a5981b028ca628f56fbb57c7d0dd",
+      "pr": "https://github.com/BabylonJS/Babylon.js/pull/18435",
+      "subject": "A distinct NodeMaterial instance loaded for each temporary product sample. Keep a second NodeMaterial continuously active, in the same scene, after ending the preview and disposing its mesh and material.",
+      "reason": "The scene and reference swatch outlive each sample. Mesh and material tracking, shader caches and serialized graph data compete with a nested observer on a live scene configuration. The repair coordinates property parsing, configuration replacement and subsequent cleanup across classes."
+    }
+  ],
+  "dependencies": []
+}

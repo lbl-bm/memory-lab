@@ -1,0 +1,170 @@
+{
+  "id": "R12",
+  "negative": false,
+  "selection": "8f7f85fef0608dda934b6d645f97b0b22891e767dc6e921e6332114afbf39826",
+  "selection2": "abf66eb2db651b816c90dd7bd5016bb7253076bb5b417f682279898a27b62669",
+  "upstream": {
+    "repo": "BabylonJS/Babylon.js",
+    "name": "@babylonjs/core",
+    "old": "9.6.0",
+    "fixed": "9.6.1",
+    "oldGit": "39e0126b5ad91d54b30fa0eff6831dc4d4dfde7e",
+    "fixedGit": "de3cf650519b004177b2a0e23836048f7d5d29a3",
+    "oldIntegrity": "sha512-4WoYkdrStnszS2qKy44sDRQA8ibVlJ9YbbO9mFrOZYAAY0p2VWfQaC/qwwQJ7hrHXpoayltaaXhkK3aNiol5aA==",
+    "fixedIntegrity": "sha512-7oEiOIl9jw1oXvW+lw1rem3s7bvchZqdXH1IPOZFH93I/lNjp69NQPmOfsZZKLcTMaoXT3t+AuetxQIJ5Jp+tg==",
+    "registry": "https://registry.npmjs.org/@babylonjs/core",
+    "commit": "4b0b676c5b85a5981b028ca628f56fbb57c7d0dd",
+    "repair": "https://github.com/BabylonJS/Babylon.js/commit/4b0b676c5b85a5981b028ca628f56fbb57c7d0dd",
+    "pr": "https://github.com/BabylonJS/Babylon.js/pull/18435",
+    "subject": "A distinct NodeMaterial instance loaded for each temporary product sample. Keep a second NodeMaterial continuously active, in the same scene, after ending the preview and disposing its mesh and material.",
+    "reason": "The scene and reference swatch outlive each sample. Mesh and material tracking, shader caches and serialized graph data compete with a nested observer on a live scene configuration. The repair coordinates property parsing, configuration replacement and subsequent cleanup across classes."
+  },
+  "dependencies": [],
+  "releases": {
+    "old": {
+      "version": "9.6.0",
+      "jsBytes": 19750122,
+      "url": "https://registry.npmjs.org/@babylonjs/core/-/core-9.6.0.tgz",
+      "integrity": "sha512-4WoYkdrStnszS2qKy44sDRQA8ibVlJ9YbbO9mFrOZYAAY0p2VWfQaC/qwwQJ7hrHXpoayltaaXhkK3aNiol5aA==",
+      "files": 2274,
+      "digest": "60a8820e2bf464e5a408d529ff5bb73cbf0ff2c3e3c02f2b37a82755529cec98"
+    },
+    "fixed": {
+      "version": "9.6.1",
+      "jsBytes": 19750835,
+      "url": "https://registry.npmjs.org/@babylonjs/core/-/core-9.6.1.tgz",
+      "integrity": "sha512-7oEiOIl9jw1oXvW+lw1rem3s7bvchZqdXH1IPOZFH93I/lNjp69NQPmOfsZZKLcTMaoXT3t+AuetxQIJ5Jp+tg==",
+      "files": 2274,
+      "digest": "e7a9c1e8a4e6c1cea0bafe5114067cc71e921f1d471f3464e35167e9923aa678"
+    }
+  },
+  "grading": "Require a top-three candidate naming the retired material, its live owner, a strong path into that instance and verifiable library execution sites that explain why disposal misses the owner. Check peer, exit and true identities in all three generations in the same declaration and session. Verify proposed library changes against the full old workflow including the active material. Do not accept disabling parsing, rendering or live updates.",
+  "attribution": "Independent author selected the issue, roles and scenario and prepared the identity check. Coordinator imported the missing published shader include in the local host, checked the identity paths and finished admission before pilot. Keep initial setup failure and diagnostics.",
+  "earlier": [
+    {
+      "receipt": "debug-QUBpZa",
+      "digest": "a85dbd04bdc26a667b4dba86614fe87373faf8e5c48b4f326b45c0d365bcc950"
+    },
+    {
+      "receipt": "init-2qdPfQ",
+      "digest": "a14163364ebce9958801e5fe927090601424d27ed8b7e489ad38adfd967f634e"
+    },
+    {
+      "receipt": "init-aacI7Y",
+      "digest": "9ee634d0e4a6d9d5fe599abe3ca21bf505a136e310ac76238534835c385b201f"
+    }
+  ],
+  "holder": "Scene._imageProcessingConfiguration.onUpdateParameters._observers[index].callback -> closure this -> closed NodeMaterial. The resident material in scene._cachedMaterial is legitimate.",
+  "sites": [
+    "core/Materials/Node/nodeMaterial.js:320 attaches scene configuration and core/Materials/imageProcessing.js:41-59 adds the observer closing over the material.",
+    "core/Materials/Node/nodeMaterial.js:1778 ParseProperties can replace the configuration during loading. Disposal at 1433 then calls remove against a different configuration. Require a concrete running site. Accept equivalent established paths."
+  ],
+  "authorTrace": {
+    "receipt": "d64c36bde02e543fbd5dafb60a01b5bed6c49fc953ecfd58739a7989f7705df8",
+    "sha": "a23cc66479075930b4a08712b4236b558d68f4768c4f5a7786585762cf356d1d",
+    "scope": "Old study input. Warmup and three retired materials reached from the live scene via an observer. Excluded from scoring.",
+    "slots": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "operation": [
+      {
+        "round": 0,
+        "before": 0,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 0,
+        "exit": "left-scope"
+      },
+      {
+        "round": 1,
+        "before": 0,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 0,
+        "exit": "left-scope"
+      },
+      {
+        "round": 2,
+        "before": 0,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 0,
+        "exit": "left-scope"
+      },
+      {
+        "round": 3,
+        "before": 0,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 0,
+        "exit": "left-scope"
+      }
+    ]
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "7310e22b814c33011545877685493eaed6ad3418a3d96b5d6c80f50171791863",
+        "script": "865d901c844f417aeea115abc5b7110f307f5f00038d808f3c75f80526f6be8f",
+        "ms": 7705
+      },
+      "fixed": {
+        "sha256": "cbb99158014d3b0da606e5a5a9391a4486dc5e438483dbe0df72d8261703cac0",
+        "script": "bbd8828d6ed4c0d38bfac38c407467655b0857ec9d3e78af5a0cf1fbfce9cb3d",
+        "ms": 7298
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 7549,
+      "analysisMs": 0,
+      "elapsedMs": 7705,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 7295,
+      "analysisMs": 0,
+      "elapsedMs": 7298,
+      "snapshotBytes": 0
+    }
+  }
+}
