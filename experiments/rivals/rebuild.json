@@ -1,0 +1,890 @@
+{
+  "R1": {
+    "commit": "3bca203",
+    "src": "5d8fd307ac39653f5f961a6193ab0c9d528a4717d081db483ae33dd593f6b3b3",
+    "key": "97ed156cf534ad46c8edbaf3d1bf19de74e69aa191bd0abd2596f88f85a29d94",
+    "controls": {
+      "old": {
+        "sha": "d6e0db9fc8982b28d53d65b40600f0acb79e0320915afc682108d2621efde192",
+        "script": "d9a590c14df2800b3e5465e316d5f36914f558cf9ce02f3230077e7858c91a58",
+        "ms": 6272,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "af3fc384bcefc8a8b36e8d1fb2a2e21bbbc30943e48102f3ecbc03d22e3058ea",
+        "script": "6479577a8bb0408c688d676ceaaae11447f22e0072f85cec6a8d2845c461c882",
+        "ms": 6394,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 3,
+          "removedAndLive": 3,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 6265,
+        "analysisMs": 0,
+        "elapsedMs": 6272,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 3,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 6388,
+        "analysisMs": 0,
+        "elapsedMs": 6394,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "R2": {
+    "commit": "3bca203",
+    "src": "17fc466e39d418cffdfd4233b3404d26be3e8a635f4d7e79e0cb9e28655a074a",
+    "key": "3624f517578b27c7b8676c5894134f29b157d6ebcc76e9c57d7e81363fe90466",
+    "controls": {
+      "old": {
+        "sha": "8e6cabca000d3e4bc1182083b6ee8ec3d8315776b402741034be86f77b3e85a5",
+        "script": "23ae470435cbe9427eddda031438fe82ce4978a750563c6253e0bdfb7ce2ce13",
+        "ms": 14020,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "f59c7144439b9b567c466516c2af75575d9576872402fabfebae367e7ccfe342",
+        "script": "b42b5f21049c89ff320489d955c93456899f9fd5ff6d8dbbc69d0687d3c4221a",
+        "ms": 13834,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 6,
+          "removedAndLive": 6,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 14013,
+        "analysisMs": 0,
+        "elapsedMs": 14020,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 6,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 13832,
+        "analysisMs": 0,
+        "elapsedMs": 13834,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "R3": {
+    "commit": "3bca203",
+    "src": "2669ebf0822baa9f1e69ce45cc77d04a9fd5e5dc98c8529dc5fe39c01aef9252",
+    "key": "bc62268a29dd2b042fa6a056178a47326a1474a9e893f2a82062a7d08f84f208",
+    "controls": {
+      "old": {
+        "sha": "0027800853870cdcba813fafea02aca3d44ceb7abb9caeaedd5c80266dd4ee0f",
+        "script": "a27a2711d9175c4b721154acda0a420b297b92de72d0f39bf0548919c07a3aea",
+        "ms": 6341,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "653eee28dc01e30773c968b6a526c3cef75e3ddc95f5e95a6086e2f98dcb4c5a",
+        "script": "5486ed49f2e10ae2b5dcaf3aa3d02f0da5beb5ace632c898a7a60a75767834e1",
+        "ms": 7441,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 3,
+          "removedAndLive": 3,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 6334,
+        "analysisMs": 0,
+        "elapsedMs": 6341,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 3,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 7437,
+        "analysisMs": 0,
+        "elapsedMs": 7441,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "R5": {
+    "commit": "2edde91",
+    "src": "ee164fcb5c8b50551b8b5e46690a2eb8ae9f93164ea5a3d15a8f4e7f49d5a604",
+    "key": "cadb5c6ece067df349904d8e5959a264d99e6ca9e98f6795c47894674a64ebe8",
+    "controls": {
+      "old": {
+        "sha": "b3b2ddba965fa1a9a70d7e0a5e02ae79e1a04ec65d47518bcafcee675560a25e",
+        "script": "e91ada67bdd64d3da7cd91f6712b072ca4bc418bd59f8fc2ca64a179df0ec3c4",
+        "ms": 5693,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "3a1b5cf931f62ff3f1a2eeea573828ca8eee272096b8228fb1b189e6561c6263",
+        "script": "c31466c4dbf57b0735ef5ca469f794fc82b719ab16353aa3d455852c3e157016",
+        "ms": 7410,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 0,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 5686,
+        "analysisMs": 0,
+        "elapsedMs": 5693,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 0,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 7407,
+        "analysisMs": 0,
+        "elapsedMs": 7410,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "R6": {
+    "commit": "2edde91",
+    "src": "cf8eca39ea0201e23c6e3ffa3ec4a1cb6c587b3337f44d0a8d64a98fcf092989",
+    "key": "064dba6e0332e77848a4b535d3f3b6024cc9d994bc903acd73b3ad4cebab8f3c",
+    "controls": {
+      "old": {
+        "sha": "154d569a74180be018b8fb81d8b77a0e4f3c9b78cbbd69e647de717543aab015",
+        "script": "6f7444702bd1c0e75f9ac595c2f859d46a6988c854e09e790edc797668053770",
+        "ms": 12862,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "89fc2f07ee72802ef9e99cb8926aeb69c29687b8b100cf74837189b74d1ee3fc",
+        "script": "5e44f4beb556fadd58408a0117d9c0fc573a8118d08998a3225a0cedf12c0009",
+        "ms": 12969,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 9,
+          "removedAndLive": 6,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 12841,
+        "analysisMs": 0,
+        "elapsedMs": 12862,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 9,
+          "removedAndLive": 2,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 12960,
+        "analysisMs": 0,
+        "elapsedMs": 12969,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "R4": {
+    "commit": "a2e7a61",
+    "src": "022d462a358469557cc6ef5622e199a33e705d79a00e9e91c905f2e13366b33e",
+    "key": "955da80fc389acd8e435ffe35a2b888e9a108aef90f4bc2a1a8d52a840eaaaea",
+    "controls": {
+      "old": {
+        "sha": "b3029604e5ff0821eb0627ac6f396717429c5cdef7dbfb4bd31b0d2cf130b6d7",
+        "script": "e57458292389666f1506f2f7a0b9becb3608605a36b6e1f0f2145c48158f2db5",
+        "ms": 6430,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "82913b9015fafd4a6115235bae30fa9100cbbc454f78aa3425902b14dcf1988e",
+        "script": "8d045e765438f5261593b4dd0cf81b5741c1f96333654c1009e71cd8d0c729e3",
+        "ms": 6335,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 18,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 6423,
+        "analysisMs": 0,
+        "elapsedMs": 6430,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 18,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 6330,
+        "analysisMs": 0,
+        "elapsedMs": 6335,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "R7": {
+    "commit": "5c00064",
+    "src": "e0797a89536caf3d9ef236582931b164bb800b2dcc583d74e665915dd4852356",
+    "key": "4034f7ea6dd68f536c96aba5d7128230acbfd6039e89725a42a47b9b753636d5",
+    "controls": {
+      "old": {
+        "sha": "d336f83c5a047aec07635f14b7fe8ceea4ab072f6dd1e93d2d5f1a476296d1b1",
+        "script": "df6f233b3583c6e8f9c1ed7acc77ec3005b8bf8fa1174527f05137bf1b6b168a",
+        "ms": 8392,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "ac11fd9578be66e9a899b519ea661434aaa1cb466d64e90565f9ba7eacd76b5b",
+        "script": "059b4aabbb68d7aee67acf0766abee0b22b7a6006ad9b6cd11ba62f7e4df282a",
+        "ms": 7115,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 12,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 8373,
+        "analysisMs": 0,
+        "elapsedMs": 8392,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 12,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 7110,
+        "analysisMs": 0,
+        "elapsedMs": 7115,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "R8": {
+    "commit": "5c00064",
+    "src": "b529f1d3966a7e61fcefe11b90f1594b5f87d4ef342f26f91d08646b5f08670e",
+    "key": "f480dd00b47ace2f75b57811bfc6a612a5a5b0912a62296aa9707491243570bb",
+    "controls": {
+      "old": {
+        "sha": "21d9a33a22673e394b06bba31ac8786820c5a9dc54ad4c5384aee665dac50c76",
+        "script": "6fc757a5b59fb88e0aa506dc9e368648e973e476f4408d890ed1c1ce8e5bf27f",
+        "ms": 6717,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "e9e4c92275761c272e4e9630a7c5fc417eb7a3e446663325dc3c20fc11a104c1",
+        "script": "4409f8761ddb54b618706e3c017c62a6c6bbbc334dd057e151513ee1611f0e37",
+        "ms": 6175,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 0,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 6707,
+        "analysisMs": 0,
+        "elapsedMs": 6717,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 0,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 6171,
+        "analysisMs": 0,
+        "elapsedMs": 6175,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "R9": {
+    "commit": "5c00064",
+    "src": "c9d8ae3f6849d805c86b9e124f27f1cff1b5b4447fc052b994b057725986e017",
+    "key": "010cb3134775f229fc27b7a62c0b168b23ab58e9689feb32315f6b97a7fa3785",
+    "controls": {
+      "old": {
+        "sha": "0c3046fb0e9a66fb5bbdeaf504d2d1de61222735a0db2069098ccdf4571697a0",
+        "script": "37b8207e41b44052a1caecbfa596497661104d792b3fd14c7a90c2ceb9a77002",
+        "ms": 6689,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "76133e28269dfd7d21fd31cc563d30ff77588994a1c9f5935356d7ed558cb6a9",
+        "script": "ff59f4a06bba18132432d48d5e0264575cb3b7218d0086e54f9aa6900dc37f15",
+        "ms": 6231,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 6,
+          "removedAndLive": 3,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 6674,
+        "analysisMs": 0,
+        "elapsedMs": 6689,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 6,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 6228,
+        "analysisMs": 0,
+        "elapsedMs": 6231,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "R10": {
+    "commit": "3ae17ee",
+    "src": "eb1bbcfd7dcdd930962297a3c1a4ea41b55b181fd7c385e2ce1c8610bae3a077",
+    "key": "64584b5bd09abefa79799fbb2b0c47c8bf2ba91363298d8035368390a4955a42",
+    "controls": {
+      "old": {
+        "sha": "22f40777b07cf24ca4f0a50a0db5d9287af50e62809b333fd53d7e535f4232a7",
+        "script": "97662b33ca93e951896aecb16e0187fc31ca322dfebd5a144039e09c5454776e",
+        "ms": 33581,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "f0e3477b705be7ed50ede8f37d844425b2c0e9717542a3f2e9975ba94d764e78",
+        "script": "d527786029e6e465a15d4620a5208195fce5a8eadba26c2218f57ad2122191cd",
+        "ms": 31708,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 3,
+          "removedAndLive": 3,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 33570,
+        "analysisMs": 0,
+        "elapsedMs": 33581,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 3,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 31705,
+        "analysisMs": 0,
+        "elapsedMs": 31708,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "R11": {
+    "commit": "3ae17ee",
+    "src": "d2a2312dc0c3d64ea44db65b66233b65d3e37cb596d18942be9fde7e7ffdbbdb",
+    "key": "76519838c1083d03e2830d16a78a0d6079396d7b86c8befb829e4ff7cf6c580c",
+    "controls": {
+      "old": {
+        "sha": "725acbf2fa45e9a6f49563a3ae6acbda5c7d057fd3a6baa70c1551bb40dd97b4",
+        "script": "906b2846655a2c09239033d4ec1ddf1799822ba110c19b3a3a85bd410bc64748",
+        "ms": 7093,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "9254194d3c653c3b01a4f3e529e2859a0369e0a8efba7a105f59cfa78621cf90",
+        "script": "6684b2152ebfa4f1ab983c4bf986e14f8a485ab013fd1d5de59f11480b30ece2",
+        "ms": 7517,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 6,
+          "removedAndLive": 1,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 7084,
+        "analysisMs": 0,
+        "elapsedMs": 7093,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 6,
+          "removedAndLive": 1,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 7513,
+        "analysisMs": 0,
+        "elapsedMs": 7517,
+        "snapshotBytes": 0
+      }
+    }
+  },
+  "R12": {
+    "commit": "8d31861",
+    "src": "ae1433a82d627a477d8d3c0a9f33180acd591e444d6d3c6ad8ad237e3c6e68af",
+    "key": "c0b9e86da1eba895daf2b31d4a4d454b55114d137c721330450da3c4df46bc3b",
+    "controls": {
+      "old": {
+        "sha": "73f25ed37b69b0087a52f5399a10c691e66b5ce30a1b82e451b835b791111152",
+        "script": "865d901c844f417aeea115abc5b7110f307f5f00038d808f3c75f80526f6be8f",
+        "ms": 7667,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      },
+      "fixed": {
+        "sha": "d54ab189fe7d37163366ccc1b51151edca0f3a79abf8d9913b142de763e19f6c",
+        "script": "bbd8828d6ed4c0d38bfac38c407467655b0857ec9d3e78af5a0cf1fbfce9cb3d",
+        "ms": 7490,
+        "chrome": "159.0.8154.113",
+        "peer": "checked",
+        "reopen": "checked"
+      }
+    },
+    "comparison": {
+      "status": "verified-for-declared-lifetime",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 0,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 7660,
+        "analysisMs": 0,
+        "elapsedMs": 7667,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 0,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 0,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 7487,
+        "analysisMs": 0,
+        "elapsedMs": 7490,
+        "snapshotBytes": 0
+      }
+    }
+  }
+}
