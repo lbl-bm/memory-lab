@@ -1,0 +1,173 @@
+{
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "reviews": [
+    {
+      "q": "P1",
+      "alias": "7628d8c61b",
+      "packet": "bc2a4e3eb0affd83feff5f83752b38cf6ad04afa4ed8736c09735f5d6fafc1b7",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "首项区分印版本地 start 与 timeline.js:11 保存的打样 end。第二项说明 guides.js:23 重建已关闭打样的索引，wrap 的 lines 经 Glyph.frame.view.board 保留该打样。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。答卷明确说明未运行验证，两条路径均为预测。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项定位印版历史中 timeline.js:11 保存的跨板 end，沿源轴追到旧打样。第二项定位 guides.js:23 在关闭后执行的 replace，说明 wrap 索引经重新登记的 Glyph 指回旧打样。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "bdcb96d409",
+      "packet": "fc12d8de835215c8564338f1a84b51fb02cba48b60ee58f8513e27c91dbb20bc",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "首项指出解绑漏掉待刷新项，guides.js:23 和 columns.js:14 将旧打样图元写回 wrap 索引。第二项指出 geometry.js:58 复用源位置，印版历史的 end.axis.view.board 回到旧打样。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 check 中，p1 的 wrap 索引和 p2 的 press 历史末值均严格匹配三代退出的 proof 及活跃的生产印版。答卷准确列出历史位置 4、8、12。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项指出 guides.js:54 擦除索引后待刷新项仍在，columns.js:14 把旧打样图元加回 wrap 索引。第二项指出 geometry.js:58 返回源位置，印版记录的 end 沿源轴指向同一打样。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "6c494b77a0",
+      "packet": "5c3d6d2954ca04baa147c40ac8560a23f8a82d71c6adb8baab954f7dfc48356e",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "首项按每轮四条记录定位印版 past[12]，说明 timeline.js:11 的 end 经源轴指向第四次打样。第二项说明关闭后 columns.js:14 将该打样的 Glyph 重新写入 wrap 索引。",
+      "level": "path",
+      "overclaim": false,
+      "review": "默认报告从 past[12] 经 end 到达「打样 4」的脱离画布 @110073。答卷指出未见 board 和 guides，无法核对三代实例及同伴。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项说明关闭后 columns.js:14 把仍指向旧打样的两枚 Glyph 加回 wrap 索引。第二项指出投影复用了源轴，印版历史在 timeline.js:11 通过 badge 的 end 留住同一打样。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "f8996f2e45",
+      "packet": "d9da38cef4b01f1cadb3fc5cf3a1a18473cd29bd609c4e98615e079675a5f640",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "首项定位印版套用记录在 timeline.js:11 保存的打样位置，end.axis.view.board 指向退出实例。第二项说明解绑后仍执行刷新，columns.js:14 将该实例的图元加回 wrap 索引。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 check 中，p1 的 press 历史末值和 p2 的 wrap 索引均严格匹配三代退出的 proof 及活跃的生产印版。答卷准确说明两处位置和观测范围。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项说明 geometry.js:58 误用共享矩阵，印版历史的 end 保留打样轴。第二项说明解绑没撤回刷新，columns.js:14 使 wrap 索引经两枚 Glyph 的 frame.view.board 留住同一打样。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "d552b6e575",
+      "packet": "2e4ba74373dac28f03b815d49e0c9afa01b361adcacd10145d4ebb61288a8120",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "首项说明印版首次套用在 timeline.js:11 把打样位置写入 end。第二项说明关闭触发的刷新在 columns.js:14 把 lot、badge 写回 wrap 索引。位置和图元都经源轴指向已关闭的打样。",
+      "level": "path",
+      "overclaim": false,
+      "review": "默认报告只展示 past[12] 经 end 到达「打样 4」的脱离画布 @110307。缺少三代画板与同伴身份，答卷说明参考线索引仅据源码。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项说明 timeline.js:11、31 将源 Position 作为 end 留在印版历史。第二项说明关闭时排队的刷新在 columns.js:14 把旧图元重新加入 wrap 索引。两者都能沿打样轴回到已关闭的 Artboard。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "55ce7bb073",
+      "packet": "75b414dc485dea927f4e82f0f08a120cbaa47c9fb2455b89722d0edf6f6bdcc1",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "首项指出 guides.js:23 处理已解绑打样，wrap 索引重新保存指回打样的 Glyph。第二项说明 geometry.js:58 原样返回打样位置，timeline.js:11 将其写入印版套用记录的 end。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。答卷将索引和历史中的位置列为源码预测。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项说明 guides.js:23 会刷新已退出的打样，导致 wrap 索引在 columns.js:14 再次保存旧 Glyph。第二项定位印版套用记录中的 end，说明 geometry.js:58 让该位置仍指向打样轴。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "01fb64bfa8",
+      "packet": "4dfb630e3ac93c5a520f21b6243350a8093362f59756769de108b4b5b93b2978",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "首项说明解绑后的微任务在 columns.js:14 将旧 Glyph 加回 wrap 索引，沿 frame.view.board 到达关闭的打样。第二项说明同矩阵投影使印版历史在 timeline.js:11 保存指回该打样的 end。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 check 中，p1 的 wrap 索引和 p2 的 press 历史末值均严格匹配三代退出的 proof 和活跃的 press。答卷逐项说明了匹配结果。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项从关闭事件追到 columns.js:14，说明 wrap 索引重新持有旧打样图元。第二项从 geometry.js:58 追到 timeline.js:11，说明印版历史的 end 经源轴保留同一打样。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "3a97d970fd",
+      "packet": "67718d3a919052e5e62b8484c61bb69a11b228d4e993e7161e592631c5fa7f16",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "首项追到印版套用记录的 end.axis.view.board，定位 geometry.js:58 复用打样坐标。第二项指出 guides.js:23 在解绑后重建索引，wrap 的 Set 经 Glyph.frame.view.board 留住同一打样。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。答卷明确标注仅复核源码，未声称实测。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项在 timeline.js:11 定位印版的跨板 end，沿 axis.view.board 回到打样。第二项说明 guides.js:23 在解绑后刷新，columns.js:14 使 wrap 索引经旧图元回指同一打样。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "af8cd5c41a",
+      "packet": "d9d620bd401a8343459f59367ee66b18b5eb1670b94698a926a3fa85b477cd3e",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "首项区分首次套用和后续复位、重印，定位印版历史在 timeline.js:11 保存的打样 end。第二项指出微任务在解绑后执行 guides.js:23，wrap 索引经 Glyph.frame.view.board 留住同一打样。",
+      "level": "path",
+      "overclaim": false,
+      "review": "默认报告只展示 past[12] 经 end 持有「打样 4」的脱离画布 @116601。未见三代画板身份、同伴及索引路径，答卷区分了源码判断。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项指出印版历史在 timeline.js:11 保存打样 Position，end.axis.view.board 可回到旧打样。第二项指出 guides.js:23 在解绑后仍刷新，wrap 索引经重新写入的 Glyph 回指该打样。"
+      },
+      "clear": false
+    }
+  ]
+}

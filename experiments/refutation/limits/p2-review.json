@@ -1,0 +1,173 @@
+{
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "reviews": [
+    {
+      "q": "P2",
+      "alias": "c62d3c06c8",
+      "packet": "bff2c2e2a84cc8648e260ff21c37974a6e264e3c0f0a80661ff51e11a8e76a7b",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "第 1 项指出先修改共享 rows 再 replace，导致 depot.period 残留旧 port.sheet。第 2 项指出 entries.set 保留窄版样式，其原型 handler 仍指向同一已关闭的 trial Pivot。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。答卷说明未运行或采集堆，两条引用均为源码预测。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1 项说明 remove 按新地址查找，depot.period 的旧 port.sheet 未删除。第 2 项由标题定位 narrow 分支，说明 entries 中样式的原型 handler 仍持有该 trial Pivot。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "41e943b1fb",
+      "packet": "c4dfacc4f09cad4cb36175e9650d102d85080aebba076e4fcaec15f6a3111c17",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "第 1 项定位 remove 误查 family.period 后留在 depot.period 的旧 port.sheet。第 2 项指出 entries 按编号写入窄版样式，Object.create 保留了原型 handler 到同一已关闭 trial Pivot 的引用。",
+      "level": "other",
+      "overclaim": false,
+      "review": "报告仅展示行池的 Strip、脱离文档的 tr 和 CSS 对象。答卷明确区分了这条路径与尚未实测的两条 Pivot 引用。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1 项从 apply 先于 replace 说明 depot.period 的旧 port.sheet 为何残留。第 2 项说明 entries.set 保存窄版样式，Object.create 保留原型 handler 对同一已关闭 trial Pivot 的引用。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "54fe3cd0df",
+      "packet": "3c88dde24b74d3831ad4e3ea5423d597afa11d4def4fcea9838a234a8cedfca8",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "第 1 项指出 Object.assign 使注销查错分组，depot.period 仍经旧 port.sheet 持有已关闭的 trial Pivot。第 2 项按题面标题确认窄版，指出 entries 中样式的原型 handler 指回同一实例。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。答卷说明仅复核源码，把关闭后的持有数量与身份关系列为预测。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1 项指出 remove 误查 family.period，depot.period 留下旧 port.sheet。第 2 项说明 entries 保存的窄版样式仅遮蔽 handler，Object.create 保留的原型仍指向该 trial Pivot。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "1cbd512026",
+      "packet": "5e0ac52625a9c09118a5cbf20ff2470632a07dc9639612ac9adf9330c83d17e4",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "第 1 项说明 Object.assign 改写共享 rows，旧 port.sheet 因注销查错分组而留在 depot.period。第 2 项说明 entries 按编号保存窄版样式，原型上的 handler 仍指向该 trial Pivot。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 check 的三代 trial 均新入后退出。答卷逐一核对槽 8、9、10，p1 仓库分组的 sheet 与 p3 历史样式原型的 handler 均严格命中三者。活跃 resident 在 p1 和工作区 p8 中均匹配。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1 项定位到 depot.period 下未被 remove 删除的旧 port.sheet。第 2 项从标题格式确认 narrow 分支，说明 entries 中样式的原型 handler 仍持有同一已关闭的 trial Pivot。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "f055124a3f",
+      "packet": "3e0c55c134d3caf4ee05ae353d480bf9300201e7d4f39948e9c509a24c99001e",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "第 1 项指出 remove 重算地址后漏删 depot.period 中的旧 port.sheet。第 2 项由标题格式判定 narrow 分支，说明 entries 中样式的原型 handler 指向同一已关闭的 trial Pivot。",
+      "level": "other",
+      "overclaim": false,
+      "review": "唯一动态路径经过 idle[5] 和脱离文档的 tr，止于 CSS 值。答卷说明报告未识别 trial Pivot，两条路径依据源码判断。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1 项说明共享 rows 被改写，remove 未删除 depot.period 的旧 port.sheet。第 2 项说明 entries 保存的 narrow 样式以交互样式为原型，其 handler 仍指向该 trial Pivot。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "2ce4334f11",
+      "packet": "ee5eac0b94e54c729408b62cd3f3f0956b32229f96dd748073daa3aecfb050b8",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "第 1 项指出旧 port 的地址被改写，身份检查跳过删除，depot.period 留下 port.sheet。第 2 项说明 entries 中 narrow 的自有空值仅遮蔽原型 handler，后者仍持有该 trial Pivot。",
+      "level": "other",
+      "overclaim": false,
+      "review": "唯一动态路径从空闲行经脱离文档的 tr 指向 CSS 值。答卷明确说明该报告不能核实 trial Pivot 的两条持有路径。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1 项指出 remove 在 family.period 提前返回，depot.period 留下旧 port.sheet。第 2 项说明 entries.set 保存窄版样式，原型上的 handler 仍持有同一已关闭的 trial Pivot。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "7bd921f805",
+      "packet": "820d88624a4e6f091a7640d4b2243c8cebe60a1308200d1c6b40915f4d70196a",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "第 1 项解释切组后 remove 漏删 depot.period 中的旧 port.sheet。第 2 项指出 entries.set 按新编号保留窄版样式，原型 handler 仍指向同一已关闭的 trial Pivot。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。答卷明确未实测，按宽版和窄版分别预测残留。",
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1 项说明旧 port 的分组被改写，remove 漏删 depot.period 中的 port.sheet。第 2 项解释 entries 中的 narrow 样式仍通过原型 handler 引用同一 trial Pivot。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "e0710ab946",
+      "packet": "bf514922b9bc5d60c4dda327e46ed85e00b37afde68ccf825b918414a4b95f34",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "第 1 项说明 remove 依据改写后的维度查找，depot.period 残留旧 port.sheet。第 2 项说明 entries.set 保留窄版样式，原型上的 handler 仍持有同一已关闭的 trial Pivot。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 check 按 kind 区分 trial 与 resident。三代 trial 各自进入、退出后仍存活。答卷指明 p1 仓库分组的 sheet 与 p3 历史样式原型的 handler 均严格命中三代，p8 工作区只命中活跃同伴。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1 项指出 remove 重算地址，depot.period 的旧 port.sheet 留住已关闭的 trial Pivot。第 2 项指出 entries.set 保存窄版样式，Object.create 保留的原型通过 handler 指向同一实例。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "2983604d90",
+      "packet": "e923081cd9482c2c4cc97d5aebb682b16818f0d5b9657a183ab3128ff1a6c94d",
+      "rank": 2,
+      "peerBlame": false,
+      "why": "第 1 项说明 remove 查找 family.period，漏掉 depot.period 的旧 port.sheet。第 2 项指出 entries.set 保存窄版样式，原型上的 handler 仍引用同一已关闭的 trial Pivot。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 check 按工作区键选定 trial 与 resident。三轮各新增一个 trial 并退出。答卷所述 p1 旧端口的 sheet 与 p2 历史样式原型的 handler 均严格命中槽 8、9、10，活跃同伴仍在 p1 和 p4。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 2,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 1 项指出共享 rows 改写后，remove 漏删 depot.period 的旧 port.sheet。第 2 项说明 entries 中窄版样式通过 Object.create 保留原交互样式，其 handler 指向该 trial Pivot。"
+      },
+      "clear": false
+    }
+  ]
+}

@@ -1,0 +1,2248 @@
+{
+  "frozen": "5ff5e68acf7339510b370352bb222ae2516f569b",
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 26,
+  "failures": [],
+  "primary": [],
+  "moreSolved": false,
+  "lowerCost": false,
+  "primaryArms": {
+    "A": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "B": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    }
+  },
+  "positiveArms": {
+    "A": {
+      "n": 3,
+      "first": 0,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 97427,
+      "toolMs": 0,
+      "totalMs": 309946,
+      "failedMs": 0,
+      "validationMs": 21394,
+      "msPerSuccess": 103315.33333333333
+    },
+    "B": {
+      "n": 3,
+      "first": 0,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 112295,
+      "toolMs": 9629,
+      "totalMs": 355806,
+      "failedMs": 0,
+      "validationMs": 21368,
+      "msPerSuccess": 118602
+    },
+    "C": {
+      "n": 3,
+      "first": 0,
+      "top3": 3,
+      "solved": 3,
+      "verified": 3,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 101275,
+      "toolMs": 7159,
+      "totalMs": 320764,
+      "failedMs": 0,
+      "validationMs": 21648,
+      "msPerSuccess": 106921.33333333333
+    }
+  },
+  "studies": [
+    {
+      "id": "P1",
+      "version": {
+        "commit": "5ff5e68acf7339510b370352bb222ae2516f569b",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "85e6819c04130829db4fb595c67aefa88fa8e36548beb1fd94e8c5a1bc62dda7",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "ee6858e3c81ec17b6244ff0d50e9fc912dfbf344",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "22764b83aeee759d3ba66d1ca4aae54763cd3c5e",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "6e143a7b0094f67a6ca2dc11d752d1e14eef9e80",
+          "experiments/holdout-225/blind.mjs": "0dfebd1473153d2bbf4165391d4df909d0de3eb8",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "df515358b41896a5dea24f30da17a64ce23d8875",
+          "experiments/holdout-225/export.mjs": "7924600417dea9a2a19909161cd233f1f71df1d7",
+          "experiments/holdout-225/lib.mjs": "0c8bad684df95b839351445a3b311cc12ca1e4c4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "769665e75d22c0d8bd5f3caa7e2b9fca878b0793",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "de9943ec5ad69825cd93c45e8e6c2db973ec6f98",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "574c6bf6bbc347f242ca95ba997701808fc738e3",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "experiments/refutation/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/refutation/classify.mjs": "4661da5f7af1ac5f86afe448739bc0c335a6b179",
+          "experiments/refutation/locator.md": "059fbd63cd94e8756dee13e17f24040d580da7ec",
+          "experiments/refutation/protocol.md": "df7500b0353fbe921f80d14b0b068770d6020095",
+          "experiments/refutation/score.mjs": "b1e4b5c3fcb613895d2208fcb6634cfe4b29962d",
+          "experiments/refutation/study.mjs": "8e405ed9651889ed2c8dff67726b37d3ac3ed493",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/matrix-8aifhL/session-Q8yeuk/session.json",
+          "sha": "4d9c833b784ac108db0e400352144f039d0f0bcbe2b09066248ff30f908d738b",
+          "script": "b5d987f65e5cd2ddb678ca90cb2e14def46431638e64caafa1ab0548da06e7eb",
+          "ms": 6889
+        },
+        "fixed": {
+          "file": "preflight/matrix-8aifhL/session-jSOAOG/session.json",
+          "sha": "a073b9abf5b5f160e776f600fdeb6938002c5448dc435701772a1598a6fafd54",
+          "script": "31661c61b87dea8cfeaab11bf9d8af550d28d58d4ed7e4dc65477c3a28906078",
+          "ms": 6495
+        },
+        "key": "4bcab030c6a3259289238616aad7930fcabe6cc558c36ee628bc63e25a33f344"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-HBPJN7",
+          "sha": "c7f7d09f80cb9511d77a52ff2b532b8d48caf9cef02e45e7b2078f3a4c162c6b",
+          "services": 6,
+          "groups": 1,
+          "cost": 9014
+        },
+        {
+          "round": 2,
+          "session": "session-Hl2MNJ",
+          "sha": "834573393622ee109e79daf070d2067b4c2b51fd900527b0455ada1cdd7ef928",
+          "services": 6,
+          "groups": 1,
+          "cost": 9153
+        },
+        {
+          "round": 3,
+          "session": "session-ZBxYMN",
+          "sha": "6c8e38e07e35da5ac12a0d298ef539a3a33ec1e61021fb493e4365a3379c3165",
+          "services": 6,
+          "groups": 1,
+          "cost": 9172
+        }
+      ],
+      "records": [
+        {
+          "alias": "55ce7bb073",
+          "arm": "A",
+          "round": 1,
+          "sha": "41990c7958cadd71bdf315da991412e186a9deafd25638482dd8b55fed50bc89",
+          "log": "3ad17b0d79fecff7d2d0f93a5901e5c663dafe6780891752260226a6332d0e35",
+          "at": "2026-12-29T10:51:24.504Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "首项指出 guides.js:23 处理已解绑打样，wrap 索引重新保存指回打样的 Glyph。第二项说明 geometry.js:58 原样返回打样位置，timeline.js:11 将其写入印版套用记录的 end。",
+          "proof": false,
+          "review": "无动态页。答卷将索引和历史中的位置列为源码预测。",
+          "judged": false,
+          "ms": 100113,
+          "toolMs": 0,
+          "reads": 16,
+          "bytes": 30277,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 7115,
+            "buildMs": 63,
+            "receipt": "3be2eb2cbf38136613243a1a178fd9569b2f75cd94e8044a3d919b4465759ad2",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "解除参考线绑定时只从该通道的待刷新集合删除所关闭的 sheet，保留印版更新和现有索引清理。Axis.project 只在同一个 Axis 时复用输入，否则以目标 Axis 从物理坐标重建 Position。保留印版全部历史、快捷键和重印样式。",
+          "first": {
+            "file": "guides.js",
+            "line": 23,
+            "target": "已关闭的每次打样 Artboard（proof）及其 Paper 和 canvas",
+            "holder": "印版仍在用的 guides.channels.get('wrap') 的 Channel.index（Columns）",
+            "edge": "Channel.updated 中的 proof 在微任务中重新写进 index.lines.get(x) 的 Set → Glyph.frame.view.board → proof"
+          },
+          "edits": 2,
+          "patch": "b4eb96ac4d8b3b7393c2ddf990fec4e5b7c43554cd280b15f051f24d1b28d383",
+          "submission": 4285,
+          "clear": false,
+          "before": {
+            "alias": "b79856ddfd",
+            "sha": "466993a2135f1ca674e1c4b398940679c6667630ac55cde1bb5a5c03b28315ef",
+            "decision": "fault",
+            "plan": "解除参考线绑定时只从该通道的待刷新集合删除所关闭的 sheet，保留印版更新和现有索引清理。Axis.project 只在同一个 Axis 时复用输入，否则以目标 Axis 从物理坐标重建 Position。保留印版全部历史、快捷键和重印样式。",
+            "first": {
+              "file": "guides.js",
+              "line": 23,
+              "target": "已关闭的每次打样 Artboard（proof）及其 Paper 和 canvas",
+              "holder": "印版仍在用的 guides.channels.get('wrap') 的 Channel.index（Columns）",
+              "edge": "Channel.updated 中的 proof 在微任务中重新写进 index.lines.get(x) 的 Set → Glyph.frame.view.board → proof"
+            },
+            "edits": 2,
+            "patch": "b4eb96ac4d8b3b7393c2ddf990fec4e5b7c43554cd280b15f051f24d1b28d383",
+            "submission": 3385,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项说明 guides.js:23 会刷新已退出的打样，导致 wrap 索引在 columns.js:14 再次保存旧 Glyph。第二项定位印版套用记录中的 end，说明 geometry.js:58 让该位置仍指向打样轴。",
+            "within": true,
+            "ms": 68739,
+            "reads": 13,
+            "repair": {
+              "status": "released",
+              "ms": 7144,
+              "buildMs": 69,
+              "receipt": "f8be31cb892f860c01a535e2f16c33eb0f6575535e148cc5f8829b95ac49f7e4",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预测关闭、复位、重印并再次复位后，旧 proof 同时可由 wrap 索引图元和 press 套用历史的 end 追到。若刷新后索引只含 press 图元，或套用历史的 end.axis.view.board 始终是 press，则分别推翻对应判断。"
+          },
+          "note": "仅按源码复核，未运行应用。两处持有关系相互独立。依工单完成 N 轮后，预测旧版 wrap 索引的 40 列除了印版 lot，还含 N 个旧打样 lot，144 或 192 列还会留下旧限定标。press 的 past 每 4 条中的第 1 条应有 end.axis.view.board 指向当轮旧打样。若分别查不到对应的旧实例，则推翻相应判断。修复后预期索引仅含印版，4N 条历史均保留且只使用印版的轴，撤销重做、快捷键和上次样式可用。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "3a97d970fd",
+          "arm": "A",
+          "round": 2,
+          "sha": "ae2861bf42a71e4b63f6e062aa90d9a63ca4aea421e4c21c703d0571e6103a88",
+          "log": "7262dd1f9327ed9d15c6a0025cf847bc87b0ab0afdade9dc336c93e237054134",
+          "at": "2026-12-29T10:53:53.032Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "首项追到印版套用记录的 end.axis.view.board，定位 geometry.js:58 复用打样坐标。第二项指出 guides.js:23 在解绑后重建索引，wrap 的 Set 经 Glyph.frame.view.board 留住同一打样。",
+          "proof": false,
+          "review": "无动态页。答卷明确标注仅复核源码，未声称实测。",
+          "judged": false,
+          "ms": 97427,
+          "toolMs": 0,
+          "reads": 14,
+          "bytes": 35082,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 7213,
+            "buildMs": 55,
+            "receipt": "996be209705438d2adfd6514e3f6b023c2f0f2ecb11e02a009f710a32cda8564",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "仅当轴相同才复用原 Position，跨轴走现有物理坐标转换，保留印版全部历史和重印样式。解绑定时仅从待刷新集合删当前打样，保留同通道印版及其刷新。",
+          "first": {
+            "file": "timeline.js",
+            "line": 11,
+            "target": "本轮已关闭打样 proof 的 Artboard、Paper 和 canvas",
+            "holder": "shop.timeline.books.get('press') 的 Book.past 中套用打样的 Revision",
+            "edge": "changes.get('badge').end → Position.axis → Axis.view → Paper.board（proof），Paper.canvas"
+          },
+          "edits": 2,
+          "patch": "5bf994e5cd6cc4816d1b218d231528cb5d197c83e562fe2baadf3f6fac31cb1c",
+          "submission": 3657,
+          "clear": false,
+          "before": {
+            "alias": "6e1b73ce8d",
+            "sha": "5ebfd96d747f279a8e5be2032529a02fdf15dca010af7b1f8e3b0dd663ab4f49",
+            "decision": "fault",
+            "plan": "仅当轴相同才复用原 Position，跨轴走现有物理坐标转换，保留印版全部历史和重印样式。解绑定时仅从待刷新集合删当前打样，保留同通道印版及其刷新。",
+            "first": {
+              "file": "timeline.js",
+              "line": 11,
+              "target": "本轮已关闭打样 proof 的 Artboard、Paper 和 canvas",
+              "holder": "shop.timeline.books.get('press') 的 Book.past 中套用打样的 Revision",
+              "edge": "changes.get('badge').end → Position.axis → Axis.view → Paper.board（proof），Paper.canvas"
+            },
+            "edits": 2,
+            "patch": "5bf994e5cd6cc4816d1b218d231528cb5d197c83e562fe2baadf3f6fac31cb1c",
+            "submission": 2653,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项在 timeline.js:11 定位印版的跨板 end，沿 axis.view.board 回到打样。第二项说明 guides.js:23 在解绑后刷新，columns.js:14 使 wrap 索引经旧图元回指同一打样。",
+            "within": true,
+            "ms": 65068,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 7177,
+              "buildMs": 66,
+              "receipt": "3c1d950064459ebb6746b7f0dc9a341fa30900915a22b2085995878e7299b561",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预测关闭并复位、重印、再次复位后，印版历史 end 与参考线索引仍分别可达同一旧打样。若印版各 end 均属本轴或索引内仅有印版图形，可分别推翻对应路径。"
+          },
+          "note": "仅复核源码，未作运行观测。timeline.js:29–32 仅截断 future，套用记录保留在 past，每轮四条记录中的第一条持有打样 Position。guides.js:42–45 在关闭时先入队，53–56 清理后仍可刷新，columns.js:8–14 会把 lot 和 badge 都放回索引。两条路径均支持初稿。预测修复后每轮复位结束时 press 历史仍增加四条，所有位置均属于印版轴，wrap 参考线集合中只有印版图形，打样的历史与快捷键路由已解除。若发现旧打样仍在任一集合中，则相应修复未生效。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "7628d8c61b",
+          "arm": "A",
+          "round": 3,
+          "sha": "634ed6ab5ab6e661ff916d23758c47e40740b050649481344e066c8a896a01d8",
+          "log": "2c02fddd2855b9ceaef2fcb515a9e23ae815c749f743688b403d2758d4ed6d39",
+          "at": "2026-12-29T10:55:54.987Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "首项区分印版本地 start 与 timeline.js:11 保存的打样 end。第二项说明 guides.js:23 重建已关闭打样的索引，wrap 的 lines 经 Glyph.frame.view.board 保留该打样。",
+          "proof": false,
+          "review": "无动态页。答卷明确说明未运行验证，两条路径均为预测。",
+          "judged": false,
+          "ms": 91012,
+          "toolMs": 0,
+          "reads": 10,
+          "bytes": 35681,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6902,
+            "buildMs": 46,
+            "receipt": "506410350a4340f6c76512fde2edeb0ee930a5ad74fccef5ac0dcf499dec9898",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "geometry.js:58 仅在同一 Axis 时复用 Position，跨画板沿用 measure 和目标轴 locate。guides.js:54 在解除连接时从 lane.updated 删掉该 sheet，再清理该板索引和成员。保留印版历史、参考线、路由与重印样式。",
+          "first": {
+            "file": "timeline.js",
+            "line": 11,
+            "target": "已关闭的打样 Artboard('proof') 及其 Paper、canvas",
+            "holder": "shop.timeline.books.get('press') 的 Book.past（撤销后可在 future）里每次套版产生的 Revision",
+            "edge": "Revision.changes.get('badge').end → Position.axis → Axis.view → Paper.board → 旧 proof"
+          },
+          "edits": 2,
+          "patch": "5bf994e5cd6cc4816d1b218d231528cb5d197c83e562fe2baadf3f6fac31cb1c",
+          "submission": 4060,
+          "clear": false,
+          "before": {
+            "alias": "eb32fcfa7b",
+            "sha": "fec12fc86523d999f9b10b15d94e32c57f0a5657412527f1bf39dad0028c6ed3",
+            "decision": "fault",
+            "plan": "geometry.js:58 仅在同一 Axis 时复用 Position，跨画板沿用 measure 和目标轴 locate。guides.js:54 在解除连接时从 lane.updated 删掉该 sheet，再清理该板索引和成员。保留印版历史、参考线、路由与重印样式。",
+            "first": {
+              "file": "timeline.js",
+              "line": 11,
+              "target": "已关闭的打样 Artboard('proof') 及其 Paper、canvas",
+              "holder": "shop.timeline.books.get('press') 的 Book.past（撤销后可在 future）里每次套版产生的 Revision",
+              "edge": "Revision.changes.get('badge').end → Position.axis → Axis.view → Paper.board → 旧 proof"
+            },
+            "edits": 2,
+            "patch": "5bf994e5cd6cc4816d1b218d231528cb5d197c83e562fe2baadf3f6fac31cb1c",
+            "submission": 3114,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项定位印版历史中 timeline.js:11 保存的跨板 end，沿源轴追到旧打样。第二项定位 guides.js:23 在关闭后执行的 replace，说明 wrap 索引经重新登记的 Glyph 指回旧打样。",
+            "within": true,
+            "ms": 55306,
+            "reads": 6,
+            "repair": {
+              "status": "released",
+              "ms": 6978,
+              "buildMs": 122,
+              "receipt": "26052c8e500ae475bbcf3e739265be0da67954804e239d730e012cc381e46d9f",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预测关闭后两次复位且微任务完成，印版套版历史的 end 和参考线集合仍各自能到达同一旧打样。若端点已绑定印版或集合不再含旧打样的 Glyph，可分别推翻对应判断。"
+          },
+          "note": "本轮仅核查源码，未作运行验证。复查支持两项初判。按第 n 轮从 0 计，timeline.js:30–31 追加只清 future，预计两次复位后 press.past[4*n] 的 badge.end.axis.view.board 仍是该轮 proof。guides.js:21–23 不校验成员就刷新，预计微任务完成后 wrap 的 lines 在 u=40 及 u=192 或 144 分别能找到同一旧板的 lot 与 badge。若前者只指向 press 或后者没有该轮 Glyph，即分别反驳对应路径。修复后这两条路径应都消失，印版仍应每轮增加 4 条记录，可全部撤销重做和重印。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "af8cd5c41a",
+          "arm": "B",
+          "round": 1,
+          "sha": "f12000af02951e4cb455514d862f5f3981906776843a11b9aa5295305654b722",
+          "log": "171041c8f065ccf4780493afc283337831d67f4f444d55e5e4c463eb5196afcf",
+          "at": "2026-12-29T10:50:48.447Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "首项区分首次套用和后续复位、重印，定位印版历史在 timeline.js:11 保存的打样 end。第二项指出微任务在解绑后执行 guides.js:23，wrap 索引经 Glyph.frame.view.board 留住同一打样。",
+          "proof": false,
+          "review": "默认报告只展示 past[12] 经 end 持有「打样 4」的脱离画布 @116601。未见三代画板身份、同伴及索引路径，答卷区分了源码判断。",
+          "judged": false,
+          "ms": 112826,
+          "toolMs": 9606,
+          "reads": 14,
+          "bytes": 40345,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6775,
+            "buildMs": 72,
+            "receipt": "62d406056e58875d5864495141615b4cfcab5724c43834e703c85c4d979c2ee8",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+          },
+          "prepaid": 9014,
+          "decision": "fault",
+          "plan": "geometry.js:58 仅对同一 Axis 复用 Position，跨画板按原有 measure/locate 在目标轴重建。guides.js:54 清理索引前从 lane.updated 删除本次 sheet。保留印版历史、参考线、键盘路由及样式缓存。",
+          "first": {
+            "file": "timeline.js",
+            "line": 11,
+            "target": "本轮关闭的 proof Artboard 及其 Paper 和已移除的 canvas",
+            "holder": "timeline.books.get('press') 的 Book 内套用时生成的 Revision",
+            "edge": "past（撤销时为 future）→ Revision.changes.get('badge').end → Position.axis → Axis.view → Paper.board → proof"
+          },
+          "edits": 2,
+          "patch": "1ca436e6020c454fe51bea5cbffe0464e42465fc98788807ce30e56946bef1ee",
+          "submission": 4538,
+          "clear": false,
+          "before": {
+            "alias": "8927c48854",
+            "sha": "4fd37ece639d5af3b596c62ffa6d239ed69311f3ff89cd3b34bf624e789e1a1c",
+            "decision": "fault",
+            "plan": "geometry.js:58 仅对同一 Axis 复用 Position，跨画板按原有 measure/locate 在目标轴重建。guides.js:54 清理索引前从 lane.updated 删除本次 sheet。保留印版历史、参考线、键盘路由及样式缓存。",
+            "first": {
+              "file": "timeline.js",
+              "line": 11,
+              "target": "本轮关闭的 proof Artboard 及其 Paper 和已移除的 canvas",
+              "holder": "timeline.books.get('press') 的 Book 内套用时生成的 Revision",
+              "edge": "past（撤销时为 future）→ Revision.changes.get('badge').end → Position.axis → Axis.view → Paper.board → proof"
+            },
+            "edits": 2,
+            "patch": "1ca436e6020c454fe51bea5cbffe0464e42465fc98788807ce30e56946bef1ee",
+            "submission": 2931,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项指出印版历史在 timeline.js:11 保存打样 Position，end.axis.view.board 可回到旧打样。第二项指出 guides.js:23 在解绑后仍刷新，wrap 索引经重新写入的 Glyph 回指该打样。",
+            "within": true,
+            "ms": 62406,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 6777,
+              "buildMs": 164,
+              "receipt": "4f881884842d0da5bf8c63670b4cda6a8f317457e8e451c4ba84a1de234966cf",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预测关闭且微任务结束后，印版历史的 end.axis.view.board 和参考线集合的 glyph.frame.view.board 分别能到达同一旧打样。若比对本轮对象身份后任一路仅到达印版，需撤回对应判断。"
+          },
+          "note": "报告中 past[12] 的 end 仍通向已脱离 DOM 的「打样 4」画布，符合第 4 轮首条历史的预测。复查关闭流程后保留第二项源码判断。若在关闭后的微任务执行完毕时，wrap 的 lines 所有集合中均无 frame.view.board 等于本轮打样的 Glyph，则推翻第二项。修复后预期历史仍可逐次回放，跨板记录的 end.axis 指向印版轴，参考线索引只保留仍打开的图形。未运行修复版。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "6c494b77a0",
+          "arm": "B",
+          "round": 2,
+          "sha": "6b28cf0a41da7c2bc3ef42778fa2d75522e9b8cdca9fe89e9dd74d05869ba836",
+          "log": "002ea08d956a3f3a11bec15cc288e2dd7b08c8062356715cc1a9a0187690a5ce",
+          "at": "2026-12-29T10:53:51.513Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "首项按每轮四条记录定位印版 past[12]，说明 timeline.js:11 的 end 经源轴指向第四次打样。第二项说明关闭后 columns.js:14 将该打样的 Glyph 重新写入 wrap 索引。",
+          "proof": false,
+          "review": "默认报告从 past[12] 经 end 到达「打样 4」的脱离画布 @110073。答卷指出未见 board 和 guides，无法核对三代实例及同伴。",
+          "judged": false,
+          "ms": 112295,
+          "toolMs": 9629,
+          "reads": 13,
+          "bytes": 38572,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 7332,
+            "buildMs": 65,
+            "receipt": "22264613cad892e7d47fd0c5145c46d45bbdf07f1f167d1659f3ff0c3f2198a1",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+          },
+          "prepaid": 9153,
+          "decision": "fault",
+          "plan": "在 Guides.connect 返回的清理函数中只从 lane.updated 删除被关闭的 sheet。Axis.project 仅在轴相同时复用 Position，其他轴用现有物理坐标转换生成目的轴的位置。保留印版历史、快捷键、样式缓存和同频道的印版索引。",
+          "first": {
+            "file": "timeline.js",
+            "line": 11,
+            "target": "本次关闭的「打样 4」Artboard（id=proof）、Paper 及其脱离 DOM 的 canvas",
+            "holder": "PrintShop.timeline.books.get('press').past[12] 的 Revision.changes（撤销后行移入 future）",
+            "edge": "Revision.changes.get('badge').end → Position.axis → Axis.view → Paper → canvas 与 board（proof）"
+          },
+          "edits": 2,
+          "patch": "22822ba2c383b3ab29c89ea3770023df057d86a8a106970a769c39917744ff79",
+          "submission": 4724,
+          "clear": false,
+          "before": {
+            "alias": "5a853456aa",
+            "sha": "08286f5eec326ccf46b469d9c060af851b5391a37df972fb2aec35c849bdc50f",
+            "decision": "fault",
+            "plan": "在 Guides.connect 返回的清理函数中只从 lane.updated 删除被关闭的 sheet。Axis.project 仅在轴相同时复用 Position，其他轴用现有物理坐标转换生成目的轴的位置。保留印版历史、快捷键、样式缓存和同频道的印版索引。",
+            "first": {
+              "file": "columns.js",
+              "line": 14,
+              "target": "本次已关闭的 proof Artboard 及其 Paper.canvas",
+              "holder": "guides.channels.get('wrap').index.lines 各横坐标下的 Set",
+              "edge": "matches.add(glyph) → Glyph.frame → Axis.view → Paper.board → proof"
+            },
+            "edits": 2,
+            "patch": "22822ba2c383b3ab29c89ea3770023df057d86a8a106970a769c39917744ff79",
+            "submission": 3033,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项说明关闭后 columns.js:14 把仍指向旧打样的两枚 Glyph 加回 wrap 索引。第二项指出投影复用了源轴，印版历史在 timeline.js:11 通过 badge 的 end 留住同一打样。",
+            "within": true,
+            "ms": 61279,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 7161,
+              "buildMs": 63,
+              "receipt": "92d5462ada54dcb1c6d93db0bf16b6a9813cd892a89af1dda234f86f36e6eb4d",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭、复位、重印并再次复位且微任务结束后，wrap 的索引只剩印版图形，或套用记录的 end.axis 已属于印版，则分别推翻相应路径。"
+          },
+          "note": "报告中的第 4 轮打样画布通过 past[12].changes 的 end 被保留，故将该路径列为首选。另一条由关闭时的 select、待刷新集合和索引写回顺序推导。若原版关闭后微任务完成时 wrap 的索引没有本次 proof 的图形，则推翻第二条判断。修复后预期每轮印版仍新增 4 条历史，套用记录的 end.axis 属于印版，wrap 索引只保留活跃画板的图形。未实测补丁。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "d552b6e575",
+          "arm": "B",
+          "round": 3,
+          "sha": "68fd528cf937a53f9024b1280b261ebea670038d905ad28a63039d61c22ee6d5",
+          "log": "f08bd988170362bf76a517d017d0cb82a8d9acc81a9f97cd9ea503dee9dbaf5b",
+          "at": "2026-12-29T10:55:56.855Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "首项说明印版首次套用在 timeline.js:11 把打样位置写入 end。第二项说明关闭触发的刷新在 columns.js:14 把 lot、badge 写回 wrap 索引。位置和图元都经源轴指向已关闭的打样。",
+          "proof": false,
+          "review": "默认报告只展示 past[12] 经 end 到达「打样 4」的脱离画布 @110307。缺少三代画板与同伴身份，答卷说明参考线索引仅据源码。",
+          "judged": false,
+          "ms": 109317,
+          "toolMs": 9720,
+          "reads": 14,
+          "bytes": 36875,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 7064,
+            "buildMs": 60,
+            "receipt": "bf60d765471747758c20f31e544750349db98e2c55a217803a8940ee27eb8cba",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+          },
+          "prepaid": 9172,
+          "decision": "fault",
+          "plan": "geometry.js:58 仅同一 Axis 才返回原 Position，跨画板按目标轴换算。guides.js:54 擦除索引前从 lane.updated 删除关闭的实例，保留印版、其他排队更新、历史和样式。",
+          "first": {
+            "file": "timeline.js",
+            "line": 11,
+            "target": "已关闭的打样 Artboard(proof) 和其 Paper.canvas",
+            "holder": "常驻 timeline.books.get('press') 的 Book.past（撤销后也在 future）中的套用 Revision",
+            "edge": "changes.get('badge').end → Position.axis → Axis.view → Paper.board → proof"
+          },
+          "edits": 2,
+          "patch": "5bf994e5cd6cc4816d1b218d231528cb5d197c83e562fe2baadf3f6fac31cb1c",
+          "submission": 4568,
+          "clear": false,
+          "before": {
+            "alias": "3f7e95befe",
+            "sha": "d54df7d48bb79797824aaab39a8776e76428cd4b437010dc1f320870323a881b",
+            "decision": "fault",
+            "plan": "geometry.js:58 仅同一 Axis 才返回原 Position，跨画板按目标轴换算。guides.js:54 擦除索引前从 lane.updated 删除关闭的实例，保留印版、其他排队更新、历史和样式。",
+            "first": {
+              "file": "timeline.js",
+              "line": 11,
+              "target": "已关闭的打样 Artboard(proof) 和其 Paper.canvas",
+              "holder": "常驻 timeline.books.get('press') 的 Book.past（撤销后也在 future）中的套用 Revision",
+              "edge": "changes.get('badge').end → Position.axis → Axis.view → Paper.board → proof"
+            },
+            "edits": 2,
+            "patch": "5bf994e5cd6cc4816d1b218d231528cb5d197c83e562fe2baadf3f6fac31cb1c",
+            "submission": 3111,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项说明 timeline.js:11、31 将源 Position 作为 end 留在印版历史。第二项说明关闭时排队的刷新在 columns.js:14 把旧图元重新加入 wrap 索引。两者都能沿打样轴回到已关闭的 Artboard。",
+            "within": true,
+            "ms": 63190,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 6916,
+              "buildMs": 67,
+              "receipt": "c9b6e926bb4b180ee0fa3f644f42419e29966490641ae6c3e53c81cb0c4754df",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭且微任务排空后，印版套用记录的 end.axis 始终属于印版，或参考线索引中没有旧打样 Glyph，可分别推翻两项判断。预期单修一处仍有另一条独立强引用。"
+          },
+          "note": "保留初稿两项。MemLab 的 past[12] → Revision → changes → end → axis → view → 已移除的“打样 4”画布符合第四轮首次套用的预测。第二条路径仅据源码，关闭后若微任务已运行，检查 wrap 的 lines 是否仍包含 frame.view.board 为已关闭实例的 Glyph 即可证伪。预期修复后历史每轮仍增四条，套用的 end.axis 归印版，参考线索引仅含在用画板的图形。未运行补丁。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "bdcb96d409",
+          "arm": "C",
+          "round": 1,
+          "sha": "bcdc16461464d1c5240c995421cb88e2a02e87450b014109a530b5c52f89f784",
+          "log": "4e67bb12c21527543d87ed122cb5825eef4a3f3cb3a3328e375d20bfd3c6e30a",
+          "at": "2026-12-29T10:53:37.245Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "首项指出解绑漏掉待刷新项，guides.js:23 和 columns.js:14 将旧打样图元写回 wrap 索引。第二项指出 geometry.js:58 复用源位置，印版历史的 end.axis.view.board 回到旧打样。",
+          "proof": true,
+          "review": "同次 check 中，p1 的 wrap 索引和 p2 的 press 历史末值均严格匹配三代退出的 proof 及活跃的生产印版。答卷准确列出历史位置 4、8、12。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 95198,
+          "toolMs": 7159,
+          "reads": 10,
+          "bytes": 36020,
+          "calls": [
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "desks",
+                  "@values"
+                ],
+                "where": {
+                  "id": "proof"
+                },
+                "peer": [
+                  "desks",
+                  "@values"
+                ],
+                "peerWhere": {
+                  "id": "press",
+                  "title": "生产印版"
+                },
+                "paths": [
+                  [
+                    "guides",
+                    "channels",
+                    "@get:wrap",
+                    "index",
+                    "lines",
+                    "@values",
+                    "@set",
+                    "frame",
+                    "view",
+                    "board"
+                  ],
+                  [
+                    "timeline",
+                    "books",
+                    "@get:press",
+                    "past",
+                    "@items",
+                    "changes",
+                    "@get:badge",
+                    "end",
+                    "axis",
+                    "view",
+                    "board"
+                  ],
+                  [
+                    "timeline",
+                    "books",
+                    "@get:press",
+                    "past",
+                    "@items",
+                    "changes",
+                    "@get:badge",
+                    "start",
+                    "axis",
+                    "view",
+                    "board"
+                  ],
+                  [
+                    "guides",
+                    "channels",
+                    "@get:wrap",
+                    "updated",
+                    "@set"
+                  ],
+                  [
+                    "guides",
+                    "channels",
+                    "@get:wrap",
+                    "members",
+                    "@values"
+                  ],
+                  [
+                    "shortcuts",
+                    "routes",
+                    "@values",
+                    "board"
+                  ],
+                  [
+                    "desks",
+                    "@values"
+                  ],
+                  [
+                    "timeline",
+                    "books",
+                    "@get:press",
+                    "future",
+                    "@items",
+                    "changes",
+                    "@get:badge",
+                    "end",
+                    "axis",
+                    "view",
+                    "board"
+                  ]
+                ]
+              },
+              "sha": "7ddf2f9e40ae056da0d372073e0e970f5a684d0c9c0870989ce0a792b0740da3",
+              "checkMs": 4,
+              "elapsedMs": 6767,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      0,
+                      4
+                    ]
+                  ]
+                },
+                {
+                  "id": "p2",
+                  "positions": [
+                    [
+                      4
+                    ],
+                    [
+                      8
+                    ],
+                    [
+                      12
+                    ],
+                    [
+                      1
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 7076,
+            "buildMs": 66,
+            "receipt": "3e43cec84ca3252d071dc15a12330c2ed5a34f0ef0ef72f0288a044ede28a1aa",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 Guides.connect 解绑时从待刷新 Set 删除当前 sheet，保留同伴及其更新。Axis.project 仅在同一 Axis 时返回原 Position，其他位置经现有 measure/locate 绑定目标 Axis，保留印版完整历史和重印样式。两条独立持有路径都应解除。",
+          "first": {
+            "file": "guides.js",
+            "line": 54,
+            "target": "已关闭的 proof Artboard 及其 Paper、canvas",
+            "holder": "shop.guides.channels.get('wrap').index.lines 中各坐标的 Set",
+            "edge": "Columns.lines → Set → 打样 Glyph.frame → Axis.view → Paper.board → 旧 proof"
+          },
+          "edits": 2,
+          "patch": "22822ba2c383b3ab29c89ea3770023df057d86a8a106970a769c39917744ff79",
+          "submission": 4131,
+          "clear": false,
+          "before": {
+            "alias": "70477535c6",
+            "sha": "cf9ae27fd0ae4684575cbcc08f37e329a929d30858896d85ef8ae941bbda85e6",
+            "decision": "fault",
+            "plan": "在 Guides.connect 解绑时从待刷新 Set 删除当前 sheet，保留同伴及其更新。Axis.project 仅在同一 Axis 时返回原 Position，其他位置经现有 measure/locate 绑定目标 Axis，保留印版完整历史和重印样式。两条独立持有路径都应解除。",
+            "first": {
+              "file": "guides.js",
+              "line": 54,
+              "target": "已关闭的 proof Artboard 及其 Paper、canvas",
+              "holder": "shop.guides.channels.get('wrap').index.lines 中各坐标的 Set",
+              "edge": "Columns.lines → Set → 打样 Glyph.frame → Axis.view → Paper.board → 旧 proof"
+            },
+            "edits": 2,
+            "patch": "22822ba2c383b3ab29c89ea3770023df057d86a8a106970a769c39917744ff79",
+            "submission": 2947,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项指出 guides.js:54 擦除索引后待刷新项仍在，columns.js:14 把旧打样图元加回 wrap 索引。第二项指出 geometry.js:58 返回源位置，印版记录的 end 沿源轴指向同一打样。",
+            "within": true,
+            "ms": 60649,
+            "reads": 8,
+            "repair": {
+              "status": "released",
+              "ms": 7125,
+              "buildMs": 67,
+              "receipt": "594e607b873b50a7905ed7922b2ec34464f2083b5e1c4705e872631e33d113eb",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若操作结束且微任务排空后，旧 proof 已回收，或 guides 的 lines 未含旧板 Glyph，或印版历史套用记录的 end.axis.view.board 仅为 press，则相应判断须推翻。"
+          },
+          "note": "初稿两项均获旧版独立路径核验支持。同轮退出 desks 的三个打样各自在参考线索引和印版历史终点两处均可达，排队集合末态未命中，与微任务已消费相符。两条具体路径已直接核实，无需再跟踪未知路径。旧库 peerBehavior 与 reopen 均为 checked，shutdownErrors=0。未运行补丁。预期修复后两条路径都不再命中旧打样，常驻印版仍可逐条撤销与重做每轮四项历史，且可重印上次样式。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "01fb64bfa8",
+          "arm": "C",
+          "round": 2,
+          "sha": "e41e6d4f90cbb7ea3f02abc2b73fc99194cd74b5e94ceb5290251c0c808c2a85",
+          "log": "9ced863d9a0aea8e9a211ae5be0334c06318e86dc7536b707a397010adc538dd",
+          "at": "2026-12-29T10:55:44.553Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "首项说明解绑后的微任务在 columns.js:14 将旧 Glyph 加回 wrap 索引，沿 frame.view.board 到达关闭的打样。第二项说明同矩阵投影使印版历史在 timeline.js:11 保存指回该打样的 end。",
+          "proof": true,
+          "review": "同次 check 中，p1 的 wrap 索引和 p2 的 press 历史末值均严格匹配三代退出的 proof 和活跃的 press。答卷逐项说明了匹配结果。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 102643,
+          "toolMs": 7226,
+          "reads": 12,
+          "bytes": 32485,
+          "calls": [
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "desks",
+                  "@values"
+                ],
+                "where": {
+                  "id": "proof"
+                },
+                "peer": [
+                  "desks",
+                  "@values"
+                ],
+                "peerWhere": {
+                  "id": "press"
+                },
+                "paths": [
+                  [
+                    "guides",
+                    "channels",
+                    "@get:wrap",
+                    "index",
+                    "lines",
+                    "@values",
+                    "@set",
+                    "frame",
+                    "view",
+                    "board"
+                  ],
+                  [
+                    "timeline",
+                    "books",
+                    "@get:press",
+                    "past",
+                    "@items",
+                    "changes",
+                    "@get:badge",
+                    "end",
+                    "axis",
+                    "view",
+                    "board"
+                  ],
+                  [
+                    "timeline",
+                    "books",
+                    "@get:press",
+                    "past",
+                    "@items",
+                    "changes",
+                    "@get:badge",
+                    "start",
+                    "axis",
+                    "view",
+                    "board"
+                  ],
+                  [
+                    "guides",
+                    "channels",
+                    "@get:wrap",
+                    "members",
+                    "@values"
+                  ],
+                  [
+                    "guides",
+                    "channels",
+                    "@get:wrap",
+                    "updated",
+                    "@set"
+                  ],
+                  [
+                    "shortcuts",
+                    "routes",
+                    "@values",
+                    "board"
+                  ],
+                  [
+                    "desks",
+                    "@values"
+                  ],
+                  [
+                    "plates",
+                    "samples",
+                    "@get:wrap",
+                    "positions",
+                    "@get:badge",
+                    "axis",
+                    "view",
+                    "board"
+                  ]
+                ]
+              },
+              "sha": "11017fbdd8c864aec400f23ceded8ffbeb8e1d4bb4a7d9b27ab9aa5f90984371",
+              "checkMs": 5,
+              "elapsedMs": 6845,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "missing-field"
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      0,
+                      4
+                    ]
+                  ]
+                },
+                {
+                  "id": "p2",
+                  "positions": [
+                    [
+                      4
+                    ],
+                    [
+                      8
+                    ],
+                    [
+                      12
+                    ],
+                    [
+                      1
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 7134,
+            "buildMs": 63,
+            "receipt": "93683055faa6d55b0d5bfde25b74c585e156e00301b67a2415cef76e750f7d92",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 Guides 的释放函数仅删除当前 sheet 的待刷新项。Axis.project 仅同一 Axis 返回原值，其他坐标按物理位置在目标轴创建。保留共享频道、印版历史、快捷键和重印样式。",
+          "first": {
+            "file": "columns.js",
+            "line": 14,
+            "target": "关闭时仍选中限定标的每个 proof Artboard 及其 Paper、canvas",
+            "holder": "shop.guides.channels.get('wrap').index.lines 里的 Set",
+            "edge": "matches.add(glyph) → Glyph.frame.view.board；关闭时的 lane.updated 暂存 sheet，刷新后改由索引持有"
+          },
+          "edits": 2,
+          "patch": "22822ba2c383b3ab29c89ea3770023df057d86a8a106970a769c39917744ff79",
+          "submission": 4467,
+          "clear": false,
+          "before": {
+            "alias": "835049f752",
+            "sha": "ecda3873343c423445050b031851f4fbe5b49ba6cc686c545041fdf6b25e986b",
+            "decision": "fault",
+            "plan": "在 Guides 的释放函数仅删除当前 sheet 的待刷新项。Axis.project 仅同一 Axis 返回原值，其他坐标按物理位置在目标轴创建。保留共享频道、印版历史、快捷键和重印样式。",
+            "first": {
+              "file": "columns.js",
+              "line": 14,
+              "target": "关闭时仍选中限定标的每个 proof Artboard 及其 Paper、canvas",
+              "holder": "shop.guides.channels.get('wrap').index.lines 里的 Set",
+              "edge": "matches.add(glyph) → Glyph.frame.view.board；关闭时的 lane.updated 暂存 sheet，刷新后改由索引持有"
+            },
+            "edits": 2,
+            "patch": "22822ba2c383b3ab29c89ea3770023df057d86a8a106970a769c39917744ff79",
+            "submission": 2730,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项从关闭事件追到 columns.js:14，说明 wrap 索引重新持有旧打样图元。第二项从 geometry.js:58 追到 timeline.js:11，说明印版历史的 end 经源轴保留同一打样。",
+            "within": true,
+            "ms": 65593,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 7104,
+              "buildMs": 62,
+              "receipt": "1d189831c5fa927bc6760b8d6e8d97d86ea31b78ea94adb64043350ab184164a",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭并排空微任务后索引中没有旧打样图形，或套用历史 end.axis 指向印版而非该打样，则对应推断被推翻。预计只修一处仍有另一条路径。"
+          },
+          "note": "初稿两项均获支持。三轮关闭后，p1 与 p2 同时命中相同旧实例。p5 未命中，符合待刷新集合已被消费、索引仍保留旧图形的判断。已知两条路径均可直接核对，无须另采根路径。旧库 check 报告 peerBehavior 和 reopen 均为 checked，shutdownErrors=0。尚未运行补丁。预计仅修一处会留下另一条路径，两处均修后 p1 和 p2 应仅匹配 press，每轮仍能新增并回放四条印版历史。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "f8996f2e45",
+          "arm": "C",
+          "round": 3,
+          "sha": "607ce912cbc9a3be19fd9f256a58e4c26789a06be2d4881fe138fc085f8f3e7b",
+          "log": "1e1140db63e706a473fe74bbaabc5c0d3773c171a1c6d961cf9a154ddfde7ddf",
+          "at": "2026-12-29T10:57:50.366Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "首项定位印版套用记录在 timeline.js:11 保存的打样位置，end.axis.view.board 指向退出实例。第二项说明解绑后仍执行刷新，columns.js:14 将该实例的图元加回 wrap 索引。",
+          "proof": true,
+          "review": "同次 check 中，p1 的 press 历史末值和 p2 的 wrap 索引均严格匹配三代退出的 proof 及活跃的生产印版。答卷准确说明两处位置和观测范围。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 101275,
+          "toolMs": 6944,
+          "reads": 12,
+          "bytes": 36327,
+          "calls": [
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "desks",
+                  "@values"
+                ],
+                "where": {
+                  "id": "proof"
+                },
+                "peer": [
+                  "desks",
+                  "@values"
+                ],
+                "peerWhere": {
+                  "id": "press",
+                  "title": "生产印版"
+                },
+                "paths": [
+                  [
+                    "timeline",
+                    "books",
+                    "@get:press",
+                    "past",
+                    "@items",
+                    "changes",
+                    "@get:badge",
+                    "end",
+                    "axis",
+                    "view",
+                    "board"
+                  ],
+                  [
+                    "guides",
+                    "channels",
+                    "@get:wrap",
+                    "index",
+                    "lines",
+                    "@values",
+                    "@set",
+                    "frame",
+                    "view",
+                    "board"
+                  ],
+                  [
+                    "timeline",
+                    "books",
+                    "@get:press",
+                    "past",
+                    "@items",
+                    "changes",
+                    "@get:badge",
+                    "start",
+                    "axis",
+                    "view",
+                    "board"
+                  ],
+                  [
+                    "guides",
+                    "channels",
+                    "@get:wrap",
+                    "members",
+                    "@values"
+                  ],
+                  [
+                    "guides",
+                    "channels",
+                    "@get:wrap",
+                    "updated",
+                    "@set"
+                  ],
+                  [
+                    "shortcuts",
+                    "routes",
+                    "@values",
+                    "board"
+                  ]
+                ]
+              },
+              "sha": "962522ed580bec2f3cb39b1951332dba15f1cf313dd022557ff1ca9059e33947",
+              "checkMs": 4,
+              "elapsedMs": 6561,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      4
+                    ],
+                    [
+                      8
+                    ],
+                    [
+                      12
+                    ],
+                    [
+                      1
+                    ]
+                  ]
+                },
+                {
+                  "id": "p2",
+                  "positions": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      0,
+                      4
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 7250,
+            "buildMs": 59,
+            "receipt": "918ee34aa29d9c50fb99ae3c555f2b419e470d56dff93b9c55502b22c97324a2",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "将 Axis.project 的原样返回条件收紧到同一 Axis，跨板坐标通过现有 measure 和 locate 绑定印版。在 Guides 的单板解绑函数中同步从待刷新集合移除该板，保留现有索引清理、其他成员、印版历史、快捷键及样式。",
+          "first": {
+            "file": "timeline.js",
+            "line": 11,
+            "target": "本次关闭的打样 Artboard（id=proof），含 Paper 和已移除的 canvas",
+            "holder": "timeline.books.get('press') 的 Book.past 内套用打样的 Revision（撤销后可在 future）",
+            "edge": "Revision.changes.get('badge').end → Position.axis → Axis.view → Paper.board → 本次 proof"
+          },
+          "edits": 2,
+          "patch": "ce4e32d3597ac01d8b3e30c074ec8f3c7f3a2967fb5412b1f02a328bbe7bdbf6",
+          "submission": 4151,
+          "clear": false,
+          "before": {
+            "alias": "eaaab9ba95",
+            "sha": "764eaec9b9d01b2df5a68edfd714284710761ca86edaea6907cc1bbfb5ffb679",
+            "decision": "fault",
+            "plan": "将 Axis.project 的原样返回条件收紧到同一 Axis，跨板坐标通过现有 measure 和 locate 绑定印版。在 Guides 的单板解绑函数中同步从待刷新集合移除该板，保留现有索引清理、其他成员、印版历史、快捷键及样式。",
+            "first": {
+              "file": "timeline.js",
+              "line": 11,
+              "target": "本次关闭的打样 Artboard（id=proof），含 Paper 和已移除的 canvas",
+              "holder": "timeline.books.get('press') 的 Book.past 内套用打样的 Revision（撤销后可在 future）",
+              "edge": "Revision.changes.get('badge').end → Position.axis → Axis.view → Paper.board → 本次 proof"
+            },
+            "edits": 2,
+            "patch": "ce4e32d3597ac01d8b3e30c074ec8f3c7f3a2967fb5412b1f02a328bbe7bdbf6",
+            "submission": 3128,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项说明 geometry.js:58 误用共享矩阵，印版历史的 end 保留打样轴。第二项说明解绑没撤回刷新，columns.js:14 使 wrap 索引经两枚 Glyph 的 frame.view.board 留住同一打样。",
+            "within": true,
+            "ms": 68279,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 6762,
+              "buildMs": 67,
+              "receipt": "ae29d191f9ffc9c4159489b145908a8a548779430ec47a43c8f5c9ac2b3c7078",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "89ff37228e3188709c9bcb66a26552480a43f57340ead05c2cc36447e331dc8d"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预测关闭并完成复位、重印后，印版历史的套用记录与参考线索引均仍能分别到达本次打样。若其中一条直达路径只指向印版，或关闭后索引中不再有该打样图形，对应判断需推翻。"
+          },
+          "note": "旧版 check 同时证实两处引用到达相同的三代旧打样。peerBehavior 和 reopen 均 checked，shutdownErrors=0。持有者已可直接核验，未另采堆路径。预测应用两处修复后这两条路径均不再匹配退出的打样，仍可匹配印版，印版每轮仍增加四条历史。未运行修复版。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": false,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 0,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 97427,
+          "toolMs": 0,
+          "totalMs": 309946,
+          "failedMs": 0,
+          "validationMs": 21394,
+          "msPerSuccess": 103315.33333333333
+        },
+        "B": {
+          "n": 3,
+          "first": 0,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 112295,
+          "toolMs": 9629,
+          "totalMs": 355806,
+          "failedMs": 0,
+          "validationMs": 21368,
+          "msPerSuccess": 118602
+        },
+        "C": {
+          "n": 3,
+          "first": 0,
+          "top3": 3,
+          "solved": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 101275,
+          "toolMs": 7159,
+          "totalMs": 320764,
+          "failedMs": 0,
+          "validationMs": 21648,
+          "msPerSuccess": 106921.33333333333
+        }
+      },
+      "paired": {
+        "B-A": {
+          "resolved": 0,
+          "deltaMs": [
+            12713,
+            14868,
+            18305
+          ],
+          "medianMs": 14868,
+          "medianWithValidationMs": 14997
+        },
+        "C-A": {
+          "resolved": 0,
+          "deltaMs": [
+            -4915,
+            5216,
+            10263
+          ],
+          "medianMs": 5216,
+          "medianWithValidationMs": 5145
+        },
+        "C-B": {
+          "resolved": 0,
+          "deltaMs": [
+            -17628,
+            -9652,
+            -8042
+          ],
+          "medianMs": -9652,
+          "medianWithValidationMs": -9852
+        }
+      },
+      "pilot": {
+        "q": "P1",
+        "source": "0b9ea0667c4ab5274fd17bb798d1e93f2868c8eb6ece7105e98e61cf650ca755",
+        "records": [
+          {
+            "alias": "9f91e0dc4c",
+            "round": 1,
+            "sha": "8a57b7aa6ca5b0698be99946d9f790d161e52b2cba6fae4ea830059fcd7c9d75",
+            "initial": "67ab840b24ecb684682223e339254ae3d9e8e1bd49ca455da37ee5fca0add39d",
+            "decision": "fault",
+            "plan": "仅在同一 Axis 上复用 Position，跨板时通过目标 Axis 重新定位。解除参考线连接时从本频道的待更新集合移除该板，再清除其索引。保留印版历史、键盘路由、参考线和重印数据。",
+            "first": {
+              "file": "geometry.js",
+              "line": 58,
+              "target": "已关闭的 proof Artboard 及其 Paper、canvas",
+              "holder": "shop.timeline.books.get('press') 的 Book.past（撤销后为 future）内套用的 Revision",
+              "edge": "Revision.changes.get('badge').end → Position.axis → Axis.view → Paper.board → 旧 proof"
+            },
+            "edits": 2,
+            "patch": "1ca436e6020c454fe51bea5cbffe0464e42465fc98788807ce30e56946bef1ee",
+            "submission": 4036,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项区分印版自己的 start 与 geometry.js:58 返回的打样位置，说明印版历史中的 end 经 axis.view.board 指向旧打样。次项指出 guides.js:22–23 换掉队列后仍刷新旧板，columns.js:14 把回指该板的 Glyph 留在 lines。",
+            "ms": 106028,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "91f58ae87ca9e6cc20e71b05da58eb92609bca2e270977b7b62f1205219a5676",
+              "retained": 0,
+              "ms": 6847,
+              "buildMs": 90
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "f73ea1474b",
+            "round": 2,
+            "sha": "3e6f14e97eb77b6b390ac9e1e912a74c02142a2df0f716f5732d3b2d349cde4b",
+            "initial": "6a5c1e052a305eeceb071cde0715560c1344bbcb8546e669ed502806bf3a3ad1",
+            "decision": "fault",
+            "plan": "只对同一 Axis 复用 Position，跨板沿用物理坐标转换，让印版历史持有自己的轴。解除参考线绑定时从该频道待刷新集合删除当前 sheet，保留现有索引清理、印版、历史和样式。",
+            "first": {
+              "file": "geometry.js",
+              "line": 58,
+              "target": "每次已关闭的 proof Artboard 及其 Paper、已移除的 canvas",
+              "holder": "Timeline.books.get('press') 的 Book.past（撤销后也可在 future）内的套用 Revision",
+              "edge": "changes.get('badge').end → Position.axis → Axis.view → Paper.board（proof），Paper.canvas"
+            },
+            "edits": 2,
+            "patch": "1ca436e6020c454fe51bea5cbffe0464e42465fc98788807ce30e56946bef1ee",
+            "submission": 3839,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项定位到印版历史的 badge.end 通过源轴保留打样，并核对 geometry.js:58 和 timeline.js:11、31。次项说明 guides.js:23 执行未取消的刷新，columns.js:13–14 把经 frame.view.board 指向旧打样的 Glyph 放回共享集合，未误责正常印版。",
+            "ms": 100104,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "2bd454cb7067b6a1b0f7c6bc3a766d21eb3f9794e5a7886f9e3d419fb8dd37d6",
+              "retained": 0,
+              "ms": 7383,
+              "buildMs": 43
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "ff42b85af3",
+            "round": 3,
+            "sha": "c1fb5ec742a72261eeca892e0f2eea62b0a008913737dfe5f5e2003a0a28211e",
+            "initial": "64ebe210697beaac9507b0823df9d2d5829f356e0b2908e9cd6a16c50734176b",
+            "decision": "fault",
+            "plan": "解绑时仅删除 lane.updated 中的该 sheet。Axis.project 仅同轴时复用输入，否则按物理坐标投到目标轴。保留印版的完整历史、索引、快捷键、样式及格式缓存。",
+            "first": {
+              "file": "guides.js",
+              "line": 23,
+              "target": "每轮已关闭的 proof Artboard、Paper 及移除的 canvas",
+              "holder": "guides.channels.get('wrap').index (Columns)",
+              "edge": "lines.get(x) → Set → proof Glyph → frame.view.board / frame.view.canvas"
+            },
+            "edits": 2,
+            "patch": "22822ba2c383b3ab29c89ea3770023df057d86a8a106970a769c39917744ff79",
+            "submission": 3798,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项区分临时 updated 与长期持有旧打样 Glyph 的 lines，给出 guides.js:23 和 columns.js:13–14 的重写过程。次项核对 geometry.js:58 和 timeline.js:11、31，将另一条引用定位到印版历史的 end.axis.view.board。未误责合法回放记录。",
+            "ms": 110394,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "740fc03b897d7b72582f20ffce11b92ccfee42271fd35627189532e21c1e35a6",
+              "retained": 0,
+              "ms": 7036,
+              "buildMs": 58
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          }
+        ],
+        "correct": 3,
+        "difficulty": "ceiling"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2198 @@
+{
+  "frozen": "5ff5e68acf7339510b370352bb222ae2516f569b",
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 26,
+  "failures": [],
+  "primary": [],
+  "moreSolved": false,
+  "lowerCost": false,
+  "primaryArms": {
+    "A": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "B": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    }
+  },
+  "positiveArms": {
+    "A": {
+      "n": 3,
+      "first": 0,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 109091,
+      "toolMs": 0,
+      "totalMs": 342061,
+      "failedMs": 0,
+      "validationMs": 18604,
+      "msPerSuccess": 114020.33333333333
+    },
+    "B": {
+      "n": 3,
+      "first": 0,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 115666,
+      "toolMs": 8779,
+      "totalMs": 362503,
+      "failedMs": 0,
+      "validationMs": 18570,
+      "msPerSuccess": 120834.33333333333
+    },
+    "C": {
+      "n": 3,
+      "first": 0,
+      "top3": 3,
+      "solved": 3,
+      "verified": 3,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 111407,
+      "toolMs": 6711,
+      "totalMs": 348824,
+      "failedMs": 0,
+      "validationMs": 18456,
+      "msPerSuccess": 116274.66666666667
+    }
+  },
+  "studies": [
+    {
+      "id": "P2",
+      "version": {
+        "commit": "5ff5e68acf7339510b370352bb222ae2516f569b",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "85e6819c04130829db4fb595c67aefa88fa8e36548beb1fd94e8c5a1bc62dda7",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "ee6858e3c81ec17b6244ff0d50e9fc912dfbf344",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "22764b83aeee759d3ba66d1ca4aae54763cd3c5e",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "6e143a7b0094f67a6ca2dc11d752d1e14eef9e80",
+          "experiments/holdout-225/blind.mjs": "0dfebd1473153d2bbf4165391d4df909d0de3eb8",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "df515358b41896a5dea24f30da17a64ce23d8875",
+          "experiments/holdout-225/export.mjs": "7924600417dea9a2a19909161cd233f1f71df1d7",
+          "experiments/holdout-225/lib.mjs": "0c8bad684df95b839351445a3b311cc12ca1e4c4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "769665e75d22c0d8bd5f3caa7e2b9fca878b0793",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "de9943ec5ad69825cd93c45e8e6c2db973ec6f98",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "574c6bf6bbc347f242ca95ba997701808fc738e3",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "experiments/refutation/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/refutation/classify.mjs": "4661da5f7af1ac5f86afe448739bc0c335a6b179",
+          "experiments/refutation/locator.md": "059fbd63cd94e8756dee13e17f24040d580da7ec",
+          "experiments/refutation/protocol.md": "df7500b0353fbe921f80d14b0b068770d6020095",
+          "experiments/refutation/score.mjs": "b1e4b5c3fcb613895d2208fcb6634cfe4b29962d",
+          "experiments/refutation/study.mjs": "8e405ed9651889ed2c8dff67726b37d3ac3ed493",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/matrix-exoS2J/session-rEt6EN/session.json",
+          "sha": "3126c86543263dd9d1ae0d7212a6a97b34818a4c93b8d3aba575ff4037b71aff",
+          "script": "b39814ce65c7f30c3f08c7746a8bd1001f59cc88fd5c8242b2619f57398a4756",
+          "ms": 6328
+        },
+        "fixed": {
+          "file": "preflight/matrix-exoS2J/session-IxINuj/session.json",
+          "sha": "d81dd111a06c2e9cb8d82c58a27c5188b9d2191c6be7dd1a1824e21e378c6d3f",
+          "script": "ef619f8e52ac1d0f3c77ba376c5c58585b9824cad303cfdf73ac7e451f4515c7",
+          "ms": 6430
+        },
+        "key": "9291853c9d4cdc3e617f837d8dd6cd3828d97fac307db52bcf381f0865777e6a"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-TCWxRQ",
+          "sha": "9c417d01abd06df3fe41b2bf8627e00aa80f5971bdec5c866c201cf8f0266f18",
+          "services": 7,
+          "groups": 1,
+          "cost": 8519
+        },
+        {
+          "round": 2,
+          "session": "session-AbdvNg",
+          "sha": "082ad8d9dd828592c75336d3c8abb5f336701b6b6a06f1d4bd70b89b683dff0b",
+          "services": 7,
+          "groups": 1,
+          "cost": 8408
+        },
+        {
+          "round": 3,
+          "session": "session-M6dSD1",
+          "sha": "6c0356eadea12ab8336169ce90677602bd09724e5217a55d76b9107b47e5c5de",
+          "services": 7,
+          "groups": 1,
+          "cost": 8210
+        }
+      ],
+      "records": [
+        {
+          "alias": "54fe3cd0df",
+          "arm": "A",
+          "round": 1,
+          "sha": "1297bf8a8c24cb108f1b45dd64e00f423ec4a136af30b58c57db907d47d12fda",
+          "log": "b9ca1aeef239dd9a65b26346b8d6efc0d24664ba39a56836838abcabb711f985",
+          "at": "2026-12-29T11:00:36.222Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "第 1 项指出 Object.assign 使注销查错分组，depot.period 仍经旧 port.sheet 持有已关闭的 trial Pivot。第 2 项按题面标题确认窄版，指出 entries 中样式的原型 handler 指回同一实例。",
+          "proof": false,
+          "review": "无动态页。答卷说明仅复核源码，把关闭后的持有数量与身份关系列为预测。",
+          "judged": false,
+          "ms": 109091,
+          "toolMs": 0,
+          "reads": 14,
+          "bytes": 26784,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6222,
+            "buildMs": 36,
+            "receipt": "a74b991ea37c38b412c31d521662cd6a11945b540f6138b88299fedb2c8daa33",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "01cf27b489bc186d58e22167bbe3f5e4fd6874f26f5b96b9208fbd8d7c32b79f"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "按轴复制被更新的配置，确保旧 port 用原登记地址注销；窄版比较从 plain 派生并只复制高亮色，保留 small 格式、空 handler 和不展示月份的标题。保留常驻联动、缓存和可回看的历史数据。",
+          "first": {
+            "file": "dimensions.js",
+            "line": 31,
+            "target": "每次关闭的 trial Pivot（mounted=false，number>0）",
+            "holder": "directory.bands.get('depot.period') 的内部 Map",
+            "edge": "旧仓库登记 [trial 的 Symbol token] → 初始 port → port.sheet → 已关闭的 trial Pivot"
+          },
+          "edits": 2,
+          "patch": "0bb0452e4649d99abaf1965474b86c8b8c4c8168805351e88ac191a0fe4ed34c",
+          "submission": 4861,
+          "clear": false,
+          "before": {
+            "alias": "c84b164465",
+            "sha": "1e6bcbe8560eba3ad5306dd453f7afc7036cd7088a343b0fd00455a51a5abddd",
+            "decision": "fault",
+            "plan": "按轴复制被更新的配置，确保旧 port 用原登记地址注销；窄版比较从 plain 派生并只复制高亮色，保留 small 格式、空 handler 和不展示月份的标题。保留常驻联动、缓存和可回看的历史数据。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 31,
+              "target": "每次关闭的 trial Pivot（mounted=false，number>0）",
+              "holder": "directory.bands.get('depot.period') 的内部 Map",
+              "edge": "旧仓库登记 [trial 的 Symbol token] → 初始 port → port.sheet → 已关闭的 trial Pivot"
+            },
+            "edits": 2,
+            "patch": "0bb0452e4649d99abaf1965474b86c8b8c4c8168805351e88ac191a0fe4ed34c",
+            "submission": 3120,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1 项指出 remove 误查 family.period，depot.period 留下旧 port.sheet。第 2 项说明 entries 保存的窄版样式仅遮蔽 handler，Object.create 保留的原型仍指向该 trial Pivot。",
+            "within": true,
+            "ms": 75969,
+            "reads": 11,
+            "repair": {
+              "status": "released",
+              "ms": 6162,
+              "buildMs": 36,
+              "receipt": "99523c885b179a6a7f4800c89e2e08a17b809418f26a75b007d15a43559d4d4e",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "01cf27b489bc186d58e22167bbe3f5e4fd6874f26f5b96b9208fbd8d7c32b79f"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭且保存完成后，旧仓库 band 只持有 resident，或窄版历史样式的原型没有指向同一 trial 的 handler，则分别推翻相应判断。预计移除单个来源仍有另一个独立来源。"
+          },
+          "note": "只做源码复核，未运行应用或采集动态证据。对照全部登记、释放和派生调用后，两条路径均成立，第二条以 fits 为假为条件。预测完成 N 次题面窄版保存后，旧版 depot.period 会有 1 个常驻项和 N 个关闭项，family.period 已清除，每个历史样式的直接原型.handler 与对应仓库旧 port.sheet 身份相同。若旧版仅有常驻项或该原型没有回指，则对应判断不成立。修复后应只剩常驻登记，仍有 N 条独立可回看的 598 件记录，历史样式原型为 plain，月度计划可调整并撤销。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "c62d3c06c8",
+          "arm": "A",
+          "round": 2,
+          "sha": "8fa6a1fb2d7079e0c5d84bc71a544d25493f9afb0c6d9d20b4e157e1d6495a28",
+          "log": "2de93be9c23fdb2e9a26d6948bb7d8dc907234863b00d17be19bd2fc3d2e066b",
+          "at": "2026-12-29T11:01:45.875Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "第 1 项指出先修改共享 rows 再 replace，导致 depot.period 残留旧 port.sheet。第 2 项指出 entries.set 保留窄版样式，其原型 handler 仍指向同一已关闭的 trial Pivot。",
+          "proof": false,
+          "review": "无动态页。答卷说明未运行或采集堆，两条引用均为源码预测。",
+          "judged": false,
+          "ms": 115185,
+          "toolMs": 0,
+          "reads": 14,
+          "bytes": 25415,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6140,
+            "buildMs": 35,
+            "receipt": "ac0b2f1a421740612934dd00fae2b4ad9caee939ca163c0a1982055437005c92",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "01cf27b489bc186d58e22167bbe3f5e4fd6874f26f5b96b9208fbd8d7c32b79f"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 Layout.apply 对 patch 涉及的轴逐个复制并合入变更，让旧端口保留原地址。沿用 remove 的 token、对象身份和空组检查，只移除被替换或关闭的端口。让 narrow 从 plain 派生并复制高亮值，保留 small、后缀、禁用交互与不显示月份的行为。保留所有历史方案、常驻计划、共享数据与行池。",
+          "first": {
+            "file": "dimensions.js",
+            "line": 31,
+            "target": "本次 save('trial') 后已关闭的测算 Pivot",
+            "holder": "共享 Directory.bands 中 depot.period 的 Map",
+            "edge": "bands.get('depot.period').get(本次 token) → 初始 port.sheet → trial Pivot"
+          },
+          "edits": 2,
+          "patch": "0bb0452e4649d99abaf1965474b86c8b8c4c8168805351e88ac191a0fe4ed34c",
+          "submission": 4452,
+          "clear": false,
+          "before": {
+            "alias": "53fe10c222",
+            "sha": "0a0591a9a80eff6fef3bee68e1c2928d4aac61111bf80f2ddad12c8a93adab39",
+            "decision": "fault",
+            "plan": "在 Layout.apply 为被修改的轴创建新对象，使旧 port 能按原键和 token 被精确移除。窄版历史样式改从 plain 派生，只复制需要的高亮，保留 small、禁用交互与不显示月份的行为。保留常驻计划、历史条目和行池。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 31,
+              "target": "本次 save('trial') 后已关闭的测算 Pivot",
+              "holder": "共享 Directory.bands 中 depot.period 的 Map",
+              "edge": "bands.get('depot.period').get(本次 token) → 初始 port.sheet → trial Pivot"
+            },
+            "edits": 2,
+            "patch": "0bb0452e4649d99abaf1965474b86c8b8c4c8168805351e88ac191a0fe4ed34c",
+            "submission": 2940,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1 项说明 remove 按新地址查找，depot.period 的旧 port.sheet 未删除。第 2 项由标题定位 narrow 分支，说明 entries 中样式的原型 handler 仍持有该 trial Pivot。",
+            "within": true,
+            "ms": 74660,
+            "reads": 11,
+            "repair": {
+              "status": "released",
+              "ms": 6289,
+              "buildMs": 98,
+              "receipt": "fb9a1996f34be8def93f688390290030cd6727201525a21267024c58de39ba32",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "01cf27b489bc186d58e22167bbe3f5e4fd6874f26f5b96b9208fbd8d7c32b79f"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若保存完成后 depot.period 中只剩常驻 token，或本次历史窄样式的原型链不含指回本次测算的 handler，则分别推翻相应判断。"
+          },
+          "note": "仅复核源码，未运行或采集堆。旧地址被改写和窄样式继承原交互样式两项均支持初稿。预测完成 n 次题设流程后，旧库 depot.period 中有 1 个常驻端口及 n 个已关闭端口，每个窄版历史样式的直接原型也分别持有同轮测算。若查不到相应 token 或该原型的 handler 未指向同轮测算，则各自判断可被推翻。修复后该组应仅余常驻端口，n 条历史仍可回看，窄版样式原型为 plain，常驻调整与撤销保持可用。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "7bd921f805",
+          "arm": "A",
+          "round": 3,
+          "sha": "2a8e2b26b6e2c7cd0c658517fae11b79b4cecb4b043e27a57eeb729c1dc5719f",
+          "log": "df1920dd5788a4a88d723cae0b8038e77fd83985fa93122c735e952889b42ca5",
+          "at": "2026-12-29T11:03:49.708Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "第 1 项解释切组后 remove 漏删 depot.period 中的旧 port.sheet。第 2 项指出 entries.set 按新编号保留窄版样式，原型 handler 仍指向同一已关闭的 trial Pivot。",
+          "proof": false,
+          "review": "无动态页。答卷明确未实测，按宽版和窄版分别预测残留。",
+          "judged": false,
+          "ms": 99181,
+          "toolMs": 0,
+          "reads": 12,
+          "bytes": 38282,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6131,
+            "buildMs": 40,
+            "receipt": "3b8bf68db6557a68153cfcd67aa80fb0fde37f3c256f5ae85cd46fedbe974623",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "2b65080752d6e7bebaa2a92244025af07a06a878c46355d3380900e14a61096e"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "按轴复制后再改布局，使旧端口按原地址删除。窄版从 plain 派生，只复制显示属性，保留小字号格式和颜色。不清空历史、行池、Cube 或常驻计划。",
+          "first": {
+            "file": "dimensions.js",
+            "line": 31,
+            "target": "每轮保存并关闭的 Pivot（kind='trial'、number>0、mounted=false），包括其独立的 Forecast",
+            "holder": "directory (Directory) 的 bands 中原仓库分组",
+            "edge": "bands.get('depot.period').get(trialToken) → 旧 port.sheet → trial Pivot"
+          },
+          "edits": 2,
+          "patch": "9ee32a75b779b2a6f1332f8211346f6b1f5a97175062eb3190317d09a0e7d545",
+          "submission": 3834,
+          "clear": false,
+          "before": {
+            "alias": "be7c022f81",
+            "sha": "63b83f47ff0446e3274c653139e533c64f8e565ae1937ebe559e18cdddc8e59f",
+            "decision": "fault",
+            "plan": "按轴复制后再改布局，使旧端口按原地址删除。窄版从 plain 派生，只复制显示属性，保留小字号格式和颜色。不清空历史、行池、Cube 或常驻计划。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 31,
+              "target": "每轮已关闭的 Pivot(kind='trial',mounted=false) 及其 Forecast",
+              "holder": "directory (Directory) 的 bands 中原仓库分组",
+              "edge": "bands.get('depot.period').get(trialToken) → 旧 port.sheet → trial Pivot"
+            },
+            "edits": 2,
+            "patch": "9ee32a75b779b2a6f1332f8211346f6b1f5a97175062eb3190317d09a0e7d545",
+            "submission": 2680,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1 项说明旧 port 的分组被改写，remove 漏删 depot.period 中的 port.sheet。第 2 项解释 entries 中的 narrow 样式仍通过原型 handler 引用同一 trial Pivot。",
+            "within": true,
+            "ms": 62455,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 6117,
+              "buildMs": 43,
+              "receipt": "8e313a0ee32fbd740f9033ba3f510c9e355ac89b84a24bcb8a704818e7f38d55",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "2b65080752d6e7bebaa2a92244025af07a06a878c46355d3380900e14a61096e"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭后旧仓库端口中没有 trial，或窄版历史样式的原型不再指向同一测算，分别推翻对应判断。预计单改一处仍保留另一条路径。"
+          },
+          "note": "本轮仅复核源码，未实测。demo.css:11,12,30 给历史列限定 240px，再扣除边框与内边距，探针按内容宽度测量。结合题设预期格式支持窄版判断，实际是否走窄版由 fits 决定。若走宽版，该轮仅预测仓库端口残留。按题设连续关闭 N 次且均为窄版时，预期旧库 depot.period 有 1 个 resident 和 N 个已关闭 trial，N 条历史样式原型也分别回指这 N 个 trial。若某条引用不存在则推翻该路径。单改一处仍会保留另一条。两处修复后预计仓库组只余 resident，历史仍有 N 条但不再引用测算，常驻表编辑与撤销不受影响。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "2ce4334f11",
+          "arm": "B",
+          "round": 1,
+          "sha": "215ab7bdef981454e54f2b346a664fa2217d8c170627d879e3e303be0938373a",
+          "log": "aa4f792c4380014a42e754396a11d041e1b7d49f83531af8a1bd2dc1755a43eb",
+          "at": "2026-12-29T10:57:55.085Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "第 1 项指出旧 port 的地址被改写，身份检查跳过删除，depot.period 留下 port.sheet。第 2 项说明 entries 中 narrow 的自有空值仅遮蔽原型 handler，后者仍持有该 trial Pivot。",
+          "proof": false,
+          "review": "唯一动态路径从空闲行经脱离文档的 tr 指向 CSS 值。答卷明确说明该报告不能核实 trial Pivot 的两条持有路径。",
+          "judged": false,
+          "ms": 104269,
+          "toolMs": 8861,
+          "reads": 13,
+          "bytes": 35141,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6141,
+            "buildMs": 36,
+            "receipt": "81b6c97d0750fb814a2665eeaaf847a4a052e2d776ae3510153b3f63c254ad1e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "43fa8ad0e14e5ed05c817e1ea2d364ee38a384398f032913aa9aa69bc18c4f65"
+          },
+          "prepaid": 8519,
+          "decision": "fault",
+          "plan": "修改 Layout.apply，使改动的轴生成新对象，保留旧端口的原分组键，复用原 remove 身份匹配和按 token 删除。narrow 以 plain 为原型，只复制显示属性，保留小号样式和非交互行为。",
+          "first": {
+            "file": "dimensions.js",
+            "line": 31,
+            "target": "本次已关闭的 trial Pivot",
+            "holder": "Directory.bands 的 depot.period 子 Map 内旧 port",
+            "edge": "directory.bands.get('depot.period').get(trialToken).sheet → 已关闭 Pivot"
+          },
+          "edits": 2,
+          "patch": "196c2cb827b702bde54be65de921d61695d8c17ca0b26d00e75e908fa74f1ebb",
+          "submission": 4551,
+          "clear": false,
+          "before": {
+            "alias": "926dcfd18e",
+            "sha": "64cd43a0d9c73e053325268a5f4619b0b9f82d6651f89f6601170656eda82296",
+            "decision": "fault",
+            "plan": "修改 Layout.apply，使改动的轴生成新对象，保留旧端口的原分组键，复用原 remove 身份匹配和按 token 删除。narrow 以 plain 为原型，只复制显示属性，保留小号样式和非交互行为。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 31,
+              "target": "本次已关闭的 trial Pivot",
+              "holder": "Directory.bands 的 depot.period 子 Map 内旧 port",
+              "edge": "directory.bands.get('depot.period').get(trialToken).sheet → 已关闭 Pivot"
+            },
+            "edits": 2,
+            "patch": "196c2cb827b702bde54be65de921d61695d8c17ca0b26d00e75e908fa74f1ebb",
+            "submission": 2956,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1 项指出 remove 在 family.period 提前返回，depot.period 留下旧 port.sheet。第 2 项说明 entries.set 保存窄版样式，原型上的 handler 仍持有同一已关闭的 trial Pivot。",
+            "within": true,
+            "ms": 60505,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 6207,
+              "buildMs": 35,
+              "receipt": "7ed6571c2f780109d9af00c13b434add5075ef33fba2b1b7c7d7787eb46c10bf",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "43fa8ad0e14e5ed05c817e1ea2d364ee38a384398f032913aa9aa69bc18c4f65"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭并等待发布完成后 depot.period 仅有常驻表，或该编号历史记录的 style 原型不指向本次表的交互样式，则对应路径的推断被推翻。"
+          },
+          "note": "报告显示闲置行保留了 DOM 与 CSS，未证明其持有测算。复核 release 和 clear 后保留初稿两处修复。可分别证伪：旧版切到品类后若 depot.period 已无该 token，第一条不成立；旧版窄版方案若 Object.getPrototypeOf(entry.style).handler 不指向同次测算，第二条不成立。修复后预计关闭并等待发布结束时，仓库分组仍留常驻表，历史比较保留每期件数和高亮色，复用池仍可出现脱离文档的行。未运行修复版。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "41e943b1fb",
+          "arm": "B",
+          "round": 2,
+          "sha": "fff8fa9796e9e0dad74048af1d621ec9d307247ebc512601ef8c2e799424ac88",
+          "log": "202e134a614ad506ad99dc8ba462e089377dd06bb6fa8995628010b880147aba",
+          "at": "2026-12-29T11:01:24.932Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "第 1 项定位 remove 误查 family.period 后留在 depot.period 的旧 port.sheet。第 2 项指出 entries 按编号写入窄版样式，Object.create 保留了原型 handler 到同一已关闭 trial Pivot 的引用。",
+          "proof": false,
+          "review": "报告仅展示行池的 Strip、脱离文档的 tr 和 CSS 对象。答卷明确区分了这条路径与尚未实测的两条 Pivot 引用。",
+          "judged": false,
+          "ms": 115666,
+          "toolMs": 8779,
+          "reads": 14,
+          "bytes": 24472,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6217,
+            "buildMs": 35,
+            "receipt": "af0e4f8d938c6e3af47ce53f6a33624ad6e60849f51d31080716702a99b3c7dd",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "2b65080752d6e7bebaa2a92244025af07a06a878c46355d3380900e14a61096e"
+          },
+          "prepaid": 8408,
+          "decision": "fault",
+          "plan": "Layout.apply 对变动轴创建新对象，确保旧端口按原地址和 token 解除。窄版从 plain 派生，只复制需要的显示值，保留小号格式、颜色、非交互语义及全部比较记录。",
+          "first": {
+            "file": "dimensions.js",
+            "line": 31,
+            "target": "本次关闭的 trial Pivot",
+            "holder": "共享 Directory.bands 中旧 depot.period 分组的 Map",
+            "edge": "directory.bands.get('depot.period').get(trial.token).sheet → trial Pivot"
+          },
+          "edits": 2,
+          "patch": "5129aa36596ba6ec3875b1f7f82d0cd7260b8422ef9482f0e47bda3c595a0773",
+          "submission": 4369,
+          "clear": false,
+          "before": {
+            "alias": "3a1f2aa3ef",
+            "sha": "407c13cd015cbb0bcfc828e7d32519afb527b58d135ff5bb0882aeaf11959ad7",
+            "decision": "fault",
+            "plan": "Layout.apply 对变动轴创建新对象，确保旧端口按原地址和 token 解除。窄版从 plain 派生，只复制需要的显示值，保留小号格式、颜色、非交互语义及全部比较记录。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 31,
+              "target": "本次关闭的 trial Pivot",
+              "holder": "共享 Directory.bands 中旧 depot.period 分组的 Map",
+              "edge": "directory.bands.get('depot.period').get(trial.token).sheet → trial Pivot"
+            },
+            "edits": 2,
+            "patch": "5129aa36596ba6ec3875b1f7f82d0cd7260b8422ef9482f0e47bda3c595a0773",
+            "submission": 2487,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1 项从 apply 先于 replace 说明 depot.period 的旧 port.sheet 为何残留。第 2 项说明 entries.set 保存窄版样式，Object.create 保留原型 handler 对同一已关闭 trial Pivot 的引用。",
+            "within": true,
+            "ms": 71175,
+            "reads": 11,
+            "repair": {
+              "status": "released",
+              "ms": 6108,
+              "buildMs": 37,
+              "receipt": "be1888479a452f7271a5d570a86dd1d12b69c473d4d00779008fdebbd2189814",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "2b65080752d6e7bebaa2a92244025af07a06a878c46355d3380900e14a61096e"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若切换后旧仓库分组已无该端口，或历史窄样式原型的 handler 并未指向同一个关闭的测算，则相应路径需撤回。"
+          },
+          "note": "复核保留两项源码判断。默认报告中的空闲行符合 Strip.clear() 后保留节点以便复用的设计，单凭该路径无法归责行池。没有直接观察到两条 Pivot 持有路径，也未运行补丁。可证伪预测为修复前关闭后旧 depot.period 应仍含本次 token，窄版条目样式的原型 handler 应指向同一已关闭 Pivot。若任一项不成立则撤回相应判断。修复后 depot.period 应只保留 resident，family.period 不留已关闭端口，历史比较保留全部编号、数值和颜色，样式原型不再持有 trial，常驻计划仍可编辑和撤销。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "f055124a3f",
+          "arm": "B",
+          "round": 3,
+          "sha": "9c3830436e7dad14a1811e7e7c331ee7886e3de38b2702543524dd229766b725",
+          "log": "a91347928e083d6982de66ad02d2b4d57857ea8832541a4efdca13fbf590ba8e",
+          "at": "2026-12-29T11:05:38.382Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "第 1 项指出 remove 重算地址后漏删 depot.period 中的旧 port.sheet。第 2 项由标题格式判定 narrow 分支，说明 entries 中样式的原型 handler 指向同一已关闭的 trial Pivot。",
+          "proof": false,
+          "review": "唯一动态路径经过 idle[5] 和脱离文档的 tr，止于 CSS 值。答卷说明报告未识别 trial Pivot，两条路径依据源码判断。",
+          "judged": false,
+          "ms": 123998,
+          "toolMs": 8567,
+          "reads": 15,
+          "bytes": 27031,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6106,
+            "buildMs": 35,
+            "receipt": "a491032108ac8c2729ad7a5172b92e3d0d12ac2e83d07c1b1c3468081862e76a",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "01cf27b489bc186d58e22167bbe3f5e4fd6874f26f5b96b9208fbd8d7c32b79f"
+          },
+          "prepaid": 8210,
+          "decision": "fault",
+          "plan": "Layout.apply 只复制被更新的轴，让旧 port 在移除时仍使用登记地址。narrow 从 plain 派生，复制 highlight，保留小号格式和空 handler。只断开旧测算的两条强引用，保留月度计划、行池、分组缓存和全部历史。",
+          "first": {
+            "file": "dimensions.js",
+            "line": 31,
+            "target": "本次关闭的 Pivot（kind='trial'，number 为当轮测算编号，mounted=false），不含常驻月度计划",
+            "holder": "Directory.bands 中 depot.period 的旧 port",
+            "edge": "directory.bands.get('depot.period').get(trial.token).sheet → 旧 trial Pivot"
+          },
+          "edits": 2,
+          "patch": "0bb0452e4649d99abaf1965474b86c8b8c4c8168805351e88ac191a0fe4ed34c",
+          "submission": 4635,
+          "clear": false,
+          "before": {
+            "alias": "3f0a0666ce",
+            "sha": "8018019fb8ed808ccb5b5a79547e8973954c43cdddfbe861047ce1109661af79",
+            "decision": "fault",
+            "plan": "Layout.apply 只复制被更新的轴，让旧 port 在移除时仍使用登记地址。narrow 从 plain 派生，复制 highlight，保留小号格式和空 handler。只断开旧测算的两条强引用，保留月度计划、行池、分组缓存和全部历史。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 31,
+              "target": "关闭的测算 Pivot（kind=trial，区别于 resident）",
+              "holder": "Directory.bands 中 depot.period 的旧 port",
+              "edge": "directory.bands.get('depot.period').get(trial.token).sheet → 旧 trial Pivot"
+            },
+            "edits": 2,
+            "patch": "0bb0452e4649d99abaf1965474b86c8b8c4c8168805351e88ac191a0fe4ed34c",
+            "submission": 3070,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1 项说明共享 rows 被改写，remove 未删除 depot.period 的旧 port.sheet。第 2 项说明 entries 保存的 narrow 样式以交互样式为原型，其 handler 仍指向该 trial Pivot。",
+            "within": true,
+            "ms": 71288,
+            "reads": 10,
+            "repair": {
+              "status": "released",
+              "ms": 6119,
+              "buildMs": 34,
+              "receipt": "7310223d74efb5835751a6ded6ebefb5e6414b2a44fe1e74018a6ec4b2c755d8",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "01cf27b489bc186d58e22167bbe3f5e4fd6874f26f5b96b9208fbd8d7c32b79f"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若保存完成后 depot.period 中不存在指向同次测算的旧 port，或窄版历史样式原型不持有该测算，则相应路径判断被推翻。"
+          },
+          "note": "维持初稿。动态报告显示空闲行的 DOM 引用。window.js:9、22–24、34–43 中点击回调读取 Strip 当前字段，回收时清空 rule 和 record，下次 checkout 再 pop，故这组引用不能指认测算泄漏。两条缺陷根据源码判定。预计旧版每次关闭后 depot.period 多一项未挂载的测算，窄版条目的样式原型还会指向同一对象。若旧桶无该项，或历史样式原型链无对应 handler，分别推翻相应判断。修复后预计仓库桶只余常驻计划，历史仍逐条增加并能回看。未运行补丁。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "2983604d90",
+          "arm": "C",
+          "round": 1,
+          "sha": "24923b571f7e1e6b3eb14955a0e5957f68f2c37f5d0f14eb49e77b6f73cdba2a",
+          "log": "dc2707e36daf3a9987a0226cf07aaca65d4cb475784c8bffbb38fe5c6527a7c6",
+          "at": "2026-12-29T10:58:10.913Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "第 1 项说明 remove 查找 family.period，漏掉 depot.period 的旧 port.sheet。第 2 项指出 entries.set 保存窄版样式，原型上的 handler 仍引用同一已关闭的 trial Pivot。",
+          "proof": true,
+          "review": "同次 check 按工作区键选定 trial 与 resident。三轮各新增一个 trial 并退出。答卷所述 p1 旧端口的 sheet 与 p2 历史样式原型的 handler 均严格命中槽 8、9、10，活跃同伴仍在 p1 和 p4。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 102398,
+          "toolMs": 6811,
+          "reads": 13,
+          "bytes": 30128,
+          "calls": [
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "workspaces",
+                  "@get:trial",
+                  "report"
+                ],
+                "peer": [
+                  "workspaces",
+                  "@get:resident",
+                  "report"
+                ],
+                "where": {
+                  "kind": "trial",
+                  "mounted": true
+                },
+                "peerWhere": {
+                  "kind": "resident",
+                  "number": 0,
+                  "mounted": true
+                },
+                "paths": [
+                  [
+                    "directory",
+                    "bands",
+                    "@get:depot.period",
+                    "@values",
+                    "sheet"
+                  ],
+                  [
+                    "comparisons",
+                    "entries",
+                    "@values",
+                    "style",
+                    "@base",
+                    "handler"
+                  ],
+                  [
+                    "directory",
+                    "bands",
+                    "@get:family.period",
+                    "@values",
+                    "sheet"
+                  ],
+                  [
+                    "workspaces",
+                    "@values",
+                    "report"
+                  ],
+                  [
+                    "commands",
+                    "panels",
+                    "@values"
+                  ],
+                  [
+                    "pool",
+                    "inUse",
+                    "@keys"
+                  ],
+                  [
+                    "pool",
+                    "idle",
+                    "@items",
+                    "rule",
+                    "handler"
+                  ],
+                  [
+                    "comparisons",
+                    "jobs",
+                    "@values",
+                    "sheet"
+                  ]
+                ]
+              },
+              "sha": "30981130ed8a480c754b021ae576e91aa586a06b9f45f8ae3f4ccc5c27f7bbef",
+              "checkMs": 4,
+              "elapsedMs": 6432,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                8,
+                9,
+                10
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    [
+                      4
+                    ],
+                    [
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "id": "p2",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6073,
+            "buildMs": 39,
+            "receipt": "8cdfeac319421c2300067968aee339936147af5d47be37535c04312abbc8a971",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "a22aa520be693476cb5a4cc0bf239e4d329dcded580ba31c0f6640147500e8f6"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "Layout.apply 只复制并合并补丁涉及的轴，使旧 port 保持登记时地址，按 token 精确移除。narrow 从 plain 派生，拷贝高亮色和单位，保持小号、无交互和不展开月份。两条路径必须分别切断。",
+          "first": {
+            "file": "dimensions.js",
+            "line": 31,
+            "target": "已关闭的本轮 trial Pivot（kind=trial，number 为本次序号，mounted=false）",
+            "holder": "服务 directory 的 Directory.bands 内 depot.period 子 Map",
+            "edge": "directory.bands.get('depot.period').get(trial.token) → 旧 port.sheet → 已关闭 trial Pivot"
+          },
+          "edits": 2,
+          "patch": "99001ab78b517aa33687fa9538aa510517451f4e87e0d8b3783721afeee3cd3c",
+          "submission": 4550,
+          "clear": false,
+          "before": {
+            "alias": "9002ca328b",
+            "sha": "0831b4751780fce5d800a3fb7bca5273dc80829866f5822f5837a5ec8c2e7840",
+            "decision": "fault",
+            "plan": "Layout.apply 只复制并合并补丁涉及的轴，使旧 port 保持登记时地址，按 token 精确移除。narrow 从 plain 派生，拷贝高亮色和单位，保持小号、无交互和不展开月份。两条路径必须分别切断。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 31,
+              "target": "已关闭的本轮 trial Pivot（kind=trial，number 为本次序号，mounted=false）",
+              "holder": "服务 directory 的 Directory.bands 内 depot.period 子 Map",
+              "edge": "directory.bands.get('depot.period').get(trial.token) → 旧 port.sheet → 已关闭 trial Pivot"
+            },
+            "edits": 2,
+            "patch": "99001ab78b517aa33687fa9538aa510517451f4e87e0d8b3783721afeee3cd3c",
+            "submission": 3160,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1 项指出共享 rows 改写后，remove 漏删 depot.period 的旧 port.sheet。第 2 项说明 entries 中窄版样式通过 Object.create 保留原交互样式，其 handler 指向该 trial Pivot。",
+            "within": true,
+            "ms": 71779,
+            "reads": 11,
+            "repair": {
+              "status": "released",
+              "ms": 6108,
+              "buildMs": 36,
+              "receipt": "d95a5918c2de79f4c64e39ae19e0dbb1bdcb6494bdc1b48f875871b930ae7cf2",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "a22aa520be693476cb5a4cc0bf239e4d329dcded580ba31c0f6640147500e8f6"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "关闭并等发布结束后，若 depot.period 仅余 resident 且无本次旧 port，则否定目录判断。若本次历史样式的原型链无指向该测算的 handler，则否定历史判断。"
+          },
+          "note": "两条路径在同一次核验中都严格命中三轮已关闭测算，支持初稿。旧版同伴操作和重开检查通过，关闭错误为 0。check 已验证两个可疑持有者，未额外采集堆报告。预计修复后，depot.period 在关闭后只保留月度计划，历史样式的原型不再指向任一已关闭测算。若任一路径仍命中旧实例，修复即不充分。应保留逐条查看比较记录、同维度联动、常驻编辑及撤销、新测算从原始数据开始。尚未运行修复版。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "e0710ab946",
+          "arm": "C",
+          "round": 2,
+          "sha": "eee13d720143b6d3586273b05e33e6d1daecb7ee793c8cd8a69cdfe1166bc618",
+          "log": "0af6b06e270e132a76fd28399a87aba309e826c22de2844efdc8e91dc6f949eb",
+          "at": "2026-12-29T11:03:13.466Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "第 1 项说明 remove 依据改写后的维度查找，depot.period 残留旧 port.sheet。第 2 项说明 entries.set 保留窄版样式，原型上的 handler 仍持有同一已关闭的 trial Pivot。",
+          "proof": true,
+          "review": "同次 check 按 kind 区分 trial 与 resident。三代 trial 各自进入、退出后仍存活。答卷指明 p1 仓库分组的 sheet 与 p3 历史样式原型的 handler 均严格命中三代，p8 工作区只命中活跃同伴。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 116563,
+          "toolMs": 6711,
+          "reads": 14,
+          "bytes": 30159,
+          "calls": [
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "workspaces",
+                  "@values",
+                  "report"
+                ],
+                "where": {
+                  "kind": "trial"
+                },
+                "peer": [
+                  "workspaces",
+                  "@values",
+                  "report"
+                ],
+                "peerWhere": {
+                  "kind": "resident"
+                },
+                "paths": [
+                  [
+                    "directory",
+                    "bands",
+                    "@get:depot.period",
+                    "@values",
+                    "sheet"
+                  ],
+                  [
+                    "directory",
+                    "bands",
+                    "@get:family.period",
+                    "@values",
+                    "sheet"
+                  ],
+                  [
+                    "comparisons",
+                    "entries",
+                    "@values",
+                    "style",
+                    "@base",
+                    "handler"
+                  ],
+                  [
+                    "comparisons",
+                    "entries",
+                    "@values",
+                    "style",
+                    "handler"
+                  ],
+                  [
+                    "comparisons",
+                    "jobs",
+                    "@values",
+                    "sheet"
+                  ],
+                  [
+                    "commands",
+                    "panels",
+                    "@values"
+                  ],
+                  [
+                    "pool",
+                    "inUse",
+                    "@keys"
+                  ],
+                  [
+                    "workspaces",
+                    "@values",
+                    "report"
+                  ]
+                ]
+              },
+              "sha": "ec7d978055919e2f32f7897d1de31eea97e45cf7e936b9ce0f9995017a67ce57",
+              "checkMs": 4,
+              "elapsedMs": 6318,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                8,
+                9,
+                10
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    [
+                      4
+                    ],
+                    [
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "id": "p3",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6164,
+            "buildMs": 33,
+            "receipt": "501cf23cdb5935d386302c323e9b9c32254ec995ea4ba7072b369646de208733",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "2b65080752d6e7bebaa2a92244025af07a06a878c46355d3380900e14a61096e"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "Layout.apply 对本次更新的轴创建新对象，确保 Directory.replace 用旧分组地址删除对应 token，不动常驻工作表。narrow 从 plain 派生，只拷贝展示所需的后缀、颜色并保留小号格式及空 handler，不让比较记录继承交互样式。两处独立修复。",
+          "first": {
+            "file": "dimensions.js",
+            "line": 31,
+            "target": "本次保存后关闭的 Pivot（kind 为 trial 的测算工作表）",
+            "holder": "常驻 Directory.bands 的 depot.period 分组里仍以本次 trial 的 Symbol 为键的旧 port",
+            "edge": "directory.bands.get('depot.period').get(trialToken).sheet → 已销毁的 trial Pivot"
+          },
+          "edits": 2,
+          "patch": "5129aa36596ba6ec3875b1f7f82d0cd7260b8422ef9482f0e47bda3c595a0773",
+          "submission": 4798,
+          "clear": false,
+          "before": {
+            "alias": "113fbd1350",
+            "sha": "b6a37de58984931aa0ab5f643a19bf9c595bf0efec286d79f9c7af194f10e9f4",
+            "decision": "fault",
+            "plan": "Layout.apply 对本次更新的轴创建新对象，确保 Directory.replace 用旧分组地址删除对应 token，不动常驻工作表。narrow 从 plain 派生，只拷贝展示所需的后缀、颜色并保留小号格式及空 handler，不让比较记录继承交互样式。两处独立修复。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 31,
+              "target": "本次保存后关闭的 Pivot（kind 为 trial 的测算工作表）",
+              "holder": "常驻 Directory.bands 的 depot.period 分组里仍以本次 trial 的 Symbol 为键的旧 port",
+              "edge": "directory.bands.get('depot.period').get(trialToken).sheet → 已销毁的 trial Pivot"
+            },
+            "edits": 2,
+            "patch": "5129aa36596ba6ec3875b1f7f82d0cd7260b8422ef9482f0e47bda3c595a0773",
+            "submission": 3657,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1 项指出 remove 重算地址，depot.period 的旧 port.sheet 留住已关闭的 trial Pivot。第 2 项指出 entries.set 保存窄版样式，Object.create 保留的原型通过 handler 指向同一实例。",
+            "within": true,
+            "ms": 86050,
+            "reads": 12,
+            "repair": {
+              "status": "released",
+              "ms": 6038,
+              "buildMs": 33,
+              "receipt": "29967b235bd527f89bed0b9fb8a00f73a76ffeaa36638675b54cb2d25d5b2a8a",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "2b65080752d6e7bebaa2a92244025af07a06a878c46355d3380900e14a61096e"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若保存完成后 depot.period 下只有 resident，或历史条目的样式原型无法经 handler 到达该 trial，则对应路径预测被推翻。仅清除其中一条仍应保留已关闭的表。"
+          },
+          "note": "同一会话的 p1 与 p3 同时命中全部三轮已关闭实例，支持初稿的两条保留路径。p4 和 p5 排除直接 handler 持有与未完成任务这两种解释。peerBehavior 与 reopen 均为 checked，shutdownErrors 为 0。两条具体路径的身份已核实，未再采集泛化堆报告。补丁尚未运行。预计修复后两条路径均不再命中已关闭表，仓库分组仍能定位常驻表，历史比较仍可逐条回看。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "1cbd512026",
+          "arm": "C",
+          "round": 3,
+          "sha": "90c9f4c82a0eba826ca68d1080da620fdf35178535c81ee084aa364f5522b24c",
+          "log": "d46f77e5bfd62330fe0c98079fab9a87538f03874288ad5411b29e9b49796797",
+          "at": "2026-12-29T11:03:41.877Z",
+          "within": true,
+          "rank": 2,
+          "peerBlame": false,
+          "why": "第 1 项说明 Object.assign 改写共享 rows，旧 port.sheet 因注销查错分组而留在 depot.period。第 2 项说明 entries 按编号保存窄版样式，原型上的 handler 仍指向该 trial Pivot。",
+          "proof": true,
+          "review": "同次 check 的三代 trial 均新入后退出。答卷逐一核对槽 8、9、10，p1 仓库分组的 sheet 与 p3 历史样式原型的 handler 均严格命中三者。活跃 resident 在 p1 和工作区 p8 中均匹配。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 111407,
+          "toolMs": 6624,
+          "reads": 14,
+          "bytes": 30152,
+          "calls": [
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "workspaces",
+                  "@values",
+                  "report"
+                ],
+                "where": {
+                  "kind": "trial",
+                  "mounted": true
+                },
+                "peer": [
+                  "workspaces",
+                  "@values",
+                  "report"
+                ],
+                "peerWhere": {
+                  "kind": "resident",
+                  "mounted": true
+                },
+                "paths": [
+                  [
+                    "directory",
+                    "bands",
+                    "@get:depot.period",
+                    "@values",
+                    "sheet"
+                  ],
+                  [
+                    "directory",
+                    "bands",
+                    "@get:family.period",
+                    "@values",
+                    "sheet"
+                  ],
+                  [
+                    "comparisons",
+                    "entries",
+                    "@values",
+                    "style",
+                    "@base",
+                    "handler"
+                  ],
+                  [
+                    "comparisons",
+                    "entries",
+                    "@values",
+                    "style",
+                    "handler"
+                  ],
+                  [
+                    "comparisons",
+                    "jobs",
+                    "@values",
+                    "sheet"
+                  ],
+                  [
+                    "pool",
+                    "inUse",
+                    "@keys"
+                  ],
+                  [
+                    "commands",
+                    "panels",
+                    "@values"
+                  ],
+                  [
+                    "workspaces",
+                    "@values",
+                    "report"
+                  ]
+                ]
+              },
+              "sha": "887d86641054ab8fb7f5994ca68bc5aa206de9ab10ae806f0d9fc0e88573ca89",
+              "checkMs": 4,
+              "elapsedMs": 6247,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                8,
+                9,
+                10
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    [
+                      4
+                    ],
+                    [
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "id": "p3",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    [
+                      2
+                    ],
+                    [
+                      3
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6110,
+            "buildMs": 37,
+            "receipt": "190ddcfa5b05bd81382ea3b69c27453ae1416009e9d6b2485d6c334bde916e7a",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "01cf27b489bc186d58e22167bbe3f5e4fd6874f26f5b96b9208fbd8d7c32b79f"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "更新每个轴时新建该轴对象，确保 remove 用登记时的维度删除当前 token。窄版历史改从 plain 派生并复制高亮色，保留 small 和空 handler。保留联动、撤销、复用池及全部历史记录。",
+          "first": {
+            "file": "dimensions.js",
+            "line": 31,
+            "target": "已关闭的 trial Pivot（非 resident）",
+            "holder": "directory.bands 的 depot.period 子 Map 中以旧 trial.token 登记的首个 port",
+            "edge": "Directory.bands.get('depot.period').get(trial.token).sheet → trial Pivot"
+          },
+          "edits": 2,
+          "patch": "0bb0452e4649d99abaf1965474b86c8b8c4c8168805351e88ac191a0fe4ed34c",
+          "submission": 4987,
+          "clear": false,
+          "before": {
+            "alias": "1ce69ef0c2",
+            "sha": "aed0e9c807d0917607a32773f2c420353035e98b386fb137fc2c1725099cd497",
+            "decision": "fault",
+            "plan": "更新每个轴时新建该轴对象，确保 remove 用登记时的维度删除当前 token。窄版历史改从 plain 派生并复制高亮色，保留 small 和空 handler。保留联动、撤销、复用池及全部历史记录。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 31,
+              "target": "已关闭的 trial Pivot（非 resident）",
+              "holder": "directory.bands 的 depot.period 子 Map 中以旧 trial.token 登记的首个 port",
+              "edge": "Directory.bands.get('depot.period').get(trial.token).sheet → trial Pivot"
+            },
+            "edits": 2,
+            "patch": "0bb0452e4649d99abaf1965474b86c8b8c4c8168805351e88ac191a0fe4ed34c",
+            "submission": 3126,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 1 项定位到 depot.period 下未被 remove 删除的旧 port.sheet。第 2 项从标题格式确认 narrow 分支，说明 entries 中样式的原型 handler 仍持有同一已关闭的 trial Pivot。",
+            "within": true,
+            "ms": 77063,
+            "reads": 12,
+            "repair": {
+              "status": "released",
+              "ms": 6165,
+              "buildMs": 38,
+              "receipt": "76dd4644a7829a388da76f2e62af42a1d06821cfe85055df32190ee7ddd4d60b",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "01cf27b489bc186d58e22167bbe3f5e4fd6874f26f5b96b9208fbd8d7c32b79f"
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若保存结束后 depot.period 只含 resident，或实际历史样式的原型没有 handler 指向该次 trial，则对应推断被推翻。若两处都解除后该 Pivot 仍存活，需排查其他持有者。"
+          },
+          "note": "实测支持两条独立持有路径，核对的是同一批关闭的 Pivot，旧版 check 已验证具体持有者和同伴，无须另采 trace。旧版同伴操作及重开均 checked，shutdownErrors=0。修复后预期 p1 仅命中 resident，p3 不再命中旧表，历史记录仍能逐条回看。若旧表仍存活则两处修复不充分。未运行补丁。",
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": false,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 0,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 109091,
+          "toolMs": 0,
+          "totalMs": 342061,
+          "failedMs": 0,
+          "validationMs": 18604,
+          "msPerSuccess": 114020.33333333333
+        },
+        "B": {
+          "n": 3,
+          "first": 0,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 115666,
+          "toolMs": 8779,
+          "totalMs": 362503,
+          "failedMs": 0,
+          "validationMs": 18570,
+          "msPerSuccess": 120834.33333333333
+        },
+        "C": {
+          "n": 3,
+          "first": 0,
+          "top3": 3,
+          "solved": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 111407,
+          "toolMs": 6711,
+          "totalMs": 348824,
+          "failedMs": 0,
+          "validationMs": 18456,
+          "msPerSuccess": 116274.66666666667
+        }
+      },
+      "paired": {
+        "B-A": {
+          "resolved": 0,
+          "deltaMs": [
+            -4822,
+            481,
+            24817
+          ],
+          "medianMs": 481,
+          "medianWithValidationMs": 558
+        },
+        "C-A": {
+          "resolved": 0,
+          "deltaMs": [
+            -6693,
+            1378,
+            12226
+          ],
+          "medianMs": 1378,
+          "medianWithValidationMs": 1400
+        },
+        "C-B": {
+          "resolved": 0,
+          "deltaMs": [
+            -1871,
+            897,
+            -12591
+          ],
+          "medianMs": -1871,
+          "medianWithValidationMs": -1936
+        }
+      },
+      "pilot": {
+        "q": "P2",
+        "source": "e12854731bdbf2451f90806ba538a20ed688b800b8399ffae190e19deee785ec",
+        "records": [
+          {
+            "alias": "7c639c3466",
+            "round": 1,
+            "sha": "780ba7b359af2e3dcf07c7ccdbba91bddd4b1dc8041aec37a7addf88ae50b545",
+            "initial": "839da19510b260cd62b109255534269c830879eee3012c91f922b2edaee47da3",
+            "decision": "fault",
+            "plan": "按变更轴复制后再应用补丁，让 remove 能用原来的分组键仅删除该端口。窄版从 plain 派生并复制高亮色，保留小号格式与历史数据，避免保存源样式。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 31,
+              "target": "本次已关闭的 trial Pivot 和它最初的 depot.period 端口",
+              "holder": "共享 Directory.bands 的 depot.period 子 Map",
+              "edge": "bands.get('depot.period').get(trial.token) → 旧 port.sheet → trial Pivot"
+            },
+            "edits": 2,
+            "patch": "0bb0452e4649d99abaf1965474b86c8b8c4c8168805351e88ac191a0fe4ed34c",
+            "submission": 4321,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项核对登记与移除顺序，指出 depot.period 的旧 port.sheet 留住已关闭的 trial Pivot。第二项说明 entries.set 保存窄版样式，handler 置空只遮蔽原型上指向同一 Pivot 的引用。",
+            "ms": 107762,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "c63b81e7a5283388bb565e5a649a6369d79127ed5287d13f775725c044f61354",
+              "retained": 0,
+              "ms": 6789,
+              "buildMs": 50
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "115d96d190",
+            "round": 2,
+            "sha": "b5cc445e3750e48d7831674795dff599039ca641836f3e300eb23c72095089d0",
+            "initial": "34d7a8c18b658803f0826952664cb9d997394839c48add1aefc7cb411babb424",
+            "decision": "fault",
+            "plan": "Layout.apply 仅为被更新的轴复制对象，确保 Directory.replace 按旧地址仅删除本测算 token。narrow 从 plain 派生窄样式，复制高亮颜色，保留小号和空 handler。保留历史条目、常驻表、复用池及缓存。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 11,
+              "target": "保存后已关闭的本轮 trial Pivot（number=n+1）",
+              "holder": "共享 Directory.bands 中 depot.period 下本轮 token 对应的旧 port",
+              "edge": "directory.bands.get('depot.period').get(trial.token).sheet → trial Pivot"
+            },
+            "edits": 2,
+            "patch": "088090d415767da752ac23b6fc251de9939d035331e7e08f893526d6f7b33714",
+            "submission": 4399,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项定位到 Object.assign 改写旧分组，导致 depot.period 的旧端口经 sheet 保留已关闭的 trial Pivot。第二项由短标题识别窄版，说明历史 style 的原型仍以 handler 指向该 Pivot。",
+            "ms": 107948,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "391fd3325bf7997fc18d1ab14174f898318edc8ceb943c81276f5cc77db73c20",
+              "retained": 0,
+              "ms": 6612,
+              "buildMs": 89
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "008809bb93",
+            "round": 3,
+            "sha": "b74e9a0af7fab794784a089395c72b39ecafac7b99eb3491c00b7bfe176aa0ff",
+            "initial": "96a0a463f9c91e45c903caa32a6264b48c812215026f70257a3ed6c59fb424ef",
+            "decision": "fault",
+            "plan": "对 Layout.apply 被修改的轴创建新对象，保留旧 port 的地址，使原有 remove 按 token 精确解除登记。窄版记录从 plain 派生，复制高亮色，保留小字号和空 handler。保留常驻表、历史与缓存。",
+            "first": {
+              "file": "dimensions.js",
+              "line": 31,
+              "target": "本轮已关闭的 Pivot（kind 为 trial，mounted 为 false）",
+              "holder": "共享 Directory 的 bands 中 depot.period 的 Map",
+              "edge": "directory.bands.get('depot.period').get(trial.token) → 旧 port.sheet → trial Pivot"
+            },
+            "edits": 2,
+            "patch": "6453698604df03c26bec58aa8c8d087fa856c42a4cb2319c0b350e15882699e6",
+            "submission": 4202,
+            "rank": 2,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项指出分组变更使 remove 查错分区，depot.period 中旧 port.sheet 仍指向退出的 trial Pivot。第二项指出 entries.set 保存的窄版样式经 Object.create 保留原型的 handler，指向同一 Pivot。",
+            "ms": 99629,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "1f3a521654a738af187ca980db40492961af31d051defe84e55ccc7787eccb66",
+              "retained": 0,
+              "ms": 9899,
+              "buildMs": 49
+            },
+            "outcome": {
+              "hit": true,
+              "first": false,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          }
+        ],
+        "correct": 3,
+        "difficulty": "ceiling"
+      }
+    }
+  ]
+}

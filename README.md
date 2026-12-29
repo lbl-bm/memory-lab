@@ -1,5 +1,7 @@
 # Memory Lab
 
+The [hypothesis verification study](experiments/refutation/README.md) includes five self-contained browser scenarios, paired source and tool-assisted decisions, and independent patch checks. Its [Windows reproduction guide](experiments/refutation/replay.md) covers the source pilots, negative control and two simultaneous retaining paths.
+
 The [five-arm study](experiments/ablation/README.md) compares source review, default Meta MemLab, retaining paths and targeted identity checks. See the [agent workflow](experiments/ablation/agent.md) for choosing a single verification step and reporting its limits.
 
 A local CLI for collecting and analyzing JavaScript memory evidence. It can compare heap snapshots, identify object growth, trace retaining paths, and collect source location clues. Those clues are not by themselves proof of a leak or of what should be fixed.

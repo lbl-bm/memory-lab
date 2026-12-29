@@ -6,6 +6,7 @@ import {grade,verifiedCollection} from '../ablation/score.mjs';
 import {toolsFor,charge} from '../ablation/record.mjs';
 import {verifiedSource} from '../joint/binding.mjs';
 import {summarize,combine,difficulty} from './score.mjs';
+import {median} from '../agent-blind/score.mjs';
 
 const at=(...parts)=>join(import.meta.dirname,...parts);
 const frozen=read(at('frozen.json'));
@@ -64,12 +65,32 @@ export function verify(q,limit=false){
   return s;
 }
 
+// Secondary timing check. Unlike the pre-registered overall comparisons this
+// separates the time before participants could know their tool allocation.
+export function timing(studies){
+  const results={};
+  for(const other of ['A','B']){
+    const pairs=[];
+    for(const s of studies.filter(s=>!s.negative)){
+      for(const r of s.records.filter(r=>r.arm==='C')){
+        const control=s.records.find(b=>b.round===r.round&&b.arm===other);
+        const draftMs=r.before.ms-control.before.ms;
+        const totalMs=r.ms-control.ms;
+        pairs.push({id:s.id,round:r.round,draftMs,remainingMs:totalMs-draftMs,totalMs});
+      }
+    }
+    const med=key=>median(pairs.map(p=>p[key]));
+    results['C-'+other]={pairs,draftMs:med('draftMs'),remainingMs:med('remainingMs'),totalMs:med('totalMs')};
+  }
+  return results;
+}
+
 export function cohort(limit=false){
   const studies=['P1','P2'].map(q=>verify(q,limit));
   if(limit)for(const s of studies)s.id='L'+s.id[1];
   studies.push(verify('P3'));
   const cases=studies.map(({id,pilot,arms,paired})=>({id,classification:pilot?.difficulty??'negative',arms,paired}));
-  return {...combine(studies),cases};
+  return {...combine(studies),secondaryTiming:timing(studies),cases};
 }
 
 if(process.argv[1]===import.meta.filename){
