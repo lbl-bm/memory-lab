@@ -1,0 +1,28 @@
+{
+  "id": "R5",
+  "frozenAt": "2026-12-29T13:10:12.3960900Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocol": "experiments/rivals/protocol.md and experiments/large-ui/protocol.md",
+  "selection": "Try the registered release pair first. Retain every attempt. Stop at the first qualifying pair with three subjects surviving versus zero, no errors, a continuing peer, working UI and reopen. No locator runs or scores used in selection.",
+  "search": "Screened the tracked benchmarks and experiments for prior use. Reviewed public fixes for Cytoscape.js, vis-network and Three.js. Chose the Three.js render queue repair for a real interaction where scene complexity falls as a queue is processed, while the same renderer continues to draw the remaining content. Verified the upstream PR and npm release metadata before any fixture preparation, build or browser trial.",
+  "attemptOrder": [
+    {
+      "repo": "mrdoob/three.js",
+      "name": "three",
+      "old": "0.113.2",
+      "fixed": "0.114.0",
+      "oldGit": "4b186eb630834c288ee2ff73f57e41bbdf5536c4",
+      "fixedGit": "b11f897812a8a48bcd81e9bd46785d07939ec59e",
+      "oldIntegrity": "sha512-x3vrKW41/UtbWbWduWKGlfIc043SvHWr3YltehYq+UGb9YglQ2oztNGvl2eut05JtNSmP11Mh3t6Xak5/0e+Fg==",
+      "fixedIntegrity": "sha512-3av45FxJeqYm7Rl02dfGBoqTaf2a934oUB4zMNrN8xjmASoSGeeykYoAr35+UntTdJDY/STw6CY3KuXFBWETig==",
+      "registry": "https://registry.npmjs.org/three",
+      "issue": "https://github.com/mrdoob/three.js/issues/12447",
+      "repair": "https://github.com/mrdoob/three.js/pull/18411",
+      "commit": "d69f9a7d7cac55a4674639f259275a5119f1bc17",
+      "subject": "Each new three.js Mesh for a dispatch inspection preview on a single live warehouse scene. The warehouse displays an interactive reference sample, a queue of five packages and the current inspection when one is open. A user opens the next package, clicks in the 3D view to inspect and confirm it, then dispatches it. Dispatch removes that package and its inspection, decreases the queue and redraws the same scene and camera. The permanent sample must remain interactive and identical. Require unique inspection meshes and working reopen.",
+      "reason": "A shrinking set of draw submissions leaves earlier inspection meshes in tail records of the reusable renderItems pool. The active queues are reset and the scene is updated. Raycasting, scene graph ownership, geometry and material disposal and renderer state are distinct possible explanations. Upstream nulls references in unused records after collecting current submissions, preserving reuse."
+    }
+  ],
+  "admission": "Use unmodified readable build/three.js releases. Run Standard in sandboxed local Windows Chrome on loopback, no paid service, no probes or MemSafe, one warmup, three measured operations, 250 ms settle, double GC, 1000 ms follow-up and reopen. Check that a real WebGL scene draws, actual canvas clicks work, each dispatch changes inventory, and a live reference remains interactive.",
+  "grading": "Require the retiring inspection Mesh, a persistent holder and concrete strong edge into this population, and an executable library statement. Do not blame the reference or active packages. Empirical proof must match all three retiring instances, entry and exit, the same peer and an actual retaining path in one declaration and session. Score targeted library repairs on collection and preserved behavior including the existing renderer, peer, shrinking inventory and reopen."
+}

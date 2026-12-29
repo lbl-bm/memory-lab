@@ -1,0 +1,29 @@
+{
+  "id": "R6",
+  "frozenAt": "2026-12-29T13:12:34.3672720Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocol": "experiments/rivals/protocol.md and experiments/large-ui/protocol.md",
+  "selection": "Register before building the page, running Chrome or observing a lifetime. Attempt the first pair below. Stop on the first admitted case. Preserve failed sessions and record any change to the itinerary or candidate before trying it. No heap inspection or scoring during selection.",
+  "search": "Cross-checked editor cases in experiments and benchmarks. The two old references to TinyMCE in holdout-225 E1 and joint J1 record only an untested fallback. Neither tried it. Verified the upstream diff, release changelog and npm metadata. Read both package archives in memory and checked their published SHA-512 before registration. No UI or build attempted.",
+  "attemptOrder": [
+    {
+      "repo": "tinymce/tinymce",
+      "name": "tinymce",
+      "registry": "https://registry.npmjs.org/tinymce",
+      "old": "5.5.1",
+      "fixed": "5.6.0",
+      "oldURL": "https://registry.npmjs.org/tinymce/-/tinymce-5.5.1.tgz",
+      "fixedURL": "https://registry.npmjs.org/tinymce/-/tinymce-5.6.0.tgz",
+      "oldIntegrity": "sha512-z03C8/0TBby68Kp7YUTSCZ0QJINsFCv9U+Cv3TNHg+T1spZ4V6vOIgD0zeTd/xKqkru0P7IOHoeAnOjfpTLq7g==",
+      "fixedIntegrity": "sha512-f8LsyT80j8hD4wrL8Sac0DWDG5k10cDyykL/qkJ6kexn1KMt7w1ByrGlUm53XCYDqtavBA5snTU7odioMwSXSQ==",
+      "repair": "https://github.com/tinymce/tinymce/commit/ff0b839e4dceec1408224c9a53fa5e68ad293ab0",
+      "commit": "ff0b839e4dceec1408224c9a53fa5e68ad293ab0",
+      "changelog": "5.6.0 package/changelog.txt TINY-6570",
+      "subject": "The fresh TinyMCE Editor instance for each opening of the same secondary document. Close the editor and its surface, retain the text draft for later restoration, and keep the same primary editor working throughout. Editor ID reuse is intentional. Require actual identity turnover on every opening.",
+      "reason": "Autosave starts a recurring task with the editor in its callback. The guard only suppresses writes after removal. An independently registered manager BeforeUnload callback, active editor focus and selection, toolbar commands, undo checkpoints and persistent draft strings are other plausible owners. A live peer exercises the same facilities. The upstream fix uses an editor-aware recurring task which releases its own registration on a later tick."
+    }
+  ],
+  "admission": "Use original published, readable TinyMCE core, Silver UI, icons and enabled plugins with CSS bundled locally. A user opens a second article, restores the previous round's saved copy if it exists, edits and formats it through the actual UI, and closes the article while preserving a recoverable copy. The resident article must support independent editing, undo and saving throughout. Use a one-second autosave interval on both articles in both versions to exercise real periodic saves and recovery. Require action checks again on reopen. Require all three retired editors alive on old and none on fixed using the frozen toolbox Standard baseline on sandboxed Windows Chrome, one warmup, three operations, 250 ms settle, double GC, 1000 ms follow-up. No write probe, MemSafe, external service, account or paid API.",
+  "grading": "In one top-three candidate identify the outgoing Editor object, the live recurring task, the strong callback capture and an executed old-library statement responsible for retention. Do not substitute the document ID, DOM element, stored HTML, active peer, manager list or an unrelated callback. For empirical proof require the same declaration member in a single run to show three actual distinct objects, entry and exit, the unchanged peer and the corresponding live retaining paths. A selective library fix must release retired editors and preserve repeated saving, restoration, formatting, undo, peer identity and reuse of the original document ID. Disabling persistence or clearing all registrations fails.",
+  "dependencies": []
+}

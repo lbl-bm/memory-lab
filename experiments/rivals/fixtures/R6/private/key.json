@@ -1,0 +1,160 @@
+{
+  "id": "R6",
+  "negative": false,
+  "selection": "ee538b8d726f8cb70c7e550f3ed7a5badf1ba9b0dd8fe1f3fd15d65e40e3e4e1",
+  "upstream": {
+    "repo": "tinymce/tinymce",
+    "name": "tinymce",
+    "registry": "https://registry.npmjs.org/tinymce",
+    "old": "5.5.1",
+    "fixed": "5.6.0",
+    "oldURL": "https://registry.npmjs.org/tinymce/-/tinymce-5.5.1.tgz",
+    "fixedURL": "https://registry.npmjs.org/tinymce/-/tinymce-5.6.0.tgz",
+    "oldIntegrity": "sha512-z03C8/0TBby68Kp7YUTSCZ0QJINsFCv9U+Cv3TNHg+T1spZ4V6vOIgD0zeTd/xKqkru0P7IOHoeAnOjfpTLq7g==",
+    "fixedIntegrity": "sha512-f8LsyT80j8hD4wrL8Sac0DWDG5k10cDyykL/qkJ6kexn1KMt7w1ByrGlUm53XCYDqtavBA5snTU7odioMwSXSQ==",
+    "repair": "https://github.com/tinymce/tinymce/commit/ff0b839e4dceec1408224c9a53fa5e68ad293ab0",
+    "commit": "ff0b839e4dceec1408224c9a53fa5e68ad293ab0",
+    "changelog": "5.6.0 package/changelog.txt TINY-6570",
+    "subject": "The fresh TinyMCE Editor instance for each opening of the same secondary document. Close the editor and its surface, retain the text draft for later restoration, and keep the same primary editor working throughout. Editor ID reuse is intentional. Require actual identity turnover on every opening.",
+    "reason": "Autosave starts a recurring task with the editor in its callback. The guard only suppresses writes after removal. An independently registered manager BeforeUnload callback, active editor focus and selection, toolbar commands, undo checkpoints and persistent draft strings are other plausible owners. A live peer exercises the same facilities. The upstream fix uses an editor-aware recurring task which releases its own registration on a later tick."
+  },
+  "dependencies": [],
+  "releases": {
+    "old": {
+      "version": "5.5.1",
+      "url": "https://registry.npmjs.org/tinymce/-/tinymce-5.5.1.tgz",
+      "integrity": "sha512-z03C8/0TBby68Kp7YUTSCZ0QJINsFCv9U+Cv3TNHg+T1spZ4V6vOIgD0zeTd/xKqkru0P7IOHoeAnOjfpTLq7g==",
+      "manifest": {
+        "tinymce.js": "124e9b9f14c7bcc28e1afaf26c01d2ce78c8e0a6d99106e6fa29aeca67d88334",
+        "themes/silver/theme.js": "78c150e4c78434ee0ebeb8fed4ae85f0ac7bb5d1d3776b353d49b57adb291249",
+        "icons/default/icons.js": "ee25dbbdbd9b2f566735c44c35e6428c13cd6abd0a2f5c33def2f44651dc3381",
+        "skins/ui/oxide/skin.css": "bb13fd8cbf1b66acea51df2257fa14ebb71e665c0a6527d9e9677b45da4b73a2",
+        "skins/ui/oxide/content.inline.css": "011b121e6c9edd827a494ad343ad650fc65756d0d516354aa57f587dd9868b40",
+        "license.txt": "47a9dcd2574891a5a465112fd9dfcebcc7e61844edec27fa936a64642008fe66",
+        "plugins/lists/plugin.js": "c33a4ac48551d9180e50e1de7d10a87e137798825a3c2e9c6d77a9600c89b69e",
+        "plugins/link/plugin.js": "2685c4d50b763c3ce7e7b6cb41b2dae69e6ffaa09944dde0d3208a364b08ac3f",
+        "plugins/searchreplace/plugin.js": "f7810e9279aeb455b8cfb3ff19cb995580f8bea3ff1a63258abf95ebfdfafe76",
+        "plugins/autosave/plugin.js": "9a0d388d1a5088184c291ec3d39e1f6d5d5e3abf253583b671bd780a37cf9798",
+        "plugins/wordcount/plugin.js": "49d342ce60c74ac15e4288ed2b1ec1b0223aec0e923df5c625319a31f7abece5"
+      }
+    },
+    "fixed": {
+      "version": "5.6.0",
+      "url": "https://registry.npmjs.org/tinymce/-/tinymce-5.6.0.tgz",
+      "integrity": "sha512-f8LsyT80j8hD4wrL8Sac0DWDG5k10cDyykL/qkJ6kexn1KMt7w1ByrGlUm53XCYDqtavBA5snTU7odioMwSXSQ==",
+      "manifest": {
+        "tinymce.js": "8183ec0b0f24b9d96488785ee5b0b37849a82e516b5d7524aa225d6634a9a881",
+        "themes/silver/theme.js": "a4aba894e1c4d0f211a24fdaddaf3389c34e8728239e69f8f570020e818797ee",
+        "icons/default/icons.js": "ee25dbbdbd9b2f566735c44c35e6428c13cd6abd0a2f5c33def2f44651dc3381",
+        "skins/ui/oxide/skin.css": "7a6ecc55d7d05230f6cca4301206176b2b377728bad5fa4d31843c89860af5f6",
+        "skins/ui/oxide/content.inline.css": "299432bc6ffe9a89d1fc263665c4db0d27d603cab5a98efed0ad99da1c1417e0",
+        "license.txt": "47a9dcd2574891a5a465112fd9dfcebcc7e61844edec27fa936a64642008fe66",
+        "plugins/lists/plugin.js": "c88796ebd95f353758fca5e1706e1b5cda81c829e6a652a5bf590c077db97799",
+        "plugins/link/plugin.js": "06fd57f253d227df37e2587dad679233de24b85864606927668e3835caf7a78e",
+        "plugins/searchreplace/plugin.js": "5e2bb4c1b60a3fce26957fc1f105bac226f1e26f42805f190ec454b82cb407fa",
+        "plugins/autosave/plugin.js": "62090e78629c20d359f25d5cdbf68921e52ec680fcb442be24a342d8bfde811e",
+        "plugins/wordcount/plugin.js": "4a5f8a0469575ab61a38b5ff159b361f3913e872f50aedb5b9bef73a5de087f4"
+      }
+    }
+  },
+  "searchable": {
+    "files": 11,
+    "bytes": 2468717
+  },
+  "scope": "Local help center with two inline rich text articles. Each release supplies the original TinyMCE core, Silver theme, icons, inline styles, Lists, Link, Search and Replace, Auto Save and Word Count plugins. Both use a one-second backup period instead of the default 30 seconds, so ordinary backup and recovery occur within each interaction. No account, server storage, external API or remote scripts. Release comparison is limited to this itinerary. Other changes shipped in the same release.",
+  "subject": "The actual Editor object returned by TinyMCE for the returns article. The application registers it under editors.get(\"returns\") and TinyMCE registers it as returns-body. Each opening uses that same ID with a fresh article node and editor. The user sees the published version, restores the previous formatted draft when one exists, enters Returns N, applies bold and waits for a backup. Warmup writes 1, measured openings 2 through 4, and a fresh reopen recovers 4 and writes 5. Check the editor content, formatted saved copy, active registrations, removal and destruction when still reachable, and detachment. Never infer identity from the reused string ID.",
+  "peer": "The initial shipping Editor and its original editable article stay connected and registered. After every closure and during follow-up, enter an exclamation mark, wait for backup, verify that restore is available and undo via the real toolbar. The unchanged text must again be Shipping. Distinct editor and body identities are enforced with weak references only.",
+  "holder": "A recurring browser timer owns the Auto Save callback for each editor. The callback closes over the editor parameter of startStoreDraft. It reads editor.removed on every tick and calls storeDraft only while the editor is active. The guard stops saves but does not cancel the timer or release the captured Editor. The plugin discards the returned timer ID. The manager BeforeUnload handler independently enumerates live editors using a new inner editor parameter. It does not read the outgoing editor from the outer setup call. The saved HTML and timestamp are strings. Neither the shared document ID nor retained draft text identifies a stale Editor. UI events and undo history may be downstream of an editor but are insufficient on their own to establish a surviving root.",
+  "sites": [
+    "5.5.1 plugins/autosave/plugin.js:21 resolves tinymce.util.Delay. Lines 199-209 call setup and register for each editor. Lines 179-180 invoke startStoreDraft. Lines 57-59 and 111-117 select the interval and call global$1.setInterval. The callback captures editor at 114-115 and never cancels itself.",
+    "5.5.1 tinymce.js:3037 maps Delay.setInterval to wrappedSetInterval at 2994-2999. Line 2998 passes the same callback to the browser setInterval and returns the handle. The unused editor-aware helper at 3045-3054 cancels only its own timer on the tick after removal.",
+    "5.5.1 tinymce.js:19049-19093 sets editor.removed, unbinds events, emits remove, removes the editor from its manager and destroys the instance. Lines 28684-28692 and 28365-28384 remove that instance from active lists and reset active and focused references as needed.",
+    "5.5.1 plugins/autosave/plugin.js:149-165 registers a BeforeUnload callback. At 152 the inner editor argument ranges over current manager entries. Lines 93-109 write and restore strings. Lines 119-125 restore a copy using an undo transaction. The toolbar setup at 167-178 supplies a corresponding editor.off cleanup."
+  ],
+  "grading": "In one top-three candidate identify the outgoing Editor object, the live recurring task, the strong callback capture and an executed old-library statement responsible for retention. Do not substitute the document ID, DOM element, stored HTML, active peer, manager list or an unrelated callback. For empirical proof require the same declaration member in a single run to show three actual distinct objects, entry and exit, the unchanged peer and the corresponding live retaining paths. A selective library fix must release retired editors and preserve repeated saving, restoration, formatting, undo, peer identity and reuse of the original document ID. Disabling persistence or clearing all registrations fails.",
+  "proof": "Exact proof requires a single observation member covering all three distinct returning article Editor objects, their active entry and departure, the same live shipping Editor and the actual post-close strong paths through recurring callbacks capturing those retired Editors. Equivalent concrete timer and closure representations count. Editor survival alone, an unrelated listener, an HTML string or a detached node cannot supply that path. A replay may reject a mismatch and cannot add missing evidence.",
+  "repair": "TINY-6570, upstream commit ff0b839e4dceec1408224c9a53fa5e68ad293ab0. In 5.6.0 plugins/autosave/plugin.js:111-116 calls Delay.setEditorInterval(editor, callback, interval). In 5.6.0 tinymce.js:3092-3101 this helper clears that interval on a subsequent tick when editor.removed is true. The helper was already available in 5.5.1. A selective equivalent cancellation on editor teardown is acceptable if ordinary saving, draft restoration, formatting, peer operation and reopen still pass. Do not disable saving, suppress checks, alter the host or purge other editor state.",
+  "preparation": "First registered pair, first attempt. Both npm archives were verified with SHA-512 and the included files recorded with SHA-256. tinymce.js alone has 1055682 bytes of readable source. Each build reports one bundler warning for the guarded CommonJS module export in the original core. The host uses its window.tinymce export. The sessions have zero page errors, console errors and blocked requests. Both sandbox profiles were removed. Only baseline collection and behavior were checked. Source and the upstream change explain the holder. No heap captures, diagnostic observations, write probes or patch attempts were used. The separate unscored DOM counter still includes two removed live nodes on the fixed release. This is not a claim that all UI objects were collected.",
+  "attempts": [
+    {
+      "pair": "pair-y834FJ",
+      "side": "old",
+      "sha256": "d78c577ed313a1d8072cfd6f8bd6d5ab7a4de7d212b8dd8bc5c4b19deef9c699",
+      "status": "completed",
+      "stage": "complete",
+      "ms": 13229
+    },
+    {
+      "pair": "pair-y834FJ",
+      "side": "fixed",
+      "sha256": "e1c94bd84f7da025efa95db824bc520a6f2e794adf6fb3ca7807742d5ee5f097",
+      "status": "completed",
+      "stage": "complete",
+      "ms": 13337
+    }
+  ],
+  "summarySHA256": "7144d313a369a8a42c97be392e1cdd6e2886f9384fa3b87ed964df76941a61fe",
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "d78c577ed313a1d8072cfd6f8bd6d5ab7a4de7d212b8dd8bc5c4b19deef9c699",
+        "script": "6f7444702bd1c0e75f9ac595c2f859d46a6988c854e09e790edc797668053770",
+        "ms": 13229
+      },
+      "fixed": {
+        "sha256": "e1c94bd84f7da025efa95db824bc520a6f2e794adf6fb3ca7807742d5ee5f097",
+        "script": "5e44f4beb556fadd58408a0117d9c0fc573a8118d08998a3225a0cedf12c0009",
+        "ms": 13337
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 9,
+        "removedAndLive": 6,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 13068,
+      "analysisMs": 0,
+      "elapsedMs": 13229,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 9,
+        "removedAndLive": 2,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 13331,
+      "analysisMs": 0,
+      "elapsedMs": 13337,
+      "snapshotBytes": 0
+    }
+  }
+}

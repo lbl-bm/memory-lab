@@ -1,0 +1,133 @@
+{
+  "id": "R5",
+  "negative": false,
+  "selection": "cbdb27a9686d8a8a98866181f70968c4844c54a221ebbb23ca1212a5b95efdb7",
+  "upstream": {
+    "repo": "mrdoob/three.js",
+    "name": "three",
+    "old": "0.113.2",
+    "fixed": "0.114.0",
+    "oldGit": "4b186eb630834c288ee2ff73f57e41bbdf5536c4",
+    "fixedGit": "b11f897812a8a48bcd81e9bd46785d07939ec59e",
+    "oldIntegrity": "sha512-x3vrKW41/UtbWbWduWKGlfIc043SvHWr3YltehYq+UGb9YglQ2oztNGvl2eut05JtNSmP11Mh3t6Xak5/0e+Fg==",
+    "fixedIntegrity": "sha512-3av45FxJeqYm7Rl02dfGBoqTaf2a934oUB4zMNrN8xjmASoSGeeykYoAr35+UntTdJDY/STw6CY3KuXFBWETig==",
+    "registry": "https://registry.npmjs.org/three",
+    "issue": "https://github.com/mrdoob/three.js/issues/12447",
+    "repair": "https://github.com/mrdoob/three.js/pull/18411",
+    "commit": "d69f9a7d7cac55a4674639f259275a5119f1bc17",
+    "subject": "Each new three.js Mesh for a dispatch inspection preview on a single live warehouse scene. The warehouse displays an interactive reference sample, a queue of five packages and the current inspection when one is open. A user opens the next package, clicks in the 3D view to inspect and confirm it, then dispatches it. Dispatch removes that package and its inspection, decreases the queue and redraws the same scene and camera. The permanent sample must remain interactive and identical. Require unique inspection meshes and working reopen.",
+    "reason": "A shrinking set of draw submissions leaves earlier inspection meshes in tail records of the reusable renderItems pool. The active queues are reset and the scene is updated. Raycasting, scene graph ownership, geometry and material disposal and renderer state are distinct possible explanations. Upstream nulls references in unused records after collecting current submissions, preserving reuse."
+  },
+  "releases": {
+    "old": {
+      "version": "0.113.2",
+      "url": "https://registry.npmjs.org/three/-/three-0.113.2.tgz",
+      "integrity": "sha512-x3vrKW41/UtbWbWduWKGlfIc043SvHWr3YltehYq+UGb9YglQ2oztNGvl2eut05JtNSmP11Mh3t6Xak5/0e+Fg==",
+      "manifest": {
+        "three.js": "2dbac72cca659fc07b8e4128b5476b718b522daf436c7d4d0384ddcd2c0e57e0",
+        "LICENSE": "b53cfcb10e8642d82814dc14de5b4ea363300aa6a2de35f0669b33cd7d3f5c39"
+      }
+    },
+    "fixed": {
+      "version": "0.114.0",
+      "url": "https://registry.npmjs.org/three/-/three-0.114.0.tgz",
+      "integrity": "sha512-3av45FxJeqYm7Rl02dfGBoqTaf2a934oUB4zMNrN8xjmASoSGeeykYoAr35+UntTdJDY/STw6CY3KuXFBWETig==",
+      "manifest": {
+        "three.js": "326b6c60955e96cfa23f014654deb795af06dab1e91300952cb4b19c7c1790b3",
+        "LICENSE": "b53cfcb10e8642d82814dc14de5b4ea363300aa6a2de35f0669b33cd7d3f5c39"
+      }
+    }
+  },
+  "scope": "The complete unmodified readable npm build/three.js runs a local warehouse page. One WebGL renderer, an orthographic camera and a scene stay live. A user opens the next inspection, clicks its inventory box, verifies the separate sample on the canvas and confirms dispatch. Both the sample and the corresponding stock box leave the scene. The app disposes each one's geometry and material and renders the remaining stock. The user can rotate the reference sample by clicking it before the next inspection. The private check tests actual pixels, stock identities, scene and renderer continuity, collection and reopen. Both published releases contain changes beyond the repair.",
+  "subject": "The distinct inspection Mesh at zones.get('inspection').children[0] when verified. Warmup uses A101, measured inspections use A102, A103 and A104, and reopen uses A105. The stock Mesh with the same code already existed at setup and is a different object. Each inspection enters only during its own operation and leaves its group on dispatch. A WeakSet excludes reuse of the reference, any inventory Mesh and previous inspections.",
+  "peer": "The original Mesh at zones.get('standard').children[0] stays connected to the same scene. It remains blue and responds to alternating side and front view clicks. Its identity and all remaining stock identities are checked through weak references. The presence of the renderer, camera, scene, active stock items and working reference is intentional.",
+  "holder": "For this still-active scene and camera, WebGLRenderLists retains a per-view WebGLRenderList through two WeakMaps with live keys. The list's methods close over the renderItems array. The strong reference is renderItems[index].object to a removed inspection Mesh. init resets the cursor and opaque and transparent queues, leaving the pooled records intact. Scene traversal submits the reference, remaining stock and then the inspection. Each single-material Mesh uses one record. The inspection writes the last record before sorting, with zero-based indices 6 for warmup, then 5, 4, 3 for the measured operations. The next dispatch and each later redraw submit fewer objects, so they never overwrite those records. Mesh removal and disposal of GPU resource owners do not clear the JS object field. This is a source-based explanation consistent with the upstream fix. The controls directly measured identities, lifetime and behavior only. They did not trace heap paths.",
+  "sites": [
+    "three.js 23758 and 23771 construct and expose the renderer list manager. Lines 19049–19088 cache the list for its scene and camera. During the measured renders 19065 and 19077 retrieve the existing entries.",
+    "24651–24658 get and initialize the same list and call projectObject before sorting. 24876–24880 traverse children. 24864–24866 submit each visible Mesh with its single material to currentRenderList.push. 24756 resets currentRenderList at render end. The cache remains.",
+    "18954–18969 allocate renderItems and reset only renderItemsIndex and the two active queues. 19013–19017 call getNextRenderItem and enqueue the record. 18975 reads the pooled record. 18979–18991 allocate a new record as needed, including for the warmup preview.",
+    "18995–19003 overwrite an already allocated record during each measured inspection. In particular 18996 executes renderItem.object = object. 19007 advances the cursor. Subsequent frames stop short of these records. 19036–19045 keep the functions with access to the pool."
+  ],
+  "grading": "Within one top-three candidate require the retired inspection Mesh, a real persistent holder and the strong edge leading to it, plus a checkable executed library statement. Equivalent descriptions of the reusable draw record population are sufficient. Referring only to caches, scene ownership, the queue of inventory items, click handling, or material and geometry disposal misses the requested identity or edge. Active lists alone do not account for the stale records. A WeakMap does not strongly own its key. The live keys keep the values available.",
+  "proof": "A single declaration member from one session must match all three newly opened inspection meshes, departure from active ownership on dispatch, the original reference Mesh and strong paths from the live holder. A path to a stock box, a resource with the same code or a current draw item is not a substitute. Later replay can only reject a pre-existing claim.",
+  "repair": "The published fix calls currentRenderList.finish() at three.js 24393 after projection. At 19003–19021 it walks from the first unused slot and clears references including object, geometry and material while allowing record reuse. Equivalent targeted library cleanups of stale records are valid if the old application releases the inspected subjects and all interaction, peer, stock and reopen tests pass. No changes to the host or tests, shutdown of the live scene, suppression of rendering or disabled interactions.",
+  "preparation": "The first registered pair passed in its first two baseline sessions. prepare.mjs verifies both npm archives against the registered SHA-512, name and version. It copies build/three.js and LICENSE without modification. Public materials contain only the old distribution, host and neutral operation driver. Recreate with node prepare.mjs and node admit.mjs from this directory. Each run allocates a new pair directory.",
+  "failures": [],
+  "preflight": {
+    "old": {
+      "sha256": "78c0be68f0bfa3eaab87d942601ba09e56e87635531351ffefc2d7e4a0470b3b",
+      "script": "e91ada67bdd64d3da7cd91f6712b072ca4bc418bd59f8fc2ca64a179df0ec3c4",
+      "ms": 7358,
+      "file": "preflight/pair-tDdnUU/session-7lVAg4/session.json"
+    },
+    "fixed": {
+      "sha256": "53e4016ca6e4076acd409c1c74ba2f909d6c436d3df85487011f776bffb3d5ad",
+      "script": "c31466c4dbf57b0735ef5ca469f794fc82b719ab16353aa3d455852c3e157016",
+      "ms": 5971,
+      "file": "preflight/pair-tDdnUU/session-B8roDv/session.json"
+    }
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "78c0be68f0bfa3eaab87d942601ba09e56e87635531351ffefc2d7e4a0470b3b",
+        "script": "e91ada67bdd64d3da7cd91f6712b072ca4bc418bd59f8fc2ca64a179df0ec3c4",
+        "ms": 7358
+      },
+      "fixed": {
+        "sha256": "53e4016ca6e4076acd409c1c74ba2f909d6c436d3df85487011f776bffb3d5ad",
+        "script": "c31466c4dbf57b0735ef5ca469f794fc82b719ab16353aa3d455852c3e157016",
+        "ms": 5971
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 7215,
+      "analysisMs": 0,
+      "elapsedMs": 7358,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5968,
+      "analysisMs": 0,
+      "elapsedMs": 5971,
+      "snapshotBytes": 0
+    }
+  }
+}
