@@ -1,0 +1,28 @@
+{
+  "id": "R8",
+  "frozenAt": "2026-12-29T13:32:29.358Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "Register before host construction, preparation, browser execution or pilot scoring. Stop at the first admitted pair. Preserve records of unsuccessful attempts and register additional pairs before testing.",
+  "search": "Checked experiments and benchmarks including MAP01-02, DAG01-02, JointJS, Fabric.js, Paper.js, Konva and R1-R6. No earlier PixiJS scenario or PR 11619 found. Inspected upstream histories for Cytoscape.js, diagram and flow editors, Blockly, MapLibre and PixiJS. Blockly npm has compressed JS. Inspected PixiJS PR 11619 and its actual merge, npm versions, and the readable release bundles before registration. Both text variants share a defect mechanism, yet each has its own cleanup implementation.",
+  "attemptOrder": [
+    {
+      "repo": "pixijs/pixijs",
+      "name": "pixi.js",
+      "old": "8.12.0",
+      "fixed": "8.13.0",
+      "oldGit": "cd6b0d28877bcbd240760eb5f447c93291acfa6d",
+      "fixedGit": "2094ca58851418ba500fb4a0bf14e98b8c298905",
+      "oldIntegrity": "sha512-or7vrH7WajLevu/JnGMdD80JaSpTlXfjwCLtzhg2BL60LWPf1pF0w08Qleiqr1Saj012gevguM//+6HzzVlnfA==",
+      "fixedIntegrity": "sha512-xAfU3ljyixs8cUH9E9Nqf9YVukP82rIKVpPvLdj9mqRkdhkt/8iQJnJ7O+1p3Y/kA6Am+GvsWr0M12cYwq7r9A==",
+      "registry": "https://registry.npmjs.org/pixi.js",
+      "repair": "https://github.com/pixijs/pixijs/pull/11619",
+      "commit": "b4c050a791fe65e979e467c9cba2bda0c01a1c35",
+      "source": "dist/pixi.mjs",
+      "subject": "One different draft label object per review in a local interactive graphic label editor. The draft in the same position alternates plain Text and formatted HTMLText by job. The draft is removed from the live scene and destroyed on discard. The original reference label must remain identical and clickable. Verify both draft types across the three measured iterations and the next job on reopen.",
+      "reason": "Renderer-side batch entries for canvas text and HTML text are independently registered with a live renderer. Their cleanup can release textures and detach the renderer link without releasing the outer display object from the opposite direction. Distinguish this from scene membership, event targeting, font metrics, asynchronous image creation, batching and legitimate reusable textures."
+    }
+  ],
+  "admission": "Unmodified npm releases and matching UI in local isolated Windows Chrome, Standard, write probes and MemSafe disabled. One warmup then three actions, 250 ms settling, two GC passes, 1000 ms follow-up. Require 3 retired draft labels alive in the old release and none in the fixed release, same resident reference still interactive and a successful fresh reopen. No external service during execution.",
+  "grading": "Top three must identify the discarded draft label population, live owner, concrete strong route through the actual renderer state and a verifiable old library execution site. Distinguish the two label kinds when claiming coverage of all generations. Grade repairs by unmodified scenario and peer behavior, without global shutdown. Full dynamic proof needs identity across three operations and peer, exit and strong paths in the same declaration and run."
+}

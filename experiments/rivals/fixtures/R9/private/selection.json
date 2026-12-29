@@ -1,0 +1,28 @@
+{
+  "id": "R9",
+  "frozenAt": "2026-12-29T13:33:06.5700347Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "Register before any host, build, trial, diagnostic or scoring. Use the first eligible release pair. Preserve each failed preflight. Register any changed itinerary or fallback in a separate file first.",
+  "search": "Searched prior experiments and benchmarks. Excluded Monaco WordHighlighter and earlier Code - OSS cases including diff editor. Reviewed upstream editor, color picker, hover and rendering cleanup commits. Verified npm metadata and the changed delegate ownership in the two published ESM versions. No prior Markdown hover verbosity case found. No application or browser trial prepared.",
+  "admission": "Local Windows sandboxed Chrome. Standard toolbox baseline, probes and MemSafe off, no paid API. Two independent hover providers in one resident Monaco editor. Open visible help for a field, expand a definition and collapse it with real UI actions, leaving the other definition interactive in the same hover. Verify replacement and detachment of a fresh expanded action area, the stable peer and its controls, unchanged document and a fresh reopen. One warmup, three measured generations, 250 ms settling, double GC and a 1000 ms follow-up. Require three retained on old and zero on fixed.",
+  "grading": "A top-three candidate must identify the outgoing expanded definition action area, a long-lived owner, a concrete retaining edge through the delegate and a checkable running site in the old library. A detached element or a local cycle alone is insufficient. Equivalent routes require supporting evidence. Require all three exact instances, exit, same live peer and the actual path from one declaration member in one session for exact evidence. Judge repairs by replay on the old release, preserving the editor, functionality and peer without host changes, global clearing or disabling the feature.",
+  "attemptOrder": [
+    {
+      "repo": "microsoft/monaco-editor",
+      "name": "monaco-editor",
+      "old": "0.55.1",
+      "fixed": "0.56.0",
+      "oldGit": "86f5a62f058e3905f74a9fa65d04b2f3b533408e",
+      "fixedGit": "f487add297079a02eb836810185b165e50cadabc",
+      "oldIntegrity": "sha512-jz4x+TJNFHwHtwuV9vA9rMujcZRb0CEilTEwG2rRSpe/A7Jdkuj8xPKttCgOh+v/lkHy7HsZ64oj+q3xoAFl9A==",
+      "fixedIntegrity": "sha512-sXboRm3BeBeLm938eaiyLMe0OxzfXIlZvbv4ir/jVgQy1zDhWjgmny0WoN45fuDKhCCQsYMbBJrv/A6jd8aCUg==",
+      "registry": "https://registry.npmjs.org/monaco-editor",
+      "repair": "https://github.com/microsoft/vscode/pull/280745",
+      "commit": "8b8e22eb583a2c372c86d9b8a4e7a6826913cb23",
+      "subject": "The exact inner action container (actionsContainer, div.verbosity-actions-inner) of each newly expanded definition in the resident hover. It is replaced on collapse even though the enclosing row and editor stay. The corresponding original container in a second, independent provider row stays attached as a peer.",
+      "reason": "Two WorkbenchHoverDelegate instances per action area use shared configuration notifications. Managed hover registration, click and keyboard handlers, per-provider cancellation, rendered part stores and reuse of the outer row all create plausible competing explanations. The upstream change ties delegate disposal to each action store."
+    }
+  ],
+  "dependencies": []
+}

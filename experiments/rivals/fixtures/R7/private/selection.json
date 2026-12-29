@@ -1,0 +1,30 @@
+{
+  "id": "R7",
+  "frozenAt": "2026-12-29T13:30:33.168Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "Register before creating the page, preparing local projects, browser runs, heap analysis or pilot. Use the first eligible pair. Preserve all preflight failures. Register any additional candidate before trying it.",
+  "search": "Checked existing experiments for grid and spreadsheet cases. AG Grid, SlickGrid, Tabulator, DataTables, Handsontable UI and VTable have earlier studies. HyperFormula is a separate spreadsheet engine, not used in any earlier case found. Screened grid and spreadsheet histories including Toast UI Grid, Bootstrap Table, Fancytree, Univer, HyperFormula and others. Reviewed issue 1629 repair diff, release notes and registry metadata. Verified both package integrity hashes and availability of the full readable browser bundles in memory. No build or execution of those packages yet.",
+  "scope": "Original HyperFormula spreadsheet engine in a local interactive procurement worksheet. The grid and its controls are local UI, and all sheet changes, references, formula results and undo history are calculated by the unmodified engine. This is not a test of the Handsontable UI or of the upstream website.",
+  "attemptOrder": [
+    {
+      "repo": "handsontable/hyperformula",
+      "name": "hyperformula",
+      "old": "3.2.0",
+      "fixed": "3.3.0",
+      "oldGit": "689fb0dba5962aadd320361b9288a206d9675246",
+      "fixedGit": "68ae69102969784246bbd29f6646c446f0270bc7",
+      "oldIntegrity": "sha512-2vzQKKVMDPLsubZJb0JJWT/DhrkgIjsWj40Z9BIUVT6Jkl/YM5VtkLOP3agCieqW9HuqnXlWc+Vi+7XzQuC1Nw==",
+      "fixedIntegrity": "sha512-Mkc7AxP9WQDM4xHo1/XpAwzcpMLkwMand4HO9rfRzP502TBzoR1Z96zoCzRrwXodLSVyh+MD7FvzRVALDxmRFQ==",
+      "registry": "https://registry.npmjs.org/hyperformula",
+      "changelog": "https://github.com/handsontable/hyperformula/releases/tag/3.3.0",
+      "issue": "https://github.com/handsontable/hyperformula/issues/1629",
+      "repair": "https://github.com/handsontable/hyperformula/pull/1638",
+      "commit": "04180f88af96274e763d569319d87613a76542f5",
+      "subject": "One distinct cell-address object of each temporary quotation formula in a live workbook. Observe it while the new formula is active. A pickup calculation removes a preceding freight row as part of a batch, forcing reference updates. Undo the pickup change, discard the quote and its redo history. The original address of a permanent item formula must remain usable. Check that undo for a separate legitimate packaging change still restores its formula references.",
+      "reason": "The worksheet, graph, parser cache, delayed row transformations and undo manager remain live. Even after a formula vertex and its ordinary edit history have exited, the undo manager can retain the address inside another per-version record. Both delayed transformations and discarded history have upstream repairs, creating competing explanations. Distinguishing the exact instance matters. A blanket purge also risks breaking the retained undo operation."
+    }
+  ],
+  "admission": "Sandboxed Windows Chrome via the frozen Standard baseline. Local loopback only. One warmup, three measured UI operations, 250 ms settling, two GCs and 1000 ms follow-up. Require 3 retired addresses alive in the old release and 0 in the fixed release. Verify peer identity, behavior, business results and fresh reopen. No probes, MemSafe or paid services.",
+  "grading": "Require a top-three candidate identifying the discarded quote formula address, live holder, actual strong path to that address, and verifiable executed library statement. Allow equivalent concrete paths. Broad cache claims, a detached element alone, an exited edit object, or the separate growing transformation queue do not suffice. For empirical proof require the same declaration and session covering three generations, live peer, active exit and actual strong path. Re-test a library-only patch against the original page and all behavior checks."
+}

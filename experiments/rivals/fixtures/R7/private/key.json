@@ -1,0 +1,126 @@
+{
+  "id": "R7",
+  "negative": false,
+  "selection": "72d02a61e12f7a769df1803aee70db7c9c5d3f8237c723eed77c6eab41cc9212",
+  "selection2": "a34fe190ed1a6e711df17a8f92ccde86cbb713860fcb6e6a66cba5cdee5a9f84",
+  "upstream": {
+    "repo": "handsontable/hyperformula",
+    "name": "hyperformula",
+    "old": "3.2.0",
+    "fixed": "3.3.0",
+    "oldGit": "689fb0dba5962aadd320361b9288a206d9675246",
+    "fixedGit": "68ae69102969784246bbd29f6646c446f0270bc7",
+    "oldIntegrity": "sha512-2vzQKKVMDPLsubZJb0JJWT/DhrkgIjsWj40Z9BIUVT6Jkl/YM5VtkLOP3agCieqW9HuqnXlWc+Vi+7XzQuC1Nw==",
+    "fixedIntegrity": "sha512-Mkc7AxP9WQDM4xHo1/XpAwzcpMLkwMand4HO9rfRzP502TBzoR1Z96zoCzRrwXodLSVyh+MD7FvzRVALDxmRFQ==",
+    "registry": "https://registry.npmjs.org/hyperformula",
+    "changelog": "https://github.com/handsontable/hyperformula/releases/tag/3.3.0",
+    "issue": "https://github.com/handsontable/hyperformula/issues/1629",
+    "repair": "https://github.com/handsontable/hyperformula/pull/1638",
+    "commit": "04180f88af96274e763d569319d87613a76542f5",
+    "subject": "One distinct cell-address object of each temporary quotation formula in a live workbook. Observe it while the new formula is active. A pickup calculation removes a preceding freight row as part of a batch, forcing reference updates. Undo the pickup change, discard the quote and its redo history. The original address of a permanent item formula must remain usable. Check that undo for a separate legitimate packaging change still restores its formula references.",
+    "reason": "The worksheet, graph, parser cache, delayed row transformations and undo manager remain live. Even after a formula vertex and its ordinary edit history have exited, the undo manager can retain the address inside another per-version record. Both delayed transformations and discarded history have upstream repairs, creating competing explanations. Distinguishing the exact instance matters. A blanket purge also risks breaking the retained undo operation."
+  },
+  "dependencies": [],
+  "releases": {
+    "old": {
+      "version": "3.2.0",
+      "url": "https://registry.npmjs.org/hyperformula/-/hyperformula-3.2.0.tgz",
+      "integrity": "sha512-2vzQKKVMDPLsubZJb0JJWT/DhrkgIjsWj40Z9BIUVT6Jkl/YM5VtkLOP3agCieqW9HuqnXlWc+Vi+7XzQuC1Nw==",
+      "manifest": {
+        "dist/hyperformula.full.js": {
+          "sha256": "f1bacddc7ff6cf749c2df142a7f7a3a044a19359496ba88d93483274f5833370",
+          "bytes": 1778613
+        },
+        "LICENSE.txt": {
+          "sha256": "10c0e316b5919bfa554d3574eacb80c377395dd21ea700c504cad12822115076",
+          "bytes": 1624
+        }
+      }
+    },
+    "fixed": {
+      "version": "3.3.0",
+      "url": "https://registry.npmjs.org/hyperformula/-/hyperformula-3.3.0.tgz",
+      "integrity": "sha512-Mkc7AxP9WQDM4xHo1/XpAwzcpMLkwMand4HO9rfRzP502TBzoR1Z96zoCzRrwXodLSVyh+MD7FvzRVALDxmRFQ==",
+      "manifest": {
+        "dist/hyperformula.full.js": {
+          "sha256": "fa6c2ffb0b1c49067fe5a1ab8b43bcd2d59ec30fb537808758ef96b7f29ccc1c",
+          "bytes": 1833523
+        },
+        "LICENSE.txt": {
+          "sha256": "10c0e316b5919bfa554d3574eacb80c377395dd21ea700c504cad12822115076",
+          "bytes": 1624
+        }
+      }
+    }
+  },
+  "grading": "Require a top-three candidate identifying the discarded quote formula address, live holder, actual strong path to that address, and verifiable executed library statement. Allow equivalent concrete paths. Broad cache claims, a detached element alone, an exited edit object, or the separate growing transformation queue do not suffice. For empirical proof require the same declaration and session covering three generations, live peer, active exit and actual strong path. Re-test a library-only patch against the original page and all behavior checks.",
+  "scope": "Original HyperFormula spreadsheet engine in a local interactive procurement worksheet. The grid and its controls are local UI, and all sheet changes, references, formula results and undo history are calculated by the unmodified engine. This is not a test of the Handsontable UI or of the upstream website.",
+  "attribution": "Independent case author registered the releases, target, action and neutral host. Coordinator completed the identity check, second baseline, source lines and admission before pilot.",
+  "file": "dist/hyperformula.full.js",
+  "target": "Three distinct address objects of the live optional formula D4 at opening, by exact identity, not coordinates or hashes. D1 must stay live and undo removal of packaging must restore the earlier references. Temporary quote leaves the sheet after undo and clearRedoStack.",
+  "source": "Live HyperFormula._crudOperations.undoRedo (25703,30479), also _lazilyTransformingAstService.undoRedo, owns oldData Map. The lazy transform stores the address at 34911, into the per-version array at 33244-33249 as [address,astHash]. Row removal undo consumes the records at 33293 and 33550-33552. clearRedoStack 33251-33253 drops the batch redo entry but leaves its oldData list. Identify these records and a concrete, verifiable library statement. Equivalent substantiated paths count. Clearing all oldData breaks the previous undo.",
+  "alternatives": "Do not count the parser last-use slot, the valid packaging snapshot, AST strings alone, an ordinary undo record, or the lazy transform list alone as this path. On a separate Node walkthrough of the same operations, after computing the live tax-inclusive total, the old address was reachable at sheet._lazilyTransformingAstService.undoRedo.oldData[version][1][0]. Warmup may stay as first parse in either release and is unscored.",
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "a5093625a5e581b7faf0d4e25a203798669115b66907a83ac9ea657984a94c23",
+        "script": "df6f233b3583c6e8f9c1ed7acc77ec3005b8bf8fa1174527f05137bf1b6b168a",
+        "ms": 6283
+      },
+      "fixed": {
+        "sha256": "7657ca227019f591bc56ad43c0272bd2d10b1f522773d5450a34d26aab05735c",
+        "script": "059b4aabbb68d7aee67acf0766abee0b22b7a6006ad9b6cd11ba62f7e4df282a",
+        "ms": 6251
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 12,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6153,
+      "analysisMs": 0,
+      "elapsedMs": 6283,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 12,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6248,
+      "analysisMs": 0,
+      "elapsedMs": 6251,
+      "snapshotBytes": 0
+    }
+  }
+}

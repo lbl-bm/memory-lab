@@ -1,0 +1,78 @@
+{
+  "id": "R7",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "frozenAt": "2026-12-29T13:34:36.881Z",
+  "prior": "72d02a61e12f7a769df1803aee70db7c9c5d3f8237c723eed77c6eab41cc9212",
+  "host": {
+    "demo.js": "21a8791f23b78c11aa9522bf1509a338eaac99595b00c6412e3e0ac7307f273d",
+    "scenario.md": "0746bffc1bbbe4de045ad8201b987c621146ef478b81aeff4db06298d0d085a6",
+    "scenario.mjs": "716525e4d72b17251845aeb9720ac88dcaa22e4ee9ad95d5e134cf7e9905fe1c"
+  },
+  "first": {
+    "receipts": {
+      "old": {
+        "sha256": "d6f20f0e1dbbed549cccc6b4203184a4c5c976ebb1da8000e096a883fb3328a7",
+        "script": "ffa74d13bc225de1695c799bcf6e361cf43e5832c532d747cd8305684b98ba94",
+        "ms": 6432
+      },
+      "fixed": {
+        "sha256": "6d7d190a0056f90f0af9acb9040fdd06d325dda6d93f4ac307948991e3253fa5",
+        "script": "22d927ab63b82c7c697eaee696accc84de90fe26d0d5146b60f6900b8308d2d9",
+        "ms": 6335
+      }
+    },
+    "status": "not-verified",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [
+      "release-not-confirmed"
+    ],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 12,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6301,
+      "analysisMs": 0,
+      "elapsedMs": 6432,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 1,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 12,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6332,
+      "analysisMs": 0,
+      "elapsedMs": 6335,
+      "snapshotBytes": 0
+    }
+  },
+  "reason": "The last quote survives in 3.3.0. Separate source walkthrough with the same four iterations resolved an address by identity in the current parser slot and the first in the formula parser. Do not treat either bounded slot as discarded undo data. No pilots issued.",
+  "next": "After closing the optional quote, also display and check the tax-inclusive total on the active delivery sheet via calculateFormula when unpacked. Keep the same baseline and make the legitimate next calculation in setup and peer verification too. The discarded quote no longer serves as the last parser input. Preserve the addresses chosen at registration, undo history, wait, GC and release criteria. No engine changes."
+}

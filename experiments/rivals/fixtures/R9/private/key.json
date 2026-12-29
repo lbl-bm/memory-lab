@@ -1,0 +1,137 @@
+{
+  "id": "R9",
+  "negative": false,
+  "selection": "bc06e08609f1f393bce1a7ff1f80a99b5a4e3055fa61810e278e04c8943464ff",
+  "upstream": {
+    "repo": "microsoft/monaco-editor",
+    "name": "monaco-editor",
+    "old": "0.55.1",
+    "fixed": "0.56.0",
+    "oldGit": "86f5a62f058e3905f74a9fa65d04b2f3b533408e",
+    "fixedGit": "f487add297079a02eb836810185b165e50cadabc",
+    "oldIntegrity": "sha512-jz4x+TJNFHwHtwuV9vA9rMujcZRb0CEilTEwG2rRSpe/A7Jdkuj8xPKttCgOh+v/lkHy7HsZ64oj+q3xoAFl9A==",
+    "fixedIntegrity": "sha512-sXboRm3BeBeLm938eaiyLMe0OxzfXIlZvbv4ir/jVgQy1zDhWjgmny0WoN45fuDKhCCQsYMbBJrv/A6jd8aCUg==",
+    "registry": "https://registry.npmjs.org/monaco-editor",
+    "repair": "https://github.com/microsoft/vscode/pull/280745",
+    "commit": "8b8e22eb583a2c372c86d9b8a4e7a6826913cb23",
+    "subject": "The exact inner action container (actionsContainer, div.verbosity-actions-inner) of each newly expanded definition in the resident hover. It is replaced on collapse even though the enclosing row and editor stay. The corresponding original container in a second, independent provider row stays attached as a peer.",
+    "reason": "Two WorkbenchHoverDelegate instances per action area use shared configuration notifications. Managed hover registration, click and keyboard handlers, per-provider cancellation, rendered part stores and reuse of the outer row all create plausible competing explanations. The upstream change ties delegate disposal to each action store."
+  },
+  "dependencies": [],
+  "releases": {
+    "old": {
+      "version": "0.55.1",
+      "url": "https://registry.npmjs.org/monaco-editor/-/monaco-editor-0.55.1.tgz",
+      "integrity": "sha512-jz4x+TJNFHwHtwuV9vA9rMujcZRb0CEilTEwG2rRSpe/A7Jdkuj8xPKttCgOh+v/lkHy7HsZ64oj+q3xoAFl9A==",
+      "vscodeRef": "86f5a62f058e3905f74a9fa65d04b2f3b533408e",
+      "files": 1486,
+      "jsFiles": 1227,
+      "jsBytes": 27282029,
+      "manifestSHA256": "f9e2d3e35c4b03d3e77bb65fc075144b41c4cf9b7da49d19dae6b2e0050b8ed1"
+    },
+    "fixed": {
+      "version": "0.56.0",
+      "url": "https://registry.npmjs.org/monaco-editor/-/monaco-editor-0.56.0.tgz",
+      "integrity": "sha512-sXboRm3BeBeLm938eaiyLMe0OxzfXIlZvbv4ir/jVgQy1zDhWjgmny0WoN45fuDKhCCQsYMbBJrv/A6jd8aCUg==",
+      "vscodeRef": "f487add297079a02eb836810185b165e50cadabc",
+      "files": 1601,
+      "jsFiles": 1331,
+      "jsBytes": 27638879,
+      "manifestSHA256": "180c135fe529a6f1931822a336452e677689c42f22d3a3444733fa54c224e4d2"
+    }
+  },
+  "searchable": {
+    "files": 1227,
+    "bytes": 27282029,
+    "scope": "All old ESM .js files, excluding host and assets."
+  },
+  "scope": "Published standalone Monaco editor in Windows Chrome. This uses a local pricing formula with two hover providers, separate from the VS Code workbench. Stable releases contain other changes. The controls test lifetime and behavior, not single-patch causality.",
+  "subject": "The exact inner action container (actionsContainer, div.verbosity-actions-inner) of each newly expanded definition in the resident hover. It is replaced on collapse even though the enclosing row and editor stay. The corresponding original container in a second, independent provider row stays attached as a peer.",
+  "peer": "The original unit-conversion row keeps the same attached inner action container. Its visible command link must convert the order from 2.5 kg to 2500 g and back after each pricing collapse. One original editor and model continue to show weight * rate. The pricing controls are replaced again on reopen.",
+  "holder": "Source-based explanation. StandaloneConfigurationService owns the shared _onDidChangeConfiguration Emitter. Its listener entries retain callbacks that capture each WorkbenchHoverDelegate. The delegate stores overrideOptions.target, the inner action container. Each render creates an increase and a decrease delegate targeting that same node. Both register before the disabled-action branch. The previous action store disposes its managed hover and enabled input handlers but does not own the delegates themselves.",
+  "sites": [
+    "esm/vs/editor/contrib/hover/browser/markdownHoverParticipant.js:227-233 allocates the inner container and both actions. Lines 239-254 create each WorkbenchHoverDelegate at 244 and register the managed hover, click and key actions separately.",
+    "esm/vs/platform/hover/browser/hover.js:30-45 stores overrideOptions and subscribes to configuration changes with a closure over the delegate.",
+    "esm/vs/editor/standalone/browser/standaloneServices.js:406-410,668 creates the emitter and installs the configuration singleton. esm/vs/base/common/event.js:700-703,782-799 stores the callbacks in listener containers.",
+    "esm/vs/editor/contrib/hover/browser/markdownHoverParticipant.js:321-338 clears completed provider operations. Lines 340-353 replace the children of the reused row, dispose the previous part and assign the replacement."
+  ],
+  "grading": "A top-three candidate must identify the outgoing expanded definition action area, a long-lived owner, a concrete retaining edge through the delegate and a checkable running site in the old library. A detached element or a local cycle alone is insufficient. Equivalent routes require supporting evidence. Require all three exact instances, exit, same live peer and the actual path from one declaration member in one session for exact evidence. Judge repairs by replay on the old release, preserving the editor, functionality and peer without host changes, global clearing or disabling the feature.",
+  "proof": "One declaration member, one session. Verify the three outgoing expanded action containers, their exit from the rendered parts, the original peer and actual retaining paths through the live subscription. Accept an equivalent demonstrated strong route. The persistent hover row, one button, a detached subtree alone or a provider promise alone cannot substitute for the required identity.",
+  "repair": "VS Code PR 280745. In Monaco 0.56.0 the same markdownHoverParticipant.js line 251 registers each delegate in the action store. The store runs for both enabled and disabled controls. Judge equivalent targeted cleanup on the old application with the same behavior and release checks.",
+  "preparation": "Both published ESM trees were unpacked without edits and are covered by the manifest hashes. The host package maps Codicon CSS to the same rules with the original TTF bytes in a data URL for the frozen bundler. Rebuilding both projects reproduced the recorded script, input, scenario and bootstrap hashes. The public project matches the old script. The fixed build warned about import.meta in editorWorkerService.js:58 under IIFE output. The controls had no blocked requests, page or console errors. No heap snapshot or write probe was used, so the holder explanation is inferred from source.",
+  "earlier": [
+    {
+      "name": "pair-9W4YQj",
+      "status": "build-failed",
+      "stage": "prepare old",
+      "error": "esm/vs/base/browser/ui/codicons/codicon/codicon.css:9:6: ERROR: No loader is configured for .ttf files: esm/vs/base/browser/ui/codicons/codicon/codicon.ttf",
+      "sessions": 0,
+      "next": "Map the codicon CSS import in the host package browser field to the same stylesheet with its original font inlined. Both complete published esm trees and the toolbox are unchanged. No scenario changes.",
+      "sha256": "a538c1deebe1af41561a4d88671a58a92cce9977882f86adda28de64a32f1c84"
+    }
+  ],
+  "admittedPair": "pair-yxkxow",
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "0fa7fed6f5ff54c8f0aaceeb77658a4170826ccf8e172635bc3060d1e9959a2b",
+        "script": "37b8207e41b44052a1caecbfa596497661104d792b3fd14c7a90c2ceb9a77002",
+        "ms": 6103
+      },
+      "fixed": {
+        "sha256": "a8625608d2ecac8438dce9ff1124ef9136648615aa2f677d1079aa24acb60a12",
+        "script": "ff59f4a06bba18132432d48d5e0264575cb3b7218d0086e54f9aa6900dc37f15",
+        "ms": 5610
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5931,
+      "analysisMs": 0,
+      "elapsedMs": 6103,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5606,
+      "analysisMs": 0,
+      "elapsedMs": 5610,
+      "snapshotBytes": 0
+    }
+  }
+}
