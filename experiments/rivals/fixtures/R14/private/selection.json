@@ -1,0 +1,46 @@
+{
+  "id": "R14",
+  "frozenAt": "2026-12-29T14:12:52.191Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "Register before creating the host, writing or building packages, launching a browser, measuring or piloting. Take the first eligible release pair. Preserve every preflight and register any fallback or revised itinerary separately before attempting it.",
+  "search": "Checked previous studies and R1 through R13. No AntV X6 graph editor case found. AntV G2 in R4 is a different product. Compared chart, map and graph upstream histories and inspected X6 PR 4009. Checked npm metadata and package layout in memory. The first X6 ESM release carrying the view and model changes was 2.15.4. The first release depending on the corresponding x6-common 2.0.16 changes was 2.15.5. Compare the last pre-repair release with that coordinated release.",
+  "admission": "Standard Windows sandboxed Chrome via the frozen toolbox. One warmup, three measured open/edit/close cycles, 250 ms settling, double GC and 1000 ms followup. No write instrumentation, MemSafe, external site or paid service. A second workflow stays live. Open a draft in a separate graph, inspect workflow steps with real clicks interleaved between the graphs, move a step with a pointer, revise the draft status and close the editor while preserving the external model. Check independent workflows, saved edits, a fresh reopen and the resident editor before accepting 3 retired graphs retained on old and 0 on fixed.",
+  "grading": "One top-three candidate must identify a retired editor Graph, a live retaining owner and concrete strong route to that instance plus verifiable old library execution and the cleanup omission. Accept any substantiated actual route. Do not mistake saved models, the resident workflow or an isolated cycle for the fault. Require three exact instances, exit, active peer and real path in one operation and declaration for dynamic proof. Replay the full itinerary with the proposed library-only changes to the old release.",
+  "attemptOrder": [
+    {
+      "repo": "antvis/X6",
+      "name": "@antv/x6",
+      "old": "2.15.3",
+      "fixed": "2.15.5",
+      "registry": "https://registry.npmjs.org/@antv%2fx6",
+      "oldIntegrity": "sha512-mI8Aqc/0+/ZlXguibnKovGkKy3w7UFg+CMwAq5oYdBrMEgwgvQ/Rw9tK2LOTgKAINv+5QQ9zJTY058Kv1UfeRA==",
+      "fixedIntegrity": "sha512-PDMaskdQdzEFJeL4XATPf6BbbLMoAffx7nM08dHJ4f80exNQ55CPIPufQ4uc6mULUL4KYTtZG3cr5ajsY/DAEw==",
+      "pr": "https://github.com/antvis/X6/pull/4009",
+      "commit": "b0103504f0f5edc3aae16ae861253e7bebe65a7c",
+      "repair": "https://github.com/antvis/X6/commit/b0103504f0f5edc3aae16ae861253e7bebe65a7c",
+      "source": "Use complete published es/index.js trees, with the npm dependencies below and local esbuild 0.24.0 to generate readable, non-minified JS without tree shaking. The published dist/index.js is minified. Keep upstream JavaScript unedited. npm does not provide gitHead for these releases.",
+      "subject": "One fresh Graph for each draft edit session, closed with dispose(false) while the long-lived draft model and its cells remain available for the next edit. A different Graph and model hold the live workflow.",
+      "reason": "The library has its own view index, a renderer queue, individual model and cell subscriptions, different node renderers and a decorated inheritance chain for disposal. The upstream repair coordinates registry removal, renderer disposal, two distinct cell listeners, and model and collection lifetimes."
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "@antv/x6-common",
+      "old": "2.0.15",
+      "fixed": "2.0.16",
+      "oldIntegrity": "sha512-9ghYsxbT7WjQ0thqjcQwnjuBdL8DSTptEubf0DvBZOJ0wmapclXqYPOM+XYPNtC1dcKDqqxsw5mdcbcAmQ224Q==",
+      "fixedIntegrity": "sha512-iT60SnTpzoXJwURH+ERYGsTQ8lOuXd7nBuDhgx135VdBG88TizgKrSknz35k8+6j6Qv7O8mRDCGmi2He9li8kg=="
+    },
+    {
+      "name": "@antv/x6-geometry",
+      "version": "2.0.5",
+      "integrity": "sha512-MId6riEQkxphBpVeTcL4ZNXL4lScyvDEPLyIafvWMcWNTGK0jgkK7N20XSzqt8ltJb0mGUso5s56mrk8ysHu2A=="
+    },
+    {
+      "name": "lodash-es",
+      "version": "4.17.21",
+      "integrity": "sha512-mKnC+QJ9pWVzv+C4/U3rRsHapFfHvQFoFB92e52xeyGMcX6/OlIl78je1u8vePzYZSkkogMPJ2yjxxsb89cxyw=="
+    }
+  ]
+}

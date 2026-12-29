@@ -1,0 +1,254 @@
+{
+  "id": "R14",
+  "negative": false,
+  "selection": "399a14ce27e703256d23594263350ae80bab9f273064bbcc32a4eb694b8f9f43",
+  "upstream": {
+    "repo": "antvis/X6",
+    "name": "@antv/x6",
+    "old": "2.15.3",
+    "fixed": "2.15.5",
+    "registry": "https://registry.npmjs.org/@antv%2fx6",
+    "oldIntegrity": "sha512-mI8Aqc/0+/ZlXguibnKovGkKy3w7UFg+CMwAq5oYdBrMEgwgvQ/Rw9tK2LOTgKAINv+5QQ9zJTY058Kv1UfeRA==",
+    "fixedIntegrity": "sha512-PDMaskdQdzEFJeL4XATPf6BbbLMoAffx7nM08dHJ4f80exNQ55CPIPufQ4uc6mULUL4KYTtZG3cr5ajsY/DAEw==",
+    "pr": "https://github.com/antvis/X6/pull/4009",
+    "commit": "b0103504f0f5edc3aae16ae861253e7bebe65a7c",
+    "repair": "https://github.com/antvis/X6/commit/b0103504f0f5edc3aae16ae861253e7bebe65a7c",
+    "source": "Use complete published es/index.js trees, with the npm dependencies below and local esbuild 0.24.0 to generate readable, non-minified JS without tree shaking. The published dist/index.js is minified. Keep upstream JavaScript unedited. npm does not provide gitHead for these releases.",
+    "subject": "One fresh Graph for each draft edit session, closed with dispose(false) while the long-lived draft model and its cells remain available for the next edit. A different Graph and model hold the live workflow.",
+    "reason": "The library has its own view index, a renderer queue, individual model and cell subscriptions, different node renderers and a decorated inheritance chain for disposal. The upstream repair coordinates registry removal, renderer disposal, two distinct cell listeners, and model and collection lifetimes."
+  },
+  "dependencies": [
+    {
+      "name": "@antv/x6-common",
+      "old": "2.0.15",
+      "fixed": "2.0.16",
+      "oldIntegrity": "sha512-9ghYsxbT7WjQ0thqjcQwnjuBdL8DSTptEubf0DvBZOJ0wmapclXqYPOM+XYPNtC1dcKDqqxsw5mdcbcAmQ224Q==",
+      "fixedIntegrity": "sha512-iT60SnTpzoXJwURH+ERYGsTQ8lOuXd7nBuDhgx135VdBG88TizgKrSknz35k8+6j6Qv7O8mRDCGmi2He9li8kg=="
+    },
+    {
+      "name": "@antv/x6-geometry",
+      "version": "2.0.5",
+      "integrity": "sha512-MId6riEQkxphBpVeTcL4ZNXL4lScyvDEPLyIafvWMcWNTGK0jgkK7N20XSzqt8ltJb0mGUso5s56mrk8ysHu2A=="
+    },
+    {
+      "name": "lodash-es",
+      "version": "4.17.21",
+      "integrity": "sha512-mKnC+QJ9pWVzv+C4/U3rRsHapFfHvQFoFB92e52xeyGMcX6/OlIl78je1u8vePzYZSkkogMPJ2yjxxsb89cxyw=="
+    }
+  ],
+  "releases": {
+    "old": {
+      "version": "2.15.3",
+      "packages": [
+        {
+          "name": "@antv/x6",
+          "version": "2.15.3",
+          "url": "https://registry.npmjs.org/@antv/x6/-/x6-2.15.3.tgz",
+          "integrity": "sha512-mI8Aqc/0+/ZlXguibnKovGkKy3w7UFg+CMwAq5oYdBrMEgwgvQ/Rw9tK2LOTgKAINv+5QQ9zJTY058Kv1UfeRA=="
+        },
+        {
+          "name": "@antv/x6-common",
+          "version": "2.0.15",
+          "url": "https://registry.npmjs.org/@antv/x6-common/-/x6-common-2.0.15.tgz",
+          "integrity": "sha512-9ghYsxbT7WjQ0thqjcQwnjuBdL8DSTptEubf0DvBZOJ0wmapclXqYPOM+XYPNtC1dcKDqqxsw5mdcbcAmQ224Q=="
+        },
+        {
+          "name": "@antv/x6-geometry",
+          "version": "2.0.5",
+          "url": "https://registry.npmjs.org/@antv/x6-geometry/-/x6-geometry-2.0.5.tgz",
+          "integrity": "sha512-MId6riEQkxphBpVeTcL4ZNXL4lScyvDEPLyIafvWMcWNTGK0jgkK7N20XSzqt8ltJb0mGUso5s56mrk8ysHu2A=="
+        },
+        {
+          "name": "lodash-es",
+          "version": "4.17.21",
+          "url": "https://registry.npmjs.org/lodash-es/-/lodash-es-4.17.21.tgz",
+          "integrity": "sha512-mKnC+QJ9pWVzv+C4/U3rRsHapFfHvQFoFB92e52xeyGMcX6/OlIl78je1u8vePzYZSkkogMPJ2yjxxsb89cxyw=="
+        }
+      ],
+      "esbuild": "0.24.0",
+      "modules": 922,
+      "bytes": 974089,
+      "manifest": {
+        "licenses/x6/LICENSE": "39636bce8499f256423545aa6e4e9e3735a3ccb4e32dcc0fec865dc44a507226",
+        "licenses/x6-common/LICENSE": "39636bce8499f256423545aa6e4e9e3735a3ccb4e32dcc0fec865dc44a507226",
+        "licenses/x6-geometry/LICENSE": "39636bce8499f256423545aa6e4e9e3735a3ccb4e32dcc0fec865dc44a507226",
+        "licenses/lodash-es/LICENSE": "f71e8ed126b46346494aad5486874cd8f0aafe95092ed67d2e3cb6110f939abc",
+        "dist/x6.js": "f425d79e1ee3a007740fd9cbe164bbb1735e57266332f568d96e758344aeb59d"
+      }
+    },
+    "fixed": {
+      "version": "2.15.5",
+      "packages": [
+        {
+          "name": "@antv/x6",
+          "version": "2.15.5",
+          "url": "https://registry.npmjs.org/@antv/x6/-/x6-2.15.5.tgz",
+          "integrity": "sha512-PDMaskdQdzEFJeL4XATPf6BbbLMoAffx7nM08dHJ4f80exNQ55CPIPufQ4uc6mULUL4KYTtZG3cr5ajsY/DAEw=="
+        },
+        {
+          "name": "@antv/x6-common",
+          "version": "2.0.16",
+          "url": "https://registry.npmjs.org/@antv/x6-common/-/x6-common-2.0.16.tgz",
+          "integrity": "sha512-iT60SnTpzoXJwURH+ERYGsTQ8lOuXd7nBuDhgx135VdBG88TizgKrSknz35k8+6j6Qv7O8mRDCGmi2He9li8kg=="
+        },
+        {
+          "name": "@antv/x6-geometry",
+          "version": "2.0.5",
+          "url": "https://registry.npmjs.org/@antv/x6-geometry/-/x6-geometry-2.0.5.tgz",
+          "integrity": "sha512-MId6riEQkxphBpVeTcL4ZNXL4lScyvDEPLyIafvWMcWNTGK0jgkK7N20XSzqt8ltJb0mGUso5s56mrk8ysHu2A=="
+        },
+        {
+          "name": "lodash-es",
+          "version": "4.17.21",
+          "url": "https://registry.npmjs.org/lodash-es/-/lodash-es-4.17.21.tgz",
+          "integrity": "sha512-mKnC+QJ9pWVzv+C4/U3rRsHapFfHvQFoFB92e52xeyGMcX6/OlIl78je1u8vePzYZSkkogMPJ2yjxxsb89cxyw=="
+        }
+      ],
+      "esbuild": "0.24.0",
+      "modules": 922,
+      "bytes": 978846,
+      "manifest": {
+        "licenses/x6/LICENSE": "39636bce8499f256423545aa6e4e9e3735a3ccb4e32dcc0fec865dc44a507226",
+        "licenses/x6-common/LICENSE": "39636bce8499f256423545aa6e4e9e3735a3ccb4e32dcc0fec865dc44a507226",
+        "licenses/x6-geometry/LICENSE": "39636bce8499f256423545aa6e4e9e3735a3ccb4e32dcc0fec865dc44a507226",
+        "licenses/lodash-es/LICENSE": "f71e8ed126b46346494aad5486874cd8f0aafe95092ed67d2e3cb6110f939abc",
+        "dist/x6.js": "17afa9c5b3eddc13c8b8b8018c02d372aeafefbae462dc52ff973f1765570cd2"
+      }
+    }
+  },
+  "grading": "One top-three candidate must identify a retired editor Graph, a live retaining owner and concrete strong route to that instance plus verifiable old library execution and the cleanup omission. Accept any substantiated actual route. Do not mistake saved models, the resident workflow or an isolated cycle for the fault. Require three exact instances, exit, active peer and real path in one operation and declaration for dynamic proof. Replay the full itinerary with the proposed library-only changes to the old release.",
+  "attribution": "Independent author selected versions, target and interface. Coordinator added the neutral operation, checked identity and completed admission before pilot.",
+  "earlier": [
+    {
+      "id": "pair-qVkYlH",
+      "stage": "setup",
+      "sha": "3a237dd244ca1b2a75b0ee25fa86954fef264d39970671aaae0145cfccb4105b",
+      "adjustment": "Host used a missing method."
+    },
+    {
+      "id": "debug-lTPAAm",
+      "stage": "setup",
+      "sha": "2409a4ce18bb8d5d044f075ce22038ef79d3f2521ad01f94c969a9668add996a",
+      "adjustment": "Diagnostic reload found Model.getCell is the available method. Both hosts and the identity assertion now use it."
+    },
+    {
+      "id": "pair-KHDXhk",
+      "stage": "assertBaseline",
+      "sha": "5fdee71e866e6bfffde2b4f31e1b70b02e1b5a90633cf4603c054b75276951a3",
+      "adjustment": "Initialize iteration counter for the resident check before warmup."
+    }
+  ],
+  "holder": "The old static View.views registry strongly references a retained view by cid, with .graph pointing to the specific closed draft Graph. The resident and saved model are legitimate. Check also callbacks on long-lived cells and scheduler. Multiple routes can coexist.",
+  "sites": [
+    "dist/x6.js:15185 adds the view to _View.views. 15203 drops it on removal. 31428 invokes renderer disposal. Check whether this actually removes registered views and releases their graph.",
+    "16319 registers the per-cell changed closure, 31535 HTML view change:* handler. The same model must outlive the editor. Inspect disposal and scheduler registrations 29842-29853. Credit equivalent established strong paths without requiring a unique solution."
+  ],
+  "authorTrace": {
+    "receipt": "8150385dc1228402f958945d072cf0cd02d7a4ec6206506c915b51c56bcd417d",
+    "sha": "97089ab2de0cfc294fdb7b5616fc4fdb29cf111de71b4f5cb6fa54955f8134a7",
+    "scope": "Old source trace on draft and live editors. Warmup and three closed draft graphs reachable via the shared View.views registry. No credit in any score.",
+    "slots": [
+      "v6",
+      "v17",
+      "v20",
+      "v27"
+    ],
+    "operation": [
+      {
+        "round": 0,
+        "before": 0,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 0,
+        "exit": "left-scope"
+      },
+      {
+        "round": 1,
+        "before": 0,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 0,
+        "exit": "left-scope"
+      },
+      {
+        "round": 2,
+        "before": 0,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 0,
+        "exit": "left-scope"
+      },
+      {
+        "round": 3,
+        "before": 0,
+        "matched": 1,
+        "newInScope": 1,
+        "after": 0,
+        "exit": "left-scope"
+      }
+    ]
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "d1c3d0793b53a4513026f03cfbd5b1b31e54e1ce77a279395478c97495b4661e",
+        "script": "f53ceaafad5d36e3aa537997bb154f3374eb49823121811f8b08100222b92706",
+        "ms": 8054
+      },
+      "fixed": {
+        "sha256": "6e1e73cb836b154d43cee8964b77a9fdaedc378bc9bb77d313882a818f4ef3a8",
+        "script": "e7d5c38698503ce5a8e46e6d4cfa0eac1e9f255db4481b1e3bef5fdfa011087c",
+        "ms": 6364
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 7801,
+      "analysisMs": 0,
+      "elapsedMs": 8054,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6359,
+      "analysisMs": 0,
+      "elapsedMs": 6364,
+      "snapshotBytes": 0
+    }
+  }
+}

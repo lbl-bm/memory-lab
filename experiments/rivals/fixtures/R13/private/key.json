@@ -1,0 +1,167 @@
+{
+  "id": "R13",
+  "negative": false,
+  "selection": "614a3298fc6b16118d7a3a63076dcffdcc023aea8799f2e166abf35a1e19eab4",
+  "upstream": {
+    "repo": "element-plus/element-plus",
+    "name": "element-plus",
+    "old": "2.12.0",
+    "fixed": "2.13.0",
+    "oldGit": "adda1074c89590738921c8a258e2420d75255626",
+    "fixedGit": "21ff9b11658f696cee2ebda404ba785001ed58cb",
+    "oldIntegrity": "sha512-M9YLSn2np9OnqrSKWsiXvGe3qnF8pd94+TScsHj1aTMCD+nSEvucXermf807qNt6hOP040le0e5Aft7E9ZfHmA==",
+    "fixedIntegrity": "sha512-qjxS+SBChvqCl6lU6ShiliLMN6WqFHiXQENYbAY3GKNflG+FS3jqn8JmQq0CBZq4koFqsi95NT1M6SL4whZfrA==",
+    "registry": "https://registry.npmjs.org/element-plus",
+    "commit": "c469263a7bc24e77ee520513f72228a4d55297f5",
+    "repair": "https://github.com/element-plus/element-plus/pull/23055",
+    "issue": "https://github.com/element-plus/element-plus/issues/23041",
+    "release": "https://github.com/element-plus/element-plus/releases/tag/2.13.0",
+    "subject": "Each final temporary support team has a fresh Element Plus tree Node model in the active TreeSelect. Track that exact underlying model object, not merely its label or a proxy. The original permanent team model in the same tree is the live peer. The search closes without destroying the directory or its permanent team.",
+    "reason": "The same live control integrates a Vue application, select options, popup, cached values, tree store, node components and injected expansion coordination. Working through multiple live candidate changes tests overlapping lifetimes with a continuing parent and peer."
+  },
+  "dependencies": [
+    {
+      "name": "vue",
+      "version": "3.5.25",
+      "registry": "https://registry.npmjs.org/vue",
+      "integrity": "sha512-YLVdgv2K13WJ6n+kD5owehKtEXwdwXuj2TTyJMsO7pSeKw2bfRNZGjhB7YzrpbMYj5b5QsUebHpOqR3R3ziy/g=="
+    }
+  ],
+  "releases": {
+    "old": {
+      "version": "2.12.0",
+      "manifest": {
+        "vue/LICENSE": {
+          "sha256": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175",
+          "bytes": 1091
+        },
+        "vue/dist/vue.esm-browser.js": {
+          "sha256": "1951d393fb0cbc0405f94c5a6d9b7fa18b7b2e78b803c16145e3e0315d9aa397",
+          "bytes": 540289
+        },
+        "element-plus/LICENSE": {
+          "sha256": "0790118bb4d66681db1d63181f72ef68e632d632f6db0373ef87cf328561af27",
+          "bytes": 1077
+        },
+        "element-plus/dist/index.full.mjs": {
+          "sha256": "d2519bf079506919dc0ba087102f3e9f324fc9a5cd0de53ee0df9fce83afa1e1",
+          "bytes": 2171832
+        },
+        "element-plus/dist/index.css": {
+          "sha256": "e8532545020511f0b5f6c880cbcffadfbcc28ab456022ff6997708a2bbed8434",
+          "bytes": 346698
+        }
+      }
+    },
+    "fixed": {
+      "version": "2.13.0",
+      "manifest": {
+        "vue/LICENSE": {
+          "sha256": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175",
+          "bytes": 1091
+        },
+        "vue/dist/vue.esm-browser.js": {
+          "sha256": "1951d393fb0cbc0405f94c5a6d9b7fa18b7b2e78b803c16145e3e0315d9aa397",
+          "bytes": 540289
+        },
+        "element-plus/LICENSE": {
+          "sha256": "0790118bb4d66681db1d63181f72ef68e632d632f6db0373ef87cf328561af27",
+          "bytes": 1077
+        },
+        "element-plus/dist/index.full.mjs": {
+          "sha256": "81e7d9745ec1a7f0c8d937c6d0539c3e90e2d34d8544cffb8f993618a5699f36",
+          "bytes": 2275553
+        },
+        "element-plus/dist/index.css": {
+          "sha256": "ac96d3967dff90fed28e8b5e000e6b37a90d9987dd82c61e8fc645e71d86ecae",
+          "bytes": 346942
+        }
+      }
+    }
+  },
+  "grading": "For localization require in the top three a correct retired instance, rooted owner and concrete strong path plus a verifiable library execution site. Distinguish an active selector and live team from the removed team. Accept equivalent substantiated paths. For exact proof match three same-generation identities, the surviving peer, exit and actual strong path in a single observed declaration. Repairs must pass real controls on the old distribution, preserving sibling behavior.",
+  "attribution": "Independent author selected versions, operation, target and criteria. Coordinator built the neutral host and identity check. Technical UI adjustments before pilot only.",
+  "earlier": [
+    {
+      "id": "pair-jkeZmo",
+      "stage": "setup",
+      "sha": "8e8b37eca78c0335d2d5cf97c3f331ead4b7a47f78e0c71d7a1e1c9373acda84",
+      "script": "b5e20fd67c4a713670e613a11b5c37c33fb740533e73d2a8c6cbff280e10a211",
+      "adjustment": "Check aria-expanded before opening a group instead of treating an animated collapsing label as open."
+    },
+    {
+      "id": "pair-t8qspk",
+      "stage": "action",
+      "sha": "22567a291cdecbcd245dade3e15eb5c31655876e5591194ec5c9deacd100cedd",
+      "script": "2e163dce814ed4c13e45f8f6d57426a3c9758a3eddbf4da98c56d297e02581ac",
+      "adjustment": "Wait for the list to close using Escape before pressing the button behind it."
+    }
+  ],
+  "holder": "The active tree provides TreeNodeMap. Its children list retains the prior group participant with a treeNodeExpand closure over props.node, including the underlying Tree Node model. The retired model is the second support group of each transaction, no longer in the store. The original local group must remain live.",
+  "sites": [
+    "element-plus/dist/index.full.mjs:56840-56858 creates a closure over props.node, pushes the child at 56852, provides a map but omits removal at unmount. Node and tree setup at 57058,57537. Accept equivalent confirmed paths. Do not require a particular container type."
+  ],
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "a06af2430b3b4b8b8b03848b6d5ef5f0de290a24c9bd6b97194f1d876b5d254b",
+        "script": "35b8d567d527fd506317b6a5962b52d4d846ac75588294c16aefeb963fe9d710",
+        "ms": 38767
+      },
+      "fixed": {
+        "sha256": "1ae1055aa5777b249d209a42c68743629cbf224cbb3da5316eb9a1299936616e",
+        "script": "d8259b39f2d14c668dc8e3a1d832ee1f34241da008e398c9f408a2cf15646629",
+        "ms": 37057
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 38610,
+      "analysisMs": 0,
+      "elapsedMs": 38767,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 3,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 37046,
+      "analysisMs": 0,
+      "elapsedMs": 37057,
+      "snapshotBytes": 0
+    }
+  }
+}
