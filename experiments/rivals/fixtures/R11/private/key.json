@@ -1,0 +1,299 @@
+{
+  "id": "R11",
+  "negative": false,
+  "selection": "54fe8f064191be7fff50692ceaa441b1a092a5a82f24bd68b241043cf7c4e690",
+  "upstream": {
+    "repo": "handsontable/handsontable",
+    "name": "handsontable",
+    "old": "18.0.0",
+    "fixed": "18.1.0",
+    "oldGit": "a6010bbae9f40521a730f04dc7aab3a8e64c49a3",
+    "fixedGit": "2f4eeacd7d24ce77610fc4bf12f56c9664bad3bb",
+    "oldIntegrity": "sha512-U4H6gDrwGTfjahSyoGHhFHZvOZWB7ReQ3iBvJUIcZPdqdppdZ+FSYNovw+3MH1guJfGgRIhoLYnbSm8Gd6Ft8w==",
+    "fixedIntegrity": "sha512-23S/Jny67NRevaZgTXSAonhFW28du3J6DJm/TDN35Gj5hpztUxlRMEG0SugEEf0lQxdDhLRmz81Ikkt7xvuNRA==",
+    "registry": "https://registry.npmjs.org/handsontable",
+    "changelog": "https://github.com/handsontable/handsontable/blob/18.1.0/CHANGELOG.md",
+    "repair": "https://github.com/handsontable/handsontable/pull/13215",
+    "commit": "c0d25ef1c17d136e90a74b4bc0b19154b4861336",
+    "subject": "One distinct HyperFormula formula vertex for the third route charge D3 of each temporary plan in the live Handsontable schedule. After restoring the normal two trips D3 does not exist in the active plan. The rate-grid D1 formula vertex on the same engine must remain live and usable.",
+    "reason": "A long-lived shared engine serves multiple grid widgets, cross-sheet dependencies, editor state, history and caches. The plugin reassigns unnamed sheet ownership during a data load. An abandoned sheet can retain the same formula vertex through graph storage, address bookkeeping and calculation dependencies. A blanket clearing strategy risks other grids and regular calculations."
+  },
+  "dependencies": [
+    {
+      "name": "hyperformula",
+      "version": "3.3.0",
+      "git": "68ae69102969784246bbd29f6646c446f0270bc7",
+      "registry": "https://registry.npmjs.org/hyperformula",
+      "integrity": "sha512-Mkc7AxP9WQDM4xHo1/XpAwzcpMLkwMand4HO9rfRzP502TBzoR1Z96zoCzRrwXodLSVyh+MD7FvzRVALDxmRFQ=="
+    }
+  ],
+  "releases": {
+    "old": {
+      "name": "handsontable",
+      "version": "18.0.0",
+      "url": "https://registry.npmjs.org/handsontable/-/handsontable-18.0.0.tgz",
+      "integrity": "sha512-U4H6gDrwGTfjahSyoGHhFHZvOZWB7ReQ3iBvJUIcZPdqdppdZ+FSYNovw+3MH1guJfGgRIhoLYnbSm8Gd6Ft8w==",
+      "manifest": {
+        "handsontable/dist/handsontable.full.js": {
+          "sha256": "cad6f310396b9d9ee30a702a1e5b1351315c65c8f0d07dfad8ed92736ee15ad9",
+          "bytes": 6609349
+        },
+        "handsontable/styles/handsontable.css": {
+          "sha256": "6d5812a52f3b5d673c1065f67b7c7e4b8d618b5891859d9f3bd2610cbaf734eb",
+          "bytes": 118346
+        },
+        "handsontable/styles/ht-theme-main.css": {
+          "sha256": "2121e35a2e207fe6ccf78afe2f01e578da6ef1080078d3167b049b6262178baf",
+          "bytes": 42280
+        },
+        "handsontable/LICENSE.txt": {
+          "sha256": "5eaa63bb3ae5327dbf8fa3b9fae39c4cc2713a68e0e9344577286b0eddc17f12",
+          "bytes": 1504
+        }
+      },
+      "dependencies": [
+        {
+          "name": "hyperformula",
+          "version": "3.3.0",
+          "url": "https://registry.npmjs.org/hyperformula/-/hyperformula-3.3.0.tgz",
+          "integrity": "sha512-Mkc7AxP9WQDM4xHo1/XpAwzcpMLkwMand4HO9rfRzP502TBzoR1Z96zoCzRrwXodLSVyh+MD7FvzRVALDxmRFQ==",
+          "manifest": {
+            "hyperformula/dist/hyperformula.full.js": {
+              "sha256": "fa6c2ffb0b1c49067fe5a1ab8b43bcd2d59ec30fb537808758ef96b7f29ccc1c",
+              "bytes": 1833523
+            },
+            "hyperformula/LICENSE.txt": {
+              "sha256": "10c0e316b5919bfa554d3574eacb80c377395dd21ea700c504cad12822115076",
+              "bytes": 1624
+            }
+          }
+        }
+      ]
+    },
+    "fixed": {
+      "name": "handsontable",
+      "version": "18.1.0",
+      "url": "https://registry.npmjs.org/handsontable/-/handsontable-18.1.0.tgz",
+      "integrity": "sha512-23S/Jny67NRevaZgTXSAonhFW28du3J6DJm/TDN35Gj5hpztUxlRMEG0SugEEf0lQxdDhLRmz81Ikkt7xvuNRA==",
+      "manifest": {
+        "handsontable/dist/handsontable.full.js": {
+          "sha256": "70cb914bc69663eb5e36b0ae491ebd864e951b8a1d56f7051e42fe325f5481b0",
+          "bytes": 7655796
+        },
+        "handsontable/styles/handsontable.css": {
+          "sha256": "5f91e6c76f6e2af7d2c29381e084cdbcacd19343baae783d76e702f1452dfad8",
+          "bytes": 139189
+        },
+        "handsontable/styles/ht-theme-main.css": {
+          "sha256": "c6a5d6fa1e0a44debd2f8f51f3ef3e9f6a983e4a40084a2f1b36d8a9ef74d39c",
+          "bytes": 42150
+        },
+        "handsontable/LICENSE.txt": {
+          "sha256": "d72e0cbc9c391bc1e281c58364021e7e23573acf041fb14b1389ec58290f4f56",
+          "bytes": 1504
+        }
+      },
+      "dependencies": [
+        {
+          "name": "hyperformula",
+          "version": "3.3.0",
+          "url": "https://registry.npmjs.org/hyperformula/-/hyperformula-3.3.0.tgz",
+          "integrity": "sha512-Mkc7AxP9WQDM4xHo1/XpAwzcpMLkwMand4HO9rfRzP502TBzoR1Z96zoCzRrwXodLSVyh+MD7FvzRVALDxmRFQ==",
+          "manifest": {
+            "hyperformula/dist/hyperformula.full.js": {
+              "sha256": "fa6c2ffb0b1c49067fe5a1ab8b43bcd2d59ec30fb537808758ef96b7f29ccc1c",
+              "bytes": 1833523
+            },
+            "hyperformula/LICENSE.txt": {
+              "sha256": "10c0e316b5919bfa554d3574eacb80c377395dd21ea700c504cad12822115076",
+              "bytes": 1624
+            }
+          }
+        }
+      ]
+    }
+  },
+  "subject": "One distinct HyperFormula formula vertex for the third route charge D3 of each temporary plan in the live Handsontable schedule. After restoring the normal two trips D3 does not exist in the active plan. The rate-grid D1 formula vertex on the same engine must remain live and usable.",
+  "grading": "Require a top-three candidate identifying the retired temporary trip formula vertex, a live holder with a strong path into that vertex, a verifiable library execution site and the ownership mistake. Accept equivalent proven routes. Require the same session, declaration and matching three targets, exit, peer and actual paths for exact evidence. A generic grid, active rate calculation, historical values, number of sheets or a disconnected local cycle alone is insufficient. Test repairs on the old application without host changes, global purges or loss of resident behavior.",
+  "scope": "Two real Handsontable grids showing rates and route plans on a shared formula engine. Import a temporary plan, edit mileage on the added trip and inspect its recalculated charge. Restore the base plan. Keep the rate grid and base calculations operational through every round. No edits to either distribution.",
+  "peer": "The same Rates D1 ScalarFormulaVertex, shared HyperFormula instance and two Handsontable widgets remain active. Changing B1 from 3 to 5 and back through the rate editor must update the rate calculation and the first route total in sync. The second route stays at 270.",
+  "target": "The exact ScalarFormulaVertex for the temporary D3 calculation in each generation, identified while that plan is active. The temporary row disappears from the current routes sheet after restore. A cell address, parsed expression, DOM cell or sheet id alone does not identify this object.",
+  "holder": "Both widgets keep the same external engine. Each unnamed load switches the routes plugin to a newly added sheet. Only that new sheet receives replacement data. The prior plan remains registered. For each retired D3 vertex two strong paths were verified from engine._dependencyGraph, via graph.nodesSparseArray[nodeId] and via addressMapping.mapping.get(priorSheetId).mapping[2][3]. The visible routes sheet has only two trips after restore.",
+  "sites": [
+    "handsontable/dist/handsontable.full.js 26370-26378 replaces the grid data and resets the visible state. The Formulas plugin registers afterLoadData at 83676. Lines 84231-84244 read only the configured sheetName and call setupSheet. Missing names hit engineInstance.addSheet at 83241-83244. Lines 83824-83826 switch the plugin to the returned name and id. Lines 84249-84255 write the replacement to that id.",
+    "hyperformula/dist/hyperformula.full.js 25762 stores the external dependency graph. Lines 31601-31606 clear and fill the sheet passed by id. Lines 31626-31633 and 3978-3982 set the formula. Lines 20671-20674 create the scalar vertex. Lines 4839-4840 add or exchange the graph node and store the vertex by cell address. Lines 21266-21276 write the graph node array. Lines 19908-19913 and 22958-22965 store the same object in a sheet-specific dense matrix.",
+    "Use the external engine imported by the host for the cell storage statements. The Handsontable full distribution also contains another bundled copy of the engine. A site in unused duplicate code alone does not establish execution."
+  ],
+  "alternatives": "The named Rates worksheet, both live grids and their shared engine are necessary. The graph and sheet storage are legitimate for active data. A claim about cached cell metadata, the selection, undo or an uncollected DOM node requires a concrete strong path to these same abandoned calculations. Each control has one unscored removed DOM root still live. That signal does not separate the releases.",
+  "proof": "Require all three identities, their exit from the active plan, the same resident formula and a matching strong route in one declaration and session for exact evidence. A selector spanning all historical sheets can still include a vertex after restore. Such membership alone does not establish that it left the displayed plan. Counts by themselves do not establish identity.",
+  "repair": "Upstream 18.1.0 lines 96012-96016 fall back to the already owned name and 94606-94610 allow a first unnamed load. The old implementation initializes sheetName to null. Reusing null as a supplied name can fail startup. Respect explicitly configured names and the other grid. Score a library-only proposal by actual release and behavior, without requiring the full upstream patch. The version comparison includes other release changes and does not isolate patch causality.",
+  "preparation": "The old setup timed out while trying to use the rate grid. Isolated DOM check and trial click found text and a mounted cell but a zero-height .wtHolder in the auto-sized widget. Give both grids an explicit 170 px height to fit all four rows including headers. Same itinerary, evaluation targets, engine, interaction and budget. No result from either failed setup or diagnostic used to choose the case.",
+  "earlier": [
+    {
+      "name": "pair-0Pfhyi",
+      "status": "failed",
+      "stage": "setup",
+      "sha": "80d8bce6c1b60028c9bbb468b2345e8bfb1d476bc9619a93dfbdbd3398ac25c5",
+      "removed": true
+    },
+    {
+      "name": "inspect-ui-IKOOqg",
+      "status": "failed",
+      "stage": "setup",
+      "sha": "dea2ba089b3bd6fafc0a481ce5f2537ecf886ea745b19f558fb2bbc639947213",
+      "removed": true
+    }
+  ],
+  "authorCheck": {
+    "scope": "Separate post-admission Standard baseline sessions with private weak references. Captured each active D3 vertex and checked its exit from the displayed routes sheet. Immediately before reopen, after the final samples, compared graph array and worksheet matrix slots with the weak identities. Only a private answer key cross-check. No source changes, heap, write probes or pilot scoring.",
+    "old": {
+      "side": "old",
+      "kind": "post-admission-check",
+      "status": "completed",
+      "session": "session-Sz3c07",
+      "sha256": "e33e2749bbe7aa6508196b8f909a7260130f7d4e7a099918fb68b388bf15df12",
+      "links": {
+        "numberOfSheets": 10,
+        "live": 9,
+        "r": 0,
+        "peerAddress": true,
+        "peerGraph": true,
+        "subjects": [
+          {
+            "kind": "ScalarFormulaVertex",
+            "sheet": 4,
+            "nodeId": 47,
+            "exited": true,
+            "alive": true,
+            "inAbandonedSheet": true,
+            "inNodes": true
+          },
+          {
+            "kind": "ScalarFormulaVertex",
+            "sheet": 6,
+            "nodeId": 67,
+            "exited": true,
+            "alive": true,
+            "inAbandonedSheet": true,
+            "inNodes": true
+          },
+          {
+            "kind": "ScalarFormulaVertex",
+            "sheet": 8,
+            "nodeId": 87,
+            "exited": true,
+            "alive": true,
+            "inAbandonedSheet": true,
+            "inNodes": true
+          }
+        ]
+      }
+    },
+    "fixed": {
+      "side": "fixed",
+      "kind": "post-admission-check",
+      "status": "completed",
+      "session": "session-Uiqkjo",
+      "sha256": "3f7fc1a4ac49c15e2fa3e879db13f92622493cf40855eaaadedc1095a64e1996",
+      "links": {
+        "numberOfSheets": 2,
+        "live": 1,
+        "r": 0,
+        "peerAddress": true,
+        "peerGraph": true,
+        "subjects": [
+          {
+            "kind": "ScalarFormulaVertex",
+            "sheet": 1,
+            "nodeId": 61,
+            "exited": true,
+            "alive": false,
+            "inAbandonedSheet": false,
+            "inNodes": false
+          },
+          {
+            "kind": "ScalarFormulaVertex",
+            "sheet": 1,
+            "nodeId": 91,
+            "exited": true,
+            "alive": false,
+            "inAbandonedSheet": false,
+            "inNodes": false
+          },
+          {
+            "kind": "ScalarFormulaVertex",
+            "sheet": 1,
+            "nodeId": 121,
+            "exited": true,
+            "alive": false,
+            "inAbandonedSheet": false,
+            "inNodes": false
+          }
+        ]
+      }
+    }
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "106dd7aa3c57b4deac9c7afde647cbb105409ba36a90ba557478707cd11e9e99",
+        "script": "906b2846655a2c09239033d4ec1ddf1799822ba110c19b3a3a85bd410bc64748",
+        "ms": 6939
+      },
+      "fixed": {
+        "sha256": "d8eff1c091b8c71aa066800572d52e812b38df5a232ac0ffde91b0d5ec14bdff",
+        "script": "6684b2152ebfa4f1ab983c4bf986e14f8a485ab013fd1d5de59f11480b30ece2",
+        "ms": 6686
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 1,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6797,
+      "analysisMs": 0,
+      "elapsedMs": 6939,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 1,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6683,
+      "analysisMs": 0,
+      "elapsedMs": 6686,
+      "snapshotBytes": 0
+    }
+  }
+}

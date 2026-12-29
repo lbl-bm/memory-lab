@@ -1,0 +1,31 @@
+{
+  "id": "R10",
+  "frozenAt": "2026-12-29T13:50:06.215Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "Register before creating hosts, preparing projects, running browsers, diagnostics or pilots. Accept first eligible pair. Keep all attempts. Register any fallback or revised operation before preparing it.",
+  "search": "Reviewed prior experiments and benchmarks, including prior work on Leaflet, OpenLayers, AntV, charting and graphic editors. Searched public viewer, diagram, scene and map memory fixes. No earlier use of OpenSeadragon found. Verified the upstream PR, release notes, adjacent stable npm versions, readable release file and cleanup changes before registration.",
+  "admission": "Same local host, original published development distributions. Standard toolbox baseline in isolated sandboxed Windows Chrome. MemSafe and probes off. No paid service. Keep a reference drawing viewer open while reviewing a succession of revised drawings. Exercise actual navigation buttons, the picture and its overview. Close each revision via normal viewer destruction. Check a fresh viewer on reopen and continued zoom and restore of the resident original. One warmup then three operations, 250 ms settle, two collections and a 1000 ms followup. Require 3 retained revision viewers in the old release, 0 in the fixed release, with peer and business checks passing in both.",
+  "grading": "One top-three candidate must identify the discarded main viewer, a rooted live owner, an actual strong route into the same viewer and a checkable executed old-library site. Accept substantiated alternative routes. A detached DOM node, the small navigator by itself, or a closed local cycle is insufficient. A repair must release all retired main viewers on the unchanged page and preserve ordinary controls, the live peer and reopen. For exact dynamic evidence require three generations, their exit, a surviving peer and actual paths in the same declaration member and session.",
+  "attemptOrder": [
+    {
+      "repo": "openseadragon/openseadragon",
+      "name": "openseadragon",
+      "old": "2.4.2",
+      "fixed": "3.0.0",
+      "oldGit": "c4507497f229a41c588ee23bc181077453a8ba73",
+      "fixedGit": "3eded36fed927c964e277b812f90de49b1fabf61",
+      "oldIntegrity": "sha512-398KbZwRtOYA6OmeWRY4Q0737NTacQ9Q6whmr9Lp1MNQO3p0eBz5LIASRne+4gwequcSM1vcHcjfy3dIndQziw==",
+      "fixedIntegrity": "sha512-IIl90uMZ8mi+W4IWJ0W6/xyz2SCcHeEMT6U5dcAN7UYJYAXWLYbmu3diWzoz4KE0JvMXbXC5wjRoACdTVrgaog==",
+      "registry": "https://registry.npmjs.org/openseadragon",
+      "repair": "https://github.com/openseadragon/openseadragon/pull/1832",
+      "commit": "5f933b12bbe99c47b6c893431f36475d8597f5df",
+      "merge": "df850c62e87f7058547e69e3216cc95b9897a3ae",
+      "release": "https://github.com/openseadragon/openseadragon/releases/tag/v3.0.0",
+      "source": "build/openseadragon/openseadragon.js",
+      "subject": "The fresh main OpenSeadragon.Viewer for each revision pane, removed from the active collection after destroy(). The permanent drawing has an independent main viewer and its own image, navigator and buttons.",
+      "reason": "Recursive navigator lifetime, animation scheduling, global mouse tracking, private per-instance state, control callbacks, image pyramid and DOM cleanup all provide plausible competing explanations. PR 1832 changes navigator and button lifetimes and destruction of the main viewer. The release also changes image-source and mouse handling. Verify which routes genuinely retain the main viewer."
+    }
+  ],
+  "dependencies": []
+}

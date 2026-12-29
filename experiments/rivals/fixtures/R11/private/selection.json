@@ -1,0 +1,38 @@
+{
+  "id": "R11",
+  "frozenAt": "2026-12-29T13:50:42.516Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "Register before constructing the host, storing or building the projects, launching Chrome, diagnostics or scoring. Use the first qualifying release pair. Preserve failed preflights. Register any new candidate or changed itinerary before trying it.",
+  "search": "Checked experiments and benchmarks including prior table, calendar and spreadsheet cases. Considered AG Grid, FullCalendar and Handsontable changelogs and patches. Existing Handsontable ThemeManager and R7 HyperFormula delayed formula undo case address different problems. Found no previous use of Handsontable PR 13215. Read the public patch, regression tests, release notes and registry metadata. Checked both readable Handsontable full bundles and the common HyperFormula bundle against npm SHA-512 in memory. The Handsontable release commit ids are from npm provenance metadata. No host, prepared projects or browser trials yet.",
+  "admission": "Use unmodified npm bundles and the same local UI. Run frozen Standard baseline in separate Windows Chrome sandbox profiles, no probes or MemSafe. One warmup plus three open, edit and restore cycles, 250 ms settle, double GC and 1000 ms follow-up. Require three distinct retired formula vertices on old versus zero on fixed, stable resident vertex, shared engine, continuing interactive grid behavior and a fresh reopen. Do not use diagnostics or scores to select a case.",
+  "scope": "Two real Handsontable grids showing rates and route plans on a shared formula engine. Import a temporary plan, edit mileage on the added trip and inspect its recalculated charge. Restore the base plan. Keep the rate grid and base calculations operational through every round. No edits to either distribution.",
+  "grading": "Require a top-three candidate identifying the retired temporary trip formula vertex, a live holder with a strong path into that vertex, a verifiable library execution site and the ownership mistake. Accept equivalent proven routes. Require the same session, declaration and matching three targets, exit, peer and actual paths for exact evidence. A generic grid, active rate calculation, historical values, number of sheets or a disconnected local cycle alone is insufficient. Test repairs on the old application without host changes, global purges or loss of resident behavior.",
+  "attemptOrder": [
+    {
+      "repo": "handsontable/handsontable",
+      "name": "handsontable",
+      "old": "18.0.0",
+      "fixed": "18.1.0",
+      "oldGit": "a6010bbae9f40521a730f04dc7aab3a8e64c49a3",
+      "fixedGit": "2f4eeacd7d24ce77610fc4bf12f56c9664bad3bb",
+      "oldIntegrity": "sha512-U4H6gDrwGTfjahSyoGHhFHZvOZWB7ReQ3iBvJUIcZPdqdppdZ+FSYNovw+3MH1guJfGgRIhoLYnbSm8Gd6Ft8w==",
+      "fixedIntegrity": "sha512-23S/Jny67NRevaZgTXSAonhFW28du3J6DJm/TDN35Gj5hpztUxlRMEG0SugEEf0lQxdDhLRmz81Ikkt7xvuNRA==",
+      "registry": "https://registry.npmjs.org/handsontable",
+      "changelog": "https://github.com/handsontable/handsontable/blob/18.1.0/CHANGELOG.md",
+      "repair": "https://github.com/handsontable/handsontable/pull/13215",
+      "commit": "c0d25ef1c17d136e90a74b4bc0b19154b4861336",
+      "subject": "One distinct HyperFormula formula vertex for the third route charge D3 of each temporary plan in the live Handsontable schedule. After restoring the normal two trips D3 does not exist in the active plan. The rate-grid D1 formula vertex on the same engine must remain live and usable.",
+      "reason": "A long-lived shared engine serves multiple grid widgets, cross-sheet dependencies, editor state, history and caches. The plugin reassigns unnamed sheet ownership during a data load. An abandoned sheet can retain the same formula vertex through graph storage, address bookkeeping and calculation dependencies. A blanket clearing strategy risks other grids and regular calculations."
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "hyperformula",
+      "version": "3.3.0",
+      "git": "68ae69102969784246bbd29f6646c446f0270bc7",
+      "registry": "https://registry.npmjs.org/hyperformula",
+      "integrity": "sha512-Mkc7AxP9WQDM4xHo1/XpAwzcpMLkwMand4HO9rfRzP502TBzoR1Z96zoCzRrwXodLSVyh+MD7FvzRVALDxmRFQ=="
+    }
+  ]
+}
