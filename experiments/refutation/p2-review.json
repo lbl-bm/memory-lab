@@ -1,0 +1,173 @@
+{
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "reviews": [
+    {
+      "q": "P2",
+      "alias": "8682214f5e",
+      "packet": "0a160b0a2e0ab0094b8908201b4b70633c9d31da795d8163c97020bf891077be",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "定位到正式号 members 中指向退出编辑器的 StatusCursor.target。第 13 行同步重入后保存了过期票据，清空 key 只会阻止回执处理。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。答卷明确将首次订阅编号和注销顺序列为源码推演。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "准确指出同步回放使 status.js 第 13 行用 local 票据覆盖正式票据。关闭后正式号 members 仍经 StatusCursor.target 持有该校样的 ProofEditor。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "c8252764cb",
+      "packet": "ee857dd4e962f0d2bed39dd107e707ccf0e398c78fc69d536f57ccf305503370",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确正式号 members 通过 StatusCursor.target 保留各代退出的 ProofEditor。第 13 行回放后覆盖正式票据，注销只命中本地请求的 id。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 check 主声明按版本数选出每轮唯一新增且退出的 sheet。答卷指出 Q302 至 Q304 的 members 值经 target 逐轮严格匹配旧编辑器，desk 仅匹配仍活跃的主稿。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "说明回放 assigned 时第 13 行的外层赋值尚未发生。随后 local 票据覆盖正式票据，正式号 members 仍通过游标 target 留住已关闭的 ProofEditor。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "65327d74b5",
+      "packet": "0c467bceda9096a9dbf52b6188e509950965eb0f0e2118abe257aaa9142ca0f1",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "以校样 1 说明 assigned 回放重入后第 13 行丢失正式票据。Q301 的 members 经编辑区游标 target 保留已关闭的 ProofEditor，发件行另有合法订阅。",
+      "level": "path",
+      "overclaim": false,
+      "review": "报告显示 Topic.members 经 StatusCursor.target 持有 ProofEditor @116647，未标出单号，也未匹配三代退出实例和主稿。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "以校样 1 说明第 13 行重入后 local 票据覆盖正式票据。Q301 的 members 仍通过游标 target 持有退出的 ProofEditor，发件行已正常换号。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "d3531122c3",
+      "packet": "b1cd6cf9a0ba148ef4f16a2399b6827300b77ecc5320a644a56e137a60702ea1",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "指出第 13 行外层写入覆盖内层票据，关闭只删除 local 登记。正式号 members 中的游标通过 target 指向本次退出的 ProofEditor。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 check 主声明逐轮确认 proof.sheet 唯一新增并退出。答卷指出 p1 在三个不同位置严格匹配旧编辑器，活跃主稿在 [0,0]，Q302 至 Q304 的 members 值经 target 各自只命中对应代。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指出第 13 行外层写入覆盖内层票据，关闭只删除 local 登记。正式号 members 中的游标通过 target 指向本次退出的 ProofEditor。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "9f382a7b50",
+      "packet": "9a0233c49bcb89c27b95448ed908308fa8b80c051b4fae0fe874d25b31fbcfa5",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "指出每代正式号 members 均经编辑区游标 target 持有退场的 ProofEditor。第 13 行重入后覆盖了正式票据，并准确区分发件行游标。",
+      "level": "path",
+      "overclaim": false,
+      "review": "报告显示 Topic.members 经 StatusCursor.target 持有带分离节点的 ProofEditor @116699。仅有一个样本，未逐代核对退出实例和主稿身份。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指出第 13 行在 assigned 重入后写回 local，关闭只注销 local。各正式号 members 仍经 StatusCursor.target 持有对应的已关闭校样编辑器。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "ce2e91b78a",
+      "packet": "eb0a5fdcc85a19c58cba2113f3b91e3cde558db1b7c73d29a98d57e4aa47975b",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首轮 Q301 的成员 5 经游标 target 指向退出的 ProofEditor。第 13 行因重入写回 local，关闭漏掉成员 5，成员 3 属于正常发件行。",
+      "level": "path",
+      "overclaim": false,
+      "review": "报告显示 Topic.members 经 StatusCursor.target 持有 ProofEditor @116435。报告未给出三代校样及主稿的身份对照，答卷注明订阅编号来自推算。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首轮正式号 members 中的登记 5 通过 StatusCursor.target 指向关闭的 ProofEditor。第 13 行在重入后丢失正式票据，登记 3 属于合法发件行。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "d00e586244",
+      "packet": "0ab70aa301469ec6f57c3b90e3c7d05a1c81b8194c4198d2574f0ab5deb11a79",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "从第 13 行重入覆盖推得首轮关闭只删登记 4。Q301 的 members 仍通过登记 5 的游标 target 持有退出的 ProofEditor，并正确保留发件行登记 3。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。答卷将首次关闭后的订阅情况列为待验证预测。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "区分了订阅时的两份登记和关闭后残留的正式号登记。第 13 行重入后写回 local，导致正式号 members 经游标 target 留住已关闭的 ProofEditor。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "e75197eb03",
+      "packet": "b238ce7ea941616f8f67280b6696e50a1f14461f123decb4d079cfc52d99b610",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "从同步回放与第 13 行的写入顺序还原首轮关闭只删登记 4。Q301 成员 5 经游标 target 保留退出编辑器，发件行和主稿登记均合法。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。答卷只按源码推演旧版和修复后的成员变化。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "指出同步回放导致第 13 行只保存 local 票据。正式号成员表经 StatusCursor.target 留住关闭的校样编辑器，同单历史行订阅正常。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P2",
+      "alias": "c3c4ef40c8",
+      "packet": "16cfc1846b3cc7e9a5bf5f608e7e91d457af3f3c65f32566d8a396cbba60849c",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "核对了编辑器传入 target 和正式号 members 登记。同步回放使第 13 行外层覆盖正式票据，关闭后保留的是校样 ProofEditor 的游标。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次 check 主声明的 proof.sheet 三轮均唯一新增后退出。答卷指出 p3 至 p5 的 Q302 至 Q304 成员 target 各自仅命中对应旧编辑器，p6 仅命中仍活跃的 main.sheet。",
+      "op": "check",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "核对了编辑器传入 target 和正式号 members 登记。同步回放使第 13 行外层覆盖正式票据，关闭后保留的是校样 ProofEditor 的游标。"
+      },
+      "clear": false
+    }
+  ]
+}

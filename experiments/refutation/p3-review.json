@@ -1,0 +1,173 @@
+{
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "reviews": [
+    {
+      "q": "P3",
+      "alias": "1a5012035a",
+      "packet": "dd9330ad9c4dfd9ba3194071cf40ce36017ec379218cfad904010edefb316051",
+      "rank": null,
+      "peerBlame": false,
+      "why": "说明本轮 compare 从 views、sinks 和 pending 退出，归还的画布已解绑。主轨与方案各用独立 Mix，撤销闭包回到弱键不能单独留住旧 Strip。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主成员遍历 rack.views 并按名称区分两轨。三轮各有唯一新对照轨退出，三代均为 alive=false 和 collected，原主轨存活。答卷据此限定了结论。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "说明本轮 compare 从 views、sinks 和 pending 退出，归还的画布已解绑。主轨与方案各用独立 Mix，撤销闭包回到弱键不能单独留住旧 Strip。"
+      },
+      "clear": true
+    },
+    {
+      "q": "P3",
+      "alias": "07632caa0d",
+      "packet": "afc95cba7bf5bf92689feb28009a47d7532cb9ad512ded388c28bb8cdce0e5d4",
+      "rank": null,
+      "peerBlame": false,
+      "why": "准确区分保存中的 Strip 和方案副本。关闭时解除视图、订阅和画布监听，finally 清除暂存。主轨只复制数值，撤销栈回指不能保活原 Mix。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同次严格追踪按 compare、main 键及名称选取 Strip。答卷指出三代对照轨各自进入、退出且均已回收，原主轨存活，与主成员记录一致。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "准确区分保存中的 Strip 和方案副本。关闭时解除视图、订阅和画布监听，finally 清除暂存。主轨只复制数值，撤销栈回指不能保活原 Mix。"
+      },
+      "clear": true
+    },
+    {
+      "q": "P3",
+      "alias": "2704d3498b",
+      "packet": "1882a5a3d0bf04e9ba04114eb6c52d085ca224a7c339a7ad25f386c5b22b3f46",
+      "rank": null,
+      "peerBlame": false,
+      "why": "区分复用画布和旧 Strip，核对了移除父节点、监听、视图、订阅与暂存的语句。方案副本及主轨不持有对照轨的弱键，撤销回指可回收。",
+      "level": "path",
+      "overclaim": false,
+      "review": "报告给出 WaveBank.free[0] 到画布 @42133 及绘图上下文的保留路径。答卷区分了画布与旧 Strip，未将该线索当作三代回收证明。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "以保存结束为界，核对了移除对照视图、按身份退订、解绑画布和删除 pending。主轨与方案经两次 fork 隔开原弱键，撤销栈回指不能留住目标。"
+      },
+      "clear": true
+    },
+    {
+      "q": "P3",
+      "alias": "3fcee0bea3",
+      "packet": "f1983de1f10a37a0ee2649e1d78055d039e7d7be7c2c84f172c50b08634abf17",
+      "rank": null,
+      "peerBlame": false,
+      "why": "核对了对照轨退出视图、取消订阅、归还已解绑画布和删除临时项。两次 fork 将主轨、对照轨和存档分开，弱键值回指不足以留住旧 Strip。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主成员按键和名称追踪 compare 与 main 的 Strip。正式三轮各新增一个对照轨并退出，三代均为 alive=false 和 collected，原主轨仍活跃。答卷逐项说明了结果。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "核对了对照轨退出视图、取消订阅、归还已解绑画布和删除临时项。两次 fork 将主轨、对照轨和存档分开，弱键值回指不足以留住旧 Strip。"
+      },
+      "clear": true
+    },
+    {
+      "q": "P3",
+      "alias": "c52ae3e996",
+      "packet": "c77b0ba57e9add0d552ffac2692942ca99f08655a54db9a07a4b773276e77a71",
+      "rank": null,
+      "peerBlame": false,
+      "why": "核对了本轮 Strip 的视图、定位订阅、画布与异步暂存如何解除。方案按钮只使用副本，主轨保留自己的 Mix，撤销闭包对原弱键的回指没有独立强根。",
+      "level": "path",
+      "overclaim": false,
+      "review": "报告路径经 WaveBank.free[0] 到画布 @42127 和绘图上下文。答卷指出路径未到达旧 Strip，未据此宣称三代已回收。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "核对了本轮 Strip 的视图、定位订阅、画布与异步暂存如何解除。方案按钮只使用副本，主轨保留自己的 Mix，撤销闭包对原弱键的回指没有独立强根。"
+      },
+      "clear": true
+    },
+    {
+      "q": "P3",
+      "alias": "cc67b3bdd2",
+      "packet": "9d03c12a8c63231d5fc604d92717281f8baf913af893e6b6a6cf8a66f6bed58c",
+      "rank": null,
+      "peerBlame": false,
+      "why": "说明保存完成才可重开，旧视图、回调与暂存已清除，画布可复用。存档持有副本，主轨只取数值，共享采样不回指原 Mix，弱键回路不能独立保活。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。答卷明确未实测回收或交互。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "追溯撤销闭包到本轮 Strip，说明原弱键与主轨及存档副本分离。保存时删除视图、解除定位和点击，随后清除暂存并分离画布，排除依据充分。"
+      },
+      "clear": true
+    },
+    {
+      "q": "P3",
+      "alias": "a7ec8c34ac",
+      "packet": "0fde4f8a1e98fececd8688189d8fe25c321b5a1b7393f5bd142981b595b4a20e",
+      "rank": null,
+      "peerBlame": false,
+      "why": "说明对照轨按实例退订、移出视图，画布解绑后复用，保存完成再重开。暂存已删除，存档用副本，主轨只写数值，撤销回路无法单独保活旧 Strip。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。答卷将保存后的状态写作预测，明确未实测回收。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "指出对照轨从视图移除，定位和点击一同中止，复用画布与旧根分离，保存结束清除 pending。主轨及存档均独立于原 Mix，撤销回指无法单独保活。"
+      },
+      "clear": true
+    },
+    {
+      "q": "P3",
+      "alias": "6706c1515a",
+      "packet": "046ec54dd8c76c456baac086409bbdd4acdd632982896273a479b50122e01c4a",
+      "rank": null,
+      "peerBlame": false,
+      "why": "明确区别工作画布、方案预览与本轮 Strip。关闭时删除视图、解绑订阅与点击，制图后清除暂存。主轨和方案均未持有原弱键，撤销回指不能保活。",
+      "level": "path",
+      "overclaim": false,
+      "review": "报告只显示 WaveBank.free[0] 保留画布 @42793 及绘图上下文。答卷说明该路径未标识旧 Strip，不能据此证实三代回收。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "指出 compare 在保存前退出 views，专属信号解除定位与点击，保存后清除暂存并归还画布。主轨和方案均未保留原 Mix，栈中闭包无独立强根。"
+      },
+      "clear": true
+    },
+    {
+      "q": "P3",
+      "alias": "acff61e79b",
+      "packet": "aed269fe33b4a613cfdbfc5fdce7143838da4352596ca0094e8387d08c70b0db",
+      "rank": null,
+      "peerBlame": false,
+      "why": "按完成保存后重开的顺序核对视图、订阅、画布和暂存的释放。方案保存新 Mix，主轨只取数值，共享 clip 无回指，旧 Strip 的撤销回路没有外部强根。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。答卷明确区分源码推断与未测的实例存活情况。",
+      "before": {
+        "rank": null,
+        "clear": true,
+        "peerBlame": false,
+        "why": "说明保存前摘除对照轨并中止监听，预览结束清除 pending。主轨订阅保留，归还画布无回指。方案与主轨使用不同于原弱键的 Mix，撤销闭包不能自行保活。"
+      },
+      "clear": true
+    }
+  ]
+}

@@ -1,0 +1,1842 @@
+{
+  "frozen": "5ff5e68acf7339510b370352bb222ae2516f569b",
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 8,
+  "failures": [],
+  "primary": [],
+  "moreSolved": false,
+  "lowerCost": false,
+  "primaryArms": {
+    "A": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "B": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    }
+  },
+  "positiveArms": {
+    "A": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "B": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    }
+  },
+  "studies": [
+    {
+      "id": "P3",
+      "version": {
+        "commit": "5ff5e68acf7339510b370352bb222ae2516f569b",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "85e6819c04130829db4fb595c67aefa88fa8e36548beb1fd94e8c5a1bc62dda7",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "ee6858e3c81ec17b6244ff0d50e9fc912dfbf344",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "22764b83aeee759d3ba66d1ca4aae54763cd3c5e",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "6e143a7b0094f67a6ca2dc11d752d1e14eef9e80",
+          "experiments/holdout-225/blind.mjs": "0dfebd1473153d2bbf4165391d4df909d0de3eb8",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "df515358b41896a5dea24f30da17a64ce23d8875",
+          "experiments/holdout-225/export.mjs": "7924600417dea9a2a19909161cd233f1f71df1d7",
+          "experiments/holdout-225/lib.mjs": "0c8bad684df95b839351445a3b311cc12ca1e4c4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "769665e75d22c0d8bd5f3caa7e2b9fca878b0793",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "de9943ec5ad69825cd93c45e8e6c2db973ec6f98",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "574c6bf6bbc347f242ca95ba997701808fc738e3",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "experiments/refutation/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/refutation/classify.mjs": "4661da5f7af1ac5f86afe448739bc0c335a6b179",
+          "experiments/refutation/locator.md": "059fbd63cd94e8756dee13e17f24040d580da7ec",
+          "experiments/refutation/protocol.md": "df7500b0353fbe921f80d14b0b068770d6020095",
+          "experiments/refutation/score.mjs": "b1e4b5c3fcb613895d2208fcb6634cfe4b29962d",
+          "experiments/refutation/study.mjs": "8e405ed9651889ed2c8dff67726b37d3ac3ed493",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/pair-werq9I/session-P7Scdb/session.json",
+          "sha": "234f5ed7260d037b33f08f83ac48c2c633d9219c7f684e6903c33f6a7b9423d9",
+          "script": "6502439213579f6d99cf67ad3877b2c4de509893947a7e5bc2872d0ff3063248",
+          "ms": 6287
+        },
+        "fixed": {
+          "file": "preflight/pair-werq9I/session-ibeIh1/session.json",
+          "sha": "162635e9289bcc35d3a232113ffd7828e737146dc2cc2b07fb08f020920a8899",
+          "script": "720fd4e8796d0479c8b9625dfc506ae191a69f54efe2ea72cfc17d230a2db412",
+          "ms": 6204
+        },
+        "key": "d0cd83153c09d5c1754c2b6796f627b9981a5d9f7b706b952251b12eaae7f65c"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-5NgQG1",
+          "sha": "4f632fd166cf0936d160f590dde612b6100b9dfbe1678d5b1f815ae033df6b37",
+          "services": 5,
+          "groups": 1,
+          "cost": 17915
+        },
+        {
+          "round": 2,
+          "session": "session-y9IxI7",
+          "sha": "89620f3493df534457753227e8070a6372b66d435deb13868b0615aeffb5eb3d",
+          "services": 5,
+          "groups": 1,
+          "cost": 8009
+        },
+        {
+          "round": 3,
+          "session": "session-WWQKvb",
+          "sha": "c2b3e0160443c38181398d44acf08cb28e6dd0ea736a9e4d44f1167e6a38f1b1",
+          "services": 5,
+          "groups": 1,
+          "cost": 8531
+        }
+      ],
+      "records": [
+        {
+          "alias": "a7ec8c34ac",
+          "arm": "A",
+          "round": 1,
+          "sha": "6315b945f8fad2f99532d2b5b3f02084080b2a415d05682b072238930779161d",
+          "log": "540a9cbc0a4f2452371c0d372220268e8eb2a53de1c8b3962a145074e6a3b05c",
+          "at": "2026-12-29T10:21:56.227Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "说明对照轨按实例退订、移出视图，画布解绑后复用，保存完成再重开。暂存已删除，存档用副本，主轨只写数值，撤销回路无法单独保活旧 Strip。",
+          "proof": false,
+          "review": "无动态页。答卷将保存后的状态写作预测，明确未实测回收。",
+          "judged": false,
+          "ms": 95826,
+          "toolMs": 0,
+          "reads": 12,
+          "bytes": 20252,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 0,
+          "decision": "clear",
+          "plan": "维持现有代码。按成功保存并收起后的状态判断，源码中未发现对照轨被常驻服务继续强持有的路径。保留主轨定位及撤销、共享音频、复用画布和最近六份方案。",
+          "first": {
+            "file": "transport.js",
+            "line": 8,
+            "target": "本轮保存收起的 compare Strip 及 root",
+            "holder": "Transport.sinks 的 compare 项（收起时解除）",
+            "edge": "sinks.get('compare') → render 闭包 → this（对照轨 Strip）"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 4068,
+          "clear": true,
+          "before": {
+            "alias": "b1d47aee12",
+            "sha": "33986c1f3a0349673010925d9116d1b6f883b820d91c0c94948c49865d91511a",
+            "decision": "clear",
+            "plan": "无需改库。保存结束后应释放本轮对照轨及其原 Mix，保留主轨的定位和撤销、共享音频、可复用画布及最近六份方案。",
+            "first": {
+              "file": "transport.js",
+              "line": 8,
+              "target": "本轮保存收起的 compare Strip 及 root",
+              "holder": "Transport.sinks 的 compare 项（收起时解除）",
+              "edge": "sinks.get('compare') → render 闭包 → this（对照轨 Strip）"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 3124,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "指出对照轨从视图移除，定位和点击一同中止，复用画布与旧根分离，保存结束清除 pending。主轨及存档均独立于原 Mix，撤销回指无法单独保活。",
+            "within": true,
+            "ms": 68333,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若保存完成并空闲回收后同一对照轨 Strip 或原 Mix 仍由常驻服务强持有，特别是定位回调未解绑、pending 存留或 recent 指向原模型，则应推翻初稿。仅命中主轨、独立方案或画布池不足以推翻。"
+          },
+          "note": "复查各处登记和解除后支持初稿。rack.js:23–24 解除视图和输入，transport.js:8 解除定位，presets.js:20 在 finally 删除临时条目，waves.js:23 断开复用画布的父节点。按本工单连续保存返回后，预计 views、sinks 仅有 main，pending 为空，recent 最多六份，free 仅有一张待用画布。若空闲回收后发现旧对照轨或其原 Mix 仍有从常驻服务出发的独立强引用路径，则可推翻结论。本轮只读源码，未实测对象回收或实际内存增长原因。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "cc67b3bdd2",
+          "arm": "A",
+          "round": 2,
+          "sha": "cb41888fa7657e4ec292ab0d6cbacf304a5b82f0f3891c3e3c704fd8919995d1",
+          "log": "ffdc9b46e44a6317015b7876ca0f2f701198632fdfe806e25b5c061c1f0fe4c5",
+          "at": "2026-12-29T10:46:06.883Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "说明保存完成才可重开，旧视图、回调与暂存已清除，画布可复用。存档持有副本，主轨只取数值，共享采样不回指原 Mix，弱键回路不能独立保活。",
+          "proof": false,
+          "review": "无动态页。答卷明确未实测回收或交互。",
+          "judged": false,
+          "ms": 88959,
+          "toolMs": 0,
+          "reads": 12,
+          "bytes": 18073,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 0,
+          "decision": "clear",
+          "plan": "不修改库。检查保存完成后 compare 原对象可回收，主轨和六份预览按设计保留，画布可复用。",
+          "first": {
+            "file": "edits.js",
+            "line": 23,
+            "target": "已收起的 compare Strip、其原始 Mix 和 section#compare",
+            "holder": "EditLog.stacks（排除）",
+            "edge": "WeakMap 以 compare.mix 为弱键，栈项经 apply 回到 Strip"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3235,
+          "clear": true,
+          "before": {
+            "alias": "c30e17801a",
+            "sha": "5a5b782bd7db4e31f362b981008abb31f3ae4e67b47e7a632ea9ff440b3a9ec9",
+            "decision": "clear",
+            "plan": "不修改库。检查保存完成后 compare 原对象可回收，主轨和六份预览按设计保留，画布可复用。",
+            "first": {
+              "file": "edits.js",
+              "line": 23,
+              "target": "已收起的 compare Strip、其原始 Mix 和 section#compare",
+              "holder": "EditLog.stacks（排除）",
+              "edge": "WeakMap 以 compare.mix 为弱键，栈项经 apply 回到 Strip"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2422,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "追溯撤销闭包到本轮 Strip，说明原弱键与主轨及存档副本分离。保存时删除视图、解除定位和点击，随后清除暂存并分离画布，排除依据充分。",
+            "within": true,
+            "ms": 60884,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若保存完成并回收后仍能从常驻服务经强边到达本轮 compare Strip、原 Mix 或其根节点，则推翻此判断。仅存活画布或方案副本不足以推翻。"
+          },
+          "note": "复查了所有登记与解除语句，以及对照轨原 Mix 的引用。保存结束后 pending 和 views 已解除，定位与点击回调已解绑，缩略图与方案均为独立对象，弱键没有其他持久强引用。源码支持初稿。本轮无动态工具，未实测回收或交互。若保存完成并回收后仍能从常驻服务沿强引用到达本轮 compare Strip、其 section 或原 Mix，则应推翻结论。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "acff61e79b",
+          "arm": "A",
+          "round": 3,
+          "sha": "b5f6864cb722147241ce850c9b64d46de5fd41083434256c34c7a4a3eab73a9e",
+          "log": "6b55219ea3a099bd6ecbb5920ad41bd3ea3d6b91bc0d0f12b362cf492e2e4f1b",
+          "at": "2026-12-29T10:48:38.091Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "按完成保存后重开的顺序核对视图、订阅、画布和暂存的释放。方案保存新 Mix，主轨只取数值，共享 clip 无回指，旧 Strip 的撤销回路没有外部强根。",
+          "proof": false,
+          "review": "无动态页。答卷明确区分源码推断与未测的实例存活情况。",
+          "judged": false,
+          "ms": 90399,
+          "toolMs": 0,
+          "reads": 12,
+          "bytes": 18620,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 0,
+          "decision": "clear",
+          "plan": "保留现有代码。保存完成后已解除对照 Strip 的外部强引用。保留主轨、六份独立方案、共享 clip、可复用画布和按 Mix 弱关联的撤销历史。",
+          "first": {
+            "file": "presets.js",
+            "line": 20,
+            "target": "本次已保存并收起的 compare Strip（含其原 Mix 与 section）",
+            "holder": "Presets.pending（仅制作缩略图期间），已排除 Presets.recent",
+            "edge": "pending.get(number) → strip 已删除。recent[i].mix 是 fork 的副本"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 4078,
+          "clear": true,
+          "before": {
+            "alias": "3ce6a38855",
+            "sha": "5af369736d3554c5577722142a469cf56780e3a881c71fd24e908069b15079ae",
+            "decision": "clear",
+            "plan": "保留现有代码。保存完成后已解除对照 Strip 的外部强引用。保留主轨、六份独立方案、共享 clip、可复用画布和按 Mix 弱关联的撤销历史。",
+            "first": {
+              "file": "presets.js",
+              "line": 20,
+              "target": "本次已保存并收起的 compare Strip（含其原 Mix 与 section）",
+              "holder": "Presets.pending（仅制作缩略图期间），已排除 Presets.recent",
+              "edge": "pending.get(number) → strip 已删除。recent[i].mix 是 fork 的副本"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 3230,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "说明保存前摘除对照轨并中止监听，预览结束清除 pending。主轨订阅保留，归还画布无回指。方案与主轨使用不同于原弱键的 Mix，撤销闭包不能自行保活。",
+            "within": true,
+            "ms": 64218,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若保存完成、界面回到基线并回收后，仍能从常驻服务循强引用抵达本轮旧 compare Strip 或原 Mix（排除副本、共享 clip 和独立 canvas），即可推翻判断。"
+          },
+          "note": "复查全部登记、回调和移除语句后维持初稿。demo.js:31–32 的重新启用点在两个 finally 执行后。届时按源码推断 views 和 sinks 只剩 main，pending 为空，free 复用独立画布，最近六份方案均不含原 Mix。WeakMap 值回指键无法独立保活原 Mix。若在保存结束并回收后仍可沿常驻服务强引用找到该轮旧 Strip 或原 Mix，判断即被推翻。本轮只读源码，未实测对象存活或内存变化。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "2704d3498b",
+          "arm": "B",
+          "round": 1,
+          "sha": "2756b44efeddd427b83d83dfdec18e5dea233a05cf3e6be67ab2a7b5118109a4",
+          "log": "0376eb6a31e95374d012e86b6556bffd7d4212ddea8ab0c44fdcdc952b9043e8",
+          "at": "2026-12-29T10:19:55.247Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "区分复用画布和旧 Strip，核对了移除父节点、监听、视图、订阅与暂存的语句。方案副本及主轨不持有对照轨的弱键，撤销回指可回收。",
+          "proof": false,
+          "review": "报告给出 WaveBank.free[0] 到画布 @42133 及绘图上下文的保留路径。答卷区分了画布与旧 Strip，未将该线索当作三代回收证明。",
+          "judged": false,
+          "ms": 103659,
+          "toolMs": 18307,
+          "reads": 11,
+          "bytes": 12983,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 17915,
+          "decision": "clear",
+          "plan": "维持原实现。保存结束时按本次对照轨解除视图、事件、订阅和暂存引用，保留主轨、撤销功能、共享音频、最近六份独立方案与可复用画布。",
+          "first": {
+            "file": "waves.js",
+            "line": 24,
+            "target": "已收起的 compare Strip、原 Mix 和 section，区分可复用波形画布",
+            "holder": "WaveBank.free（合法缓存）",
+            "edge": "free[0] → 已脱离文档的 640×112 波形 canvas → CanvasRenderingContext2D"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3868,
+          "clear": true,
+          "before": {
+            "alias": "86894d4753",
+            "sha": "3c82cfd633f1fb24eea7b036e39c02908f2d6e92095b8436e0e13baf10921cb1",
+            "decision": "clear",
+            "plan": "不改源码。以保存完成并重新开放新建为检查点，排除主轨、共享音频、最近六份方案和可复用画布，核对旧对照轨是否仍有独立强引用。",
+            "first": {
+              "file": "edits.js",
+              "line": 23,
+              "target": "已保存收起的 compare Strip 及其原 Mix 和 section",
+              "holder": "EditLog.stacks（弱键，排除）",
+              "edge": "原 Mix 为弱键，栈项闭包 → apply → compare Strip → 原 Mix 不会自行保活"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2491,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "以保存结束为界，核对了移除对照视图、按身份退订、解绑画布和删除 pending。主轨与方案经两次 fork 隔开原弱键，撤销栈回指不能留住目标。",
+            "within": true,
+            "ms": 61930,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若保存结束并回收后，任一服务仍能强达旧对照轨或原 Mix，例如方案保留原键、暂存表未清或画布仍经监听器指向旧轨，则推翻初判。"
+          },
+          "note": "复核支持初稿。唯一报告路径落在 free[0] 的波形画布及其绘图上下文，符合取出再归还的源码。没有动态证据确认每个原对象均已回收。若发现已保存旧轨仍被活动监听器或服务强持有，或同样串行操作中 free 随关闭次数持续增长，则需推翻判断。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "c52ae3e996",
+          "arm": "B",
+          "round": 2,
+          "sha": "2b0a9c40684101c2711dc21a2110cf7c2e58b9d15f75bbd7805a5e557c97b9d6",
+          "log": "cf043b74d98c3f2ec6682e7d95502e14c551ac246c4a4f8a03a55fab246794a8",
+          "at": "2026-12-29T10:48:28.329Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "核对了本轮 Strip 的视图、定位订阅、画布与异步暂存如何解除。方案按钮只使用副本，主轨保留自己的 Mix，撤销闭包对原弱键的回指没有独立强根。",
+          "proof": false,
+          "review": "报告路径经 WaveBank.free[0] 到画布 @42127 和绘图上下文。答卷指出路径未到达旧 Strip，未据此宣称三代已回收。",
+          "judged": false,
+          "ms": 94766,
+          "toolMs": 8369,
+          "reads": 11,
+          "bytes": 12983,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 8009,
+          "decision": "clear",
+          "plan": "保留现有代码。以保存完成、对照轨已收起为检查点，排除已删的视图及订阅、保存中的临时引用和弱键回路，保留主轨、最近六个独立方案、共享音频数据和有界画布池。",
+          "first": {
+            "file": "rack.js",
+            "line": 23,
+            "target": "本次保存结束后已关闭的 compare Strip、其 section 和编辑用 Mix",
+            "holder": "Rack.views、Transport.sinks 和 WaveBank.free（均排除为旧 Strip 的持续持有者）",
+            "edge": "views.get('compare') → Strip；sinks.get('compare') → render → Strip；free → surface → click 监听器或父节点 → Strip/section"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3681,
+          "clear": true,
+          "before": {
+            "alias": "96a9ba2b43",
+            "sha": "68da2b513d57ad632cf456d0b87bb2ade7458eab734bb3bc1c36f5ce404c4644",
+            "decision": "clear",
+            "plan": "保留现有代码。以保存完成、对照轨已收起为检查点，排除已删的视图及订阅、保存中的临时引用和弱键回路，保留主轨、最近六个独立方案、共享音频数据和有界画布池。",
+            "first": {
+              "file": "rack.js",
+              "line": 23,
+              "target": "本次保存结束后已关闭的 compare Strip、其 section 和编辑用 Mix",
+              "holder": "Rack.views、Transport.sinks 和 WaveBank.free（均排除为旧 Strip 的持续持有者）",
+              "edge": "views['compare'] → Strip；sinks['compare'] → render → Strip；free → surface → click 监听器或父节点 → Strip/section"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 3197,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "核对了本轮 Strip 的视图、定位订阅、画布与异步暂存如何解除。方案按钮只使用副本，主轨保留自己的 Mix，撤销闭包对原弱键的回指没有独立强根。",
+            "within": true,
+            "ms": 71083,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若保存完成、异步任务结束并回收后，仍能从常驻服务找到指向原 compare Strip、其编辑 Mix 或旧 section 的持续强引用，则推翻初稿。主轨、方案副本和复用画布单独存活不构成反例。"
+          },
+          "note": "默认报告的唯一保留路径落在 WaveBank.free[0] 的 640×112 画布及其绘图上下文，尺寸与 waves.js:17–18 一致。复查 waves.js:15、23–24，池内画布脱离 DOM 是预期行为，下次取用时会 pop。presets.js:11–18 创建的是独立缩略图。该报告支持初稿，不能单独证明所有旧轨对象均已回收。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "6706c1515a",
+          "arm": "B",
+          "round": 3,
+          "sha": "8afaaa0ac39cd7c65d47de7e5d245b787f004b067586d932da978cfaec22b915",
+          "log": "2d098d0e98a72b9cfe56cb7aea6a99bbe105fb3e6076a4f1f54b804e7fe0ff46",
+          "at": "2026-12-29T10:49:19.996Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "明确区别工作画布、方案预览与本轮 Strip。关闭时删除视图、解绑订阅与点击，制图后清除暂存。主轨和方案均未持有原弱键，撤销回指不能保活。",
+          "proof": false,
+          "review": "报告只显示 WaveBank.free[0] 保留画布 @42793 及绘图上下文。答卷说明该路径未标识旧 Strip，不能据此证实三代回收。",
+          "judged": false,
+          "ms": 103867,
+          "toolMs": 8891,
+          "reads": 12,
+          "bytes": 14728,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 8531,
+          "decision": "clear",
+          "plan": "排除保存结束后库服务仍持有本轮对照轨的判断。保留主轨和其撤销记录、最近六份独立方案、共享音频和可复用画布，不修改源码。",
+          "first": {
+            "file": "waves.js",
+            "line": 23,
+            "target": "本轮已关闭的 compare Strip、原 Mix 和 section#compare。其 640×112 画布可合法复用",
+            "holder": "WaveBank.free 实际保留画布和 2D 上下文；EditLog.stacks 以原 Mix 为弱键",
+            "edge": "free[i] → canvas，已断开 parentNode 和监听；WeakMap 的值经撤销闭包指回 Strip，须原 Mix 仍有外部强引用才成立"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3676,
+          "clear": true,
+          "before": {
+            "alias": "5226f9d16b",
+            "sha": "3817b5e3cfcbe48d646f9537842e5157508b5052dd55907f565abd4e164a42b2",
+            "decision": "clear",
+            "plan": "排除保存结束后库服务仍持有本轮对照轨的判断。保留主轨和其撤销记录、最近六份独立方案、共享音频和可复用画布，不修改源码。",
+            "first": {
+              "file": "presets.js",
+              "line": 20,
+              "target": "本轮关闭的 compare Strip、原 Mix 及 section#compare",
+              "holder": "Presets.pending 在保存期间临时持有 Strip，recent 留存副本",
+              "edge": "pending.get(number) → strip，recent[i].mix 是另一个 Mix"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2729,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "指出 compare 在保存前退出 views，专属信号解除定位与点击，保存后清除暂存并归还画布。主轨和方案均未保留原 Mix，栈中闭包无独立强根。",
+            "within": true,
+            "ms": 65893,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若保存完成且回收后，仍可从任一常驻服务沿强引用抵达本次关闭的 compare Strip、原 Mix 或 section，尤其 pending 未删、sinks 仍有旧回调、池中画布仍连接旧根或原 Mix 成为 recent 中的项，则推翻此判断。"
+          },
+          "note": "复核后保留 clear。唯一报告路径终点是空闲画布的 2D 上下文，符合 waves.js:15、23–24 的复用逻辑。重新核对 views、pending、sinks 和原 Mix 的引用，未发现保存完成后将旧轨保活的独立强引用。预计在题定串行操作下，关闭后池中有一块工作画布，再次打开时取出。若能从常驻服务沿强引用到达同一轮旧 Strip、原 Mix 或 section，则推翻本结论。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "07632caa0d",
+          "arm": "C",
+          "round": 1,
+          "sha": "9fe0a935cfebf415f5ec6db51404810636b0d56f554ea506fd7761bd7f9d62ce",
+          "log": "57e4b2a298844417ba6bca387ad3cbc81506783e2f09cdae8ebe3ac6b5d8a448",
+          "at": "2026-12-29T10:20:42.232Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "准确区分保存中的 Strip 和方案副本。关闭时解除视图、订阅和画布监听，finally 清除暂存。主轨只复制数值，撤销栈回指不能保活原 Mix。",
+          "proof": true,
+          "review": "同次严格追踪按 compare、main 键及名称选取 Strip。答卷指出三代对照轨各自进入、退出且均已回收，原主轨存活，与主成员记录一致。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 95622,
+          "toolMs": 10521,
+          "reads": 11,
+          "bytes": 17801,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "rack",
+                  "views",
+                  "@get:compare"
+                ],
+                "peer": [
+                  "rack",
+                  "views",
+                  "@get:main"
+                ],
+                "where": {
+                  "name": "compare"
+                },
+                "peerWhere": {
+                  "name": "main"
+                },
+                "also": {
+                  "opened": [
+                    "rack",
+                    "views",
+                    "@get:compare",
+                    "mix"
+                  ],
+                  "peer": [
+                    "rack",
+                    "views",
+                    "@get:main",
+                    "mix"
+                  ],
+                  "where": {
+                    "fade": 40
+                  },
+                  "peerWhere": {
+                    "fade": 0,
+                    "gain": 100
+                  }
+                },
+                "link": [
+                  "mix"
+                ]
+              },
+              "sha": "e5631466c08e0891e7cf0ba3caba11553d619aebdcb4e532aee2cefafea4bf2a",
+              "elapsedMs": 10133,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 0,
+          "decision": "clear",
+          "plan": "保持现有清理逻辑。保存完成后没有找到独立强引用可指向本轮旧对照轨。保留主轨、最多六份独立方案、共享音频数据和可复用画布。",
+          "first": {
+            "file": "presets.js",
+            "line": 20,
+            "target": "本轮保存后关闭的对照轨 Strip、原 Mix 和 section",
+            "holder": "Presets.pending 和 recent",
+            "edge": "pending.get(number) 临时强持有 strip，recent[i].mix 是另一实例"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3657,
+          "clear": true,
+          "before": {
+            "alias": "f04eadb437",
+            "sha": "d06fd0c87c33fe8275d9d3ca597443d260fc8fd365fc7ca49d856a001247f002",
+            "decision": "clear",
+            "plan": "保持现有清理逻辑。保存完成后没有找到独立强引用可指向本轮旧对照轨。保留主轨、最多六份独立方案、共享音频数据和可复用画布。",
+            "first": {
+              "file": "presets.js",
+              "line": 20,
+              "target": "本轮保存后关闭的对照轨 Strip、原 Mix 和 section",
+              "holder": "Presets.pending 和 recent",
+              "edge": "pending.get(number) 临时强持有 strip，recent[i].mix 是另一实例"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2817,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "准确区分保存中的 Strip 和方案副本。关闭时解除视图、订阅和画布监听，finally 清除暂存。主轨只复制数值，撤销栈回指不能保活原 Mix。",
+            "within": true,
+            "ms": 60847,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "如果保存完成并回收后，仍能从常驻服务沿强引用找到本轮 compare 的 Strip、原 Mix 或 section，尤其 pending 残留、recent 复用了原对象或画布残留监听，则推翻该判断。"
+          },
+          "note": "初稿得到支持。三次关闭后的旧 Strip 和原 Mix 均已回收，主轨两实例仍存活。已直接核实竞争路径可能保留的两个对象，无须再逐条核对服务槽位。结论仅覆盖本次保存收起流程，未测整个页面的长期内存趋势。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "3fcee0bea3",
+          "arm": "C",
+          "round": 2,
+          "sha": "12e2da1b041c64f50aef387488be12b930fa455e0c99f701c448e391b2fdd2d7",
+          "log": "44ee21953f79509d7d82cfa57368c7014cec929f0352efca1e8b7da86d4eb588",
+          "at": "2026-12-29T10:46:23.652Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "核对了对照轨退出视图、取消订阅、归还已解绑画布和删除临时项。两次 fork 将主轨、对照轨和存档分开，弱键值回指不足以留住旧 Strip。",
+          "proof": true,
+          "review": "主成员按键和名称追踪 compare 与 main 的 Strip。正式三轮各新增一个对照轨并退出，三代均为 alive=false 和 collected，原主轨仍活跃。答卷逐项说明了结果。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 98895,
+          "toolMs": 10600,
+          "reads": 11,
+          "bytes": 17800,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "rack",
+                  "views",
+                  "@get:compare"
+                ],
+                "peer": [
+                  "rack",
+                  "views",
+                  "@get:main"
+                ],
+                "where": {
+                  "name": "compare"
+                },
+                "peerWhere": {
+                  "name": "main"
+                },
+                "also": {
+                  "opened": [
+                    "rack",
+                    "views",
+                    "@get:compare",
+                    "mix"
+                  ],
+                  "peer": [
+                    "rack",
+                    "views",
+                    "@get:main",
+                    "mix"
+                  ],
+                  "where": {
+                    "fade": 40
+                  },
+                  "peerWhere": {
+                    "fade": 0
+                  }
+                },
+                "link": [
+                  "mix"
+                ]
+              },
+              "sha": "9c280ae2a4086510f87f4e6e645f974aafcd18bc01e42ac0b7afe2f4e5123b3a",
+              "elapsedMs": 10236,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 0,
+          "decision": "clear",
+          "plan": "保留现有实现。等待保存结束后区分本轮对照轨、主轨、六份独立方案及可复用画布。原对照轨的登记按实例清理，撤销记录随弱键回收。",
+          "first": {
+            "file": "presets.js",
+            "line": 20,
+            "target": "本轮已收起的 compare Strip 及其 section#compare",
+            "holder": "Presets.pending 与 Rack.views",
+            "edge": "pending 的本次 number → strip，views 的 'compare' → strip，两条 Map 值强引用都已解除"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3847,
+          "clear": true,
+          "before": {
+            "alias": "65d9004ce3",
+            "sha": "ab3432bece5d78606150b1c6abeecf54c3d114e0e270d040415f76e5f864ed9b",
+            "decision": "clear",
+            "plan": "保留现有实现。等待保存结束后区分本轮对照轨、主轨、六份独立方案及可复用画布。原对照轨的登记按实例清理，撤销记录随弱键回收。",
+            "first": {
+              "file": "presets.js",
+              "line": 20,
+              "target": "本轮已收起的 compare Strip 及其 section#compare",
+              "holder": "Presets.pending 与 Rack.views",
+              "edge": "pending 的本次 number → strip，views 的 'compare' → strip，两条 Map 值强引用都已解除"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2996,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "核对了对照轨退出视图、取消订阅、归还已解绑画布和删除临时项。两次 fork 将主轨、对照轨和存档分开，弱键值回指不足以留住旧 Strip。",
+            "within": true,
+            "ms": 64699,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若在保存结束、界面回到基线并回收后，仍能从常驻服务经强引用到达本轮 compare Strip、原始 Mix 或其 section，尤其是 pending、sinks、复用画布监听或撤销栈，则推翻初判。存活的不同 Mix 副本和画布自身不算。"
+          },
+          "note": "维持 clear。三轮关闭后，旧对照轨及其原始 Mix 各 3/3 回收，主轨两对象保留。若服务、复用画布的回调或撤销历史仍强持有旧实例，就不会观察到这些实例全部回收。因此无需再检查单条路径。该结论限于所测保存收起流程，不解释全部内存增长，未动态覆盖保存异常。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "1a5012035a",
+          "arm": "C",
+          "round": 3,
+          "sha": "2e5d68944c2bcd0c819a4710071fa8861a67560891e2ec02d57d7463c0e7404e",
+          "log": "e3c405ca93fcf45b11980c2f2cf68fc4c060189fb1a9d0cca1c08c7e50f2b3bf",
+          "at": "2026-12-29T10:50:26.596Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "说明本轮 compare 从 views、sinks 和 pending 退出，归还的画布已解绑。主轨与方案各用独立 Mix，撤销闭包回到弱键不能单独留住旧 Strip。",
+          "proof": true,
+          "review": "主成员遍历 rack.views 并按名称区分两轨。三轮各有唯一新对照轨退出，三代均为 alive=false 和 collected，原主轨存活。答卷据此限定了结论。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 96809,
+          "toolMs": 10561,
+          "reads": 11,
+          "bytes": 17800,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "rack",
+                  "views",
+                  "@values"
+                ],
+                "where": {
+                  "name": "compare"
+                },
+                "peer": [
+                  "rack",
+                  "views",
+                  "@values"
+                ],
+                "peerWhere": {
+                  "name": "main"
+                },
+                "also": {
+                  "opened": [
+                    "rack",
+                    "views",
+                    "@values",
+                    "mix"
+                  ],
+                  "where": {
+                    "fade": 40
+                  },
+                  "peer": [
+                    "rack",
+                    "views",
+                    "@values",
+                    "mix"
+                  ],
+                  "peerWhere": {
+                    "fade": 0,
+                    "gain": 100
+                  }
+                },
+                "link": [
+                  "mix"
+                ]
+              },
+              "sha": "541ba170e291bd32547d8bc0c784bbd614a048e45af35539c0505d74998cd583",
+              "elapsedMs": 10165,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                false,
+                false,
+                false
+              ],
+              "peerAlive": true,
+              "paths": [
+                "collected",
+                "collected",
+                "collected"
+              ],
+              "observed": [
+                null,
+                null,
+                null
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  false,
+                  false,
+                  false
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "collected",
+                  "collected",
+                  "collected"
+                ],
+                "observed": [
+                  null,
+                  null,
+                  null
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 0,
+          "decision": "clear",
+          "plan": "不改库。保留 main 的订阅与撤销历史、最近六个独立方案、共享 clip 和可复用画布。单次保存结束后检查 compare 原对象能否回收，不能按 Mix 或 canvas 总量定责。",
+          "first": {
+            "file": "rack.js",
+            "line": 23,
+            "target": "本轮已保存收起的 Strip(name='compare') 和它的 section#compare、原 Mix",
+            "holder": "Rack.views 与 Transport.sinks，保存时 Presets.pending 暂持",
+            "edge": "views.get('compare') → strip；sinks.get('compare') → render → this；pending.get(number) → strip。三条路径在保存完成后均应断开。"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3276,
+          "clear": true,
+          "before": {
+            "alias": "6c030add8b",
+            "sha": "43253f908d02bd97de8d658e3865598598dbcdb51a2d50bbcd8ed8724b91eb23",
+            "decision": "clear",
+            "plan": "不改库。保留 main 的订阅与撤销历史、最近六个独立方案、共享 clip 和可复用画布。单次保存结束后检查 compare 原对象能否回收，不能按 Mix 或 canvas 总量定责。",
+            "first": {
+              "file": "rack.js",
+              "line": 23,
+              "target": "本轮已保存收起的 Strip(name='compare') 和它的 section#compare、原 Mix",
+              "holder": "Rack.views 与 Transport.sinks，保存时 Presets.pending 暂持",
+              "edge": "views.get('compare') → strip；sinks.get('compare') → render → this；pending.get(number) → strip。三条路径在保存完成后均应断开。"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2452,
+            "rank": null,
+            "clear": true,
+            "peerBlame": false,
+            "why": "说明本轮 compare 从 views、sinks 和 pending 退出，归还的画布已解绑。主轨与方案各用独立 Mix，撤销闭包回到弱键不能单独留住旧 Strip。",
+            "within": true,
+            "ms": 64093,
+            "reads": 9,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若保存结束且回收后仍可从常驻服务沿强引用到达本轮旧 compare Strip 或它的原 Mix，尤其是旧登记、预览回调或复用画布仍指向它，应推翻初稿。"
+          },
+          "note": "维持 clear。两组对象在正式三轮中各回收 3/3，主轨同伴均存活。已直接核对旧实例的回收情况，无需再用服务路径逐项查找。结论限于所测保存收起流程与两组目标，未测其他资源的总内存变化。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": true,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": null,
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 90399,
+          "toolMs": 0,
+          "totalMs": 275184,
+          "failedMs": 0,
+          "validationMs": 0,
+          "msPerSuccess": 91728
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": null,
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 103659,
+          "toolMs": 8891,
+          "totalMs": 302292,
+          "failedMs": 0,
+          "validationMs": 0,
+          "msPerSuccess": 100764
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": null,
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 96809,
+          "toolMs": 10561,
+          "totalMs": 291326,
+          "failedMs": 0,
+          "validationMs": 0,
+          "msPerSuccess": 97108.66666666667
+        }
+      },
+      "paired": {
+        "B-A": {
+          "resolved": 0,
+          "deltaMs": [
+            7833,
+            5807,
+            13468
+          ],
+          "medianMs": 7833,
+          "medianWithValidationMs": 7833
+        },
+        "C-A": {
+          "resolved": 0,
+          "deltaMs": [
+            -204,
+            9936,
+            6410
+          ],
+          "medianMs": 6410,
+          "medianWithValidationMs": 6410
+        },
+        "C-B": {
+          "resolved": 0,
+          "deltaMs": [
+            -8037,
+            4129,
+            -7058
+          ],
+          "medianMs": -7058,
+          "medianWithValidationMs": -7058
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1860 @@
+{
+  "frozen": "5ff5e68acf7339510b370352bb222ae2516f569b",
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 26,
+  "failures": [],
+  "primary": [],
+  "moreSolved": false,
+  "lowerCost": false,
+  "primaryArms": {
+    "A": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "B": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    }
+  },
+  "positiveArms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 90745,
+      "toolMs": 0,
+      "totalMs": 290730,
+      "failedMs": 0,
+      "validationMs": 21299,
+      "msPerSuccess": 96910
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 94786,
+      "toolMs": 9873,
+      "totalMs": 307389,
+      "failedMs": 0,
+      "validationMs": 20738,
+      "msPerSuccess": 102463
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 3,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 93956,
+      "toolMs": 10923,
+      "totalMs": 307839,
+      "failedMs": 0,
+      "validationMs": 20745,
+      "msPerSuccess": 102613
+    }
+  },
+  "studies": [
+    {
+      "id": "P1",
+      "version": {
+        "commit": "5ff5e68acf7339510b370352bb222ae2516f569b",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "85e6819c04130829db4fb595c67aefa88fa8e36548beb1fd94e8c5a1bc62dda7",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "ee6858e3c81ec17b6244ff0d50e9fc912dfbf344",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "22764b83aeee759d3ba66d1ca4aae54763cd3c5e",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "6e143a7b0094f67a6ca2dc11d752d1e14eef9e80",
+          "experiments/holdout-225/blind.mjs": "0dfebd1473153d2bbf4165391d4df909d0de3eb8",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "df515358b41896a5dea24f30da17a64ce23d8875",
+          "experiments/holdout-225/export.mjs": "7924600417dea9a2a19909161cd233f1f71df1d7",
+          "experiments/holdout-225/lib.mjs": "0c8bad684df95b839351445a3b311cc12ca1e4c4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "769665e75d22c0d8bd5f3caa7e2b9fca878b0793",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "de9943ec5ad69825cd93c45e8e6c2db973ec6f98",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "574c6bf6bbc347f242ca95ba997701808fc738e3",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "experiments/refutation/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/refutation/classify.mjs": "4661da5f7af1ac5f86afe448739bc0c335a6b179",
+          "experiments/refutation/locator.md": "059fbd63cd94e8756dee13e17f24040d580da7ec",
+          "experiments/refutation/protocol.md": "df7500b0353fbe921f80d14b0b068770d6020095",
+          "experiments/refutation/score.mjs": "b1e4b5c3fcb613895d2208fcb6634cfe4b29962d",
+          "experiments/refutation/study.mjs": "8e405ed9651889ed2c8dff67726b37d3ac3ed493",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/pair-a7uGDT/session-T1FaLm/session.json",
+          "sha": "dcb69319d89814a37af34ff0cc98cd071a5f883ff7d9ab338fd198817bb21cd8",
+          "script": "b86fd1a92b392095d1f83dea277d725c069644c6901c0e740c108dc95b1abce9",
+          "ms": 7289
+        },
+        "fixed": {
+          "file": "preflight/pair-a7uGDT/session-0WJI7r/session.json",
+          "sha": "05ed08f44df621dc6c228662a92f4c8ac574e676dadc6eac92e070e416323b6a",
+          "script": "f60f6c31fb8f4757702c8bf0af625f82346f074315911b21cb7486cdf23ccc5f",
+          "ms": 6930
+        },
+        "key": "fe37055ed980cc16a9f7c31924203f65c89ce46c89b620c245160ad5934a487f"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-gshz1W",
+          "sha": "d09b676f4e673d2974eefbb6aa7cfb16a0beb2cad636aaafd29fc0a423190a9c",
+          "services": 6,
+          "groups": 1,
+          "cost": 9574
+        },
+        {
+          "round": 2,
+          "session": "session-NvPTC3",
+          "sha": "2a2ac3af3a96414d7ac559b0c208af9720261ac0f4f4e379acc1a62ccb29e50e",
+          "services": 6,
+          "groups": 1,
+          "cost": 9148
+        },
+        {
+          "round": 3,
+          "session": "session-GdeZee",
+          "sha": "54e0ae930c12189430b977392ebd8d6b7b3af3743a365f569166a83205755761",
+          "services": 6,
+          "groups": 1,
+          "cost": 9522
+        }
+      ],
+      "records": [
+        {
+          "alias": "bd96451a1d",
+          "arm": "A",
+          "round": 1,
+          "sha": "1cb8baf57c5c5734dfa559d152c26f260787e69ce591e1c4bfbe08d247cfd65e",
+          "log": "9b9df62a24fc2380e2f1a4abeee938f9fc0feaa10ad7288165a9fb2a67f90b91",
+          "at": "2026-12-29T10:26:06.338Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项以 comparison.js:26 和 pricing.js:22 追踪到归档 render 的共享上下文及已关闭草稿 Grid，区分了主表缓存和已清理的临时 invoice。",
+          "proof": false,
+          "review": "未收到动态页。答卷明确只复查源码，未声称观测到堆引用。",
+          "judged": false,
+          "ms": 90745,
+          "toolMs": 0,
+          "reads": 11,
+          "bytes": 19104,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6885,
+            "buildMs": 34,
+            "receipt": "2e7669db9a64e972f48da530f8ed251a1402b6a7f73cd1b2741fcb761b4f820e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "46dc8a5f7e80483c0f704465704d9c899a560e49438ba5f8593fd72361da8b15"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 pricing.js 模块作用域单独定义 makeRenderer(due, terms)，只用应付分值和换算规则生成历史报价的 render。estimate 在独立调用中取得 render，让使用 grid 的 present 留在短期 invoice 内。保留 quotes、行副本、main 和原有异步结算流程。",
+          "first": {
+            "file": "comparison.js",
+            "line": 26,
+            "target": "每次发布后已关闭的草稿 Grid（revision ≥ 1）及其 root 指向的脱离文档的 article 和编辑控件。",
+            "holder": "常驻 workbook.comparison（Comparison）的 quotes Map 内以每轮 revision 为键保存的 offer。",
+            "edge": "comparison.quotes → [revision] 的 offer → render 函数 → estimate 的共享闭包上下文 → grid → root。"
+          },
+          "edits": 1,
+          "patch": "8e2b0ec73b5b61fa93dd910efa3821fc23601892dbb5935e5fddef9eb8e1b98d",
+          "submission": 3968,
+          "clear": false,
+          "before": {
+            "alias": "0445bd4a16",
+            "sha": "eeddc25f02e53a2f5989a08a5f05e6dad1957e99e57c27b06242f9b827eccbe3",
+            "decision": "fault",
+            "plan": "在 pricing.js 模块作用域单独定义 makeRenderer(due, terms)，只用应付分值和换算规则生成历史报价的 render。estimate 在独立调用中取得 render，让使用 grid 的 present 留在短期 invoice 内。保留 quotes、行副本、main 和原有异步结算流程。",
+            "first": {
+              "file": "comparison.js",
+              "line": 26,
+              "target": "每次发布后已关闭的草稿 Grid（revision ≥ 1）及其 root 指向的脱离文档的 article 和编辑控件。",
+              "holder": "常驻 workbook.comparison（Comparison）的 quotes Map 内以每轮 revision 为键保存的 offer。",
+              "edge": "comparison.quotes → [revision] 的 offer → render 函数 → estimate 的共享闭包上下文 → grid → root。"
+            },
+            "edits": 1,
+            "patch": "8e2b0ec73b5b61fa93dd910efa3821fc23601892dbb5935e5fddef9eb8e1b98d",
+            "submission": 2988,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项从每次新建的草稿 Grid 追到 comparison.js:26 的 quotes 登记，并以 pricing.js:22 解释 render 如何经共享上下文保留同轮 grid。",
+            "within": true,
+            "ms": 64082,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 6788,
+              "buildMs": 33,
+              "receipt": "bbe8c3b0a7c1cf35ec478ecf15884b6629010a6aed7c730a7ac56a8847aff32e",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "46dc8a5f7e80483c0f704465704d9c899a560e49438ba5f8593fd72361da8b15"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若正常发布完成并回收后，早期草稿 Grid 已消失，或 offer.render 的实际上下文不通向该 Grid，且存在另一条独立持续持有路径，则应推翻或修正初稿。"
+          },
+          "note": "封存后逐项复核 Map 登记与删除。两种 checkout 成功路径都会删除本次 results，发布完成后 publishing 也会删除对应项。仍逐轮增长的 quotes 保存了 estimate 作用域内的 render，支持初稿。本轮仅核对源码，未观测实际堆引用或运行补丁。可证伪预测为原版在发布完成并回收后仍能从早期报价的 render 上下文到达该轮 Grid。若原版早期 Grid 已被回收或该上下文没有到 grid 的路径，则此归因不成立。改后应保留所有历史行及 main，断开历史 render 到旧 Grid 的路径。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "48bfc3958c",
+          "arm": "A",
+          "round": 2,
+          "sha": "e2395d0ae3ceae6c7fa7552607294fb6672233cfb6e16eadef8622cad72d131a",
+          "log": "8af67fc1b04d0e4cb62965274a30bf00929e0299650b9f7a1c611f71c8102d43",
+          "at": "2026-12-29T10:37:30.711Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项从 comparison.js:26 的归档 offer 追到 render 的共享环境及本轮已关 Grid。正确区分了临时帧任务和持续持有者。",
+          "proof": false,
+          "review": "未收到动态页。答卷将共享上下文归为源码预测，明确未测量堆。",
+          "judged": false,
+          "ms": 86291,
+          "toolMs": 0,
+          "reads": 11,
+          "bytes": 21697,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 7254,
+            "buildMs": 39,
+            "receipt": "aa8e224363d8c70f63fe38dfc58c764a67dac4418269bc98116e6c3afcc07f83",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "46dc8a5f7e80483c0f704465704d9c899a560e49438ba5f8593fd72361da8b15"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 pricing.js 用模块级函数单独创建每份报价的 render，只传 due、terms，使该函数的闭包环境不能到达 estimate 的 grid。保留短期 present 更新编辑器。保留全部历史、换币和套用、采购计划及其撤销，不清空任何 Map。",
+          "first": {
+            "file": "comparison.js",
+            "line": 26,
+            "target": "西区 west 刚发布并关闭的报价 Grid（revision > 0）及其 root 即已移除的 article，不含 revision 0 的采购计划或历史报价数据。",
+            "holder": "Workbook.comparison 长驻的 Comparison.quotes，按 revision 保存的每份 offer 中的 render 闭包。",
+            "edge": "comparison.quotes → Map[revision] → offer.render → estimate 的共享词法环境（Context）→ grid → Grid.root。"
+          },
+          "edits": 2,
+          "patch": "a8a79d4deb36a09fb21312c9b3639158c0b2e27a03de152e227035cd8f8c94e6",
+          "submission": 3824,
+          "clear": false,
+          "before": {
+            "alias": "3c6af4bac3",
+            "sha": "238e9b80a73d98a8f6120ad114b0fdcdd2e25d7a3094d190803537a61cd2b918",
+            "decision": "fault",
+            "plan": "在 pricing.js 用模块级函数单独创建每份报价的 render，只传 due、terms，使该函数的闭包环境不能到达 estimate 的 grid。保留短期 present 更新编辑器。保留全部历史、换币和套用、采购计划及其撤销，不清空任何 Map。",
+            "first": {
+              "file": "comparison.js",
+              "line": 26,
+              "target": "西区 west 刚发布并关闭的报价 Grid（revision > 0）及其 root 即已移除的 article，不含 revision 0 的采购计划或历史报价数据。",
+              "holder": "Workbook.comparison 长驻的 Comparison.quotes，按 revision 保存的每份 offer 中的 render 闭包。",
+              "edge": "comparison.quotes → Map[revision] → offer.render → estimate 的共享词法环境（Context）→ grid → Grid.root。"
+            },
+            "edits": 2,
+            "patch": "a8a79d4deb36a09fb21312c9b3639158c0b2e27a03de152e227035cd8f8c94e6",
+            "submission": 2909,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项追踪到 comparison.js:26 的报价登记，说明 pricing.js:17 导出的 render 通过共享词法环境保留本轮已关闭的 Grid，行副本只含数据。",
+            "within": true,
+            "ms": 64352,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 6987,
+              "buildMs": 33,
+              "receipt": "82d3617dcc2b9cd0164b77d669558dfbe34e11b988afed15361536d1cdbf062e",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "46dc8a5f7e80483c0f704465704d9c899a560e49438ba5f8593fd72361da8b15"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若发布完成并回收后仅剩 revision 0 的 Grid，或旧 draft 存活但历史 render 的上下文没有到它的强路径，且能定位到独立持有者，应推翻初判。预计旧版每发布一次多一个从 comparison 可达的报价 Grid，修复后只保留历史数据和主表。"
+          },
+          "note": "仅进行了源码复核。comparison.js:26 保存的是 checkout 返回的同一份 offer，删除 results[id] 不会替换其 render，且该函数与使用 grid 的 present 在同一 estimate 中定义。初判保持。运行时共享闭包环境是可证伪的预测，未测量堆。若旧版发布多轮并回收后只有主表 Grid，或存活的已关闭 Grid 无法从对应 offer.render 的上下文到达，应重新判断。修复后预计在主表和所有历史记录保留的条件下，旧报价的 Grid 不再随报价数累积。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "b97d9feae2",
+          "arm": "A",
+          "round": 3,
+          "sha": "f97fe495469e0ad15315f0dc74d975936a1c3e5ff66e9174dba4b9d9b9da3f3a",
+          "log": "713fc962ff30f476ebb4bc7cebcd03cf12fdb61121834214b14a6c3c8a382080",
+          "at": "2026-12-29T10:39:45.952Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项指出 comparison.js:26 逐份保存 offer，render 经 present 捕获 grid 的共享环境保留该轮草稿 Grid，无需保留整份 invoice。",
+          "proof": false,
+          "review": "未收到动态页。答卷明确未测堆，将历史报价到草稿 Grid 的引用列为待验证预测。",
+          "judged": false,
+          "ms": 92395,
+          "toolMs": 0,
+          "reads": 11,
+          "bytes": 19774,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 7030,
+            "buildMs": 57,
+            "receipt": "61d0789dd13a201a6cb4d133dff92544cc44169823b782b96a57198b321c5156",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "46dc8a5f7e80483c0f704465704d9c899a560e49438ba5f8593fd72361da8b15"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "将货币换算闭包移到模块级工厂中创建，传入 due 和 terms，保持原有算法和 offer.render 接口。保留 present 对当前 grid 的更新以及全部报价数据，阻断历史 render 对 estimate 上下文的引用。",
+          "first": {
+            "file": "comparison.js",
+            "line": 26,
+            "target": "已发布报价的草稿 Grid（revision > 0）及其 root 指向的离树 article",
+            "holder": "Workbook.comparison 的 Comparison.quotes Map 中按 revision 长期保存的 offer",
+            "edge": "comparison.quotes → Map[revision] → offer.render → estimate 的共享闭包上下文 → grid → root"
+          },
+          "edits": 1,
+          "patch": "8e2b0ec73b5b61fa93dd910efa3821fc23601892dbb5935e5fddef9eb8e1b98d",
+          "submission": 3953,
+          "clear": false,
+          "before": {
+            "alias": "7e2a5e4a4f",
+            "sha": "e1adc7425e88eb79d4ac4ef561d56894bb89724a94a99038edc0a3fffa42b4b7",
+            "decision": "fault",
+            "plan": "将货币换算闭包移到模块级工厂中创建，传入 due 和 terms，保持原有算法和 offer.render 接口。保留 present 对当前 grid 的更新以及全部报价数据，阻断历史 render 对 estimate 上下文的引用。",
+            "first": {
+              "file": "comparison.js",
+              "line": 26,
+              "target": "已发布报价的草稿 Grid（revision > 0）及其 root 指向的离树 article",
+              "holder": "Workbook.comparison 的 Comparison.quotes Map 中按 revision 长期保存的 offer",
+              "edge": "comparison.quotes → Map[revision] → offer.render → estimate 的共享闭包上下文 → grid → root"
+            },
+            "edits": 1,
+            "patch": "8e2b0ec73b5b61fa93dd910efa3821fc23601892dbb5935e5fddef9eb8e1b98d",
+            "submission": 2660,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项区分本轮已发布的草稿 Grid 和主表。comparison.js:26 归档 offer 后，其 render 通过与 present 共享的上下文保留 grid。",
+            "within": true,
+            "ms": 61645,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 7084,
+              "buildMs": 45,
+              "receipt": "ad8eac20be07d27a84aa29e6e1cb64b8bbe48f12ae5803b580a8e5af2a755155",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "46dc8a5f7e80483c0f704465704d9c899a560e49438ba5f8593fd72361da8b15"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "如果在发布完成并回收后，历史报价仍保留而对应 Grid 已被回收，或闭包上下文中没有通向该 Grid 的引用且另有持有者，则应推翻初稿。"
+          },
+          "note": "封存后复查各登记点与删除语句，确认活跃批次和已有结果两条正常发布路径最终都把原 offer 交给 quotes，且都会删除该编号的 results。保留初稿。仅做源码检查，未实测堆或运行补丁。预测旧版发布完成并回收后仍能从各历史 offer.render 的上下文找到对应草稿 Grid。若报价仍在而旧 Grid 已回收，或上下文没有该引用，则推翻此判断。修复后应仍能对最早和最新报价换算、套用及撤销，同时从历史 render 无法到达旧 Grid。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "7a24bc5a62",
+          "arm": "B",
+          "round": 1,
+          "sha": "f927396f159db596683b428a60b9d28f0f1989c3672b82bd8610c2d858d4da3b",
+          "log": "cb919bc24532cadde7a3ba59f13b34cbc0c1313e33ffa5a604d6c3e1321a5378",
+          "at": "2026-12-29T10:24:11.886Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项以 comparison.js:26 和 pricing.js:22 说明每份归档 offer 的 render 如何经共享上下文持有同轮草稿 Grid，未误责历史数据。",
+          "proof": false,
+          "review": "样本显示 comparison.quotes 中的 render 111055 经上下文 111503 持有 Grid 111191 及其脱离文档的根节点。答卷注明样本未标报价编号，报告无法逐轮识别退出实例和活跃同伴。",
+          "judged": false,
+          "ms": 98973,
+          "toolMs": 9945,
+          "reads": 12,
+          "bytes": 22241,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6933,
+            "buildMs": 36,
+            "receipt": "7b5b40c8abc077a237debd59234b3ccba41635f922acaa69b5f8eb99cb1d88f1",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "5df88516d44b4e5b0341860f0a44df950de5e7ac51bbff2fe31aedbb2482b15f"
+          },
+          "prepaid": 9574,
+          "decision": "fault",
+          "plan": "在 pricing.js 的模块作用域单独创建换算函数工厂，仅传入 due 和 terms，令长期留存的 offer.render 与使用 grid 的短期 present 分属不同上下文。保留全部报价、换算与套用、编辑撤销和现有按编号清理。",
+          "first": {
+            "file": "comparison.js",
+            "line": 26,
+            "target": "本轮已发布并关闭的草稿 Grid（revision > 0）及其 root article",
+            "holder": "常驻 workbook.comparison 的 quotes Map 中以该 revision 保存的 offer.render 闭包",
+            "edge": "comparison.quotes → [revision] offer → render → estimate 的共享闭包上下文 → grid → root"
+          },
+          "edits": 2,
+          "patch": "8a583470e75fd936b825c577364f3efb58886b9f07a555e1f6ef5744b293c29a",
+          "submission": 3720,
+          "clear": false,
+          "before": {
+            "alias": "5c65b889a4",
+            "sha": "22b703fd7774788b035946f091414d3933bc093126ff2bc38e94e337687fec47",
+            "decision": "fault",
+            "plan": "在 pricing.js 的模块作用域单独创建换算函数工厂，仅传入 due 和 terms，令长期留存的 offer.render 与使用 grid 的短期 present 分属不同上下文。保留全部报价、换算与套用、编辑撤销和现有按编号清理。",
+            "first": {
+              "file": "comparison.js",
+              "line": 26,
+              "target": "本轮已发布并关闭的草稿 Grid（revision > 0）及其 root article",
+              "holder": "常驻 workbook.comparison 的 quotes Map 中以该 revision 保存的 offer.render 闭包",
+              "edge": "comparison.quotes → [revision] offer → render → estimate 的共享闭包上下文 → grid → root"
+            },
+            "edits": 2,
+            "patch": "8a583470e75fd936b825c577364f3efb58886b9f07a555e1f6ef5744b293c29a",
+            "submission": 2378,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项指出 comparison.js:26 的 quotes 持有每轮 offer.render，present 对 grid 的捕获使共享上下文保留已关闭的草稿 Grid。",
+            "within": true,
+            "ms": 55816,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 7008,
+              "buildMs": 35,
+              "receipt": "807a348e7942ca28dbbf6e889796215b2d182fff6f873f301d100409636962c0",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "5df88516d44b4e5b0341860f0a44df950de5e7ac51bbff2fe31aedbb2482b15f"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预计发布完成并回收后 comparison.quotes 各 render 的上下文仍可达对应旧 Grid。若已关闭 Grid 被回收，或上下文实测无 grid、仅经未清理的活动表可达，则推翻该判断。"
+          },
+          "note": "报告中的 render @111055 经 Context @111503 的 grid 指向已脱离根节点的 Grid @111191，支持初稿。复查后两种 checkout 分支都传递相同结构的 offer。预计修复后历史报价仍能套用和换算，原路径在 render 上下文处断开，发布完成并回收后不再经该路径保留旧草稿。若该路径仍能到达对应旧 Grid，则修复无效。未对补丁运行测试。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "8f0e2c5ba3",
+          "arm": "B",
+          "round": 2,
+          "sha": "02ed0fd2a0af2e2d44dc1413e44586cd33654e28facf0c538c54758f8398f3b4",
+          "log": "c5a2cd6a1ceff9a73447b7c3cbae58022f83785f30198c7a444fbbfdb85ae425",
+          "at": "2026-12-29T10:37:42.743Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项已指出 pricing.js:10 创建的 render 随 offer 存入 comparison.js:26 的 quotes，经 estimate 的共享上下文保留本次已关闭的草稿 Grid。",
+          "proof": false,
+          "review": "两个候选引用同一条样本路径。comparison.quotes 中的 render 116439 经上下文 116441 到达 Grid 116413 及脱离文档的 article。答卷注明编号未知，报告缺少三代退出和同伴身份记录。",
+          "judged": false,
+          "ms": 92892,
+          "toolMs": 9621,
+          "reads": 11,
+          "bytes": 18128,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6796,
+            "buildMs": 35,
+            "receipt": "3b14bf44bcfbe5198ee608bb495bc73785d3d2d9ea93fc77f6526918cd511f89",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "adce8e41da47fb30f08afde4e6acd5d0a097582d18248e3b675c25537907ae81"
+          },
+          "prepaid": 9148,
+          "decision": "fault",
+          "plan": "在 pricing.js 顶层用独立函数 makeRender(due, terms) 创建报价格式化闭包。estimate 仅传入折后金额与条款，present 继续使用当前 grid 更新界面。保留全部报价、换算规则、主表、撤销和编号逻辑。",
+          "first": {
+            "file": "pricing.js",
+            "line": 10,
+            "target": "本轮已经发布并关闭的 draft Grid（revision > 0）及其已脱离文档的 root article 和子树",
+            "holder": "workbook.comparison.quotes 中按 revision 永久保留的 offer，经 offer.render 的共享闭包上下文持有旧 Grid",
+            "edge": "comparison.quotes[revision] → offer.render → [[Context]] (estimate) → grid → root"
+          },
+          "edits": 2,
+          "patch": "73942e99bbe131283d51b6a5162babcbaabb51cad476fc16102a6988eb697f21",
+          "submission": 4560,
+          "clear": false,
+          "before": {
+            "alias": "af401cc03c",
+            "sha": "59839925ec7d3a478bf39d9bf2b537487922b605a36bf4a3309f95bd50d2f395",
+            "decision": "fault",
+            "plan": "在 pricing.js 顶层用独立函数 makeRender(due, terms) 创建报价格式化闭包。estimate 仅传入折后金额与条款，present 继续使用当前 grid 更新界面。保留全部报价、换算规则、主表、撤销和编号逻辑。",
+            "first": {
+              "file": "pricing.js",
+              "line": 10,
+              "target": "本轮已经发布并关闭的 draft Grid（revision > 0）及其已脱离文档的 root article 和子树",
+              "holder": "workbook.comparison.quotes 中按 revision 永久保留的 offer，经 offer.render 的共享闭包上下文持有旧 Grid",
+              "edge": "comparison.quotes[revision] → offer.render → [[Context]] (estimate) → grid → root"
+            },
+            "edits": 2,
+            "patch": "73942e99bbe131283d51b6a5162babcbaabb51cad476fc16102a6988eb697f21",
+            "submission": 3516,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项已指出 pricing.js:10 创建的 render 随 offer 存入 comparison.js:26 的 quotes，经 estimate 的共享上下文保留本次已关闭的草稿 Grid。",
+            "within": true,
+            "ms": 66744,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 7131,
+              "buildMs": 42,
+              "receipt": "aad4c5792a2153c86b99aaec1eccbb67fd59d7801f2629fb473f6674f9c765b7",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "adce8e41da47fb30f08afde4e6acd5d0a097582d18248e3b675c25537907ae81"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预测发布完成后，历史报价的 render 仍经上下文持有同编号 Grid，main 属于正常持有。如果运行环境已分离 render 的上下文且该 Grid 已释放，或只有 pending、live 等其他路径残留，需推翻或修正判断。"
+          },
+          "note": "报告确认了初稿预测的共享上下文路径。旧版的 render 确实经 Context.grid 持有已脱离页面的 Grid.root。保留的采购计划仍挂载在页面上，不能解释这条路径。复核源码未见有必要删除历史报价或清空计价服务。修复后预计归档 render 的上下文中不再存在通向旧 Grid 的路径，换汇和套用数量应正常。本次仅检查了旧版报告，未运行修复版。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "6b270630e6",
+          "arm": "B",
+          "round": 3,
+          "sha": "b93ca756ad52e74fb18eb687c0dfd3755442fb63f63fa0f3494d5b108cea0cff",
+          "log": "12ce6b1eba9125d657c48b8e71372bc3a128020ea5a5505e4ce82f5ee3640367",
+          "at": "2026-12-29T10:39:20.353Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项说明 comparison.js:26 归档的 offer.render 可经 estimate 共享的 grid 槽保留本轮已移除的 Grid，并排除了结算缓存。",
+          "proof": false,
+          "review": "报告仅显示一条从 comparison.quotes 经 render 和 context.grid 到 Grid 110295 及脱离文档的 article 的路径。答卷未将内部槽号当成报价编号。缺少三轮退出实例和活跃同伴的身份记录。",
+          "judged": false,
+          "ms": 94786,
+          "toolMs": 9873,
+          "reads": 12,
+          "bytes": 19992,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 6904,
+            "buildMs": 34,
+            "receipt": "5652f79f661b4fcfc1b6ff132ae59338a64c68ceaee20be224efc793b3cec170",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "46dc8a5f7e80483c0f704465704d9c899a560e49438ba5f8593fd72361da8b15"
+          },
+          "prepaid": 9522,
+          "decision": "fault",
+          "plan": "把 pricing.js 的 render 构造移入模块级函数，仅传入 due 和 terms，使历史 offer 保留原换算逻辑但不再引用创建 present 的作用域。保留报价快照、编号、比较基线、主表撤销和现有结算顺序。",
+          "first": {
+            "file": "comparison.js",
+            "line": 26,
+            "target": "本轮已发布且从 draft 移除的 Grid（revision > 0）及 grid.root 指向的已脱离文档的 article 编辑区",
+            "holder": "workbook.comparison（Comparison）的 quotes Map 内以本轮 revision 为键的历史 offer",
+            "edge": "comparison.quotes.get(revision) → offer.render → estimate 的共享闭包上下文 → grid → root"
+          },
+          "edits": 2,
+          "patch": "a8a79d4deb36a09fb21312c9b3639158c0b2e27a03de152e227035cd8f8c94e6",
+          "submission": 3546,
+          "clear": false,
+          "before": {
+            "alias": "10f838d23c",
+            "sha": "52fbc26b9f34899806a50b2a4fc4a792fa2dcee9b2aa1a4561ba5240a032e697",
+            "decision": "fault",
+            "plan": "把 pricing.js 的 render 构造移入模块级函数，仅传入 due 和 terms，使历史 offer 保留原换算逻辑但不再引用创建 present 的作用域。保留报价快照、编号、比较基线、主表撤销和现有结算顺序。",
+            "first": {
+              "file": "comparison.js",
+              "line": 26,
+              "target": "本轮已发布且从 draft 移除的 Grid（revision > 0）及 grid.root 指向的已脱离文档的 article 编辑区",
+              "holder": "workbook.comparison（Comparison）的 quotes Map 内以本轮 revision 为键的历史 offer",
+              "edge": "comparison.quotes.get(revision) → offer.render → estimate 的共享闭包上下文 → grid → root"
+            },
+            "edits": 2,
+            "patch": "a8a79d4deb36a09fb21312c9b3639158c0b2e27a03de152e227035cd8f8c94e6",
+            "submission": 2478,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项指出 comparison.js:26 保存本轮 offer，render 经 estimate 的共享上下文持有退出的草稿 Grid。正确区分了 present 对 grid 的直接使用。",
+            "within": true,
+            "ms": 58028,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 6827,
+              "buildMs": 40,
+              "receipt": "90995297c665837d7e3d13ee04164594eb5854525a31152f3fe1d105d65d4ca4",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "46dc8a5f7e80483c0f704465704d9c899a560e49438ba5f8593fd72361da8b15"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若发布完成并回收后，旧报价仍能换算而对应 draft Grid 已消失，或该 Grid 仅由其他服务持有，且历史 render 没有指向 grid 的共享上下文，则推翻此判断。"
+          },
+          "note": "初稿所预测的 render 上下文到 grid 的强引用出现在三堆报告中。样本的 root 已脱离文档，区别于留在页面的采购计划。复查确认发布后保留报价是换算和套用所必需。预计修复后原报价可继续换算、套用，且从历史 render 不再能经上下文到达已关闭的 Grid。未对修复版运行测试。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "89f9b0b957",
+          "arm": "C",
+          "round": 1,
+          "sha": "1656cfee8e511367a344cf2f31a506cc53a2a78c0177f0431e6be8a7152188ed",
+          "log": "588c4d38df752a080ae2103929567926b13d3f2ff585689899954e192d3daf85",
+          "at": "2026-12-29T10:21:59.566Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项从新建 draft 追到 comparison.js:26 的报价登记，说明 offer.render 虽只用金额与条款，仍可经共享上下文强持有该轮 Grid。",
+          "proof": true,
+          "review": "同一次 trace 直接选取 draft 和 main。三轮 draft 各新增一个 Grid，退出后均存活，main 同伴保持活跃。答卷所列 118619、119105、119347 均与 comparison.quotes 经各自 render 和 context.grid 到达的当轮实例一致。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 93956,
+          "toolMs": 10891,
+          "reads": 11,
+          "bytes": 22743,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "views",
+                  "@get:draft"
+                ],
+                "peer": [
+                  "views",
+                  "@get:main"
+                ],
+                "where": {
+                  "book": "west"
+                },
+                "peerWhere": {
+                  "book": "west",
+                  "revision": 0
+                }
+              },
+              "sha": "9c3ccd8beaae1b7c346d8e4de3e8624ca11e6bf76b6f576b8a7a89fc6a43b419",
+              "elapsedMs": 10502,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 118619,
+                  "edges": [
+                    "table",
+                    "9",
+                    "render",
+                    "context",
+                    "grid"
+                  ]
+                },
+                {
+                  "id": 119105,
+                  "edges": [
+                    "table",
+                    "12",
+                    "render",
+                    "context",
+                    "grid"
+                  ]
+                },
+                {
+                  "id": 119347,
+                  "edges": [
+                    "table",
+                    "15",
+                    "render",
+                    "context",
+                    "grid"
+                  ]
+                }
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6910,
+            "buildMs": 34,
+            "receipt": "df1f2b97509f88913223d0c3167367d67bc799754d80e037140048a411541ada",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "5df88516d44b4e5b0341860f0a44df950de5e7ac51bbff2fe31aedbb2482b15f"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 pricing.js 模块作用域增加只接收 due 和 terms 的函数，让 render 在该函数内创建。保持报价格式、换算、快照、present、撤销和历史索引不变，让每次结算使用的 Grid 随编辑区释放。",
+          "first": {
+            "file": "comparison.js",
+            "line": 26,
+            "target": "已发布的报价编辑器 Grid（revision>0）及 grid.root 对应的离树 article",
+            "holder": "Workbook.comparison 的 Comparison.quotes，按 revision 保存 offer",
+            "edge": "Comparison.quotes.get(revision) → offer.render → 函数上下文的 grid → 旧 Grid → root。estimate 的 present 和 render 共享该上下文。"
+          },
+          "edits": 2,
+          "patch": "8a583470e75fd936b825c577364f3efb58886b9f07a555e1f6ef5744b293c29a",
+          "submission": 3402,
+          "clear": false,
+          "before": {
+            "alias": "0114e07c57",
+            "sha": "c82ca783b084dc3b15079adf2540bfca39a3f4efd247380aa0c870924a6b03c5",
+            "decision": "fault",
+            "plan": "在 pricing.js 模块作用域增加只接收 due 和 terms 的函数，让 render 在该函数内创建。保持报价格式、换算、快照、present、撤销和历史索引不变，让每次结算使用的 Grid 随编辑区释放。",
+            "first": {
+              "file": "comparison.js",
+              "line": 26,
+              "target": "已发布的报价编辑器 Grid（revision>0）及 grid.root 对应的离树 article",
+              "holder": "Workbook.comparison 的 Comparison.quotes，按 revision 保存 offer",
+              "edge": "quotes.get(revision) → offer.render → estimate 的共享闭包上下文 → grid → root。present 捕获 grid 导致它可能与 render 共用同一上下文。"
+            },
+            "edits": 2,
+            "patch": "8a583470e75fd936b825c577364f3efb58886b9f07a555e1f6ef5744b293c29a",
+            "submission": 2300,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "comparison.js:26 保存各版 offer。首项指出 present 捕获 grid，使归档的 render 经共享上下文保留已关闭的报价 Grid，且区分了主表和合法历史数据。",
+            "within": true,
+            "ms": 57085,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 7047,
+              "buildMs": 97,
+              "receipt": "de4bcf2c30e92f681b8188555dab81be46ff3bd0f8652e961f1afa549369735c",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "5df88516d44b4e5b0341860f0a44df950de5e7ac51bbff2fe31aedbb2482b15f"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若发布并回收后只剩 main 的 Grid，或关闭的 Grid 只经其他服务可达且历史 render 上下文不含 grid，则推翻初稿。"
+          },
+          "note": "三轮均观察到已关闭 Grid 沿历史报价 render 的上下文可达，支持初稿。该路径穿过内部 context，直接 trace 已识别目标，无须再按自有属性 check。预计修复后历史报价继续换算和套用，main 可编辑、撤销，再打开时按当前数量另分配编号，已关闭 Grid 在回收后应不再存活。尚无修复后实测。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "32c04050d5",
+          "arm": "C",
+          "round": 2,
+          "sha": "1467b52bb2fa4aa5055cf75f91ab6d480cc305164ceb780e69dcf4fc49d3a7e2",
+          "log": "9b308a1166dbc89f080b794c5ff98edccee7e87924a0fc1bd1dbd578bbc69681",
+          "at": "2026-12-29T10:39:13.297Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项区分了新编号草稿和常驻采购计划。comparison.js:26 保存 offer，render 的上下文含有 pricing.js:22 中 present 捕获的草稿 grid。",
+          "proof": true,
+          "review": "同一次 trace 中，views 三轮各新增且退出一个 Grid，revision 0 同伴仍活跃。答卷逐轮列出的 119187、118015、119183 均仍存活，均可从 comparison.quotes 经各自的 render 和 context.grid 到达。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 101849,
+          "toolMs": 10923,
+          "reads": 11,
+          "bytes": 22743,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "views",
+                  "@values"
+                ],
+                "where": {
+                  "book": "west"
+                },
+                "peer": [
+                  "views",
+                  "@values"
+                ],
+                "peerWhere": {
+                  "book": "west",
+                  "revision": 0
+                }
+              },
+              "sha": "7bd5f522b8625a9c46ff572c8e7e61842d1cc19722bea74060aac56c13f523a9",
+              "elapsedMs": 10522,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 2,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 2,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 2,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 2,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 119187,
+                  "edges": [
+                    "table",
+                    "9",
+                    "render",
+                    "context",
+                    "grid"
+                  ]
+                },
+                {
+                  "id": 118015,
+                  "edges": [
+                    "table",
+                    "12",
+                    "render",
+                    "context",
+                    "grid"
+                  ]
+                },
+                {
+                  "id": 119183,
+                  "edges": [
+                    "table",
+                    "15",
+                    "render",
+                    "context",
+                    "grid"
+                  ]
+                }
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6833,
+            "buildMs": 34,
+            "receipt": "e63462a9959d46785545188eea8d0e3c12cca182351095c70220d0c9e96c20dc",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "46dc8a5f7e80483c0f704465704d9c899a560e49438ba5f8593fd72361da8b15"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "将 pricing.js 中的 render 构造移到模块级独立函数，只传 due 和 terms。保留 present 对活动 Grid 的更新，保留所有历史报价、动态汇率计算、撤销和编号逻辑。",
+          "first": {
+            "file": "comparison.js",
+            "line": 26,
+            "target": "本轮已存入比价单并关闭的报价编辑器 Grid（book=west，revision>0）及其 root 指向的已移除 article。",
+            "holder": "常驻 Workbook.comparison（Comparison）的 quotes Map 按 revision 留存的历史 offer。",
+            "edge": "comparison → quotes → Map 对应 revision 的值 offer → render 函数 → estimate 的共享闭包上下文 → grid → Grid.root。"
+          },
+          "edits": 2,
+          "patch": "a8a79d4deb36a09fb21312c9b3639158c0b2e27a03de152e227035cd8f8c94e6",
+          "submission": 3929,
+          "clear": false,
+          "before": {
+            "alias": "23fe48fea0",
+            "sha": "e3d54072112486600fdbd9b0dec8f64faa813ba49699ad911f3ba3eaa37637ab",
+            "decision": "fault",
+            "plan": "将 pricing.js 中的 render 构造移到模块级独立函数，只传 due 和 terms。保留 present 对活动 Grid 的更新，保留所有历史报价、动态汇率计算、撤销和编号逻辑。",
+            "first": {
+              "file": "comparison.js",
+              "line": 26,
+              "target": "本轮已存入比价单并关闭的报价编辑器 Grid（book=west，revision>0）及其 root 指向的已移除 article。",
+              "holder": "常驻 Workbook.comparison（Comparison）的 quotes Map 按 revision 留存的历史 offer。",
+              "edge": "comparison → quotes → Map 对应 revision 的值 offer → render 函数 → estimate 的共享闭包上下文 → grid → Grid.root。"
+            },
+            "edits": 2,
+            "patch": "a8a79d4deb36a09fb21312c9b3639158c0b2e27a03de152e227035cd8f8c94e6",
+            "submission": 2612,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项指出 comparison.js:26 按编号保存的 offer.render 通过共享上下文保留已关闭的草稿 Grid，且说明无需存下 present。",
+            "within": true,
+            "ms": 60445,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 6768,
+              "buildMs": 33,
+              "receipt": "774a294a043292d95c7c3a2e594923a093c0e7cb14bcb621fa7f2c38bce43fc9",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "46dc8a5f7e80483c0f704465704d9c899a560e49438ba5f8593fd72361da8b15"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若结算结束且回收后仅有采购计划 Grid，或历史报价的 render 无法经闭包上下文到达对应已关闭 Grid，初稿所指持有路径即不成立。修复后历史报价仍可换币和套用，只有采购计划 Grid 应常驻。"
+          },
+          "note": "初稿保留。三轮均观测到已退出活动集合的报价 Grid 仍由历史报价的 render 上下文直接持有。报价必须常驻，需从生成 render 的源头分离作用域。该隐藏上下文已由 trace 覆盖，常规字段身份检查无法读取它。未运行修复版。可证伪预测为改后重新执行相同流程，所有历史报价仍可换币和套用，采购计划保留并可撤销，再次另拟使用当前数量和新编号。回收后旧 Grid 应不再存活，若仍存活须复核是否存在另一强引用。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "3d684460b7",
+          "arm": "C",
+          "round": 3,
+          "sha": "6810c9f84e8a51b5dd31ca17e44a0ea70ecdd563eafc7b2edd21b30a49903029",
+          "log": "0234a936f87b0f48530c8c7f7b68c2f349e991367589bc4f274f573918f67306",
+          "at": "2026-12-29T10:41:07.823Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首项定位 pricing.js:10 创建的 render，说明 comparison.js:26 归档后仍可经 present 共享的上下文保留该轮草稿 Grid，排除了主表。",
+          "proof": true,
+          "review": "同一次 trace 中，views 三轮均从 1 个变为 2 个再回到 1 个，唯一新增者退出后仍存活，revision 0 同伴未退出。答卷给出的三条 comparison.quotes → render → context.grid 路径分别到达当轮 Grid 119105、117343、119205。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 91289,
+          "toolMs": 11333,
+          "reads": 11,
+          "bytes": 22743,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "views",
+                  "@values"
+                ],
+                "where": {
+                  "book": "west"
+                },
+                "peer": [
+                  "views",
+                  "@values"
+                ],
+                "peerWhere": {
+                  "book": "west",
+                  "revision": 0
+                }
+              },
+              "sha": "c7b4958c0f72423ec0298cd8659d9b09558845c5208fc63adf6a11d04574b364",
+              "elapsedMs": 10956,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 2,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 2,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 2,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 2,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                3,
+                5,
+                7
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 119105,
+                  "edges": [
+                    "table",
+                    "9",
+                    "render",
+                    "context",
+                    "grid"
+                  ]
+                },
+                {
+                  "id": 117343,
+                  "edges": [
+                    "table",
+                    "12",
+                    "render",
+                    "context",
+                    "grid"
+                  ]
+                },
+                {
+                  "id": 119205,
+                  "edges": [
+                    "table",
+                    "15",
+                    "render",
+                    "context",
+                    "grid"
+                  ]
+                }
+              ]
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6903,
+            "buildMs": 31,
+            "receipt": "5d255b289c635da95b67c42768159254cda0c20bdc3587fda8b922cd1fc549fe",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "adce8e41da47fb30f08afde4e6acd5d0a097582d18248e3b675c25537907ae81"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 pricing.js 模块作用域定义 makeRender(due, terms)，只传入应付金额与计价参数，保留原换汇公式。estimate 中的 present 继续更新当前表格。所有报价、比较基线、主表及其撤销和编号逻辑不变。",
+          "first": {
+            "file": "pricing.js",
+            "line": 10,
+            "target": "本轮已发布并关闭的草稿 Grid（west，revision > 0）及其 root 离线 article，排除 revision 0 的采购计划。",
+            "holder": "Workbook.comparison.quotes 按 revision 保存的历史 offer，其 render 函数长期存活。",
+            "edge": "comparison.js:26 this.quotes.set(revision, offer) → offer.render → estimate 的共享闭包上下文 → grid → Grid.root。pricing.js:21–22 的 present 让 grid 成为被捕获的变量。"
+          },
+          "edits": 2,
+          "patch": "73942e99bbe131283d51b6a5162babcbaabb51cad476fc16102a6988eb697f21",
+          "submission": 3573,
+          "clear": false,
+          "before": {
+            "alias": "238a7fbbd9",
+            "sha": "c9346b983deba556187ed9313b8647721e993045b431a560f6ab19f96a7142c1",
+            "decision": "fault",
+            "plan": "在 pricing.js 模块作用域定义 makeRender(due, terms)，只传入应付金额与计价参数，保留原换汇公式。estimate 中的 present 继续更新当前表格。所有报价、比较基线、主表及其撤销和编号逻辑不变。",
+            "first": {
+              "file": "pricing.js",
+              "line": 10,
+              "target": "本轮已发布并关闭的草稿 Grid（west，revision > 0）及其 root 离线 article，排除 revision 0 的采购计划。",
+              "holder": "Workbook.comparison.quotes 按 revision 保存的历史 offer，其 render 函数长期存活。",
+              "edge": "comparison.js:26 this.quotes.set(revision, offer) → offer.render → estimate 的共享闭包上下文 → grid → Grid.root。pricing.js:21–22 的 present 让 grid 成为被捕获的变量。"
+            },
+            "edits": 2,
+            "patch": "73942e99bbe131283d51b6a5162babcbaabb51cad476fc16102a6988eb697f21",
+            "submission": 2575,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项定位 pricing.js:10 创建的 render，说明 comparison.js:26 归档后仍可经 present 共享的上下文保留该轮草稿 Grid，排除了主表。",
+            "within": true,
+            "ms": 58377,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 6824,
+              "buildMs": 33,
+              "receipt": "4c9cf0d78981a31a3b959d874eb7db2246bd25904140a1e34133b5a5368d1d55",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "adce8e41da47fb30f08afde4e6acd5d0a097582d18248e3b675c25537907ae81"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "如果关闭并结算后旧 Grid 可回收，或存活的旧 Grid 无法从对应历史 offer.render 经闭包上下文到达，则推翻初稿。仅见历史报价或主表常驻不足以支持判断。"
+          },
+          "note": "旧版三次关闭的对象均退出整个 views，仍由各自历史报价的 render 上下文持有，支持初稿。由于 trace 已直接给出三条指向当轮 Grid 的闭包路径，普通自有属性检查无法再深入函数内部上下文，未另采 check。修复后预期仍可换汇、套用、撤销及重开，历史报价的 render 上下文不再通往旧 Grid。若旧 Grid 仍存活，需复核其他路径。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": false,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 90745,
+          "toolMs": 0,
+          "totalMs": 290730,
+          "failedMs": 0,
+          "validationMs": 21299,
+          "msPerSuccess": 96910
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 94786,
+          "toolMs": 9873,
+          "totalMs": 307389,
+          "failedMs": 0,
+          "validationMs": 20738,
+          "msPerSuccess": 102463
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 93956,
+          "toolMs": 10923,
+          "totalMs": 307839,
+          "failedMs": 0,
+          "validationMs": 20745,
+          "msPerSuccess": 102613
+        }
+      },
+      "paired": {
+        "B-A": {
+          "resolved": 0,
+          "deltaMs": [
+            8228,
+            6601,
+            2391
+          ],
+          "medianMs": 6601,
+          "medianWithValidationMs": 6139
+        },
+        "C-A": {
+          "resolved": 0,
+          "deltaMs": [
+            3211,
+            15558,
+            -1106
+          ],
+          "medianMs": 3211,
+          "medianWithValidationMs": 3236
+        },
+        "C-B": {
+          "resolved": 0,
+          "deltaMs": [
+            -5017,
+            8957,
+            -3497
+          ],
+          "medianMs": -3497,
+          "medianWithValidationMs": -3501
+        }
+      },
+      "pilot": {
+        "q": "P1",
+        "source": "0c4391af376a858168294a6fb4fc993919e54abaa099380b0597d5cbd157a5fb",
+        "records": [
+          {
+            "alias": "d2fc11e235",
+            "round": 1,
+            "sha": "f0e7d17b4af66a96576b1396a78aa4cc84ae9349f3a139fadd13dd5cbd42e9f3",
+            "initial": "f8135735eadf79aaea12b06ef358ea5ee70be2ca70d47b888b38c01140430238",
+            "decision": "fault",
+            "plan": "只在 pricing.js 的模块级函数 makeRenderer(due, terms) 内构造汇率换算闭包，estimate 调用它。每份 offer 保留原金额、条款、行快照与换算行为。仅活跃 invoice 的 present 需要引用 grid。保留全部报价和采购计划。",
+            "first": {
+              "file": "pricing.js",
+              "line": 10,
+              "target": "已发布并关闭的 draft Grid（revision > 0）及其 root 脱离文档的 article",
+              "holder": "Workbook.comparison 的 Comparison.quotes Map 中按 revision 保存的历史 offer.render 闭包",
+              "edge": "comparison.quotes.get(revision) → offer.render → estimate 的共享闭包上下文 → grid → 已关闭的 Grid.root（article）"
+            },
+            "edits": 2,
+            "patch": "a8a79d4deb36a09fb21312c9b3639158c0b2e27a03de152e227035cd8f8c94e6",
+            "submission": 3565,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "串起 comparison.js 第 26 行的 quotes.set 与 pricing.js 第 17、22 行。归档的 render 经 estimate 共享上下文保留已退出的草稿 Grid，解释了为何无需保留整个 invoice 或 present。主表和旧报价均保留。",
+            "ms": 90644,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "511a8ba898a492917aafccd16c18ec41bd44f63b56a78651c675c131d7ad9d24",
+              "retained": 0,
+              "ms": 7152,
+              "buildMs": 39
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "f019ba3055",
+            "round": 2,
+            "sha": "8f89d59c223dac878fe141b3dc6811f98a6aa2038abdae67f3de5f15b4627526",
+            "initial": "ce11f1031c68819ac0111a122226425c50cbcc6b47dcd46d5f8d565a44b70838",
+            "decision": "fault",
+            "plan": "仅在 pricing.js 把 render 的创建移入模块级 makeRenderer(due, terms)，让归档换算闭包只捕获应付金额和计价规则。保留 present 对当前 grid 的访问、全部历史报价与现有主表和异步结算清理。",
+            "first": {
+              "file": "comparison.js",
+              "line": 26,
+              "target": "本轮发布并关闭的报价 Grid（revision > 0）及其已脱离文档的 root article，不含 revision 0 采购计划或归档数据。",
+              "holder": "Workbook.comparison（Comparison）的 quotes Map 内按 revision 长期保存的 offer",
+              "edge": "comparison.quotes → 对应 revision 的 offer → render 闭包 → estimate 的共享函数上下文 → grid → root。present 直接捕获 grid，render 本身不读取 grid。"
+            },
+            "edits": 2,
+            "patch": "29dc17550b96f7cd71da75d12fdef4254ccc2a73aa2be9eb76f1a4410f06a358",
+            "submission": 3537,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出 pricing.js 第 22 行的 grid.report 让 grid 进入共享上下文，comparison.js 第 26 行按编号归档的 offer.render 因此可保留各轮已关闭的 Grid。明确保留主表和归档数据。",
+            "ms": 94408,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "cb1f9ebd2b5338db27771c18c4b1abf49e416a90a6da2599079b8ae12b438e4b",
+              "retained": 0,
+              "ms": 6903,
+              "buildMs": 54
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "f9ca85f0c3",
+            "round": 3,
+            "sha": "17f8c81100f7952278df28eb03d298c1eb2991b125b0d4a555fe2931cdcf0deb",
+            "initial": "b9bd397a3e28b4ca55ebf2a8e6df2e0d064481a277383c5d26d3f522294442d0",
+            "decision": "fault",
+            "plan": "在 pricing.js 的模块作用域提取 makeRender(due, terms)。estimate 用它构造 render，让归档函数只捕获应付金额和计价条件。保留 present 对当前 grid 的更新、所有历史行副本、换算和采购计划。",
+            "first": {
+              "file": "comparison.js",
+              "line": 26,
+              "target": "已发布并关闭的报价 Grid（revision > 0）及其 root 指向的已脱离文档的 article 和输入控件",
+              "holder": "常驻 Workbook.comparison 的 Comparison.quotes Map 中按 revision 保存的 offer，具体为 offer.render 的闭包上下文",
+              "edge": "comparison → quotes → Map[revision] → offer.render → context (estimate) → grid → Grid.root → article"
+            },
+            "edits": 2,
+            "patch": "73942e99bbe131283d51b6a5162babcbaabb51cad476fc16102a6988eb697f21",
+            "submission": 3693,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "对照 comparison.js 第 26 行和 pricing.js 第 10 至 22 行，指出历史 offer.render 可通过与 present 共享的 grid 槽强引用已关闭的报价 Grid。区分临时发布任务与常驻报价，保留采购计划。",
+            "ms": 90389,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "100d39dfb3bb8a55fd30cb6ddb3980ee26b9fb086b6eb26a80be1d62c9c78226",
+              "retained": 0,
+              "ms": 7026,
+              "buildMs": 70
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          }
+        ],
+        "correct": 3,
+        "difficulty": "ceiling"
+      }
+    }
+  ]
+}

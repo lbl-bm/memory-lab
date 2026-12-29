@@ -1,0 +1,2822 @@
+{
+  "frozen": "5ff5e68acf7339510b370352bb222ae2516f569b",
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 26,
+  "failures": [],
+  "primary": [],
+  "moreSolved": false,
+  "lowerCost": false,
+  "primaryArms": {
+    "A": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "B": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 0,
+      "first": 0,
+      "top3": 0,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": null,
+      "toolMs": null,
+      "totalMs": 0,
+      "failedMs": 0,
+      "validationMs": 0,
+      "msPerSuccess": null
+    }
+  },
+  "positiveArms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 82388,
+      "toolMs": 0,
+      "totalMs": 272046,
+      "failedMs": 0,
+      "validationMs": 16755,
+      "msPerSuccess": 90682
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 96049,
+      "toolMs": 7996,
+      "totalMs": 301320,
+      "failedMs": 0,
+      "validationMs": 17060,
+      "msPerSuccess": 100440
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 3,
+      "verified": 3,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 92506,
+      "toolMs": 5981,
+      "totalMs": 285317,
+      "failedMs": 0,
+      "validationMs": 16705,
+      "msPerSuccess": 95105.66666666667
+    }
+  },
+  "studies": [
+    {
+      "id": "P2",
+      "version": {
+        "commit": "5ff5e68acf7339510b370352bb222ae2516f569b",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "85e6819c04130829db4fb595c67aefa88fa8e36548beb1fd94e8c5a1bc62dda7",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "ee6858e3c81ec17b6244ff0d50e9fc912dfbf344",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "22764b83aeee759d3ba66d1ca4aae54763cd3c5e",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "6e143a7b0094f67a6ca2dc11d752d1e14eef9e80",
+          "experiments/holdout-225/blind.mjs": "0dfebd1473153d2bbf4165391d4df909d0de3eb8",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "df515358b41896a5dea24f30da17a64ce23d8875",
+          "experiments/holdout-225/export.mjs": "7924600417dea9a2a19909161cd233f1f71df1d7",
+          "experiments/holdout-225/lib.mjs": "0c8bad684df95b839351445a3b311cc12ca1e4c4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "769665e75d22c0d8bd5f3caa7e2b9fca878b0793",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "de9943ec5ad69825cd93c45e8e6c2db973ec6f98",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "574c6bf6bbc347f242ca95ba997701808fc738e3",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "experiments/refutation/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/refutation/classify.mjs": "4661da5f7af1ac5f86afe448739bc0c335a6b179",
+          "experiments/refutation/locator.md": "059fbd63cd94e8756dee13e17f24040d580da7ec",
+          "experiments/refutation/protocol.md": "df7500b0353fbe921f80d14b0b068770d6020095",
+          "experiments/refutation/score.mjs": "b1e4b5c3fcb613895d2208fcb6634cfe4b29962d",
+          "experiments/refutation/study.mjs": "8e405ed9651889ed2c8dff67726b37d3ac3ed493",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/pair-p1Drbo/session-0FqK19/session.json",
+          "sha": "5c25b851fca1da7cff9350073eacf2f3830c135daf8906738008cf39dd5c9604",
+          "script": "567fe0dbeefab2ee908b3ea9b8d3878d0caf909114b35108a9257233c3b94ec4",
+          "ms": 5737
+        },
+        "fixed": {
+          "file": "preflight/pair-p1Drbo/session-8z5EBR/session.json",
+          "sha": "0efa0889d05f3732047316dcef021ac1f8c8df9b50c179f981538beca0373dcf",
+          "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097",
+          "ms": 5714
+        },
+        "key": "0ffc06f85eddfe7d4af308ca8a2dbd7459c1e61b4b7744cd3abff043608f328c"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-7CTgLq",
+          "sha": "b905c65adb04e5a7d1be956df167f1eb84d79572cba50ec766d251c74145570e",
+          "services": 6,
+          "groups": 1,
+          "cost": 7745
+        },
+        {
+          "round": 2,
+          "session": "session-Zvq2XQ",
+          "sha": "67e38a780c3fda3862c35c19195fe224696177ee4d85dd8c6f582777a91fa1b4",
+          "services": 6,
+          "groups": 1,
+          "cost": 7599
+        },
+        {
+          "round": 3,
+          "session": "session-Sbcm8Q",
+          "sha": "c02ed698a004ad8d83f5de98ba98de8f92eb8e4d1ec3f38ce8ba25e514b4f28a",
+          "services": 6,
+          "groups": 1,
+          "cost": 7560
+        }
+      ],
+      "records": [
+        {
+          "alias": "e75197eb03",
+          "arm": "A",
+          "round": 1,
+          "sha": "a5f510a9b587f9890c7ef6c903dd9274f0d0821dd035cb116b20e3d06e3dba81",
+          "log": "965c562fec5d79a007e18991027e5b213e0e497210576a1b74296a6917bfd673",
+          "at": "2026-12-29T10:31:40.543Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "从同步回放与第 13 行的写入顺序还原首轮关闭只删登记 4。Q301 成员 5 经游标 target 保留退出编辑器，发件行和主稿登记均合法。",
+          "proof": false,
+          "review": "未收到动态页。答卷只按源码推演旧版和修复后的成员变化。",
+          "judged": false,
+          "ms": 80882,
+          "toolMs": 0,
+          "reads": 12,
+          "bytes": 18053,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5476,
+            "buildMs": 32,
+            "receipt": "bebbff2007803de44e4b6b28a95904fb1391ae54af57e18f00ee11806a94c10d",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 StatusCursor.follow 里先局部保存 listen 返回的票据。同步回放后若 key 已切换，立即按该票据撤销过时的外层订阅，保留内层票据。否则写入本次票据。关闭时沿用原 dispose 仅解除编辑区正式订阅，保留同单历史行、主稿和底稿。",
+          "first": {
+            "file": "status.js",
+            "line": 13,
+            "target": "已关闭校样的 ProofEditor 及其脱离文档的 article、file",
+            "holder": "常驻 transport (Notifications) 的 topics.get('Q301') 等正式单号对应的 Topic.members",
+            "edge": "Topic.members 的编辑区订阅 id → StatusCursor.target → ProofEditor.root / file"
+          },
+          "edits": 1,
+          "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+          "submission": 2903,
+          "clear": false,
+          "before": {
+            "alias": "d110c35c1c",
+            "sha": "990963b695b948d3f6d9916e9017bce07d4adf26469775311244c24403d04c78",
+            "decision": "fault",
+            "plan": "在 StatusCursor.follow 里先局部保存 listen 返回的票据。同步回放后若 key 已切换，立即按该票据撤销过时的外层订阅，保留内层票据。否则写入本次票据。关闭时沿用原 dispose 仅解除编辑区正式订阅，保留同单历史行、主稿和底稿。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "已关闭校样的 ProofEditor 及其脱离文档的 article、file",
+              "holder": "常驻 transport (Notifications) 的 topics.get('Q301') 等正式单号对应的 Topic.members",
+              "edge": "Topic.members 的编辑区订阅 id → StatusCursor.target → ProofEditor.root / file"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 2143,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出同步回放导致第 13 行只保存 local 票据。正式号成员表经 StatusCursor.target 留住关闭的校样编辑器，同单历史行订阅正常。",
+            "within": true,
+            "ms": 55973,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5587,
+              "buildMs": 34,
+              "receipt": "5d81d165d22ed524a4cdf49545c81f955b46530f4c5f3b8402288cb01a6c35d7",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭后 transport 的正式单号仅持有发件记录的 DispatchRow 游标，或旧校样编辑区游标不再由正式单号持有，则推翻此判断。"
+          },
+          "note": "仅做源码复核。notifications.js:7–8 的登记和同步回放发生在第34行返回票据前，支持初稿的重入判断。outbox.js:14–16 中发件记录先收到排队回执，等到微任务交付时其本地票据已经写好，因此正常切换。topics 的 latest 只缓存消息。预计旧版每轮关闭后对应单号多保留一名已关闭编辑区游标，修复后每个正式单号仅余发件记录游标，发件记录仍能收到通过回执。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "8682214f5e",
+          "arm": "A",
+          "round": 2,
+          "sha": "3f58214fbc8a7aeba26be206a8fea5124f5f6280643d4e2f8b9679823451889c",
+          "log": "8ae755c3d63593e855d5c61d55ba012ba83b5a7e979a831ad0e3cc5cf7e5c005",
+          "at": "2026-12-29T10:43:23.964Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "定位到正式号 members 中指向退出编辑器的 StatusCursor.target。第 13 行同步重入后保存了过期票据，清空 key 只会阻止回执处理。",
+          "proof": false,
+          "review": "未收到动态页。答卷明确将首次订阅编号和注销顺序列为源码推演。",
+          "judged": false,
+          "ms": 82388,
+          "toolMs": 0,
+          "reads": 12,
+          "bytes": 18810,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5453,
+            "buildMs": 34,
+            "receipt": "704de16ec48d3e921a8e1058c69c40d45bfd211aa1b8e6c45344114a60a6b1cd",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 StatusCursor.follow 内暂存 listen 返回的票据。若同步回放已将游标切到其他单号或已释放，则只注销本次过期票据。保留内层的正式票据供 dispose 精确删除，保留同单发件行、主稿和底稿缓存。",
+          "first": {
+            "file": "status.js",
+            "line": 13,
+            "target": "已关闭校样的 ProofEditor（含脱离页面的 article、file）和其 StatusCursor",
+            "holder": "常驻 transport (Notifications) 的 topics.get(正式单号 Q…).members Map",
+            "edge": "正式单号的 members.get(编辑区订阅 id) → StatusCursor.target → ProofEditor → root、file"
+          },
+          "edits": 1,
+          "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+          "submission": 2874,
+          "clear": false,
+          "before": {
+            "alias": "2c798efb27",
+            "sha": "33820593436fe3a6b001165faa7055223968fa2cb3a78b0e4b273c1f352c560d",
+            "decision": "fault",
+            "plan": "在 StatusCursor.follow 内暂存 listen 返回的票据。若同步回放已将游标切到其他单号或已释放，则只注销本次过期票据。保留内层的正式票据供 dispose 精确删除，保留同单发件行、主稿和底稿缓存。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "已关闭校样的 ProofEditor（含脱离页面的 article、file）和其 StatusCursor",
+              "holder": "常驻 transport (Notifications) 的 topics.get(正式单号 Q…).members Map",
+              "edge": "正式单号的 members.get(编辑区订阅 id) → StatusCursor.target → ProofEditor → root、file"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 2216,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "准确指出同步回放使 status.js 第 13 行用 local 票据覆盖正式票据。关闭后正式号 members 仍经 StatusCursor.target 持有该校样的 ProofEditor。",
+            "within": true,
+            "ms": 56139,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5595,
+              "buildMs": 103,
+              "receipt": "206e22819119a4db5b8796446a5b04e6767de5c65c3db9dd7ecf53e583b32a45",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预测旧版关闭后每个已发 Q 的 members 仍有指向 ProofEditor 的已释放游标，另有指向 DispatchRow 的有效游标。若 Q 只保留发件行，或编辑区的正式票据在关闭时已被删除，则推翻初稿。"
+          },
+          "note": "只读复核支持初稿。按 demo.js:66–68 和 notifications.js:21,31 的自增规则推演首轮，主稿 desk 订阅为 1。发件行先取得 local-1 的 2，assigned 时删除 2 并取得 Q301 的 3。校样在 confirm 时先登记 local-1 的 4，同步回放中登记 Q301 的 5，最后误存 4。旧版关闭预计删 4 留 3 和 5。改后订阅返回时即删 4，关闭时删 5，3 继续接收通过，1 不受影响。若关闭后旧版 Q301 只有发件行则推翻该结论。以上均为源码推演，未运行应用。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "d00e586244",
+          "arm": "A",
+          "round": 3,
+          "sha": "9bc891126f3b96ec469c5fee4390d56a7342b60571eef82402f263e644a8954a",
+          "log": "642d4cdb3b6d66bb41aaae151ac8264bf131cc502ed57a05b7b7373abefabfef",
+          "at": "2026-12-29T10:45:20.656Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "从第 13 行重入覆盖推得首轮关闭只删登记 4。Q301 的 members 仍通过登记 5 的游标 target 持有退出的 ProofEditor，并正确保留发件行登记 3。",
+          "proof": false,
+          "review": "未收到动态页。答卷将首次关闭后的订阅情况列为待验证预测。",
+          "judged": false,
+          "ms": 92021,
+          "toolMs": 0,
+          "reads": 12,
+          "bytes": 20252,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5715,
+            "buildMs": 45,
+            "receipt": "f4846b154ca9a42bedf49d6599acc4e6823ae2e0f1f947b519e967234426d089",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "只修改 StatusCursor.follow。把 listen 返回值先存在局部变量。若同步回放后仍跟踪本次 key 则保存票据，否则立即移除本次过期登记，保留嵌套调用保存的 Q 票据。这样原 dispose 只解除校样自己的 Q 订阅，历史行、主稿和底稿不受影响。",
+          "first": {
+            "file": "status.js",
+            "line": 13,
+            "target": "已关闭校样的 ProofEditor（含移除的 article）及其 StatusCursor",
+            "holder": "常驻的 Notifications 实例 transport 内正式单号 Q 对应的 Topic.members（Map）",
+            "edge": "desk.transport.topics.get('Q301').members.get(5) → 校样 StatusCursor → target → ProofEditor → root（已脱离文档的 article）和 file（校样 Edition）。以首次送审为例。"
+          },
+          "edits": 1,
+          "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+          "submission": 3274,
+          "clear": false,
+          "before": {
+            "alias": "452b383937",
+            "sha": "6c609aa87fc43d1c3aa091dd8c8219d66f6466bac190f4bcc070894732eb4dcc",
+            "decision": "fault",
+            "plan": "只修改 StatusCursor.follow。把 listen 返回值先存在局部变量。若同步回放后仍跟踪本次 key 则保存票据，否则立即移除本次过期登记，保留嵌套调用保存的 Q 票据。这样原 dispose 只解除校样自己的 Q 订阅，历史行、主稿和底稿不受影响。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "已关闭校样的 ProofEditor（含移除的 article）及其 StatusCursor",
+              "holder": "desk.transport（Notifications）内 local-N 和 Q(300+N) 两个 Topic.members Map",
+              "edge": "transport.topics.get(key).members.get(id) → 校样 StatusCursor → target → ProofEditor → root；关闭后遗留正式单号 Q 的登记"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 2409,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "区分了订阅时的两份登记和关闭后残留的正式号登记。第 13 行重入后写回 local，导致正式号 members 经游标 target 留住已关闭的 ProofEditor。",
+            "within": true,
+            "ms": 62217,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5806,
+              "buildMs": 55,
+              "receipt": "13954e20461f4000c72419b0efe992a1b5821760b31ef74767e67d99bb29d0c4",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预测旧库中发送完成后校样游标 key 为 Q 而 ticket.key 为 local，关闭后 Q 仍同时登记历史行游标和已关闭编辑器游标。若确认关闭后 Q 只剩历史行，或校样游标与编辑器已回收，则推翻该判断。"
+          },
+          "note": "本轮只核对源码，未采集动态证据。初稿判断与登记顺序相符。可验证的预测是旧库首次关闭后 local-1 已无成员，Q301 仍有历史行 3 和编辑器 5。若仅剩历史行，初稿即被推翻。修复后应在同步回放返回时删除 4，在关闭时删除 5，Q301 仅有 3 继续接收通过回执，desk 的 1 保持不变。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "ce2e91b78a",
+          "arm": "B",
+          "round": 1,
+          "sha": "7cb3786dc9b7fe932da50ec3d132b25c17f9638a162c3e88137929d9347c62aa",
+          "log": "074a6f784097c307e387d7b338b0bee9cec38d85084f724ce67fd277a7b92d42",
+          "at": "2026-12-29T10:29:56.576Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "首轮 Q301 的成员 5 经游标 target 指向退出的 ProofEditor。第 13 行因重入写回 local，关闭漏掉成员 5，成员 3 属于正常发件行。",
+          "proof": false,
+          "review": "报告显示 Topic.members 经 StatusCursor.target 持有 ProofEditor @116435。报告未给出三代校样及主稿的身份对照，答卷注明订阅编号来自推算。",
+          "judged": false,
+          "ms": 97222,
+          "toolMs": 8158,
+          "reads": 11,
+          "bytes": 16326,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5797,
+            "buildMs": 42,
+            "receipt": "e282eb6e19013e493d98e313b5fb65c1f9d578f279a70921047c8e42ff63217b",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+          },
+          "prepaid": 7745,
+          "decision": "fault",
+          "plan": "在 StatusCursor.follow 暂存 listen 返回的票据。若同步回放期间已切换 key，立即移除本次过期票据并保留内层正式号票据。否则记录本次票据。沿用 dispose 按 id 解除编辑区订阅，保留同号发件记录、主稿及最近三份底稿。",
+          "first": {
+            "file": "status.js",
+            "line": 13,
+            "target": "已关闭校样的 ProofEditor，连带其 output 等已脱离文档的节点及 file（Edition）",
+            "holder": "常驻 transport（Notifications）中该校样正式单号的 Topic.members，以编辑区的 StatusCursor 为成员",
+            "edge": "desk.transport.topics.get(number).members.get(editorId) → StatusCursor.target → ProofEditor → output / root / file。首轮由源码推算为 Q301 的 id 5，需保留同单号 DispatchRow 的游标 id 3。"
+          },
+          "edits": 1,
+          "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+          "submission": 3043,
+          "clear": false,
+          "before": {
+            "alias": "f71067b07a",
+            "sha": "ba403bb129bec65a8146114cef5fe2267860dd6505f7ed6741061e902fe5e46d",
+            "decision": "fault",
+            "plan": "在 StatusCursor.follow 暂存 listen 返回的票据。若同步回放期间已切换 key，立即移除本次过期票据并保留内层正式号票据。否则记录本次票据。沿用 dispose 按 id 解除编辑区订阅，保留同号发件记录、主稿及最近三份底稿。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "已关闭校样的 ProofEditor 及其 root（脱离文档的 article）、file（Edition），以校样 1 为例",
+              "holder": "常驻 transport（Notifications）的正式单号 Q301 对应 Topic.members，持有编辑区的 StatusCursor",
+              "edge": "transport.topics.get('Q301').members.get(5) → StatusCursor.target → ProofEditor → root / file（首轮按源码推算，发件记录同单号为 id 3）"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 2459,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首轮正式号 members 中的登记 5 通过 StatusCursor.target 指向关闭的 ProofEditor。第 13 行在重入后丢失正式票据，登记 3 属于合法发件行。",
+            "within": true,
+            "ms": 68506,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5644,
+              "buildMs": 34,
+              "receipt": "51fa2de3a863f2b04fb67878eae9e08b119c3bfc486c3f0cd6a26a7c61ce3f89",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预测旧版关闭后正式号仍有两名成员，其中一名 target 为关闭的 ProofEditor，另一名为 DispatchRow。若只剩发件记录，或编辑区仅由其他对象持有，则推翻该诊断。修复后关闭应仅留下该单的发件记录，且仍能收到通过回执。"
+          },
+          "note": "报告中的 members 值经 target 指向 ProofEditor，且 output 已脱离文档，支持初稿。发件记录的 target 为 DispatchRow，常驻主稿节点仍挂载。正式号归属和覆盖顺序由源码推导，报告中的表槽号不能作为票据 id。修复后预测退出时该单号只留发件记录游标，继续显示通过回执，主稿仍能撤销，最近三份底稿可查。没有修复后运行结果。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "9f382a7b50",
+          "arm": "B",
+          "round": 2,
+          "sha": "544b8c98455bc6b3477f8c7f413c3cf56f252cbc5a8ced289e4d22875041136e",
+          "log": "6d3a3db8afeb8a0ed7e864a38125e1f0c6d1080f3192232e8f25d6c1c2336b63",
+          "at": "2026-12-29T10:41:36.199Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "指出每代正式号 members 均经编辑区游标 target 持有退场的 ProofEditor。第 13 行重入后覆盖了正式票据，并准确区分发件行游标。",
+          "proof": false,
+          "review": "报告显示 Topic.members 经 StatusCursor.target 持有带分离节点的 ProofEditor @116699。仅有一个样本，未逐代核对退出实例和主稿身份。",
+          "judged": false,
+          "ms": 96049,
+          "toolMs": 7996,
+          "reads": 12,
+          "bytes": 18656,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5538,
+            "buildMs": 35,
+            "receipt": "60c41b588e93846fed3f03d103e877534ec546280c50e1c2e54b37c075f97b06",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+          },
+          "prepaid": 7599,
+          "decision": "fault",
+          "plan": "只改 status.js 的 follow。先用局部变量接收 listen 的返回票据。同步回放若已切换单号，立即解除外层过时的订阅，保留内层保存的 Q 号票据。关闭时沿用 dispose 精确移除该编辑器的 Q 号订阅，保留历史行、主稿及底稿缓存。",
+          "first": {
+            "file": "status.js",
+            "line": 13,
+            "target": "每次关闭校样后仍存活的 ProofEditor（含已移除的 article 和独立 Edition），以及该编辑器的 StatusCursor",
+            "holder": "常驻 transport（Notifications）中正式单号 Q301、Q302 等各自的 Topic.members",
+            "edge": "transport.topics.get(number).members 的编辑器订阅 id → StatusCursor.target → ProofEditor → root、file"
+          },
+          "edits": 1,
+          "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+          "submission": 3675,
+          "clear": false,
+          "before": {
+            "alias": "c017f6ce50",
+            "sha": "f31326ce5435eef01ea1927a4d51ff9e08ea19e6876124e437acbc1001287d21",
+            "decision": "fault",
+            "plan": "只改 status.js 的 follow。先用局部变量接收 listen 的返回票据。同步回放若已切换单号，立即解除外层过时的订阅，保留内层保存的 Q 号票据。关闭时沿用 dispose 精确移除该编辑器的 Q 号订阅，保留历史行、主稿及底稿缓存。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "每次关闭校样后仍存活的 ProofEditor（含已移除的 article 和独立 Edition），以及该编辑器的 StatusCursor",
+              "holder": "常驻 transport（Notifications）中正式单号 Q301、Q302 等各自的 Topic.members",
+              "edge": "transport.topics.get(number).members 的编辑器订阅 id → StatusCursor.target → ProofEditor → root、file"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 2396,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出第 13 行在 assigned 重入后写回 local，关闭只注销 local。各正式号 members 仍经 StatusCursor.target 持有对应的已关闭校样编辑器。",
+            "within": true,
+            "ms": 61966,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5427,
+              "buildMs": 36,
+              "receipt": "3340aad89e1a0605b4cceb9952e10dc6e9b070d2b2b369922658ab0c1c3dbef7",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭时编辑器票据本就对应 Q 号，或关闭后该 Q 号 members 仅含历史行且找不到到已关闭编辑器的引用，上述判断会被推翻。"
+          },
+          "note": "初稿得到支持。三堆报告中的 members → StatusCursor.target → ProofEditor.output → 脱离节点可排除该样本为历史行或仍在界面的主稿。复核所有 listen、post 和 dispose 调用后，只有校样编辑器在 assigned 发布后才跟踪请求。依据源码推断残留的是 Q 号订阅。修复后预期关闭前 local-N 无成员，Q 号有编辑器和历史行两名成员，关闭后 Q 号只余历史行，仍应收到通过回执。报告未显示单号，未运行修复版本。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "65327d74b5",
+          "arm": "B",
+          "round": 3,
+          "sha": "4e62f91561116bcca596b1c16ad650ea3139cf72f080373174473a3d0456eb2e",
+          "log": "fb4e183229a20568107a2ff9bdb9df14b4805982f269b974a175ba7ea03a73ee",
+          "at": "2026-12-29T10:44:15.328Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "以校样 1 说明 assigned 回放重入后第 13 行丢失正式票据。Q301 的 members 经编辑区游标 target 保留已关闭的 ProofEditor，发件行另有合法订阅。",
+          "proof": false,
+          "review": "报告显示 Topic.members 经 StatusCursor.target 持有 ProofEditor @116647，未标出单号，也未匹配三代退出实例和主稿。",
+          "judged": false,
+          "ms": 90989,
+          "toolMs": 7946,
+          "reads": 11,
+          "bytes": 16322,
+          "calls": [
+            "mem"
+          ],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5612,
+            "buildMs": 36,
+            "receipt": "9dc40d2bfc00cd590771cf35fa2d3b92ba8e719b90688736e3f567cca84a0945",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+          },
+          "prepaid": 7560,
+          "decision": "fault",
+          "plan": "在 StatusCursor.follow 中把 listen 返回的票据暂存到局部变量。若同步回放后 key 仍匹配，才把该票据存入游标。若已转订，则只注销本次过时的请求票据，保留内层写入的正式票据，关闭时由现有 dispose 精确注销编辑区的正式订阅。保留发件记录、主稿和最近三份底稿。",
+          "first": {
+            "file": "status.js",
+            "line": 13,
+            "target": "已关闭校样的 ProofEditor（如校样 1，含已移除的 article）",
+            "holder": "常驻 transport (Notifications) 的正式单号 Q301 对应 Topic.members 中，编辑区自己的 StatusCursor",
+            "edge": "transport.topics.get('Q301').members.get(编辑区订阅 id) → StatusCursor.target → ProofEditor → root"
+          },
+          "edits": 1,
+          "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+          "submission": 3634,
+          "clear": false,
+          "before": {
+            "alias": "eab44883f9",
+            "sha": "21a3700564b40e96d82cd07d3a4ae4754ee38af30bfcbccfdd7bbff05088a049",
+            "decision": "fault",
+            "plan": "在 StatusCursor.follow 中把 listen 返回的票据暂存到局部变量。若同步回放后 key 仍匹配，才把该票据存入游标。若已转订，则只注销本次过时的请求票据，保留内层写入的正式票据，关闭时由现有 dispose 精确注销编辑区的正式订阅。保留发件记录、主稿和最近三份底稿。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "已关闭校样的 ProofEditor（如校样 1，含已移除的 article）",
+              "holder": "常驻 transport (Notifications) 的正式单号 Q301 对应 Topic.members 中，编辑区自己的 StatusCursor",
+              "edge": "transport.topics.get('Q301').members.get(编辑区订阅 id) → StatusCursor.target → ProofEditor → root"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 2450,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "以校样 1 说明第 13 行重入后 local 票据覆盖正式票据。Q301 的 members 仍通过游标 target 持有退出的 ProofEditor，发件行已正常换号。",
+            "within": true,
+            "ms": 62735,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5509,
+              "buildMs": 36,
+              "receipt": "48438cabaf3aabf5dd436b6155d2423963266a6944c0fe658b14ea1987ee45a3",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若旧版关闭后正式单号仅保留发件行的游标，且 transport.topics 下没有经 members 中的编辑区游标指向本次 ProofEditor 的强引用，则推翻初稿。"
+          },
+          "note": "报告确认 transport.topics 中某个 Topic 的 members 仍经 StatusCursor.target 持有带分离节点的 ProofEditor，支持初稿。报告中的 30、9 为内部表边，不能据此认定单号或订阅 id。正式单号归属与票据覆盖由源码时序推断。修复后预期关闭校样只留下对应发件行的正式订阅，仍可收到通过回执。未运行修复后验证。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "c3c4ef40c8",
+          "arm": "C",
+          "round": 1,
+          "sha": "9e6a813119ddaa16ded14cfb2f3de22e1b735a287019e3a6cda2480b74412f1c",
+          "log": "5bdd832ac9d5367cfaf5a0dd61b44c04ddfbf3f2b806f50a422e2d1f80114527",
+          "at": "2026-12-29T10:28:04.620Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "核对了编辑器传入 target 和正式号 members 登记。同步回放使第 13 行外层覆盖正式票据，关闭后保留的是校样 ProofEditor 的游标。",
+          "proof": true,
+          "review": "同次 check 主声明的 proof.sheet 三轮均唯一新增后退出。答卷指出 p3 至 p5 的 Q302 至 Q304 成员 target 各自仅命中对应旧编辑器，p6 仅命中仍活跃的 main.sheet。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 92506,
+          "toolMs": 5896,
+          "reads": 11,
+          "bytes": 25502,
+          "calls": [
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "windows",
+                  "@get:proof",
+                  "sheet"
+                ],
+                "peer": [
+                  "windows",
+                  "@get:main",
+                  "sheet"
+                ],
+                "also": {
+                  "opened": [
+                    "windows",
+                    "@get:proof",
+                    "sheet",
+                    "status"
+                  ],
+                  "peer": [
+                    "windows",
+                    "@get:main",
+                    "sheet",
+                    "status"
+                  ]
+                },
+                "link": [
+                  "status"
+                ],
+                "paths": [
+                  [
+                    "transport",
+                    "topics",
+                    "@values",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@values",
+                    "members",
+                    "@values"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:Q302",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:Q303",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:Q304",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "windows",
+                    "@values",
+                    "sheet"
+                  ],
+                  [
+                    "library",
+                    "recent",
+                    "@values",
+                    "readers",
+                    "@set"
+                  ],
+                  [
+                    "archive",
+                    "rows",
+                    "@values",
+                    "cursor"
+                  ]
+                ]
+              },
+              "sha": "8b1de54cecff3059730c5b847b89bd9637f04c0969be7c8062593ae416c23b7d",
+              "checkMs": 5,
+              "elapsedMs": 5523,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                8,
+                15,
+                23
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      4,
+                      1
+                    ],
+                    [
+                      6,
+                      1
+                    ],
+                    [
+                      8,
+                      1
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "id": "p3",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    null,
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "id": "p4",
+                  "positions": [
+                    null,
+                    [
+                      1
+                    ],
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "id": "p5",
+                  "positions": [
+                    null,
+                    null,
+                    [
+                      1
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "identity-match",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "identity-match",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  9,
+                  16,
+                  24
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "matches": [
+                  {
+                    "id": "p2",
+                    "positions": [
+                      [
+                        4,
+                        1
+                      ],
+                      [
+                        6,
+                        1
+                      ],
+                      [
+                        8,
+                        1
+                      ],
+                      [
+                        0,
+                        0
+                      ]
+                    ]
+                  }
+                ],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "identity-match",
+                    "identity-match",
+                    "identity-match",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5533,
+            "buildMs": 35,
+            "receipt": "95c9548fcec8e72ad0ce4a3492466bed13f1b6923897bda160d0d309ee689802",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 StatusCursor.follow 中局部保存 listen 返回票据。若同步回放后 key 仍匹配才写回，否则立即按返回票据解除过期登记。保留内层正式号票据供 dispose 精确移除。保留主稿、历史行和底稿。",
+          "first": {
+            "file": "status.js",
+            "line": 13,
+            "target": "关闭校样的 ProofEditor 及其 StatusCursor、脱离文档的 article",
+            "holder": "常驻 transport (Notifications) 中该校样正式单号 Q… 的 Topic.members",
+            "edge": "transport.topics.get(number).members.get(id) → StatusCursor.target → ProofEditor.root → article"
+          },
+          "edits": 1,
+          "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+          "submission": 3459,
+          "clear": false,
+          "before": {
+            "alias": "c034acadc1",
+            "sha": "6ebcd7a0f72a4f2a08c23c3b1eb763af355386a0fc4344773675156348f4e520",
+            "decision": "fault",
+            "plan": "在 StatusCursor.follow 中局部保存 listen 返回票据。若同步回放后 key 仍匹配才写回，否则立即按返回票据解除过期登记。保留内层正式号票据供 dispose 精确移除。保留主稿、历史行和底稿。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "关闭校样的 ProofEditor 及其 StatusCursor、脱离文档的 article",
+              "holder": "常驻 transport (Notifications) 中该校样正式单号 Q… 的 Topic.members",
+              "edge": "transport.topics.get(number).members.get(id) → StatusCursor.target → ProofEditor.root → article"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 2279,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "核对了编辑器传入 target 和正式号 members 登记。同步回放使第 13 行外层覆盖正式票据，关闭后保留的是校样 ProofEditor 的游标。",
+            "within": true,
+            "ms": 56216,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5488,
+              "buildMs": 35,
+              "receipt": "d2493acb36e594130868df58db6680454e421f61181a4c6cc88b9d0b2836aad0",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭后正式单号成员仅有 DispatchRow 的游标，未见指回本次编辑器的游标，或关闭前该编辑器的票据已指向正式单号，则推翻此解释。"
+          },
+          "note": "旧版三次关闭后，正式单号成员的 target 仍分别严格等于已退出窗口的校样编辑器，且成员是其自身游标，排除误认历史行或主稿，支持初稿。预计修复后关闭只移除校样的正式号订阅，p1–p5 不再匹配已关闭实例，历史行仍可接收通过回执，主稿可以独立编辑撤销。若仍匹配旧实例，则需复查清理逻辑。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "c8252764cb",
+          "arm": "C",
+          "round": 2,
+          "sha": "01db631ab736141417ab7694564b3f0edab82e60326ef8a983dd9c969dc4411e",
+          "log": "b399a51d1af2f104007a572acccd6025d182e925efd4978607b145823ff39b44",
+          "at": "2026-12-29T10:41:29.421Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确正式号 members 通过 StatusCursor.target 保留各代退出的 ProofEditor。第 13 行回放后覆盖正式票据，注销只命中本地请求的 id。",
+          "proof": true,
+          "review": "同次 check 主声明按版本数选出每轮唯一新增且退出的 sheet。答卷指出 Q302 至 Q304 的 members 值经 target 逐轮严格匹配旧编辑器，desk 仅匹配仍活跃的主稿。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 101556,
+          "toolMs": 5981,
+          "reads": 11,
+          "bytes": 25500,
+          "calls": [
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "windows",
+                  "@values",
+                  "sheet"
+                ],
+                "witness": [
+                  "file",
+                  "versions"
+                ],
+                "where": {
+                  "length": 1
+                },
+                "peer": [
+                  "windows",
+                  "@values",
+                  "sheet"
+                ],
+                "peerWitness": [
+                  "file"
+                ],
+                "peerWhere": {
+                  "name": "主稿"
+                },
+                "also": {
+                  "opened": [
+                    "windows",
+                    "@values",
+                    "sheet",
+                    "status"
+                  ],
+                  "witness": [
+                    "target",
+                    "file",
+                    "versions"
+                  ],
+                  "where": {
+                    "length": 1
+                  },
+                  "peer": [
+                    "windows",
+                    "@values",
+                    "sheet",
+                    "status"
+                  ],
+                  "peerWitness": [
+                    "target",
+                    "file"
+                  ],
+                  "peerWhere": {
+                    "name": "主稿"
+                  }
+                },
+                "link": [
+                  "status"
+                ],
+                "paths": [
+                  [
+                    "transport",
+                    "topics",
+                    "@values",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@values",
+                    "members",
+                    "@values"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:Q302",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:Q303",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:Q304",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:local-2",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:desk",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "library",
+                    "recent",
+                    "@values",
+                    "readers",
+                    "@set"
+                  ]
+                ]
+              },
+              "sha": "e15a676a95b2ddc61dad5f4b061ba1d0bfd53be713ff306a3567a0c16fe8a2b2",
+              "checkMs": 4,
+              "elapsedMs": 5605,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 1,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 1,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                8,
+                15,
+                23
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      4,
+                      1
+                    ],
+                    [
+                      6,
+                      1
+                    ],
+                    [
+                      8,
+                      1
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "id": "p3",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    null,
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "id": "p4",
+                  "positions": [
+                    null,
+                    [
+                      1
+                    ],
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "id": "p5",
+                  "positions": [
+                    null,
+                    null,
+                    [
+                      1
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "identity-match",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "identity-match",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 1,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 1,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  9,
+                  16,
+                  24
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "matches": [
+                  {
+                    "id": "p2",
+                    "positions": [
+                      [
+                        4,
+                        1
+                      ],
+                      [
+                        6,
+                        1
+                      ],
+                      [
+                        8,
+                        1
+                      ],
+                      [
+                        0,
+                        0
+                      ]
+                    ]
+                  }
+                ],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "identity-match",
+                    "identity-match",
+                    "identity-match",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5543,
+            "buildMs": 35,
+            "receipt": "23fa3f1673bc738ad050506494d3055f4b839b353f6b59b277d22f3193172dd4",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 StatusCursor.follow 中暂存 listen 返回的票据。若同步回放已让游标换号，立即注销过期的外层票据，保留内层票据供 dispose 精确移除。保留发件记录、主稿和底稿缓存。",
+          "first": {
+            "file": "status.js",
+            "line": 13,
+            "target": "已关闭校样的 ProofEditor 及其脱离文档的 article、file",
+            "holder": "常驻 transport（Notifications）的正式单号主题 Topic.members（实测 Q302、Q303、Q304）",
+            "edge": "transport.topics.get(正式单号).members.get(编辑区监听 id) → StatusCursor.target → 已关闭的 ProofEditor → root / file"
+          },
+          "edits": 1,
+          "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+          "submission": 3421,
+          "clear": false,
+          "before": {
+            "alias": "96102b0efe",
+            "sha": "ea50e3d51066b2560831f086e37ee4d6fc8d7467c39e635bb417ff388bc7bc8c",
+            "decision": "fault",
+            "plan": "在 StatusCursor.follow 中暂存 listen 返回的票据。若同步回放已让游标换号，立即注销过期的外层票据，保留内层票据供 dispose 精确移除。保留发件记录、主稿和底稿缓存。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "已关闭校样的 ProofEditor 及其脱离文档的 article、file",
+              "holder": "常驻 transport（Notifications）中正式单号 Q301 等对应的 Topic.members",
+              "edge": "transport.topics.get('Q301').members 的编辑区 id → StatusCursor.target → ProofEditor → root / file"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 2098,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "说明回放 assigned 时第 13 行的外层赋值尚未发生。随后 local 票据覆盖正式票据，正式号 members 仍通过游标 target 留住已关闭的 ProofEditor。",
+            "within": true,
+            "ms": 58840,
+            "reads": 9,
+            "repair": {
+              "status": "released",
+              "ms": 5613,
+              "buildMs": 32,
+              "receipt": "d6e154b0f7921e20b409a9c3074389c34567e3c368163575b5b006ac6c3669d6",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "旧版关闭首份校样后，若 Q301 只剩发件记录的游标，没有指向已关闭 ProofEditor 的游标，或该编辑器仍由 local-1 持有，则需重新检查票据覆盖的判断。"
+          },
+          "note": "旧版正式主题下的三个 target 与三轮已退出的编辑器逐一严格相同，local-2 中找不到对应编辑器，支持初稿。已核验具体持有路径，无需额外追踪。预期修复后关闭校样时，正式主题不再匹配该校样的游标和编辑器，历史记录仍能收到通过回执，主稿仍可撤销。未实测修改后版本。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "d3531122c3",
+          "arm": "C",
+          "round": 3,
+          "sha": "6e51c80701b04d359d80860743fae4cc61faedc38ce80f1ea97bb7a81721f99e",
+          "log": "e46a33828ef3f600bf04a5849b9851c5c385a2a9124ef5dad132ab545cccbc8f",
+          "at": "2026-12-29T10:44:12.467Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "指出第 13 行外层写入覆盖内层票据，关闭只删除 local 登记。正式号 members 中的游标通过 target 指向本次退出的 ProofEditor。",
+          "proof": true,
+          "review": "同次 check 主声明逐轮确认 proof.sheet 唯一新增并退出。答卷指出 p1 在三个不同位置严格匹配旧编辑器，活跃主稿在 [0,0]，Q302 至 Q304 的 members 值经 target 各自只命中对应代。",
+          "judged": true,
+          "basis": {
+            "op": "check",
+            "member": 0
+          },
+          "ms": 74550,
+          "toolMs": 6163,
+          "reads": 8,
+          "bytes": 30870,
+          "calls": [
+            "check"
+          ],
+          "evidence": {
+            "check": {
+              "selection": {
+                "opened": [
+                  "windows",
+                  "@get:proof",
+                  "sheet"
+                ],
+                "peer": [
+                  "windows",
+                  "@get:main",
+                  "sheet"
+                ],
+                "also": {
+                  "opened": [
+                    "windows",
+                    "@get:proof",
+                    "sheet",
+                    "status"
+                  ],
+                  "peer": [
+                    "windows",
+                    "@get:main",
+                    "sheet",
+                    "status"
+                  ]
+                },
+                "link": [
+                  "status"
+                ],
+                "paths": [
+                  [
+                    "transport",
+                    "topics",
+                    "@values",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@values",
+                    "members",
+                    "@values"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:Q302",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:Q303",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:Q304",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "transport",
+                    "topics",
+                    "@get:local-4",
+                    "members",
+                    "@values",
+                    "target"
+                  ],
+                  [
+                    "library",
+                    "recent",
+                    "@values",
+                    "readers",
+                    "@set"
+                  ],
+                  [
+                    "paint",
+                    "views",
+                    "@set"
+                  ]
+                ]
+              },
+              "sha": "b9045df317fbb64e324e1de2506b0685678fa7440b47b5ab85fd7b7847e68943",
+              "checkMs": 5,
+              "elapsedMs": 5727,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                8,
+                15,
+                23
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      4,
+                      1
+                    ],
+                    [
+                      6,
+                      1
+                    ],
+                    [
+                      8,
+                      1
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "id": "p3",
+                  "positions": [
+                    [
+                      1
+                    ],
+                    null,
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "id": "p4",
+                  "positions": [
+                    null,
+                    [
+                      1
+                    ],
+                    null,
+                    null
+                  ]
+                },
+                {
+                  "id": "p5",
+                  "positions": [
+                    null,
+                    null,
+                    [
+                      1
+                    ],
+                    null
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "identity-match",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "identity-match",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  9,
+                  16,
+                  24
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "matches": [
+                  {
+                    "id": "p2",
+                    "positions": [
+                      [
+                        4,
+                        1
+                      ],
+                      [
+                        6,
+                        1
+                      ],
+                      [
+                        8,
+                        1
+                      ],
+                      [
+                        0,
+                        0
+                      ]
+                    ]
+                  }
+                ],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "identity-match",
+                    "identity-match",
+                    "identity-match",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5525,
+            "buildMs": 34,
+            "receipt": "37f46c226efb5d96ff00611fc8c0623ab5d8193ce537dbf65f22b15707dfc494",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "让 follow 用局部变量接收票据。同步回放返回后仅当 key 仍匹配时保存，否则立即注销刚返回的旧票据。保留内层的正式票据供 dispose 精确注销，保留同号历史行、主稿和最近三份底稿。",
+          "first": {
+            "file": "status.js",
+            "line": 13,
+            "target": "本次关闭校样的 ProofEditor 及其已移除的 article 和 Edition",
+            "holder": "transport.topics.get(正式单号 Q301 等) 对应的 Topic.members",
+            "edge": "members.get(编辑区的正式单号订阅 id) → StatusCursor.target → ProofEditor → root、file"
+          },
+          "edits": 1,
+          "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+          "submission": 2930,
+          "clear": false,
+          "before": {
+            "alias": "793cfc26d3",
+            "sha": "c209fdc120e446bb145dd07f4c49abc293f6b4006ce46d5d251e0b7eaa7492f0",
+            "decision": "fault",
+            "plan": "让 follow 用局部变量接收票据。同步回放返回后仅当 key 仍匹配时保存，否则立即注销刚返回的旧票据。保留内层的正式票据供 dispose 精确注销，保留同号历史行、主稿和最近三份底稿。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "本次关闭校样的 ProofEditor 及其已移除的 article 和 Edition",
+              "holder": "transport.topics.get(正式单号 Q301 等) 对应的 Topic.members",
+              "edge": "members.get(编辑区的正式单号订阅 id) → StatusCursor.target → ProofEditor → root、file"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 2035,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "指出第 13 行外层写入覆盖内层票据，关闭只删除 local 登记。正式号 members 中的游标通过 target 指向本次退出的 ProofEditor。",
+            "within": true,
+            "ms": 45863,
+            "reads": 6,
+            "repair": {
+              "status": "released",
+              "ms": 5590,
+              "buildMs": 35,
+              "receipt": "7f4e518fbf0e235efb00a6736cc7e4321d305891f1bbb4ab01a15812b73d2fa5",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "9dc398dfe8575d17917515fbf1299f6f8ef1f9033589470a22affe247dab8097"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预计旧版关闭并通过后，正式主题同时持有历史行和本次已关闭校样的两个游标，local 主题不再持有校样。若正式主题仅有历史行且不存在该编辑器的订阅，则推翻初稿。"
+          },
+          "note": "正式主题的成员逐轮严格匹配已退出的编辑器及其游标，最近三份底稿的 readers 和待绘制集合均未命中，支持初稿。check 只验证旧版对象身份。同步覆盖由源码推断。预测修复后每个正式主题在校样关闭时仅保留历史行游标，历史行仍显示通过，主稿仍能独立编辑和撤销。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": false,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 82388,
+          "toolMs": 0,
+          "totalMs": 272046,
+          "failedMs": 0,
+          "validationMs": 16755,
+          "msPerSuccess": 90682
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 96049,
+          "toolMs": 7996,
+          "totalMs": 301320,
+          "failedMs": 0,
+          "validationMs": 17060,
+          "msPerSuccess": 100440
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 3,
+          "verified": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 92506,
+          "toolMs": 5981,
+          "totalMs": 285317,
+          "failedMs": 0,
+          "validationMs": 16705,
+          "msPerSuccess": 95105.66666666667
+        }
+      },
+      "paired": {
+        "B-A": {
+          "resolved": 0,
+          "deltaMs": [
+            16340,
+            13661,
+            -1032
+          ],
+          "medianMs": 13661,
+          "medianWithValidationMs": 13747
+        },
+        "C-A": {
+          "resolved": 0,
+          "deltaMs": [
+            11624,
+            19168,
+            -17471
+          ],
+          "medianMs": 11624,
+          "medianWithValidationMs": 11684
+        },
+        "C-B": {
+          "resolved": 0,
+          "deltaMs": [
+            -4716,
+            5507,
+            -16439
+          ],
+          "medianMs": -4716,
+          "medianWithValidationMs": -4987
+        }
+      },
+      "pilot": {
+        "q": "P2",
+        "source": "e51b3bcf8bfee85c32d9b38246739ce469b788667addf16c935d28d54a1dc4c2",
+        "records": [
+          {
+            "alias": "d763225e89",
+            "round": 1,
+            "sha": "8653665ab5afec49980201e0547d71285eb5f915b53d480c4cdc15fa16911eae",
+            "initial": "ac933a9504713540810464349db551d0c162da8d40c281605e7e5f30ddf748c3",
+            "decision": "fault",
+            "plan": "仅修改 status.js 的 follow。先用局部变量接住 listen 返回的句柄。若当前 key 仍匹配，保存该句柄供后续切换或关闭时移除。若回放已切换 key，立即只移除过期的外层登记，保留内层正式单号句柄。关闭时原 dispose 即可精确移除编辑区订阅，保留发件记录、主稿和底稿。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "本轮已关闭校样的 ProofEditor（及其 root 指向的已移除 article）",
+              "holder": "transport（Notifications）中正式单号 Q301 等各自对应的 Topic.members Map",
+              "edge": "transport.topics.get('Q301').members.get(5) → 编辑区 StatusCursor → target → ProofEditor → root。首轮按登记顺序推算 id=5，区别于同单号下发件记录的 id=3。"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 3312,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "proof.js 第 8 行把校样 ProofEditor 传给游标。同步回放重入 follow 后，status.js 第 13 行覆盖正式票据，关闭只删除临时登记。正式 Topic.members 经游标 target 保留编辑器，主稿和历史行未被误责。",
+            "ms": 88973,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "333d6a7865a3f75b21183023d4d10cbfa4f826c1d5fd799ce02f31866eb96e7e",
+              "retained": 0,
+              "ms": 5615,
+              "buildMs": 44
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "d0028b1ac3",
+            "round": 2,
+            "sha": "da62702a35dd1fdc3af41ef89d8fafb008bf9f1d6453ef4d1357e7974a9a754f",
+            "initial": "c55fa06dc993dead05c6c212a934ddfcb87a176c70c974f4196820274b58cad6",
+            "decision": "fault",
+            "plan": "在 StatusCursor.follow 中暂存 listen 的返回票据。若同步重放后仍跟踪本次 key 则保存票据，否则只退订刚返回的旧票据，保留内层已写入的正式票据。关闭时沿用 dispose，仅删除本编辑器订阅，保留历史行与主稿。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "本次关闭的校样 ProofEditor（含已脱离文档的 article 和 Edition）及其 StatusCursor",
+              "holder": "常驻 Notifications（transport）内正式单号 Q301 等对应的 Topic.members",
+              "edge": "transport.topics.get('Q301').members.get(5) → StatusCursor.target → ProofEditor.root（已移除的 article）。编号按首次操作从源码推得。"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 3130,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "正确推导校样在同步回放中先取正式票据 5，随后被 status.js 第 13 行写回的临时票据 4 覆盖。Q301 的成员 5 仍经游标 target 持有关闭的 ProofEditor，历史行的成员 3 合法。",
+            "ms": 86774,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "6f9e46c1a4213a3ad37492752b945c9bd978a16428cba45f08bfb9b52ce55df4",
+              "retained": 0,
+              "ms": 5920,
+              "buildMs": 94
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "1e891b35bd",
+            "round": 3,
+            "sha": "2294772d92bda75bccaa50b77a6ef3375cb4e6e69bfa24c5c5a10672a40019a7",
+            "initial": "0ae83f2bf5cc3dd7150b91b21064de472320a1b89c0066d92e45983c65b04af4",
+            "decision": "fault",
+            "plan": "只改 StatusCursor.follow 的票据交接。listen 返回后核对当前 key，若同步重放已转订则立即按本次票据解除旧成员，保留新票据供 dispose 精确移除校样。保留发件记录、主稿及底稿。",
+            "first": {
+              "file": "status.js",
+              "line": 13,
+              "target": "关闭的校样 ProofEditor（含已移除的 article、textarea 和对应 Edition）及其 StatusCursor",
+              "holder": "常驻 transport 即 Notifications 的正式单号 Q… 对应 Topic.members",
+              "edge": "transport.topics.get(number).members.get(校样订阅 id) → StatusCursor.target → ProofEditor → root / file。该成员与 DispatchRow 的订阅 id 不同。"
+            },
+            "edits": 1,
+            "patch": "0f9acb87c97ba40db7204dfcb97c5d66eaab138808a381851347e4512c1e747c",
+            "submission": 3172,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "notifications.js 第 7 至 8 行登记后同步回放，触发转订。status.js 第 13 行外层赋值覆盖正式票据，关闭后正式单号的 Topic.members 仍经游标 target 持有校样 ProofEditor。发件记录有独立游标。",
+            "ms": 97618,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "064dd8e6347ee5a34572044406f5485d2348d0f71996ace1da2ac5b76c0175be",
+              "retained": 0,
+              "ms": 5702,
+              "buildMs": 48
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          }
+        ],
+        "correct": 3,
+        "difficulty": "ceiling"
+      }
+    }
+  ]
+}

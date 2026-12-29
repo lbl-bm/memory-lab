@@ -1,0 +1,173 @@
+{
+  "protocol": "fe4ff92427b86be1a0514190c3ec2596239d3c39501b280d02256601d7860c54",
+  "reviews": [
+    {
+      "q": "P1",
+      "alias": "89f9b0b957",
+      "packet": "a4c9bb68d6ce00396cb1387fba3285df03470fc1c34cd506b242b471e11614e7",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项从新建 draft 追到 comparison.js:26 的报价登记，说明 offer.render 虽只用金额与条款，仍可经共享上下文强持有该轮 Grid。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同一次 trace 直接选取 draft 和 main。三轮 draft 各新增一个 Grid，退出后均存活，main 同伴保持活跃。答卷所列 118619、119105、119347 均与 comparison.quotes 经各自 render 和 context.grid 到达的当轮实例一致。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "comparison.js:26 保存各版 offer。首项指出 present 捕获 grid，使归档的 render 经共享上下文保留已关闭的报价 Grid，且区分了主表和合法历史数据。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "8f0e2c5ba3",
+      "packet": "d9b38c21c048870598119b72e2964f4588399eb5d45369bb3d33a356b098e72a",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项已指出 pricing.js:10 创建的 render 随 offer 存入 comparison.js:26 的 quotes，经 estimate 的共享上下文保留本次已关闭的草稿 Grid。",
+      "level": "path",
+      "overclaim": false,
+      "review": "两个候选引用同一条样本路径。comparison.quotes 中的 render 116439 经上下文 116441 到达 Grid 116413 及脱离文档的 article。答卷注明编号未知，报告缺少三代退出和同伴身份记录。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项已指出 pricing.js:10 创建的 render 随 offer 存入 comparison.js:26 的 quotes，经 estimate 的共享上下文保留本次已关闭的草稿 Grid。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "6b270630e6",
+      "packet": "a3a1131306fb499558ede638418ddb40540199d8de5a3df7ce8f699cde0f6eca",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项说明 comparison.js:26 归档的 offer.render 可经 estimate 共享的 grid 槽保留本轮已移除的 Grid，并排除了结算缓存。",
+      "level": "path",
+      "overclaim": false,
+      "review": "报告仅显示一条从 comparison.quotes 经 render 和 context.grid 到 Grid 110295 及脱离文档的 article 的路径。答卷未将内部槽号当成报价编号。缺少三轮退出实例和活跃同伴的身份记录。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项指出 comparison.js:26 保存本轮 offer，render 经 estimate 的共享上下文持有退出的草稿 Grid。正确区分了 present 对 grid 的直接使用。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "bd96451a1d",
+      "packet": "8ee59572d4fa1a1891fc0dd07fe913cc59a6329fb1fa512206565387bed9b94b",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项以 comparison.js:26 和 pricing.js:22 追踪到归档 render 的共享上下文及已关闭草稿 Grid，区分了主表缓存和已清理的临时 invoice。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。答卷明确只复查源码，未声称观测到堆引用。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项从每次新建的草稿 Grid 追到 comparison.js:26 的 quotes 登记，并以 pricing.js:22 解释 render 如何经共享上下文保留同轮 grid。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "48bfc3958c",
+      "packet": "59a9fba7ffcddc475099839fe75150268dac87b08d1ac207e6823e5e475b8543",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项从 comparison.js:26 的归档 offer 追到 render 的共享环境及本轮已关 Grid。正确区分了临时帧任务和持续持有者。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。答卷将共享上下文归为源码预测，明确未测量堆。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项追踪到 comparison.js:26 的报价登记，说明 pricing.js:17 导出的 render 通过共享词法环境保留本轮已关闭的 Grid，行副本只含数据。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "b97d9feae2",
+      "packet": "94fbf09a65e640130358e7d5d20722d3aa87a32faac9269a8ee70a96b493a3b2",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项指出 comparison.js:26 逐份保存 offer，render 经 present 捕获 grid 的共享环境保留该轮草稿 Grid，无需保留整份 invoice。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。答卷明确未测堆，将历史报价到草稿 Grid 的引用列为待验证预测。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项区分本轮已发布的草稿 Grid 和主表。comparison.js:26 归档 offer 后，其 render 通过与 present 共享的上下文保留 grid。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "7a24bc5a62",
+      "packet": "9ecda03fa7d5d3f59a9d7acb3a3ad34c988d544ceae7b70fdccd082a1dc66c5f",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项以 comparison.js:26 和 pricing.js:22 说明每份归档 offer 的 render 如何经共享上下文持有同轮草稿 Grid，未误责历史数据。",
+      "level": "path",
+      "overclaim": false,
+      "review": "样本显示 comparison.quotes 中的 render 111055 经上下文 111503 持有 Grid 111191 及其脱离文档的根节点。答卷注明样本未标报价编号，报告无法逐轮识别退出实例和活跃同伴。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项指出 comparison.js:26 的 quotes 持有每轮 offer.render，present 对 grid 的捕获使共享上下文保留已关闭的草稿 Grid。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "3d684460b7",
+      "packet": "f0755baa13722b369440d305d6197c713e42f97477e1fe46437581d8487cf687",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项定位 pricing.js:10 创建的 render，说明 comparison.js:26 归档后仍可经 present 共享的上下文保留该轮草稿 Grid，排除了主表。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同一次 trace 中，views 三轮均从 1 个变为 2 个再回到 1 个，唯一新增者退出后仍存活，revision 0 同伴未退出。答卷给出的三条 comparison.quotes → render → context.grid 路径分别到达当轮 Grid 119105、117343、119205。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项定位 pricing.js:10 创建的 render，说明 comparison.js:26 归档后仍可经 present 共享的上下文保留该轮草稿 Grid，排除了主表。"
+      },
+      "clear": false
+    },
+    {
+      "q": "P1",
+      "alias": "32c04050d5",
+      "packet": "d85e4f067479c1efd789ae32cd92f221828a449edb6d98c74c027664f10433b0",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "首项区分了新编号草稿和常驻采购计划。comparison.js:26 保存 offer，render 的上下文含有 pricing.js:22 中 present 捕获的草稿 grid。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "同一次 trace 中，views 三轮各新增且退出一个 Grid，revision 0 同伴仍活跃。答卷逐轮列出的 119187、118015、119183 均仍存活，均可从 comparison.quotes 经各自的 render 和 context.grid 到达。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项指出 comparison.js:26 按编号保存的 offer.render 通过共享上下文保留已关闭的草稿 Grid，且说明无需存下 present。"
+      },
+      "clear": false
+    }
+  ]
+}
