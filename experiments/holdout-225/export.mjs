@@ -5,8 +5,9 @@ import {read,save,digest,files,buildInfo} from '../../toolbox/lib.mjs';
 import {verifySession,compare} from '../../toolbox/review.mjs';
 import {policy} from '../../toolbox/run.mjs';
 import {text,checksum} from '../agent-blind/study.mjs';
-import {here,budget,frozen,question,ticket,verifyFreeze,operation,fixtureKey,isCalibration,joint,ablation} from './lib.mjs';
-import {verifyPair,snapshot,toolsFor} from '../ablation/record.mjs';
+import {here,budget,frozen,question,ticket,verifyFreeze,operation,fixtureKey,isCalibration,joint,ablation,refutation} from './lib.mjs';
+import {verifyPair,snapshot,toolsFor,charge} from '../ablation/record.mjs';
+import * as stress from '../refutation/score.mjs';
 import * as trial from '../ablation/score.mjs';
 import {evaluate,combine} from './score.mjs';
 import {verifiedSource} from '../joint/binding.mjs';
@@ -141,7 +142,8 @@ function study(q){
     const bytes=log.reduce((n,r)=>n+r.bytes,0);
     assert.equal(a.within,a.ms<=budget.seconds*1000);
     assert.equal(m.source,digest(join(base,'sources.json')));
-    assert(Math.abs(a.ms-(a.at-log[0].at+prepay))<1000);
+    const prepaid=charge(m,log,refutation);
+    assert(Math.abs(a.ms-(a.at-log[0].at+prepaid))<1000);
     assert(log.length<=budget.reads&&bytes<=budget.bytes&&a.bytes<=budget.submission);
     if(!groups[round-1]){
       const {x,r}=receipt(join(base,'runs',m.prefetch));
@@ -154,11 +156,11 @@ function study(q){
     assert.equal(g.sha,m.receipt);
     assert.equal(prepay,arm==='A'?0:g.cost);
     const tools=log.filter(row=>['mem','again','services','trace','check'].includes(row.op));
-    const calls=tools.map(row=>row.op),toolMs=tools.reduce((n,r)=>n+r.ms,prepay);
+    const calls=tools.map(row=>row.op),toolMs=tools.reduce((n,r)=>n+r.ms,prepaid);
     assert(arm!=='A'||!calls.length);
     const evidence={};
     for(const op of new Set(calls.filter(c=>['trace','check','again'].includes(c)))){
-      if(ablation)assert(toolsFor(arm).includes(op));
+      if(ablation)assert(toolsFor(arm,refutation).includes(op));
       else assert.equal(arm,op==='again'?'B':'C');
       const folder=join(dir,op),selection=read(join(folder,'selection.json'));
       assert.deepEqual(selection,tools.find(row=>row.op===op).a);
@@ -202,18 +204,23 @@ function study(q){
       ms:a.ms,toolMs,reads:log.length,bytes,calls,evidence,repair:assess(alias)});
     if(ablation){
       const ref=index[alias].initial;
-      const {initial,boundary}=verifyPair(dir,budget,ref.sha);
+      const {initial,boundary}=verifyPair(dir,budget,ref.sha,refutation);
       const prior={alias:ref.alias,sha:ref.sha,...snapshot(initial),...votes[ref.alias],within:initial.within,
         ms:initial.ms,reads:boundary,repair:assess(ref.alias,ref.sha)};
       assert(prior.rank===null||Number.isInteger(prior.rank)&&prior.rank>=1&&prior.rank<=initial.answer.top.length);
       prior.outcome=trial.grade(prior,negative);
       const row=records.at(-1);
+      if(refutation){
+        row.prepaid=prepaid;
+        prior.note=initial.answer.note;
+      }
       Object.assign(row,snapshot(a),{clear:votes[alias].clear,before:prior,note:a.answer.note});
       row.outcome=trial.grade(row,negative);
     }
   }
   records.sort((a,b)=>a.arm.localeCompare(b.arm)||a.round-b.round);
-  const metrics=ablation?trial.summarize(records,negative):evaluate(records);
+  const metrics=refutation?stress.summarize(records,negative):ablation?trial.summarize(records,negative):evaluate(records);
+  if(refutation&&!negative)metrics.pilot=read(join(base,'pilot/class.json'));
   return {id:q,version:adm.version,controls:{old:adm.old,fixed:adm.fixed,key:adm.key},groups,records,...metrics};
 }
 
@@ -221,7 +228,7 @@ verifyFreeze();
 const studies=process.argv.slice(3).map(study);
 const report={frozen:operation?studies.find(s=>!isCalibration(s.id))?.version.commit??null:frozen,
   protocol:digest(join(here,'protocol.md')),tool,budget,policy,
-  sessions:profiles.size,failures,...(ablation?trial.combine(studies):combine(studies)),studies};
+  sessions:profiles.size,failures,...(refutation?stress.combine(studies):ablation?trial.combine(studies):combine(studies)),studies};
 save(process.argv[2],report);
 if(ablation)console.log('sessions',report.sessions,studies.map(s=>[s.id,Object.values(s.arms).map(a=>[a.top3,a.solved,a.verified].join('/'))]));
 else console.log({sessions:report.sessions,arms:report.arms,paired:report.paired,passed:report.passed});

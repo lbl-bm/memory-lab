@@ -5,8 +5,8 @@ import {hash} from '../../src/config.mjs';
 import {read,save,inside,digest} from '../../toolbox/lib.mjs';
 import {text} from '../agent-blind/study.mjs';
 import {display} from '../agent-blind/materials.mjs';
-import {question,ticket,budget,operation,ownership,joint,ablation} from './lib.mjs';
-import {declaration,toolsFor} from '../ablation/record.mjs';
+import {question,ticket,budget,operation,ownership,joint,ablation,refutation} from './lib.mjs';
+import {declaration,toolsFor,charge} from '../ablation/record.mjs';
 
 const now=Date.now(),[id,op]=process.argv.slice(2);
 const stop=s=>{console.log(s);process.exit();};
@@ -17,7 +17,8 @@ const log=join(folder,'reads.jsonl'),sealed=join(folder,'answer.json');
 const rows=existsSync(log)?text(log).trim().split('\n').map(s=>JSON.parse(s)):[];
 const initial=join(folder,'initial.json'),locked=ablation&&existsSync(initial);
 const enabled=!ablation||locked||op==='lock';
-const elapsed=()=>Date.now()-(rows[0]?.at??now)+(enabled?meta.prepay:0);
+const prepaid=enabled?charge(meta,rows,refutation,op):0;
+const elapsed=()=>Date.now()-(rows[0]?.at??now)+prepaid;
 const left=budget.bytes-rows.reduce((sum,r)=>sum+r.bytes,0);
 if(existsSync(sealed))stop('Already sealed');
 if(!rows.length&&op!=='open')stop('Open first');
@@ -25,7 +26,7 @@ const raw=op==='open'?'{}':readFileSync(0,'utf8').trim()||'{}';
 let a;
 try{a=JSON.parse(raw);}catch{stop('JSON required');}
 if(ablation){
-  if(!['open','find','view','files','lock','submit'].includes(op)&&(!locked||!toolsFor(meta.arm).includes(op)))stop('Unavailable command');
+  if(!['open','find','view','files','lock','submit'].includes(op)&&(!locked||!toolsFor(meta.arm,refutation).includes(op)))stop('Unavailable command');
   if(op==='lock'&&locked)stop('Already locked');
   if(op==='submit'&&!locked)stop('Lock first');
   if(['trace','check'].includes(op)&&rows.some(r=>r.op===op)&&!(Number(a.skip)>0))stop('Already captured');
@@ -37,7 +38,7 @@ if(ablation){
 if(op==='submit'){
   if(!Array.isArray(a.top)||a.top.length>3||!Array.isArray(a.edits)||Buffer.byteLength(raw)>budget.submission)
     stop('Expected top[] up to 3, edits[], total <=12KiB');
-  const at=Date.now(),ms=at-rows[0].at+meta.prepay,within=ms<=budget.seconds*1000;
+  const at=Date.now(),ms=at-rows[0].at+prepaid,within=ms<=budget.seconds*1000;
   save(sealed,{at,ms,within,initial:locked?digest(initial):undefined,log:digest(log),bytes:Buffer.byteLength(raw),answer:a});
   stop(id+' sealed '+ms+'ms');
 }
@@ -67,7 +68,13 @@ function look(){
   if(ablation&&op==='lock'){
     const ms=now-rows[0].at;
     save(initial,{at:now,ms,within:ms<=budget.seconds*1000,bytes:Buffer.byteLength(raw),answer:a,log:digest(log)});
-    const tools=toolsFor(meta.arm);
+    const tools=toolsFor(meta.arm,refutation);
+    if(refutation&&meta.arm==='C'){
+      const price=(meta.prepay/1000).toFixed(1);
+      return '初稿已封存，终稿余 '+(budget.submission-Buffer.byteLength(raw))+' 字节。先想哪种观测会改变决策。按需选最小核验，可只做一项，证据充足也可不采并说明。'+
+        'mem 或 services 首次调用共计 '+price+' 秒。知道服务名可直接 check 或 trace，不必先拿报告。可访问的具体持有者用 check，隐藏或未知路径用 trace。每项限一次，跨会话对象编号不可拼接。\n'+
+        menu.slice(1).join('\n').replace('请自己选观察对象，提出并实际核验至少两条相互竞争的引用路径。','请自主选对象和对照路径。').replace('耗时约一分钟','过往采集约 11 秒');
+    }
     const guide=menu.slice(1).filter(line=>!line.startsWith('check ')||tools.includes('check'))
       .filter(line=>!line.startsWith('trace ')||tools.includes('trace'))
       .filter(line=>!line.startsWith('paths ')||tools.includes('check'));

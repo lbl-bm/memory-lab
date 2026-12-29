@@ -5,7 +5,8 @@ import {root,digest,save,read} from '../../toolbox/lib.mjs';
 import {display} from '../agent-blind/materials.mjs';
 import {text} from '../agent-blind/study.mjs';
 import {hash} from '../../src/config.mjs';
-import {base,budget,operation,question,ablation} from '../holdout-225/lib.mjs';
+import {base,budget,operation,question,ablation,refutation} from '../holdout-225/lib.mjs';
+import {charge} from '../ablation/record.mjs';
 
 // Recreate only the bytes delivered before submission, including pagination.
 function received(row,index,used,elapsed,raw){
@@ -41,7 +42,7 @@ for(const q of process.argv.slice(2)){
       if(['mem','again','trace','check'].includes(row.op)&&row.valid){
         const v=row.op==='mem'?display(join(dir,q,'runs',meta.prefetch,meta.session)):read(join(desk,row.op,'result.json'));
         const raw=typeof v==='string'?v:JSON.stringify(v);
-        const elapsed=row.at+row.ms-rows[0].at+meta.prepay;
+        const elapsed=row.at+row.ms-rows[0].at+charge(meta,rows.slice(0,i+1),refutation);
         const page=received(row,i,used,elapsed,raw);
         evidence.push({op:ablation?row.op:undefined,request:row.a,page});
       }

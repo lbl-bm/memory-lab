@@ -8,7 +8,9 @@ import {checkCandidate,frozenVersion} from '../operation-identity/freeze.mjs';
 
 const study=process.env.MEMORY_LAB_STUDY;
 const next=study==='evidence-next';
-export const ablation=study==='ablation';
+export const refutation=study==='refutation';
+export const pilot=refutation&&process.env.MEMORY_LAB_PILOT==='1';
+export const ablation=refutation||study==='ablation';
 export const joint=ablation||study==='joint';
 export const ownership=joint||study==='ownership';
 export const operation=ownership||study==='operation-identity';
@@ -18,7 +20,7 @@ export const here=next||operation?join(import.meta.dirname,'..',study):import.me
 export const base=join(root,'runs',next||operation?study:'holdout');
 const original=read(join(import.meta.dirname,'../oss-three/budget.json'));
 export const budget=next||operation?read(join(here,'budget.json')):original;
-if(next||operation)assert.deepEqual(budget,{...original,chrome:'159.0.8154.113',arms:ablation?['A','B','C','D','E']:original.arms});
+if(next||operation)assert.deepEqual(budget,{...original,chrome:'159.0.8154.113',arms:study==='ablation'?['A','B','C','D','E']:original.arms});
 export const frozen='225a659f71cf97bfd48685f699ec8757e68e7913';
 export function verifyFreeze(){
   assert.equal(process.versions.node,budget.node);
@@ -38,7 +40,7 @@ export function ticket(id){
   return join(base,'desks',id);
 }
 export function question(q,{archive=false}={}){
-  assert.match(q,ablation?/^K[123]$/:joint?/^[RJ][12]$/:ownership?/^W[012]$/:operation?/^(E1|N1|N2)$/:next?/^H1$/:/^(E1|T1|X1)$/);
+  assert.match(q,refutation?/^P[123]$/:ablation?/^K[123]$/:joint?/^[RJ][12]$/:ownership?/^W[012]$/:operation?/^(E1|N1|N2)$/:next?/^H1$/:/^(E1|T1|X1)$/);
   const dir=join(base,q);
   if(operation){
     const admission=join(dir,'admission.json');
