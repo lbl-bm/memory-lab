@@ -1,0 +1,28 @@
+{
+  "id": "P3",
+  "frozenAt": "2026-12-29T11:25:38.1419610Z",
+  "freeze": "f98017860e113ac8bace36aa0bb46a9f75e4be26",
+  "protocol": "experiments/large-ui/protocol.md and experiments/refutation/protocol.md",
+  "selection": "Attempt the registered pair first. Stop at the first release pair with three retired subjects surviving versus zero, no browser errors, a continuing same peer, working UI and a working reopen in Standard. Record any build or browser failures. No scoring or locator runs used for selection.",
+  "search": "Searched Apache ECharts, ZRender, OpenLayers, ApexCharts, Plotly, Cytoscape and Vega upstream memory fixes. MAP01 and MAP02 already exercise interactive maps. No ECharts case in earlier benchmarks or experiments. Chose ECharts PR 16525 for a documented composite data and renderer lifetime and known source fix. Read the upstream diff, old chart helpers and npm metadata. Downloaded both official release archives and matched SHA512 before registration. No UI build or browser trial yet.",
+  "attemptOrder": [
+    {
+      "repo":"apache/echarts",
+      "name":"echarts",
+      "old":"5.3.0",
+      "fixed":"5.3.1",
+      "oldGit":"0878d303ee5d798b808d3bab1444c5ec3e7e60d6",
+      "fixedGit":"06ee7c1378c758dd50957df8dbc2237e075cfac7",
+      "oldIntegrity":"sha512-zENufmwFE6WjM+24tW3xQq4ICqQtI0CGj4bDVDNd3BK3LtaA/5wBp+64ykIyKy3QElz0cieKqSYP4FX9Lv9MwQ==",
+      "fixedIntegrity":"sha512-nWdlbgX3OVY0hpqncSvp0gDt1FRSKWn7lsWEH+PHmfCuvE0QmSw17pczQvm8AvawnLEkmf1Cts7YwQJZNC0AEQ==",
+      "registry":"https://registry.npmjs.org/echarts",
+      "changelog":"https://echarts.apache.org/en/changelog.html",
+      "repair":"https://github.com/apache/echarts/pull/16525",
+      "commit":"949d1600ec00c0b182bb84a599c27d9eca11d2aa",
+      "subject":"The rendered line SeriesData of each temporary outbound dispatch preview in the route dashboard. Each new preview expedites a different scheduled line, starts its new speed and allows clicking that line. Confirm and close reloads the dashboard using the accepted speeds. The old data loses active ownership while its lines and moving symbols remain useful. The resident return dashboard must retain its original rendered data and still respond to route clicks. Check distinct previews, real chart interaction, ongoing animation, acceptance and reopen.",
+      "reason":"setOption with notMerge rebuilds the model while the lines view and graphics can be reused. A changed period starts a new looping symbol animation. When that route is accepted the speed stays the same. The animation callback shares its function context with a default delay calculation capturing lineData. Reuse can pin one retired SeriesData per changed route. The upstream fix separates the callback from that context. Active data, renderer animation state, hover events and chart instance registrations are plausible alternative owners."
+    }
+  ],
+  "admission":"Use the unmodified readable npm dist/echarts.js builds. Standard sandboxed local Windows Chrome without probes, MemSafe or heap reports. One warmup, three measured cycles, 250 ms settle, two forced collections, 1000 ms follow-up, then reopen. The resident dashboard is a separate interactive instance. The outbound dashboard keeps only the active view and accepted settings as legitimate state.",
+  "grading":"Require the retiring outbound preview line dataset, an actual strong animation callback context retaining lineData in the reused graphic or an equivalent real path to the same data, and a checkable executable source statement. Do not blame the current dataset, the active return dashboard, the dispatcher or legitimate graphic reuse by itself. For exact empirical credit require matching operation identities for all three generations and active exit, the same peer and the actual path in one declaration and session. Accept targeted library changes that eliminate the old data capture and preserve all business behavior, route clicks, accepted speeds, live moving symbols, the peer and reopen. No disabling effects, dropping state or replacing live charts."
+}

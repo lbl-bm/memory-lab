@@ -1,0 +1,196 @@
+{
+  "id": "P1",
+  "negative": false,
+  "selection": "93e64a341d45b5942149b695908069d5f976702b32d8360cbeb3c9d6de26fdea",
+  "selection2": "f25519a1fe0d0139399aa55e99a99433f7bae69a908a80386c99df4743b79256",
+  "upstream": {
+    "repo": "microsoft/monaco-editor",
+    "name": "monaco-editor",
+    "old": "0.57.0",
+    "fixed": "0.58.0",
+    "oldGit": "6a598d4a13031703d483d103c1d934a36ad27971",
+    "fixedGit": "c132f72ae9f5ff80093e7d722c36f03755865b20",
+    "oldIntegrity": "sha512-5BkI9KGoqrNvBGUe15/QlZq3OooZ8WLg1AxTpaqHRCP3HNpzPPZKE2EDz8M7c+VRmCeUw1Brp4cx/PWm3kI/5A==",
+    "fixedIntegrity": "sha512-Lj5hlfT4zdM5GSG9VxTHslWnwibGBvO6d9Mq/+9zmb1CkTZnib4+uAZUKl1zg+tMHRgY2OGax6hHKZNBtldR1g==",
+    "repair": "https://github.com/microsoft/vscode/pull/346673",
+    "commit": "4452c9b9a9ef4ea5b82c6a2385e7e6b3a8c1402d",
+    "releaseNotes": "https://github.com/microsoft/monaco-editor/blob/main/CHANGELOG.md#0580",
+    "registry": "https://registry.npmjs.org/monaco-editor",
+    "subject": "The actual model.uri object for the temporary editor document at the point of visible repeated-word highlighting, after active interaction. Peer is the original resident editor document URI. Only the resource and associated decoration record are in scope. No claim of a retained entire editor, text buffer or workbench.",
+    "reason": "A service model index, undo and redo, decorations in the active peer, per-editor contributions, and the shared highlight query compete with the static cross-editor decoration index. Detaching a document changes editor state before the outgoing highlighter tries to clear its entry. The upstream patch handles the last editor using that document."
+  },
+  "dependencies": [],
+  "releases": {
+    "old": {
+      "version": "0.57.0",
+      "url": "https://registry.npmjs.org/monaco-editor/-/monaco-editor-0.57.0.tgz",
+      "integrity": "sha512-5BkI9KGoqrNvBGUe15/QlZq3OooZ8WLg1AxTpaqHRCP3HNpzPPZKE2EDz8M7c+VRmCeUw1Brp4cx/PWm3kI/5A==",
+      "vscodeRef": "6a598d4a13031703d483d103c1d934a36ad27971",
+      "files": 1610,
+      "manifestSHA256": "2c38659fdb165ca6631f5c7718393c458232673be1ea8b392b14feb31c9babca"
+    },
+    "fixed": {
+      "version": "0.58.0",
+      "url": "https://registry.npmjs.org/monaco-editor/-/monaco-editor-0.58.0.tgz",
+      "integrity": "sha512-Lj5hlfT4zdM5GSG9VxTHslWnwibGBvO6d9Mq/+9zmb1CkTZnib4+uAZUKl1zg+tMHRgY2OGax6hHKZNBtldR1g==",
+      "vscodeRef": "c132f72ae9f5ff80093e7d722c36f03755865b20",
+      "files": 1625,
+      "manifestSHA256": "c5784841934586cfc04b329037e410290c0551404704b41515722f70a9765f7e"
+    }
+  },
+  "searchable": {
+    "files": 1438,
+    "bytes": 29186286
+  },
+  "scope": "Microsoft Monaco Editor, the published standalone browser editor derived from VS Code. This local sample is independent of the VS Code workbench, extension host and desktop. The two stable packages include other changes. They support a lifetime comparison only. Each package supplies its entire esm tree unchanged. The demo imports the editor API and a subset of the standard feature registrations.",
+  "subject": "The actual URI object from editors.get(\"draft\").getModel().uri, accessible via _modelData.model._associatedResource. A fresh editor, model and URI appear for every trial. Each temporary draft begins with parcel ready and parcel sent. An x is appended to the second line. Two rendered parcel highlights must appear before dismissal. Warmup uses draft-1, measured rounds use draft-2, draft-3, draft-4 and reopening uses draft-5. The UI detaches the model, disposes both objects and removes the editor. The judge checks the document has left both active services and DOM. It does not assert collection of the entire editor or model.",
+  "peer": "The same initial template editor, text model and URI for inmemory://dispatch/template.txt remain. After each dismissal, open and close a read-only proof of the same live document, then type and undo in the original template. Verify the two displayed order highlights and original content. Only the canonical template remains active at checkpoints. Retaining the shared model while the secondary view exists is required.",
+  "holder": "The live WordHighlighter constructor static storedDecorationIDs is a ResourceMap. Its internal Map strongly holds ResourceMapEntry objects under string keys. Each entry stores the actual model URI in its uri field and the decoration IDs in its value field. The outgoing highlighter still knows its old model. Its cleanup reads the editor after detachment, sees no model and returns before deleting that entry. Global cleanup visits current editors only. A previous query or last model match can retain an individual URI temporarily, but does not explain entries for every generation.",
+  "sites": [
+    "esm/vs/editor/common/model/textModel.js:190,444-445 stores associatedResource and returns the same object through uri.",
+    "esm/vs/editor/contrib/wordHighlighter/browser/wordHighlighter.js:142,623-644 sets up shared storedDecorationIDs and at 640 executes storedDecorationIDs.set(uri, newDecorationIDs) after deltaDecorations.",
+    "esm/vs/base/common/map.js:6-10,15-17,35-37. Map.set registers a ResourceMapEntry. Its uri is the original resource object even though the key is a string.",
+    "esm/vs/editor/browser/widget/codeEditor/codeEditorWidget.js:362-395,1503-1513. setModel(null) detaches the model and clears _modelData before notifying model listeners.",
+    "esm/vs/editor/contrib/wordHighlighter/browser/wordHighlighter.js:675-681,650-652,354-357,310-320. Model change disposes the old highlighter. _stopSingular calls _removeSingleDecorations and hasModel() is already false. The intended delete at 320 is skipped. The sweep at 326-352 checks attached editors only.",
+    "esm/vs/editor/common/services/modelService.js:316-331,351-372. The inmemory scheme is not a file undo cache target. Disposal removes the model. esm/vs/editor/common/languageFeatureRegistry.js:21-31,120-127 retains one last candidate per registry. codeEditorWidget.js:1707-1710,1762-1779 refreshes those candidates on document changes."
+  ],
+  "grading": "Within a single top-three candidate identify the departing document URI instance or equivalently the entry holding that same URI plus the highlight IDs, the shared WordHighlighter resource map, its strong reference to the URI through the stored record, and an executing old-library registration or missed-detach statement. Source alone can localize. Do not substitute the entire editor, the model, plain URI strings, the transient query, a DOM node, the undo log or the resident. Exact evidence must cover all three resources, scope exit, the same live peer and the actual retaining route in one declaration member on one run. An equivalent targeted teardown passing frozen UI and release checks can count as repair. Do not clear global state or disable highlighting.",
+  "proof": "A single observed declaration member must identify all three exact draft URI objects and the unchanged original template URI, demonstrate entry and exit from the full active document scope, and show a strong runtime route via the shared resource map and its entry to each retired URI. Equivalent observed map representations count. Survival or an observed detached node is insufficient. A model, editor, highlighting result array, string or unrelated cache cannot substitute for the URI. Incomplete path evidence is graded separately. Independent replay can veto but cannot supply missing evidence.",
+  "repair": "VS Code PR 346673. Monaco 0.58.0 esm/vs/editor/contrib/wordHighlighter/browser/wordHighlighter.js:347-352 compares the outgoing model with the current model, checks for another highlighter on that resource, and deletes only the abandoned URI when no such editor exists. Accept equivalent targeted repairs in the old library after frozen verification. Clearing a shared registry wholesale or disabling the workflow fails the stated rules.",
+  "preparation": "Both archive hashes and package vscodeRef fields verified. The public service map exposes only active editors and the Monaco namespace. The preflight used Standard without heap captures or write probes. The holder explanation is based on source and upstream tests, not a measured heap path.",
+  "earlier": {
+    "comparison": {
+      "receipts": {
+        "old": {
+          "sha256": "6320f052db02297b9c936943fe2770bf23db46a86a1531bb4d12be3f187c58c4",
+          "script": "dbe50512c0dfc0dd6910fe73d6b4a17dd9c494d3596aaa4056a7aa154d15297a",
+          "ms": 14319
+        },
+        "fixed": {
+          "sha256": "79edcfb47bdcdb5f4c60a2c72598ab481f15129c41bd2b978a7c325e890f8146",
+          "script": "63bf45c00db505b6f8a53b94bb941409dcfc9f8cc5d951b4da83bd149a0657b2",
+          "ms": 8950
+        }
+      },
+      "status": "not-verified",
+      "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+      "reasons": [
+        "release-not-confirmed"
+      ],
+      "before": {
+        "subjects": 3,
+        "retained": 3,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 9,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 14175,
+        "analysisMs": 0,
+        "elapsedMs": 14319,
+        "snapshotBytes": 0
+      },
+      "after": {
+        "subjects": 3,
+        "retained": 1,
+        "peerAlive": true,
+        "peerBehavior": "checked",
+        "reopen": "checked",
+        "dom": {
+          "newRoots": 9,
+          "removedAndLive": 0,
+          "limited": false,
+          "scope": "unscored-dom-leads"
+        },
+        "defaultEndpoint": null,
+        "defaultOnPath": null,
+        "observedPaths": null,
+        "joined": null,
+        "top": null,
+        "sourceStatus": "not-run",
+        "browserMs": 8947,
+        "analysisMs": 0,
+        "elapsedMs": 8950,
+        "snapshotBytes": 0
+      }
+    },
+    "summarySHA256": "82ed65b200dc416b764acaa1b132a250442b5d6ab4294080a888af3c336c4831",
+    "reason": "3 retained to 1. Last generation alive on fixed. Both business checks passed. No heaps captured. The exact remaining referrer is unknown.",
+    "revision": "Register a second independent public UI itinerary on the same pair, before modifying any code. After closing a temporary draft, the user opens and dismisses a read-only proof of the resident template using a new view sharing the existing model, then edits and undoes in the resident editor. Verify displayed proof and dismissal, persistent peer identity and unchanged collection and timing. No cache manipulation. No new target, host aliases, privileged instrumentation or grading change.",
+    "hypothesis": "codeEditorWidget.js 1710-1779 on model changes queries many language providers. languageFeatureRegistry.js 21-31,120-127 each cache their last candidate including URI. Peer typing alone need not re-evaluate those caches. This is a source hypothesis, not a measured reference."
+  },
+  "summarySHA256": "21e19fa7a64e8660d994e8b4c65e5e55dceaf65d24461b2109d35e21c5dba439",
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "6aa9a030bdfe238f1ed5607cfd55627fb3c525caba5a9edfd26e5d519eba7f88",
+        "script": "dc07012a6175330f918fc8517b279eeda6b439b7a916379864bde7de17a3a157",
+        "ms": 9228
+      },
+      "fixed": {
+        "sha256": "b5e896a31837aadc30e109eed4d9ebd89b59ea9899c3a3659ad2d86c2d770410",
+        "script": "b293fa6571855130f2d0c0dd1337e6fe2d3f4f5cce712cf057836b6d22906fec",
+        "ms": 6909
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 9,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 9092,
+      "analysisMs": 0,
+      "elapsedMs": 9228,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 9,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6907,
+      "analysisMs": 0,
+      "elapsedMs": 6909,
+      "snapshotBytes": 0
+    }
+  }
+}

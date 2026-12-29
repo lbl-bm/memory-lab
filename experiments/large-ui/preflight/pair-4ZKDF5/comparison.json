@@ -1,0 +1,65 @@
+{
+  "receipts": {
+    "old": {
+      "sha256": "6320f052db02297b9c936943fe2770bf23db46a86a1531bb4d12be3f187c58c4",
+      "script": "dbe50512c0dfc0dd6910fe73d6b4a17dd9c494d3596aaa4056a7aa154d15297a",
+      "ms": 14319
+    },
+    "fixed": {
+      "sha256": "79edcfb47bdcdb5f4c60a2c72598ab481f15129c41bd2b978a7c325e890f8146",
+      "script": "63bf45c00db505b6f8a53b94bb941409dcfc9f8cc5d951b4da83bd149a0657b2",
+      "ms": 8950
+    }
+  },
+  "status": "not-verified",
+  "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+  "reasons": [
+    "release-not-confirmed"
+  ],
+  "before": {
+    "subjects": 3,
+    "retained": 3,
+    "peerAlive": true,
+    "peerBehavior": "checked",
+    "reopen": "checked",
+    "dom": {
+      "newRoots": 9,
+      "removedAndLive": 0,
+      "limited": false,
+      "scope": "unscored-dom-leads"
+    },
+    "defaultEndpoint": null,
+    "defaultOnPath": null,
+    "observedPaths": null,
+    "joined": null,
+    "top": null,
+    "sourceStatus": "not-run",
+    "browserMs": 14175,
+    "analysisMs": 0,
+    "elapsedMs": 14319,
+    "snapshotBytes": 0
+  },
+  "after": {
+    "subjects": 3,
+    "retained": 1,
+    "peerAlive": true,
+    "peerBehavior": "checked",
+    "reopen": "checked",
+    "dom": {
+      "newRoots": 9,
+      "removedAndLive": 0,
+      "limited": false,
+      "scope": "unscored-dom-leads"
+    },
+    "defaultEndpoint": null,
+    "defaultOnPath": null,
+    "observedPaths": null,
+    "joined": null,
+    "top": null,
+    "sourceStatus": "not-run",
+    "browserMs": 8947,
+    "analysisMs": 0,
+    "elapsedMs": 8950,
+    "snapshotBytes": 0
+  }
+}

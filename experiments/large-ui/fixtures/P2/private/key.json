@@ -1,0 +1,125 @@
+{
+  "id": "P2",
+  "negative": false,
+  "selection": "0a70fa9a7eafaccd6d52628586f816e15841259fce46bd15f6ec1b3ec77d5364",
+  "upstream": {
+    "repo": "ajaxorg/ace",
+    "distribution": "ajaxorg/ace-builds",
+    "name": "ace-builds",
+    "old": "1.4.4",
+    "fixed": "1.4.5",
+    "oldGit": "5fe4368221f48b114387c2e7d67c9cd904ec30a2",
+    "fixedGit": "7489e42c81725cd58d969478ddf9b2e8fd6e8aef",
+    "oldIntegrity": "sha512-EQArUYup9c3lBv8meKBjisff/qhhQmU/6LnLhVDfxe+Bnjr0Lz7qhL4Mp8HpwNQzmCqLunjdPFuBtCELVVG6zw==",
+    "fixedIntegrity": "sha512-wotVzxv5YClvwOjiuXNyGm4j/CnKoFIoTnnXNmi1nTHjr7hXMMjQeytcnbFua4thaJ5vvpVEDv0utmjqsrp3Jw==",
+    "repair": "https://github.com/ajaxorg/ace/commit/c4434bdd793f1b06c774391bc8c343df9403be2d",
+    "commit": "c4434bdd793f1b06c774391bc8c343df9403be2d",
+    "registry": "https://registry.npmjs.org/ace-builds",
+    "subject": "The main editor of each temporary draft, independent of its completion popup editor. Peer is the original resident main editor. Both must perform actual text input and choose a completion from visible suggestions. The temporary item leaves the active collection and loses its own attached container on discard.",
+    "reason": "The main editor, renderer, edit session, keyboard handler, shared completers, timers and second editor for the suggestions are plausible owners. The popup is a separate editor anchored to the live document. Hiding it preserves reuse during editing, but the old release misses its lifetime end."
+  },
+  "dependencies": [],
+  "releases": {
+    "old": {
+      "version": "1.4.4",
+      "url": "https://registry.npmjs.org/ace-builds/-/ace-builds-1.4.4.tgz",
+      "integrity": "sha512-EQArUYup9c3lBv8meKBjisff/qhhQmU/6LnLhVDfxe+Bnjr0Lz7qhL4Mp8HpwNQzmCqLunjdPFuBtCELVVG6zw==",
+      "dependencies": [],
+      "manifest": {
+        "src-noconflict/ace.js": "74e969580cc0ab0ee94f8b011c3657f3eb3880a2f1ae389a1657e103f67344ea",
+        "src-noconflict/ext-language_tools.js": "f03aeb624bc359673486c6290bf80ab3bdbb52a897ab295adb0e977c0cb74442",
+        "LICENSE": "850f545c5254e8c08204edb2a6d50bbb72727c38a82982c17a84bebf6064cdf8"
+      }
+    },
+    "fixed": {
+      "version": "1.4.5",
+      "url": "https://registry.npmjs.org/ace-builds/-/ace-builds-1.4.5.tgz",
+      "integrity": "sha512-wotVzxv5YClvwOjiuXNyGm4j/CnKoFIoTnnXNmi1nTHjr7hXMMjQeytcnbFua4thaJ5vvpVEDv0utmjqsrp3Jw==",
+      "dependencies": [],
+      "manifest": {
+        "src-noconflict/ace.js": "0e82bf4c24525cf4aed5a3a7885b198faaff5908ce279e6ec1704c443b4bd1e1",
+        "src-noconflict/ext-language_tools.js": "78da13e659bba967f9090d132c6fcd4e841ef3148105dfa8ae80aba715317175",
+        "LICENSE": "850f545c5254e8c08204edb2a6d50bbb72727c38a82982c17a84bebf6064cdf8"
+      }
+    }
+  },
+  "scope": "A local shipping template page uses Ace and the basic completion extension. Type ware into the second line of a new draft, open suggestions with Ctrl+Space and select warehouse with Enter. Discard the draft. The current template remains editable and reuses its own completion UI. Both npm releases have other changes. The comparison isolates the declared lifetime and workflow only.",
+  "subject": "The main ace.Editor returned by ace.edit for each draft and stored in documents.get(\"draft\"). It owns its own renderer and EditSession with the text \"warehouse wholesale\\nwarehouse\". Distinguish this editor from the second ace.Editor that renders completion suggestions, the controller, container, renderer and session. Warmup is draft 1, measured drafts 2 through 4 are distinct, and reopen is draft 5. On each discard the main container disconnects and the draft leaves the entire active documents map.",
+  "peer": "The original documents.get(\"current\") main ace.Editor, its original session and its reusable completion popup stay intact. The current document reads \"dispatch deadline\\n\" while a draft is edited. During setup, after each discard and at follow-up, keyboard input disp, visible completion, Enter, Shift+Home and Backspace produce dispatch on the second line, then restore the blank line. Private identity checks use weak references.",
+  "holder": "Autocomplete creates its own second Editor in a separate div under document.body. The live popup element keeps DOM callbacks such as mouseout, whose closure reaches the popup Editor. That Editor has a focus function bound to the draft main Editor. Its click handler also binds the Autocomplete controller, whose editor property points to the draft main Editor. Accept either route or an equivalent concrete path. After accepting a suggestion, detach hides the popup for reuse. Destroying the main editor does not destroy or remove the popup in this release. The main container and the live popup container are different nodes.",
+  "sites": [
+    "All listed old source files are under src-noconflict/. ace.js:21389-21405 constructs the main Editor. Its window resize listener is removed at 21401 on destroy. Editor.destroy at 14567-14573 calls renderer.destroy, signals destroy and destroys the session.",
+    "ext-language_tools.js:1957-1964 registers the basic startCommand. At 1687-1697 Ctrl-Space creates a per-editor Autocomplete and calls showPopup. At 1523 showPopup stores this.editor = editor. Live autocomplete is disabled for this host.",
+    "ext-language_tools.js:1343-1353 calls new AcePopup(document.body || document.documentElement). At 919-945 a second Editor is built and its element is attached by parentNode.appendChild(el) at 942.",
+    "ext-language_tools.js:1021-1034 registers mouseout on popup.container. hideHoverMarker calls setHoverMarker, which captures popup. ace.js:1408-1410 installs the DOM listener. Another possible path is the popup mouse handler in ace.js:4282-4284,4298-4317,12788.",
+    "ext-language_tools.js:1349 assigns this.popup.focus = this.editor.focus.bind(this.editor). At 1345-1348 the popup click listener binds the Autocomplete controller. Its editor field is assigned at 1523.",
+    "ext-language_tools.js:1478 handles Return, insertMatch at 1446-1468 writes the selected word and calls detach. At 1392-1409 detach removes active handlers, cancels work and hides the popup. At 1132-1136 hide sets display to none, without removing the attached container. No completion destroy listener is installed at 1690-1695."
+  ],
+  "grading": "Within one of the top three candidates require the retired main editor for the draft, the separately attached completion popup as live holder, a concrete strong route back to the main editor, missing lifecycle cleanup and a checkable executable line in the old library. Accept a bound focus receiver, a bound controller plus its editor field, or another established live popup route. A claim merely that the main editor references its completer gives the wrong direction. An unrooted cycle, an unspecified hidden element, a controller alone, a stale window resize handler or a generic timer claim is insufficient. Do not blame the current template, normal reuse while editing, shared completion sources, or the host.",
+  "proof": "Exact runtime credit requires the three distinct main draft editor identities, entry into and exit from active document ownership, distinction from the same original current editor, and an observed strong route through the popup to each target, all within one operation and declaration member. Accept equivalent representations of the actual path. A popup Editor cannot stand in for the main Editor. Identity without the path, concurrent survival or a disconnected DOM node do not demonstrate the edge. Grade a path without adequate identities or scope exit as path, other clues as other and absent evidence as none. Independent replay can veto exact credit and cannot supply missing evidence.",
+  "repair": "Upstream c4434bd. In 1.4.5 src-noconflict/ace.js:4287 sharedPopups defaults to false. In ext-language_tools.js:1700-1724 Autocomplete.for installs a destroy listener for a private controller. At 1686-1695 cleanup detaches it, destroys the popup, removes its container and clears the popup field. Line 1693 uses comparison, so this line does not assign null to editor.completer. Accept alternative scoped library repairs that pass actual collection, resident identity and reuse, keyboard completion, discard and reopen. No global purges, disabled features or host edits.",
+  "preparation": "First and only registered pair. Both unmodified npm archives passed registered SHA-512 verification. Complete unminified src-noconflict/ace.js and src-noconflict/ext-language_tools.js are exposed in both projects, with LICENSE. These are all loaded upstream files. They total 788192 bytes in 1.4.4, excluding demo.js. No external dependencies. Public services expose the engine and all active documents, without a dedicated observation target. Both initial Standard runs passed. No raw heap, probes, default reports, locator trials or scores were used. The ownership explanation comes from source and the public fix. No single-change causality test was run.",
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "2e67918ecad4df291daabd2a11109619146787cb16076d05f58950369a469dc3",
+        "script": "da341fb696475fe20639447919b537076e9c557dbf2fdb0d125258c6f884aa2b",
+        "ms": 6014
+      },
+      "fixed": {
+        "sha256": "37bc8e5c1de0bbecf3f9273b0552743f0824a6eea02c7a7383368b50da4c03f4",
+        "script": "45b0017302d29a1727569474492cb902b8560b898bff572931c0780aac990150",
+        "ms": 6070
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5878,
+      "analysisMs": 0,
+      "elapsedMs": 6014,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6067,
+      "analysisMs": 0,
+      "elapsedMs": 6070,
+      "snapshotBytes": 0
+    }
+  }
+}

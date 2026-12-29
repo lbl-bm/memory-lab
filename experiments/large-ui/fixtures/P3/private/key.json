@@ -1,0 +1,140 @@
+{
+  "id": "P3",
+  "negative": false,
+  "selection": "5246f962cc2bde8cc8d46b7848aa5288ddbdc80ee80f13063136bd1f55a6ce4f",
+  "upstream": {
+    "repo": "apache/echarts",
+    "name": "echarts",
+    "old": "5.3.0",
+    "fixed": "5.3.1",
+    "oldGit": "0878d303ee5d798b808d3bab1444c5ec3e7e60d6",
+    "fixedGit": "06ee7c1378c758dd50957df8dbc2237e075cfac7",
+    "oldIntegrity": "sha512-zENufmwFE6WjM+24tW3xQq4ICqQtI0CGj4bDVDNd3BK3LtaA/5wBp+64ykIyKy3QElz0cieKqSYP4FX9Lv9MwQ==",
+    "fixedIntegrity": "sha512-nWdlbgX3OVY0hpqncSvp0gDt1FRSKWn7lsWEH+PHmfCuvE0QmSw17pczQvm8AvawnLEkmf1Cts7YwQJZNC0AEQ==",
+    "registry": "https://registry.npmjs.org/echarts",
+    "changelog": "https://echarts.apache.org/en/changelog.html",
+    "repair": "https://github.com/apache/echarts/pull/16525",
+    "commit": "949d1600ec00c0b182bb84a599c27d9eca11d2aa",
+    "subject": "The rendered line SeriesData of each temporary outbound dispatch preview in the route dashboard. Each new preview expedites a different scheduled line, starts its new speed and allows clicking that line. Confirm and close reloads the dashboard using the accepted speeds. The old data loses active ownership while its lines and moving symbols remain useful. The resident return dashboard must retain its original rendered data and still respond to route clicks. Check distinct previews, real chart interaction, ongoing animation, acceptance and reopen.",
+    "reason": "setOption with notMerge rebuilds the model while the lines view and graphics can be reused. A changed period starts a new looping symbol animation. When that route is accepted the speed stays the same. The animation callback shares its function context with a default delay calculation capturing lineData. Reuse can pin one retired SeriesData per changed route. The upstream fix separates the callback from that context. Active data, renderer animation state, hover events and chart instance registrations are plausible alternative owners."
+  },
+  "releases": {
+    "old": {
+      "version": "5.3.0",
+      "url": "https://registry.npmjs.org/echarts/-/echarts-5.3.0.tgz",
+      "integrity": "sha512-zENufmwFE6WjM+24tW3xQq4ICqQtI0CGj4bDVDNd3BK3LtaA/5wBp+64ykIyKy3QElz0cieKqSYP4FX9Lv9MwQ==",
+      "manifest": {
+        "echarts.js": "4a54b8cf0523fb9c275ff744a9f5330d877909b58aff41933097c0213f61decf",
+        "LICENSE": "634293835b43a6dd2094fa39182a3d9a6b9ca43b7fdb9ac354e8037af2a3093a",
+        "NOTICE": "6f1cbee8d12b1235e8f12b02f7f4cd0d5d9aa0f76b0894dfcedd14e19b85baf1",
+        "licenses/LICENSE-d3": "e1211892da0b0e0585b7aebe8f98c1274fba15bafe47fa1f4ee8a7a502c06304"
+      }
+    },
+    "fixed": {
+      "version": "5.3.1",
+      "url": "https://registry.npmjs.org/echarts/-/echarts-5.3.1.tgz",
+      "integrity": "sha512-nWdlbgX3OVY0hpqncSvp0gDt1FRSKWn7lsWEH+PHmfCuvE0QmSw17pczQvm8AvawnLEkmf1Cts7YwQJZNC0AEQ==",
+      "manifest": {
+        "echarts.js": "e1bb64652c8580a1395a409b46fe087ab924959532cbd9e311d65b668bee9f32",
+        "LICENSE": "634293835b43a6dd2094fa39182a3d9a6b9ca43b7fdb9ac354e8037af2a3093a",
+        "NOTICE": "6f1cbee8d12b1235e8f12b02f7f4cd0d5d9aa0f76b0894dfcedd14e19b85baf1",
+        "licenses/LICENSE-d3": "e1211892da0b0e0585b7aebe8f98c1274fba15bafe47fa1f4ee8a7a502c06304"
+      }
+    }
+  },
+  "scope": "One local logistics dashboard with two Apache ECharts SVG instances. Both are kept alive. Each outbound express preview changes the period of the next of five routes from 3000 to 1500 ms. A click on another route must leave acceptance disabled. The operator clicks the highlighted route to verify its 15 minute dispatch interval, then confirms and closes. The dashboard redraws with the accepted speed and a different status and color. The same graphics continue moving and the independent return dashboard still answers queries. The operation retires preview data, not the whole dashboard. Both published versions contain other changes.",
+  "subject": "The old rendered outbound SeriesData object created for the preview, boards.get(\"outbound\")._chartsViews[0]._lineDraw._lineData, identical to the series getData() while open. Each has five named routes and belongs to a new series model. The preview object leaves the active slot when confirmation publishes the accepted board. The slot stays occupied by new data. East, south and west are the three measured expedited routes after central warmup, with north on reopen. Distinct previews are checked by WeakSet. The raw input array, single route option, moving symbol, chart and current data are different identities.",
+  "peer": "The original rendered inbound SeriesData in the same slot of boards.get(\"inbound\") remains alive and unchanged. Both chart instances remain connected. After each confirmation and the follow-up, genuine SVG clicks query west then central, both returning 30 minutes. The outbound route objects persist as graphics and are expected to move at their accepted speed. All ten vehicles are checked for changes in position before and after each confirmation.",
+  "holder": "The reused outbound EffectLine owns its moving symbol as childAt(1). The symbol has a looping Animator, also attached to the active zrender animation scheduler. Animator._onframeCbs holds the during callback that calls self._updateSymbolPosition(symbol). V8 can retain the shared _updateEffectAnimation context with its lineData slot because the fallback delay function in that scope refers to lineData.count(). The actual delay is zero. The fallback body need not run and is not itself the registered frame callback. On preview the changed period creates a new animator for one lane. Confirmation keeps the period, loop and symbol type, so that animator persists. Each remaining round changes a different lane. LineDraw._lineData has already been overwritten with fresh accepted data, while a reused animation continues holding a reference to the previous data. This mechanism is inferred from source and the upstream repair. The preflight directly measures lifetime and behavior, not a heap path.",
+  "sites": [
+    "echarts.js:28307-28326. ECharts.setOption reads notMerge and uses this._model = new GlobalModel() at 28320 for every outbound publication.",
+    "echarts.js:68553-68556,68588 and 60175-60197. LinesView.render takes seriesModel.getData() then calls lineDraw.updateData(data). LineDraw replaces its active slot at 60183 and calls _doUpdate at 60194 for matching items.",
+    "echarts.js:60262-60277,32220-32227. _doUpdate gets the old graphic, calls itemEl.updateData(newLineData, newIdx, seriesScope) at 60273, then puts that same graphic into the new data at 60276. setItemGraphicEl stores this._graphicEls[idx] = el at 32223.",
+    "echarts.js:67924-67928,67824-67849. EffectLine.updateData calls _updateEffectSymbol, which keeps the existing second child for a constant symbol type and calls this._updateEffectAnimation(lineData, effectModel, idx) at 67849.",
+    "echarts.js:67852-67866. The fallback function created in retrieve at 67864 refers to lineData at 67865. The supplied numeric delay selects the other branch at 67885. Do not claim that line 67865 executes on these inputs.",
+    "echarts.js:67876-67910. Only changed period or loop triggers symbol.stopAnimation() and installation of the new callback through symbol.animate(...).when(...).delay(delayNum).during(function () { self._updateSymbolPosition(symbol); }) at 67893-67897. animator.start() executes at 67905. Unchanged settings at confirmation preserve this callback and its closure context.",
+    "echarts.js:6411-6425,4311-4319,4273. The symbol retains the Animator via this.animators.push(animator) at 6422. Animator.during stores cb via this._onframeCbs.push(cb) at 4316. The automatic redraw callback from 6413 is separate from the EffectLine callback."
+  ],
+  "grading": "Within one of the first three candidates require the retired preview line dataset, the live reused animation or equivalent real holder, the strong callback context leading back to that dataset, and a checkable library statement. A diagnosis referring to the series model must identify the data carrying it. One direct data member suffices for the responsible population. Merely stating that chart data, a view, event listeners, animation or notMerge leaks does not identify the edge. Treat active charts, accepted routing state, retained graphics and the return board as normal. No particular spelling or internal field name is required for an otherwise specific correct diagnosis.",
+  "proof": "Use a single declaration member in one session for the three distinct retiring preview SeriesData objects, entry into and exit from active rendering, the original return data identity and the actual strong path from persistent animation through its callback context to the retired data. Replaced values in the same slot count as exit. A surviving dataset alone, a source inference, a route name or a current graphics path without the callback edge cannot establish the full claim. A later identity replay can reject but never add dynamic evidence.",
+  "repair": "The 5.3.1 distribution calls this._animateSymbol(symbol, period, delayNum, loop) at 67913 and creates the callback there at 67920-67938, outside the lineData scope. Accept equivalent targeted fixes that stop sharing the dataset with retained callbacks, for example computing a numeric fallback from lineData.count() without a capturing delay function, or clearing only the obsolete local reference after use. The published change also removes unrelated Symbol model storage. Clearing the dashboard, disabling motion, resetting accepted state, replacing active charts or altering host or test code is inadmissible. Verify edits with the frozen browser checks, including live motion and all five previews.",
+  "preparation": "The first registered pair passed on the first build and first two baseline sessions. Each npm archive is verified against its SHA-512 and package identity by prepare.mjs. Public app/echarts.js is the entire readable npm dist/echarts.js, including zrender. Only the boards collection and complete echarts module are exposed as services. The private judge, public baseline driver and published build are separate. Rebuild using node prepare.mjs then run node admit.mjs from this directory. Each new preflight writes a fresh pair directory. The original receipt remains frozen.",
+  "failures": [],
+  "preflight": {
+    "old": {
+      "sha256": "ee6b1ff9149ae0b4af7b133baac5bf53ebe7e2904cc66dc8afb5a6bf1361e0f5",
+      "script": "a215a346017993bc624733f80d5067e6923af7703a5689302b0390af0f766d5a",
+      "ms": 6231,
+      "file": "preflight/pair-mwwdZo/session-EL7aAs/session.json"
+    },
+    "fixed": {
+      "sha256": "b2cc03bb895806045c872df1be8f420cf91591e834621453b1b1bad853904e04",
+      "script": "f5e8fedc49a677df86baa975e784af383d8f8c9484ee69e7abb40435293e600d",
+      "ms": 5746,
+      "file": "preflight/pair-mwwdZo/session-zERVwz/session.json"
+    }
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "ee6b1ff9149ae0b4af7b133baac5bf53ebe7e2904cc66dc8afb5a6bf1361e0f5",
+        "script": "a215a346017993bc624733f80d5067e6923af7703a5689302b0390af0f766d5a",
+        "ms": 6231
+      },
+      "fixed": {
+        "sha256": "b2cc03bb895806045c872df1be8f420cf91591e834621453b1b1bad853904e04",
+        "script": "f5e8fedc49a677df86baa975e784af383d8f8c9484ee69e7abb40435293e600d",
+        "ms": 5746
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 18,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6078,
+      "analysisMs": 0,
+      "elapsedMs": 6231,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 18,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 5744,
+      "analysisMs": 0,
+      "elapsedMs": 5746,
+      "snapshotBytes": 0
+    }
+  }
+}

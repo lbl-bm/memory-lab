@@ -1,0 +1,255 @@
+{
+  "receipts": {
+    "old": {
+      "sha256": "6aa9a030bdfe238f1ed5607cfd55627fb3c525caba5a9edfd26e5d519eba7f88",
+      "started": "2026-12-29T11:31:40.063Z",
+      "finished": "2026-12-29T11:31:49.161Z",
+      "mode": "baseline",
+      "chrome": "159.0.8154.113",
+      "tool": {
+        "name": "memory-lab-toolbox",
+        "version": "1.0.0",
+        "digest": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "commit": "385bc0a0c74d807b831ccd46f6d93df2367c873a",
+        "node": "24.13.0"
+      },
+      "policy": {
+        "mode": "Standard",
+        "warmup": 1,
+        "cycles": 3,
+        "settleMs": 250,
+        "gcPasses": 2,
+        "followupMs": 1000,
+        "actionMs": 10000,
+        "sessionMs": 120000,
+        "resources": 512,
+        "events": 2048,
+        "identities": 4096,
+        "heapMiB": 256,
+        "memsafe": false
+      },
+      "sandbox": true,
+      "temporaryProfileRemoved": true,
+      "project": {
+        "id": "P1",
+        "revision": "3b3781d5f90a4f773422a610300a3418eed334a1c7de00fbc6b14b592116b94a",
+        "scenarioHash": "9fa0f72eb3f90d886565fc172ee04ba032ad5e193f50ce11173e00af884d1205",
+        "inputHash": "3b3781d5f90a4f773422a610300a3418eed334a1c7de00fbc6b14b592116b94a",
+        "scriptHash": "dc07012a6175330f918fc8517b279eeda6b439b7a916379864bde7de17a3a157",
+        "bootstrapHash": "e5eaa54eb51b757ab6298b80fb2b72096a4613a98ada8ac76441b46d04eef418",
+        "warnings": 1,
+        "sourceTagging": false,
+        "preparationMs": 626
+      },
+      "status": "completed",
+      "behavior": [
+        "setup",
+        "assertBaseline",
+        "action",
+        "back",
+        "assertBaseline",
+        "peer",
+        "assertBaseline",
+        "action",
+        "back",
+        "assertBaseline",
+        "peer",
+        "assertBaseline",
+        "action",
+        "back",
+        "assertBaseline",
+        "peer",
+        "assertBaseline",
+        "action",
+        "back",
+        "assertBaseline",
+        "peer",
+        "assertBaseline",
+        "assertBaseline",
+        "peer",
+        "assertBaseline",
+        "action",
+        "back",
+        "assertBaseline",
+        "peer",
+        "assertBaseline"
+      ],
+      "facts": [
+        {
+          "slot": 0,
+          "label": "peer",
+          "role": "companion",
+          "phase": "setup",
+          "ended": false,
+          "alive": true
+        },
+        {
+          "slot": 1,
+          "label": "warmup",
+          "role": "warmup",
+          "phase": "warmup",
+          "ended": true,
+          "alive": true
+        },
+        {
+          "slot": 5,
+          "label": "return-1",
+          "role": "retired",
+          "phase": "return-1",
+          "ended": true,
+          "alive": true
+        },
+        {
+          "slot": 9,
+          "label": "return-2",
+          "role": "retired",
+          "phase": "return-2",
+          "ended": true,
+          "alive": true
+        },
+        {
+          "slot": 13,
+          "label": "return-3",
+          "role": "retired",
+          "phase": "return-3",
+          "ended": true,
+          "alive": true
+        }
+      ],
+      "peer": "checked",
+      "reopen": "checked",
+      "pageErrors": 0,
+      "consoleErrors": 0,
+      "blocked": 0,
+      "elapsedMs": 9228
+    },
+    "fixed": {
+      "sha256": "b5e896a31837aadc30e109eed4d9ebd89b59ea9899c3a3659ad2d86c2d770410",
+      "started": "2026-12-29T11:31:49.758Z",
+      "finished": "2026-12-29T11:31:56.667Z",
+      "mode": "baseline",
+      "chrome": "159.0.8154.113",
+      "tool": {
+        "name": "memory-lab-toolbox",
+        "version": "1.0.0",
+        "digest": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "commit": "385bc0a0c74d807b831ccd46f6d93df2367c873a",
+        "node": "24.13.0"
+      },
+      "policy": {
+        "mode": "Standard",
+        "warmup": 1,
+        "cycles": 3,
+        "settleMs": 250,
+        "gcPasses": 2,
+        "followupMs": 1000,
+        "actionMs": 10000,
+        "sessionMs": 120000,
+        "resources": 512,
+        "events": 2048,
+        "identities": 4096,
+        "heapMiB": 256,
+        "memsafe": false
+      },
+      "sandbox": true,
+      "temporaryProfileRemoved": true,
+      "project": {
+        "id": "P1",
+        "revision": "1fb5b7144f7bd2488d7c7c705e6ddad10019b0bd1f3b8c669c0b2e2cbd6464b5",
+        "scenarioHash": "9fa0f72eb3f90d886565fc172ee04ba032ad5e193f50ce11173e00af884d1205",
+        "inputHash": "1fb5b7144f7bd2488d7c7c705e6ddad10019b0bd1f3b8c669c0b2e2cbd6464b5",
+        "scriptHash": "b293fa6571855130f2d0c0dd1337e6fe2d3f4f5cce712cf057836b6d22906fec",
+        "bootstrapHash": "e5eaa54eb51b757ab6298b80fb2b72096a4613a98ada8ac76441b46d04eef418",
+        "warnings": 1,
+        "sourceTagging": false,
+        "preparationMs": 574
+      },
+      "status": "completed",
+      "behavior": [
+        "setup",
+        "assertBaseline",
+        "action",
+        "back",
+        "assertBaseline",
+        "peer",
+        "assertBaseline",
+        "action",
+        "back",
+        "assertBaseline",
+        "peer",
+        "assertBaseline",
+        "action",
+        "back",
+        "assertBaseline",
+        "peer",
+        "assertBaseline",
+        "action",
+        "back",
+        "assertBaseline",
+        "peer",
+        "assertBaseline",
+        "assertBaseline",
+        "peer",
+        "assertBaseline",
+        "action",
+        "back",
+        "assertBaseline",
+        "peer",
+        "assertBaseline"
+      ],
+      "facts": [
+        {
+          "slot": 0,
+          "label": "peer",
+          "role": "companion",
+          "phase": "setup",
+          "ended": false,
+          "alive": true
+        },
+        {
+          "slot": 1,
+          "label": "warmup",
+          "role": "warmup",
+          "phase": "warmup",
+          "ended": true,
+          "alive": false
+        },
+        {
+          "slot": 5,
+          "label": "return-1",
+          "role": "retired",
+          "phase": "return-1",
+          "ended": true,
+          "alive": false
+        },
+        {
+          "slot": 9,
+          "label": "return-2",
+          "role": "retired",
+          "phase": "return-2",
+          "ended": true,
+          "alive": false
+        },
+        {
+          "slot": 13,
+          "label": "return-3",
+          "role": "retired",
+          "phase": "return-3",
+          "ended": true,
+          "alive": false
+        }
+      ],
+      "peer": "checked",
+      "reopen": "checked",
+      "pageErrors": 0,
+      "consoleErrors": 0,
+      "blocked": 0,
+      "elapsedMs": 6909
+    }
+  },
+  "host": {
+    "demo.js": "022d3fb460ee9be2bde595adaa1649edf8963b711fd1ad6e6e6b5c4dc04ff1be",
+    "scenario.mjs": "f06a214b403b75a9d819a293cac33292f73edc14dceb9a398f7db4a7bfcff849",
+    "scenario.md": "0ff7a5c429d9d93effe8b46fd102c4945f7251af048a3e98eed638405958f4a9"
+  }
+}

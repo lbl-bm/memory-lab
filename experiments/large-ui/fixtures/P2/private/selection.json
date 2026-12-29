@@ -1,0 +1,30 @@
+{
+  "id": "P2",
+  "frozenAt": "2026-12-29T11:25:23.2582247Z",
+  "freeze": "f98017860e113ac8bace36aa0bb46a9f75e4be26",
+  "scripts": "5ff5e68acf7339510b370352bb222ae2516f569b",
+  "protocolSha256": "510b36975623192ce1b1e1992bcf709948b4955d54c256b30c9cc8b674102e4b",
+  "selection": "First registered adjacent npm stable release pair. Registration precedes demo, build, Chrome or any scoring. Retain and explain all failed preflights. Only register another if this case cannot qualify. No heap, default reports, tool feedback or pilot answers used to select.",
+  "search": "Checked tracked experiment records for Ace and related editor cases. Ace had been a search term, with no matching investigated case found. Searched upstream Ace changelog and commits, reviewed the public popup teardown patch, npm metadata and relevant published build source for the two releases. The fix has a concrete JS retention path and a keyboard-triggered local use case.",
+  "admission": "Unmodified complete ace-builds src-noconflict/ace.js and ext-language_tools.js in the same local page, Standard no probes, MemSafe off, sandboxed Windows Chrome 159.0.8154.113. One warmup, three distinct measured draft editors, wait 250 ms and double GC, follow-up 1000 ms, peer matching and reopen. Require all three retired main draft Editor instances alive on old and zero on fixed. Verify the resident main Editor and its independent session stay intact. Exercise keyboard completions on both editors and preserve resident reuse. Require a fresh draft after discard.",
+  "grading": "Within one of the first three candidates require the retired main draft Editor, the long-lived popup under the live document, a real strong route from that popup back to the editor (including bound focus or the controller retained by listeners), missed popup teardown, and an executable line in the old library. Equivalent concrete strong routes and scoped cleanup are valid. A hidden node or detached draft DOM alone is insufficient. Do not fault live resident popup reuse or library modules. Runtime proof requires the same three draft identities, active ownership exit, original peer and matching route in a single operation and declaration member, subject to strict independent replay. Repairs must release retired editor instances while preserving interactions, resident completion and reopen. No host edits, global purges or disabled features.",
+  "attemptOrder": [
+    {
+      "repo": "ajaxorg/ace",
+      "distribution": "ajaxorg/ace-builds",
+      "name": "ace-builds",
+      "old": "1.4.4",
+      "fixed": "1.4.5",
+      "oldGit": "5fe4368221f48b114387c2e7d67c9cd904ec30a2",
+      "fixedGit": "7489e42c81725cd58d969478ddf9b2e8fd6e8aef",
+      "oldIntegrity": "sha512-EQArUYup9c3lBv8meKBjisff/qhhQmU/6LnLhVDfxe+Bnjr0Lz7qhL4Mp8HpwNQzmCqLunjdPFuBtCELVVG6zw==",
+      "fixedIntegrity": "sha512-wotVzxv5YClvwOjiuXNyGm4j/CnKoFIoTnnXNmi1nTHjr7hXMMjQeytcnbFua4thaJ5vvpVEDv0utmjqsrp3Jw==",
+      "repair": "https://github.com/ajaxorg/ace/commit/c4434bdd793f1b06c774391bc8c343df9403be2d",
+      "commit": "c4434bdd793f1b06c774391bc8c343df9403be2d",
+      "registry": "https://registry.npmjs.org/ace-builds",
+      "subject": "The main editor of each temporary draft, independent of its completion popup editor. Peer is the original resident main editor. Both must perform actual text input and choose a completion from visible suggestions. The temporary item leaves the active collection and loses its own attached container on discard.",
+      "reason": "The main editor, renderer, edit session, keyboard handler, shared completers, timers and second editor for the suggestions are plausible owners. The popup is a separate editor anchored to the live document. Hiding it preserves reuse during editing, but the old release misses its lifetime end."
+    }
+  ],
+  "dependencies": []
+}

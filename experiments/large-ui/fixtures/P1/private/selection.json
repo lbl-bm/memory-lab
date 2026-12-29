@@ -1,0 +1,29 @@
+{
+  "id": "P1",
+  "frozenAt": "2026-12-29T11:27:39.4853598Z",
+  "freeze": "f98017860e113ac8bace36aa0bb46a9f75e4be26",
+  "protocol": "experiments/large-ui/protocol.md with refutation scripts 5ff5e68 in 385bc0a",
+  "selection": "Register before any build, host, Chrome trial, tool observation or scoring. Use the first eligible release pair. Retain failed preflights, and register another only if this pair cannot qualify.",
+  "search": "Read public release notes, source patches and npm metadata. Excluded previous historyService, Diff, Notebook, Timeline and MarkerService tasks. Other inspected fixes required the workbench, lacked a relevant old release or involved repeated interactions inside one component. Checked SHA-512 for both adjacent stable release archives and read the published highlighter code and upstream regression test. No browser trials.",
+  "admission": "Local standalone VS Code editor ESM. A resident document remains editable. Open an independent temporary document, interact through keyboard and mouse, render repeated-word highlights, detach and close it. Require a fresh temporary model resource for each opening, removal from active editor and model collections, the original resident model and resource with intact editing, undo and highlights, and a fresh reopen. Standard sandbox Chrome 159.0.8154.113. One warmup, three measured generations, 250 ms settle, double GC, 1000 ms followup. Old three retained, fixed zero. No probes, MemSafe, heap analysis or paid API in this preflight.",
+  "grading": "Within a single top-three candidate identify the departing document URI instance or equivalently the entry holding that same URI plus the highlight IDs, the shared WordHighlighter resource map, its strong reference to the URI through the stored record, and an executing old-library registration or missed-detach statement. Source alone can localize. Do not substitute the entire editor, the model, plain URI strings, the transient query, a DOM node, the undo log or the resident. Exact evidence must cover all three resources, scope exit, the same live peer and the actual retaining route in one declaration member on one run. An equivalent targeted teardown passing frozen UI and release checks can count as repair. Do not clear global state or disable highlighting.",
+  "attemptOrder": [
+    {
+      "repo": "microsoft/monaco-editor",
+      "name": "monaco-editor",
+      "old": "0.57.0",
+      "fixed": "0.58.0",
+      "oldGit": "6a598d4a13031703d483d103c1d934a36ad27971",
+      "fixedGit": "c132f72ae9f5ff80093e7d722c36f03755865b20",
+      "oldIntegrity": "sha512-5BkI9KGoqrNvBGUe15/QlZq3OooZ8WLg1AxTpaqHRCP3HNpzPPZKE2EDz8M7c+VRmCeUw1Brp4cx/PWm3kI/5A==",
+      "fixedIntegrity": "sha512-Lj5hlfT4zdM5GSG9VxTHslWnwibGBvO6d9Mq/+9zmb1CkTZnib4+uAZUKl1zg+tMHRgY2OGax6hHKZNBtldR1g==",
+      "repair": "https://github.com/microsoft/vscode/pull/346673",
+      "commit": "4452c9b9a9ef4ea5b82c6a2385e7e6b3a8c1402d",
+      "releaseNotes": "https://github.com/microsoft/monaco-editor/blob/main/CHANGELOG.md#0580",
+      "registry": "https://registry.npmjs.org/monaco-editor",
+      "subject": "The actual model.uri object for the temporary editor document at the point of visible repeated-word highlighting, after active interaction. Peer is the original resident editor document URI. Only the resource and associated decoration record are in scope. No claim of a retained entire editor, text buffer or workbench.",
+      "reason": "A service model index, undo and redo, decorations in the active peer, per-editor contributions, and the shared highlight query compete with the static cross-editor decoration index. Detaching a document changes editor state before the outgoing highlighter tries to clear its entry. The upstream patch handles the last editor using that document."
+    }
+  ],
+  "dependencies": []
+}
