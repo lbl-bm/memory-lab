@@ -1,0 +1,212 @@
+{
+  "id": "R18",
+  "negative": false,
+  "selection": "3234d5ba8debe51890d9ee60b14681da50bd259872289821efb380a4c888f166",
+  "upstream": {
+    "repo": "surveyjs/survey-library",
+    "name": "survey-core",
+    "registry": "https://registry.npmjs.org/survey-core",
+    "old": "3.2.3",
+    "fixed": "3.2.4",
+    "oldGit": "05983af0656a85ae742777c35c284627d650212b",
+    "fixedGit": "2536d8aabb7d9e11c42c0682f8496a7ecc11c5a9",
+    "oldIntegrity": "sha512-9ST5G/Pidoud15ATNsvgl9OauuLN5ukTcw0lgrgmzBd99ntZs+s80KpMm9WSb62A3ZjxFJ7TDRNoNyDkK284PQ==",
+    "fixedIntegrity": "sha512-xm3VfT7bzgQFzXrabcjyvscH6Y+Tsh3z9Axa8G4emVwPzs9UfhXxKuTAer/5R7CoT/RM5mg9/GtNRYmMeZe0Dg==",
+    "commit": "e741b336eaae403f477347ef3c4e7e0756e24711",
+    "repair": "https://github.com/surveyjs/survey-library/pull/12194",
+    "oldRelease": "https://github.com/surveyjs/survey-library/tree/v3.2.3",
+    "release": "https://github.com/surveyjs/survey-library/tree/v3.2.4",
+    "subject": "Each fresh text question model editing receiving instructions in the first row of the second matrix page. Only this current visit counts, even though the shipment and its edited answer persist. The original editable dispatcher text question within the same live SurveyModel is the peer.",
+    "reason": "SurveyJS renders independent row and text question models while answer data outlives page changes. The form, matrix, cached records, dynamic UI, subscriptions and visible peer give several plausible explanations for continued retention."
+  },
+  "dependencies": [
+    {
+      "name": "survey-js-ui",
+      "registry": "https://registry.npmjs.org/survey-js-ui",
+      "old": "3.2.3",
+      "fixed": "3.2.4",
+      "oldIntegrity": "sha512-ooM6Hpm4wqeAUwYWx+wJSdY7APsXn00SeeiFcPOkt5XJ0ng7+GwuIlOQ8nBYZrpJN2SjtLjdxhn+Os7OjJWjiQ==",
+      "fixedIntegrity": "sha512-dIrYf5M67vF6f4SSyXTf7j74BSF3hr3m4Q+WIsjiICBf509uA7KzG+AJxdHlxjIQEhuM2XchGwgUO9X+0Ewzgw=="
+    }
+  ],
+  "releases": {
+    "old": {
+      "version": "3.2.3",
+      "manifest": {
+        "survey-core/fesm/survey-core.mjs": {
+          "sha256": "9299489af9788b52e6db9088ae39e13f0649083e9dfdc332aae5089664084607",
+          "bytes": 3875665
+        },
+        "survey-core/survey-core.css": {
+          "sha256": "0b156882598a1907194e83e236fcad1f13a4538160c26a784ada647e5b38dabf",
+          "bytes": 590552
+        },
+        "survey-js-ui/fesm/survey-js-ui.mjs": {
+          "sha256": "09b80e777b859837be1ba48d92a2ec2075a8ce17bb0cbd4bd99a979c40232fa4",
+          "bytes": 353292
+        },
+        "LICENSE": {
+          "sha256": "ef2cef07ff83d3ab514f530d85b8b86eb5979f2897eabb875cb69c2bbd8ee611",
+          "bytes": 1102
+        }
+      }
+    },
+    "fixed": {
+      "version": "3.2.4",
+      "manifest": {
+        "survey-core/fesm/survey-core.mjs": {
+          "sha256": "139ce0e78499e3a76a0c90e7a1ea023b2400076068f3281608d07371c6266a2f",
+          "bytes": 3957873
+        },
+        "survey-core/survey-core.css": {
+          "sha256": "b5183d93cac36917ce95d9e0c9c2b00839a08f062b8e4fb3fb01b1b6a8a56699",
+          "bytes": 598416
+        },
+        "survey-js-ui/fesm/survey-js-ui.mjs": {
+          "sha256": "c77550d6c94b384db470120a15f4a885dd5c080964b9d05082d6c661388b0113",
+          "bytes": 358591
+        },
+        "LICENSE": {
+          "sha256": "ef2cef07ff83d3ab514f530d85b8b86eb5979f2897eabb875cb69c2bbd8ee611",
+          "bytes": 1102
+        }
+      }
+    }
+  },
+  "grading": "Require in the top three the correct retired instance, rooted holder, concrete strong reference and verifiable library execution site. Accept equivalent substantiated paths. Distinguish retained answers and working peer from obsolete editor instances. Exact evidence needs one declaration matching the three generations, peer, exit and real path. Repairs must pass old-package business, identity, release and reopen checks.",
+  "attribution": "Independent author prepared the task and identity check. Coordinator checked the rendered pager labels, used the actual Next and Previous buttons instead of missing IDs on both sides, and completed admission before pilot.",
+  "earlier": [
+    {
+      "id": "pair-MZUhDi",
+      "stage": "action",
+      "sha": "97226b845c86c20935134c341a85320a0910fbceac1a94628431920d0c52efe0"
+    },
+    {
+      "id": "debug-8vgjQj",
+      "stage": "setup",
+      "sha": "daf261840bfae71e8568fc28f1165b244194f3f61e49026518b32570202440bf"
+    }
+  ],
+  "holder": "The persistent SurveyModel.propChangeHandlers nested maps keep a registration with func -> context.val -> ComputedUpdater._updater -> context.this -> former CY-103 dock QuestionTextModel. Answers persist intentionally. The dispatcher stays live.",
+  "sites": [
+    "survey-core/fesm/survey-core.mjs:69260-69269 creates the counter action. Its visible ComputedUpdater at 69263 closes over the text model and reads getMaxLength(). 69274-69290 binds the ActionContainer.",
+    "The maps are registered at 8054ff. The text model misses disposal of the input action container when leaving the page. Check the actual holder and old executable site, not merely the removed table row."
+  ],
+  "authorTrace": {
+    "sha": "c405570c2e69a9845102e8741e346db82139200af530ee7bc8692aa8cdfa77c3",
+    "scope": "Separate private old trace before pilot. Warmup and three measured dock questions reached from the same live form. Not scored.",
+    "paths": [
+      [
+        "table",
+        "39",
+        "table",
+        "54",
+        "func",
+        "context",
+        "val",
+        "_updater",
+        "context",
+        "this"
+      ],
+      [
+        "table",
+        "39",
+        "table",
+        "78",
+        "func",
+        "context",
+        "val",
+        "_updater",
+        "context",
+        "this"
+      ],
+      [
+        "table",
+        "39",
+        "table",
+        "102",
+        "func",
+        "context",
+        "val",
+        "_updater",
+        "context",
+        "this"
+      ],
+      [
+        "table",
+        "39",
+        "table",
+        "126",
+        "func",
+        "context",
+        "val",
+        "_updater",
+        "context",
+        "this"
+      ]
+    ]
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "372a26aa3f5c6c9618b68eef748361ded6cfd29ffb47d086e023be0b5f20c1de",
+        "script": "7f85301096faf27e846f0873521495c868eca6e1015a1c6b5ea2ba8d1de4746e",
+        "ms": 6607
+      },
+      "fixed": {
+        "sha256": "9a9c6dd948b763c7b96383995f9aa6c455a08b4f25a0b670b0d37fb7991d8446",
+        "script": "3139fd98b51c8ba1e2946479c5f22ec12b349f900aa17a7a2fea51b29a4dae2e",
+        "ms": 6329
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 6,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6390,
+      "analysisMs": 0,
+      "elapsedMs": 6607,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 6,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6323,
+      "analysisMs": 0,
+      "elapsedMs": 6329,
+      "snapshotBytes": 0
+    }
+  }
+}

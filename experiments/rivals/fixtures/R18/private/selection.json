@@ -1,0 +1,40 @@
+{
+  "id": "R18",
+  "frozenAt": "2026-12-29T14:38:23.411Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "Register before preparing the host, extracting files to disk or launching Chrome. Use the first admissible pair and preserve every failed preflight.",
+  "search": "Checked earlier studies, benchmarks and rivals through R17. No prior SurveyJS or #12194 exercise found. Reviewed the upstream commit, regression tests, version tags and npm metadata. Read the official four release archives in memory with matching SHA-512. The old readable build has no disposal of the text input action container. The next patch release adds it. No build or UI trial yet.",
+  "scope": "An interactive shipping review in SurveyJS with a persistent editable dispatcher and a paged dynamic matrix. Move to another page, check a shipment, edit the receiving instructions and return. The accepted text for the same shipment must persist across page changes and be shown again on reopening. The resident dispatcher must remain usable. Use only the real published SurveyJS JavaScript UI and core distributions.",
+  "admission": "Windows sandboxed Chrome over loopback. Standard baseline, MemSafe off, no probes. One warmup, three measured cycles, 250 ms settle, two forced collections, 1000 ms follow-up. Require three unique retired subjects, 3 old survivors and 0 fixed, the same active peer and fresh reopen on both versions.",
+  "grading": "Require in the top three the correct retired instance, rooted holder, concrete strong reference and verifiable library execution site. Accept equivalent substantiated paths. Distinguish retained answers and working peer from obsolete editor instances. Exact evidence needs one declaration matching the three generations, peer, exit and real path. Repairs must pass old-package business, identity, release and reopen checks.",
+  "attemptOrder": [
+    {
+      "repo": "surveyjs/survey-library",
+      "name": "survey-core",
+      "registry": "https://registry.npmjs.org/survey-core",
+      "old": "3.2.3",
+      "fixed": "3.2.4",
+      "oldGit": "05983af0656a85ae742777c35c284627d650212b",
+      "fixedGit": "2536d8aabb7d9e11c42c0682f8496a7ecc11c5a9",
+      "oldIntegrity": "sha512-9ST5G/Pidoud15ATNsvgl9OauuLN5ukTcw0lgrgmzBd99ntZs+s80KpMm9WSb62A3ZjxFJ7TDRNoNyDkK284PQ==",
+      "fixedIntegrity": "sha512-xm3VfT7bzgQFzXrabcjyvscH6Y+Tsh3z9Axa8G4emVwPzs9UfhXxKuTAer/5R7CoT/RM5mg9/GtNRYmMeZe0Dg==",
+      "commit": "e741b336eaae403f477347ef3c4e7e0756e24711",
+      "repair": "https://github.com/surveyjs/survey-library/pull/12194",
+      "oldRelease": "https://github.com/surveyjs/survey-library/tree/v3.2.3",
+      "release": "https://github.com/surveyjs/survey-library/tree/v3.2.4",
+      "subject": "Each fresh text question model editing receiving instructions in the first row of the second matrix page. Only this current visit counts, even though the shipment and its edited answer persist. The original editable dispatcher text question within the same live SurveyModel is the peer.",
+      "reason": "SurveyJS renders independent row and text question models while answer data outlives page changes. The form, matrix, cached records, dynamic UI, subscriptions and visible peer give several plausible explanations for continued retention."
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "survey-js-ui",
+      "registry": "https://registry.npmjs.org/survey-js-ui",
+      "old": "3.2.3",
+      "fixed": "3.2.4",
+      "oldIntegrity": "sha512-ooM6Hpm4wqeAUwYWx+wJSdY7APsXn00SeeiFcPOkt5XJ0ng7+GwuIlOQ8nBYZrpJN2SjtLjdxhn+Os7OjJWjiQ==",
+      "fixedIntegrity": "sha512-dIrYf5M67vF6f4SSyXTf7j74BSF3hr3m4Q+WIsjiICBf509uA7KzG+AJxdHlxjIQEhuM2XchGwgUO9X+0Ewzgw=="
+    }
+  ]
+}

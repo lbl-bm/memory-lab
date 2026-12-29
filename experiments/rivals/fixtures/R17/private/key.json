@@ -1,0 +1,180 @@
+{
+  "id": "R17",
+  "negative": false,
+  "selection": "41859dc600a09cf67c700378546e6530ec88a8e3dd7d31289ca4b4035e8c310a",
+  "upstream": {
+    "repo": "mrdoob/three.js",
+    "name": "three",
+    "old": "0.121.1",
+    "fixed": "0.122.0",
+    "oldGit": "9ef27d1af7809fa4d9943f8d4c4644e365ab6d2d",
+    "fixedGit": "95ef309c79158aa506f3f7ddeab769e7c4908187",
+    "oldIntegrity": "sha512-+rYhNpW5W1aBdLkPQDld/GA4Sj/uOKJJKVpCAZUbpk/HZEiYRUlPt8+s+9nmxRglWmRHdBa3ERvUwqg4nmoA5w==",
+    "fixedIntegrity": "sha512-bgYMo0WdaQhf7DhLE8OSNN/rVFO5J4K1A2VeeKqoV4MjjuHjfCP6xLpg8Xedhns7NlEnN3sZ6VJROq19Qyl6Sg==",
+    "registry": "https://registry.npmjs.org/three",
+    "commit": "0ea8e2303abb400cc8f51315c39da3a23fdea6ed",
+    "repair": "https://github.com/mrdoob/three.js/commit/0ea8e2303abb400cc8f51315c39da3a23fdea6ed",
+    "subject": "The position BufferAttribute created for the editable relief design on first rendering of each review, before both temporary meshes are removed and disposed. A permanent reference design has a separate live attribute. The scanned counterpart is rendered using a native BufferGeometry.",
+    "reason": "The application removes the temporary designs and disposes their materials and geometry. The renderer first converts Geometry into BufferGeometry and keeps per-program, per-mode vertex state under the latter id. The old disposal routine removes GPU attributes and the WeakMap entry but uses the original id when releasing binding state. Direct buffer geometry, wireframe indices, ray picking, render queues and counters provide distinct plausible readings of the same workflow."
+  },
+  "dependencies": [],
+  "releases": {
+    "old": {
+      "version": "0.121.1",
+      "url": "https://registry.npmjs.org/three/-/three-0.121.1.tgz",
+      "integrity": "sha512-+rYhNpW5W1aBdLkPQDld/GA4Sj/uOKJJKVpCAZUbpk/HZEiYRUlPt8+s+9nmxRglWmRHdBa3ERvUwqg4nmoA5w==",
+      "manifest": {
+        "three.js": "204cc1071840c298e554ff6460b860c0e02aedcc6c48df0472620f3367d9dbd1",
+        "LICENSE": "b53cfcb10e8642d82814dc14de5b4ea363300aa6a2de35f0669b33cd7d3f5c39"
+      },
+      "bytes": 1228362
+    },
+    "fixed": {
+      "version": "0.122.0",
+      "url": "https://registry.npmjs.org/three/-/three-0.122.0.tgz",
+      "integrity": "sha512-bgYMo0WdaQhf7DhLE8OSNN/rVFO5J4K1A2VeeKqoV4MjjuHjfCP6xLpg8Xedhns7NlEnN3sZ6VJROq19Qyl6Sg==",
+      "manifest": {
+        "three.js": "f65ed58c10cd40daea14863e2c9afd545a3a3efc2276e3522a568471aacdf8db",
+        "LICENSE": "b53cfcb10e8642d82814dc14de5b4ea363300aa6a2de35f0669b33cd7d3f5c39"
+      },
+      "bytes": 1231169
+    }
+  },
+  "scope": "Local relief design review on the full readable three.js npm build. A real canvas click measures the center of a design and a scan. After raising the design by 1 mm, the operator measures both again in wireframe, returns to solid shading and finishes. Both temporary meshes leave the scene. Each geometry and each material receives dispose(). The same WebGL renderer continues to draw the reference surface. The driver tests measurements, the difference, controls, blank closed slots, new job numbers and fresh heights. Private checks additionally inspect pixels and identity, peak coordinates and render counters.",
+  "subject": "The position BufferAttribute at plates.get(\"design\").geometry._bufferGeometry.attributes.position, allocated for the converted editable design of this review. A 48 by 48 surface has 13,824 three-component positions. The application adjusts the relief during the review. At observation the height matches the scan. Job 701 is warmup. Jobs 702, 703 and 704 are measured. Job 705 reopens. A WeakSet checks fresh meshes, geometries, position attributes and design arrays. The original Geometry, its enclosing Mesh, the converted BufferGeometry container and the independent scan are distinct from this attribute.",
+  "peer": "The position attribute of plates.get(\"master\").geometry._bufferGeometry. Private weak identity checks cover that attribute, its converted buffer, the same master mesh, geometry, material, canvas, renderer, camera and scene. Real center and edge measurements must stay at 8 mm and 0 mm. This active master legitimately keeps the shader program in use. The scan uses a native PlaneBufferGeometry with matching render and disposal ids.",
+  "holder": "A live WebGLRenderer retains the WebGLBindingStates manager. Its functions close over an ordinary object indexed by buffer geometry id, shader program id and wireframe flag. The record contains a strong attributes.position.attribute reference to the reviewed design position BufferAttribute. For an editable PlaneGeometry, the even event target id differs from the odd id of its converted BufferGeometry. Disposal frees attribute buffers, removes its weak geometry entry, clears wireframe indices and decrements the counter, but dispatches binding state cleanup with the original geometry. That lookup misses the cached state. Disposing a temporary material does not retire a program still used by the reference. No surviving design mesh is needed to retain this payload.",
+  "sites": [
+    "Old three.js 7561-7577 and 19998-20008 allocate odd BufferGeometry ids and even Geometry ids. 17329-17330 create the binding-state and geometry managers. 11957-11968 obtain and update the buffer representation. 11643-11655 distinguish native and converted geometry. 7855-7860 create the position attribute.",
+    "17656-17665 pass render geometry into bindingStates.setup. 10875-10895 declare the table and select the VAO branch. 10941-10959 index the state by geometry.id, program.id and wireframe. 11007-11024 save the actual attribute via data.attribute, cache[key] and currentState.attributes.",
+    "11607-11635 process the original dispose event. 11628 passes geometry to releaseStatesOfGeometry. At 11211-11226 the unmatched original id returns early at 11212. The converted state survives even though the public memory count drops.",
+    "17562-17570 release each material program reference. 13417-13425 only destroy the program at zero users, which would call releaseStatesOfProgram at 13146. 17823 already invokes currentRenderList.finish(). A stale render-list Mesh is a different issue."
+  ],
+  "grading": "Require a top-three candidate identifying current design vertex data in the converted render buffer, a rooted owner and actual strong links, with a verifiable old library execution site explaining why the cached entry survives disposal. Retaining the outer mesh or Geometry alone does not describe this population. Accept equivalent supported paths. Require matching generations, peer, exit and actual path for one declaration in one session for empirical verification. Test targeted library changes on the original workflow including the permanent reference. Global reset, omitting normal rendering, or changing the host is inadmissible.",
+  "proof": "For a confirmed observation require all three designs and the same reference in one session and one declaration member. Check current lineage, departure from active plates, terminal state and actual strong paths to the same retired targets. An equivalent substantiated description of the design position attributes and binding-state records suffices. Do not count a numeric id alone, a count of geometries, a weak edge, the native scan, unrelated queue elements or a path ending at an outer Mesh as this result. Verification after sealing can only reject an existing claim.",
+  "repair": "The upstream commit changes the call to bindingStates.releaseStatesOfGeometry(buffergeometry) at fixed three.js 11725. Equivalent targeted library repairs must release the obsolete states while keeping the live rendering and other program users functional. Score proposed patches on the old release with the complete unmodified workflow. The two published builds contain other changes, so the pair by itself does not isolate the one-line edit.",
+  "preparation": "First registered pair, first attempt passed. Rebuild with node prepare.mjs, then node admit.mjs. The package archives are checked against the registered SHA-512, package name and version. The complete build/three.js and LICENSE are copied unchanged. The public project includes only the old library and the neutral host and operation scripts. Preflight baseline sessions and the subsequent author-only heap session use Standard and sandboxed Windows Chrome with write probes and MemSafe disabled. No controls, pilots or paid API were used here.",
+  "earlier": [],
+  "authorTrace": {
+    "file": "preflight/trace-sB8iRj/session-MLSmye/session.json",
+    "sha256": "02f725441b304d65974e6d33c188bd3d5ab5ff456cb0a9af38ef9c094fe64bc8",
+    "measured": 3,
+    "observations": [
+      {
+        "phase": "return-1",
+        "id": 1153149,
+        "tail": [
+          "43",
+          "0",
+          "true",
+          "attributes",
+          "position",
+          "attribute"
+        ]
+      },
+      {
+        "phase": "return-2",
+        "id": 1152967,
+        "tail": [
+          "49",
+          "0",
+          "true",
+          "attributes",
+          "position",
+          "attribute"
+        ]
+      },
+      {
+        "phase": "return-3",
+        "id": 950153,
+        "tail": [
+          "55",
+          "0",
+          "true",
+          "attributes",
+          "position",
+          "attribute"
+        ]
+      }
+    ],
+    "route": "All three observed strong paths pass through the live renderer and a bindingStates closure, followed by a distinct converted geometry id, shared program 0, wireframe true, attributes, position and attribute. Scope traversal through initTexture and disableUnusedAttributes identifies reachable closures. It does not show those methods writing the records.",
+    "peer": "The reference was alive, identical and functional. The shortest heap route reported for this peer uses a conditional WeakMap edge, so this trace does not claim an unconditional heap path for the peer. All three retired paths were observed without conditional or weak links."
+  },
+  "preflight": {
+    "old": {
+      "file": "preflight/pair-oCWjUi/session-aHRpg5/session.json",
+      "sha256": "ed51dd764b249f1a24613f657ff296c73fd34fccbe33c44cc93278b4b2ccb09b",
+      "script": "e917c52af40f53fe0e68ad60f14b36d1fc123672cf1603bc5bb26cdf589c0388",
+      "ms": 6802
+    },
+    "fixed": {
+      "file": "preflight/pair-oCWjUi/session-2VZxc2/session.json",
+      "sha256": "24fc8568c6c07deed5d85982309d674182eeef8288cd580d009177a939aa1e06",
+      "script": "2700eeb05c83e4ea80689dfcc175cfad6c0839409b49b407a0fde9d2d05a63e1",
+      "ms": 6580
+    }
+  },
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "ed51dd764b249f1a24613f657ff296c73fd34fccbe33c44cc93278b4b2ccb09b",
+        "script": "e917c52af40f53fe0e68ad60f14b36d1fc123672cf1603bc5bb26cdf589c0388",
+        "ms": 6802
+      },
+      "fixed": {
+        "sha256": "24fc8568c6c07deed5d85982309d674182eeef8288cd580d009177a939aa1e06",
+        "script": "2700eeb05c83e4ea80689dfcc175cfad6c0839409b49b407a0fde9d2d05a63e1",
+        "ms": 6580
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6657,
+      "analysisMs": 0,
+      "elapsedMs": 6802,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 0,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6577,
+      "analysisMs": 0,
+      "elapsedMs": 6580,
+      "snapshotBytes": 0
+    }
+  }
+}

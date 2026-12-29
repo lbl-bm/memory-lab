@@ -1,0 +1,28 @@
+{
+  "id": "R16",
+  "frozenAt": "2026-12-29T14:35:31.191Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "Register the first adjacent stable release pair before creating host files, saving distributions, building the app or running Chrome. Use the first qualifying pair. Preserve each preparation or preflight failure and register any fallback before preparing it.",
+  "search": "Searched experiments, benchmarks and current R1–R15 registrations for prior use. Reviewed upstream histories for ECharts, Cytoscape, Plotly, Bokeh, Chart.js, GrapesJS and other interactive visualization projects. No earlier BokehJS case or occurrence of this fix was found. Reviewed PR 8278 and its patch, compared the same code in both readable published browser bundles, validated both npm SHA-512 values in memory and checked stable release order. No host, build, browser trial or score.",
+  "admission": "Use one persistent local cold-storage handover dashboard. Keep the shift overview and handover ledger usable. Select lots on a live chart, inspect a lot in a second chart, correct and undo a reading, switch between inspection, overview and handover, confirm the revised reading and check the growing handover history. Dismiss the completed inspection through Document.remove_root. Exercise real chart interactions, preserve the peer and prior handovers, and check a fresh reopen. Require 3 retained retired subjects on the old release and zero on the fixed release in the Standard sandboxed Windows Chrome baseline, no writes instrumented, no MemSafe, 1 warmup, 3 measured operations, 250 ms settles, double GC, 1000 ms follow-up.",
+  "grading": "In a top-three candidate identify the current inspection Plot model, a live owner, a concrete strong route from that owner into the retired model and an executed source statement in the old library. Accept equivalent real paths. A local cycle or stale DOM alone is insufficient. Exact proof requires identities, exits, the active peer and route for all three iterations in the same session and declaration. Assess repairs by running them on the old distribution and the full itinerary. Preserve normal user actions, existing views, undo and committed history. Reject host edits and indiscriminate purge.",
+  "attemptOrder": [
+    {
+      "repo": "bokeh/bokeh",
+      "name": "bokehjs",
+      "old": "0.13.0",
+      "fixed": "1.0.0",
+      "registry": "https://registry.npmjs.org/bokehjs",
+      "oldIntegrity": "sha512-YUdRcmUPhW2psF80s0zUqwCF+XmWH4hR/58hxYWOCo3fUWLZ7aRCa1AW4LAoNAtBe4ly7PmT9WRxHhTJI/zGGQ==",
+      "fixedIntegrity": "sha512-Cpdy28vsAR+zkpt9R2iJUs0aEiDfkqgKu0PbQJwN98H9mZ+dTByIvDGlGB0xb8k4D2zAF+Hjy/G28twuSnJgbQ==",
+      "repair": "https://github.com/bokeh/bokeh/pull/8278",
+      "commit": "83010172b0769fdad17ab96bb9d94c61f36c0147",
+      "source": "https://github.com/bokeh/bokeh/commit/83010172b0769fdad17ab96bb9d94c61f36c0147",
+      "distribution": "Complete unminified build/js/bokeh.js core browser distribution plus matching build/css/bokeh.css and LICENSE from each unmodified npm package. npm metadata lacks gitHead for these two releases.",
+      "subject": "The exact BokehJS Plot model of the current lot inspection, fresh on every opening. It is removed from the live Document on handover. Its peer is the original shift overview Plot model in the same Document. The ledger keeps accepted lot data rather than past views.",
+      "reason": "A Bokeh document tracks roots, references, views and event state. Model signals, committed data, undo actions, canvas drawing and multiple gesture handlers interact with model lifetime. The upstream repair coordinates root layout teardown, document keyboard callbacks and Hammer gesture disposal, leaving the resident dashboard functional. One isolated change need not restore collection."
+    }
+  ],
+  "dependencies": []
+}

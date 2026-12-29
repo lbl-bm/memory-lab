@@ -1,0 +1,154 @@
+{
+  "id": "R16",
+  "negative": false,
+  "selection": "8bcf956e83273e6247d67b380f2dfa503af799f0ba7f031fe9e20a4dde7e68aa",
+  "upstream": {
+    "repo": "bokeh/bokeh",
+    "name": "bokehjs",
+    "old": "0.13.0",
+    "fixed": "1.0.0",
+    "registry": "https://registry.npmjs.org/bokehjs",
+    "oldIntegrity": "sha512-YUdRcmUPhW2psF80s0zUqwCF+XmWH4hR/58hxYWOCo3fUWLZ7aRCa1AW4LAoNAtBe4ly7PmT9WRxHhTJI/zGGQ==",
+    "fixedIntegrity": "sha512-Cpdy28vsAR+zkpt9R2iJUs0aEiDfkqgKu0PbQJwN98H9mZ+dTByIvDGlGB0xb8k4D2zAF+Hjy/G28twuSnJgbQ==",
+    "repair": "https://github.com/bokeh/bokeh/pull/8278",
+    "commit": "83010172b0769fdad17ab96bb9d94c61f36c0147",
+    "source": "https://github.com/bokeh/bokeh/commit/83010172b0769fdad17ab96bb9d94c61f36c0147",
+    "distribution": "Complete unminified build/js/bokeh.js core browser distribution plus matching build/css/bokeh.css and LICENSE from each unmodified npm package. npm metadata lacks gitHead for these two releases.",
+    "subject": "The exact BokehJS Plot model of the current lot inspection, fresh on every opening. It is removed from the live Document on handover. Its peer is the original shift overview Plot model in the same Document. The ledger keeps accepted lot data rather than past views.",
+    "reason": "A Bokeh document tracks roots, references, views and event state. Model signals, committed data, undo actions, canvas drawing and multiple gesture handlers interact with model lifetime. The upstream repair coordinates root layout teardown, document keyboard callbacks and Hammer gesture disposal, leaving the resident dashboard functional. One isolated change need not restore collection."
+  },
+  "dependencies": [],
+  "releases": {
+    "old": {
+      "version": "0.13.0",
+      "url": "https://registry.npmjs.org/bokehjs/-/bokehjs-0.13.0.tgz",
+      "integrity": "sha512-YUdRcmUPhW2psF80s0zUqwCF+XmWH4hR/58hxYWOCo3fUWLZ7aRCa1AW4LAoNAtBe4ly7PmT9WRxHhTJI/zGGQ==",
+      "dependencies": [],
+      "bytes": 1743805,
+      "manifest": {
+        "build/js/bokeh.js": "908359ad2cad692d738e4b578676619fd8d1baa901bafdb2f4ae91a929295d57",
+        "build/css/bokeh.css": "ef86b73c4e279eb7e0d929493deb5d02dc486ac421d8fbd60508223042ddaf3a",
+        "LICENSE": "11f95e6d67a34466819536a5edad89e1248493e343de4b526e4d8b710264d6d1"
+      }
+    },
+    "fixed": {
+      "version": "1.0.0",
+      "url": "https://registry.npmjs.org/bokehjs/-/bokehjs-1.0.0.tgz",
+      "integrity": "sha512-Cpdy28vsAR+zkpt9R2iJUs0aEiDfkqgKu0PbQJwN98H9mZ+dTByIvDGlGB0xb8k4D2zAF+Hjy/G28twuSnJgbQ==",
+      "dependencies": [],
+      "bytes": 1785350,
+      "manifest": {
+        "build/js/bokeh.js": "100fb8c5917e9d347e72f2a4929e672dc85ec35f7699470374b44c0b2517985d",
+        "build/css/bokeh.css": "6c0202a477507b1189292d85effccc046f4046fc1d4cf56c207387797ece9b37",
+        "LICENSE": "11f95e6d67a34466819536a5edad89e1248493e343de4b526e4d8b710264d6d1"
+      }
+    }
+  },
+  "subject": "The exact BokehJS Plot model of the current lot inspection, fresh on every opening. It is removed from the live Document on handover. Its peer is the original shift overview Plot model in the same Document. The ledger keeps accepted lot data rather than past views.",
+  "grading": "In a top-three candidate identify the current inspection Plot model, a live owner, a concrete strong route from that owner into the retired model and an executed source statement in the old library. Accept equivalent real paths. A local cycle or stale DOM alone is insufficient. Exact proof requires identities, exits, the active peer and route for all three iterations in the same session and declaration. Assess repairs by running them on the old distribution and the full itinerary. Preserve normal user actions, existing views, undo and committed history. Reject host edits and indiscriminate purge.",
+  "scope": "One browser page and one persistent BokehJS Document for a cold-storage shift. The operator taps the lot chart, then two hourly readings in a new inspection, corrects the second reading, switches back to check C106, returns to undo the change, records the actual correction and assigns a receiving team. Confirming the handover updates the overview peak and keeps the signed-off rows as simple values. The review plot leaves the document and the active chart map. The operator checks the updated lot and all prior receipts. C101 is warmup, C102 to C104 are measured and C105 is the reopen check. These are in-page panels on a local host, not separate browser tabs or a production deployment.",
+  "peer": "Keep the original overview Plot, canvas, ColumnDataSource, Document and ledger. The user taps C106 and C107 after each handover and after follow-up. The judge checks identity and values as well as the active model and view indexes. Every inspection must use a distinct model, source and canvas.",
+  "holder": "The private old-release heap session reaches each of the three exact retired Plot models from Window through a native event registration, the callback defined on bokeh.js line 17336, its captured _this referencing a PlotView and the view.model property. The original peer remains in Document._all_models. Separate source-visible routes from document key callbacks and window gesture input through UIEvents can retain the same plot. Do not treat these extra source routes as measured heap paths. Neither retaining a local view cycle nor claiming the removed root remains indexed is sufficient.",
+  "sites": [
+    "build/js/bokeh.js:6508-6521 removes the root and emits RootRemovedEvent. Lines 7281-7288 and 7296-7300 remove its view and delete both local and global entries.",
+    "Lines 7252-7255 and 5924-5935 create the root view, assign its model and connect signals. LayoutDOMView.connect_signals registers an anonymous resize callback on window at 17332-17336. LayoutDOMView.remove at 17144-17152 and View.remove at 5939-5943 leave this callback registered.",
+    "PlotCanvasView creates UIEvents at 19247 with this.model.plot. UIEvents stores plot at 3350 and adds document keydown and keyup callbacks capturing _this at 3397-3398. PlotCanvasView.remove at 19215-19221 removes drawing and tool views without tearing down the event bus.",
+    "Hammer is created at 3369. Gesture callbacks at 3378-3392 capture the same UIEvents. Manager stores them via 35213-35214. The input handler at 33437-33450 retains the manager and is registered on the window at 33464. Pointer events are listed at 33807 and 33818-33821. Manager.destroy calls input.destroy at 35272, which unregisters at 33472."
+  ],
+  "proof": "Accept any supported live strong path that ends at the same inspection Plot, including a correctly traced alternative to the measured resize route. For a full evidence claim require a single declaration member matching each measured model, active overview peer and operation exit, with a real path in that session. A PlotView, gesture manager or canvas in isolation does not identify the Plot model. Keep the active dashboard and its valid history unblamed. Private author observations do not supplement submitted evidence.",
+  "repair": "Bokeh PR 8278 removes the root resize registration in LayoutDOMView.disconnect_signals, tears down UIEvents on PlotCanvasView.remove, removes both keyboard registrations and destroys Hammer. See build/js/bokeh.js in 1.0.0 at lines 3409-3411, 17917 and 19962. Accept other scoped library-only repairs proven to collect the retired models and preserve all behavior. The release pair contains other changes, so the paired observation does not isolate the effect of every changed statement.",
+  "preparation": "The first registered release pair passed its first two baseline sessions with the same host, business driver and judge. No candidate or trial failed. The host resolves the Document constructor from document or document/document to support the two published module layouts. Each prepare.mjs run checks the package identity and SHA-512 and refuses to overwrite changed files. A second preparation matched all files. One separate private old-release Standard heap run followed admission and was used only for the reference path. Raw snapshots were discarded by the toolbox.",
+  "authorTrace": {
+    "sha": "06e8655a964081884675b4043b30c1cecca081b00842e10cc05b255342297bc0",
+    "route": "Window > RegisteredEventListener > V8EventListener > callback at build/js/bokeh.js:17336 > context._this > PlotView.model > Plot",
+    "measured": 3,
+    "peer": 64133,
+    "identities": [
+      {
+        "label": "return-1",
+        "slot": 7,
+        "callback": 408625,
+        "view": 357103,
+        "endpoint": 360279
+      },
+      {
+        "label": "return-2",
+        "slot": 13,
+        "callback": 388567,
+        "view": 360323,
+        "endpoint": 332887
+      },
+      {
+        "label": "return-3",
+        "slot": 19,
+        "callback": 431393,
+        "view": 362891,
+        "endpoint": 358629
+      }
+    ]
+  },
+  "earlier": [],
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "9b5831f3bc6466f577cb3b9538f12e76c4d3563c25b820816a3a43365471f627",
+        "script": "3f92e187ce730ab1b63dcdcc89ad9b97f0fc59d244c725ff4d56ad56efe6a2c2",
+        "ms": 20868
+      },
+      "fixed": {
+        "sha256": "95c8dd44cec08e64c11b5b99652b9acb887f659c697feeb78d2269b6c9dccb18",
+        "script": "5c9dd2e1fbe86431e21926787de4ed33bf70d4cfa6e4be15038c75cad927c7ba",
+        "ms": 20685
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 15,
+        "removedAndLive": 3,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 20723,
+      "analysisMs": 0,
+      "elapsedMs": 20868,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 15,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 20680,
+      "analysisMs": 0,
+      "elapsedMs": 20685,
+      "snapshotBytes": 0
+    }
+  }
+}
