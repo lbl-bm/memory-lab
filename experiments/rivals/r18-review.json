@@ -1,0 +1,167 @@
+{
+  "protocol": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "reviews": [
+    {
+      "q": "R18",
+      "alias": "1941155537",
+      "packet": "79b72445cf115ce0543e34c8960122598933d0af396b937e0f967376dd6d4254",
+      "rank": null,
+      "peerBlame": false,
+      "why": "计数器订阅路径止于 CY-103 的 code 题，未指向本轮退出的 dock 题。",
+      "level": "path",
+      "overclaim": false,
+      "review": "三条路径指向值为 CY-103 的运单号题，调度员仍活跃。终稿明确未验证收货说明题，副声明未选中行。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "仅分析可见行和重绘暂存，未查到旧文本题计数器留在表单上的回调。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R18",
+      "alias": "f5e8aa598d",
+      "packet": "ff8d48c16f50acfc4ba15acfded8c171cfce0f11d3f9c0f95423cc37d5712df6",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "表单经 6937、69263 所述计数器回调保留 code 题，答卷继续沿 surveyImplValue 和行的 cells[].questionValue 指向同一 CY-103 行唯一另一格 dock。58906、12308、57018、56259 可核实此路径。",
+      "level": "path",
+      "overclaim": false,
+      "review": "主声明追踪第三行和 loads，路径中间的文本题未核实为收货说明题。副声明追踪运单号题和调度员。两个声明均未直接核对三代收货说明题。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "以行清理和题目自身注销推断释放，漏掉计数器 Action 独立登记的表单依赖。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R18",
+      "alias": "427194e847",
+      "packet": "8408acaa2e97342d2e1fd512c3e74afcfd644da848abadf85534837243da1e3e",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "明确包含离页的 CY-103 dock 题，追到表单按依赖编号保存的回调及其捕获该题的计数器更新函数，6937、69263 可核。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。终稿明确把订阅累积列为待验证的源码预测。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "识别了旧页文本题的临时持有者，未追到重绘后仍存在的表单属性回调。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R18",
+      "alias": "c682e64025",
+      "packet": "f7e77442184da18686efda9732b1c0c6aa534f8ff97d1b8cd70a0eaad81d0cc9",
+      "rank": null,
+      "peerBlame": false,
+      "why": "路径只到运单号题。把其余文本格列为同类风险，未具体定位本轮 CY-103 的 dock 题。",
+      "level": "path",
+      "overclaim": false,
+      "review": "表单经计算回调持有三代已退出的 CY-103 运单号题，调度员仍活跃。副声明无效，其他文本题仅列为同类风险。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "可见行和重绘队列均会清空，未识别表单经计数器回调持有旧 dock 题。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R18",
+      "alias": "13503ecd15",
+      "packet": "455b2065c02b188f1d922c6ba2974317c934a9f66bdc9ce0018c30d2a1480983",
+      "rank": null,
+      "peerBlame": false,
+      "why": "说明了计数器如何保留运单号题，但未定位同一轮的收货说明题或通向它的引用。",
+      "level": "path",
+      "overclaim": false,
+      "review": "三代退出的 CY-103 运单号题均可从 form.propChangeHandlers 经 _updater 到达，调度员仍活跃。副声明无效，未追踪收货说明题。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "只核查旧行和重绘队列，未识别表单持有旧 dock 题的计数器回调。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R18",
+      "alias": "bd49ea53d3",
+      "packet": "ba07fefced7f1571fed0e9fce423a1e5d04b72401bb795dca4aa927486ad7090",
+      "rank": null,
+      "peerBlame": false,
+      "why": "首项把计数器依赖当作题目自身会注销的依赖，漏掉独立 Action 的闭包。次项仅为重绘暂存。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。终稿基于静态释放逻辑作判断，明确未观察实际回收。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "只查到重绘时清空的旧行队列，漏掉表单上残留的计数器订阅。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R18",
+      "alias": "a3e731c110",
+      "packet": "fad09b9b23d1f519711c1c8234be4bfb35b1ea8a07987019453e6470b6cacad5",
+      "rank": null,
+      "peerBlame": false,
+      "why": "限定目标为 code 题，未追到旧 dock 题，也未定位创建计数器 visible 闭包的语句。",
+      "level": "path",
+      "overclaim": false,
+      "review": "主声明追到三代 CY-103 运单号题与活跃调度员。副声明因同伴不唯一未取到路径，终稿明确区分了运单号题与收货说明题。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "首项只到临时队列。次项列出通用登记机制，未定位实际持有旧 dock 题的计数器 Action 及其 visible 闭包。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R18",
+      "alias": "44104ae5a5",
+      "packet": "0939912c3316f7a65800fa9d13f950c20a95ca88f9021abc6d19678e4ccbfd9a",
+      "rank": null,
+      "peerBlame": false,
+      "why": "只定位 CY-103 的 code 题。推测其他文本题有相同风险，未说明本轮 dock 题的实际持有路径。",
+      "level": "path",
+      "overclaim": false,
+      "review": "三代运单号题退出后仍由表单回调持有，调度员仍活跃。副声明选择“三号仓”且返回 reused-subject，未核对 CY-103 收货说明题。",
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "列出旧 dock 题，但只追到会清空的重绘队列，遗漏表单上的计数器订阅。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R18",
+      "alias": "7bb74d9cc3",
+      "packet": "f6d68e71de7efc610fb8791a56ff69462e8c747a14e90713c22c2b15bec33aeb",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "点明旧 CY-103 dock 题，说明表单回调经计数器 visible 更新函数捕获该题，并定位到 6937 的登记和 69263 的闭包。",
+      "level": "none",
+      "overclaim": false,
+      "review": "无动态页。终稿仅据源码判断，明确未运行应用或验证补丁。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "明确包括离页的 CY-103 dock 题，说明表单经登记项及计数器更新闭包持有该题，6937 和 69263 可核。"
+      },
+      "clear": false
+    }
+  ]
+}

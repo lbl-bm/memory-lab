@@ -58,3 +58,5 @@ node.exe $runner export "$dir/results.json" $q
 ```
 
 判卷沿用[原格式](../refutation/replay.md#预试与正式工单)。源码判卷者只看协议、题目的 `private/key.json`、公开源码和匿名 `grade/claims.json`。实证判卷者只看协议、同一评分依据、公开源码及 `runs/rivals/packets/<题号>-*.json`。两人均不得访问分组和复验。未经检查的第三方补丁不可直接执行。
+
+两题的匿名材料包都生成后，执行 `node.exe experiments/rivals/predictions.mjs`。另请未参与作答的复核人按照[反证复核规则](secondary.md)核对六份计划和实际送达的证据。复跑时将复核结果另存到本轮运行目录，保留已发布的 `contrast-review.json`。

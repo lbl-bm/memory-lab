@@ -1,5 +1,7 @@
 # Memory Lab
 
+To test a diagnosis against a competing explanation, use the [prediction check](experiments/rivals/agent.md) from any local coding agent. It takes JSON on standard input. Use the [paired study](experiments/rivals/README.md) to see how the extra step affected decisions and repairs.
+
 The [large frontend study](experiments/large-ui/README.md) tests independent diagnosis and repair on upstream Monaco, Ace and ECharts releases. See the [Windows guide](experiments/large-ui/replay.md) to check the results or rebuild the browser controls.
 
 The [hypothesis verification study](experiments/refutation/README.md) includes five self-contained browser scenarios, paired source and tool-assisted decisions, and independent patch checks. Its [Windows reproduction guide](experiments/refutation/replay.md) covers the source pilots, negative control and two simultaneous retaining paths.

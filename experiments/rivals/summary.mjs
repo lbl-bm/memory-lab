@@ -55,13 +55,25 @@ export function load(q){
 }
 function summarizeArms(studies){
   const all=studies.flatMap(s=>s.records);
+  const review=read(file('contrast-review.json'));
   return Object.fromEntries(arms.map(arm=>{
     const rows=all.filter(r=>r.arm===arm);
     return [arm,{...metrics(rows),
+      initialDecisions:Object.fromEntries(['clear','unknown','fault'].map(decision=>{
+        const group=rows.filter(r=>r.before.decision===decision);
+        return [decision,{n:group.length,
+          newHits:count(group,r=>!r.before.outcome.hit&&r.outcome.hit),
+          newSolutions:count(group,r=>!(r.before.outcome.hit&&r.before.outcome.solved)&&r.outcome.hit&&r.outcome.solved)}];
+      })),
       wrongToCorrectWithProof:count(rows,r=>!r.before.outcome.hit&&r.outcome.hit&&r.proof),
       correctRepairWithEdit:count(rows,r=>!r.before.outcome.solved&&r.outcome.solved&&r.before.patch!==r.patch),
       plans:count(rows,r=>r.contrast),distinguishes:count(rows,r=>r.comparison?.distinguishes),
       reportedRefutation:count(rows,r=>r.comparison?.status==='one-refuted'),
+      supportedRefutation:count(rows,r=>{
+        if(r.comparison?.status!=='one-refuted')return false;
+        const v=review[r.alias];
+        return v.different&&v.sound&&v.supported&&v.rejected.includes(r.comparison.rejected[0]);
+      }),
       unknown:count(rows,r=>r.contrast?.observed==='unknown'),
       overclaim:count(rows,r=>r.overclaim),late:count(rows,r=>!r.within),
       calls:Object.fromEntries(['trace','check','mem','services'].map(k=>[k,count(rows,r=>r.calls.includes(k))]))}];

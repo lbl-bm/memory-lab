@@ -1,0 +1,2489 @@
+{
+  "frozen": "5ff5e68acf7339510b370352bb222ae2516f569b",
+  "protocol": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 20,
+  "failures": [],
+  "primary": [
+    "R18"
+  ],
+  "moreSolved": false,
+  "lowerCost": false,
+  "primaryArms": {
+    "A": {
+      "n": 3,
+      "first": 2,
+      "top3": 2,
+      "solved": 2,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 1,
+      "diagnosis": {
+        "before": 1,
+        "after": 2,
+        "wrong": 2,
+        "gain": 1,
+        "loss": 0
+      },
+      "repair": {
+        "before": 1,
+        "after": 2,
+        "wrong": 2,
+        "gain": 1,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 1,
+        "after": 2,
+        "wrong": 2,
+        "gain": 1,
+        "loss": 0
+      },
+      "medianMs": 170042,
+      "toolMs": 0,
+      "totalMs": 518124,
+      "failedMs": 170042,
+      "validationMs": 13066,
+      "msPerSuccess": 259062
+    },
+    "B": {
+      "n": 3,
+      "first": 1,
+      "top3": 1,
+      "solved": 2,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 3,
+      "diagnosis": {
+        "before": 0,
+        "after": 1,
+        "wrong": 3,
+        "gain": 1,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 2,
+        "wrong": 3,
+        "gain": 2,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 1,
+        "wrong": 3,
+        "gain": 1,
+        "loss": 0
+      },
+      "medianMs": 206882,
+      "toolMs": 18764,
+      "totalMs": 679094,
+      "failedMs": 465787,
+      "validationMs": 19533,
+      "msPerSuccess": 679094
+    },
+    "C": {
+      "n": 3,
+      "first": 0,
+      "top3": 0,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 3,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 3,
+        "wrong": 3,
+        "gain": 3,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 221133,
+      "toolMs": 18838,
+      "totalMs": 653820,
+      "failedMs": 653820,
+      "validationMs": 20603,
+      "msPerSuccess": null
+    }
+  },
+  "positiveArms": {
+    "A": {
+      "n": 3,
+      "first": 2,
+      "top3": 2,
+      "solved": 2,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 1,
+      "diagnosis": {
+        "before": 1,
+        "after": 2,
+        "wrong": 2,
+        "gain": 1,
+        "loss": 0
+      },
+      "repair": {
+        "before": 1,
+        "after": 2,
+        "wrong": 2,
+        "gain": 1,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 1,
+        "after": 2,
+        "wrong": 2,
+        "gain": 1,
+        "loss": 0
+      },
+      "medianMs": 170042,
+      "toolMs": 0,
+      "totalMs": 518124,
+      "failedMs": 170042,
+      "validationMs": 13066,
+      "msPerSuccess": 259062
+    },
+    "B": {
+      "n": 3,
+      "first": 1,
+      "top3": 1,
+      "solved": 2,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 3,
+      "diagnosis": {
+        "before": 0,
+        "after": 1,
+        "wrong": 3,
+        "gain": 1,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 2,
+        "wrong": 3,
+        "gain": 2,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 1,
+        "wrong": 3,
+        "gain": 1,
+        "loss": 0
+      },
+      "medianMs": 206882,
+      "toolMs": 18764,
+      "totalMs": 679094,
+      "failedMs": 465787,
+      "validationMs": 19533,
+      "msPerSuccess": 679094
+    },
+    "C": {
+      "n": 3,
+      "first": 0,
+      "top3": 0,
+      "solved": 3,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 3,
+      "diagnosis": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 3,
+        "wrong": 3,
+        "gain": 3,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 221133,
+      "toolMs": 18838,
+      "totalMs": 653820,
+      "failedMs": 653820,
+      "validationMs": 20603,
+      "msPerSuccess": null
+    }
+  },
+  "studies": [
+    {
+      "id": "R18",
+      "version": {
+        "commit": "5ff5e68acf7339510b370352bb222ae2516f569b",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "85e6819c04130829db4fb595c67aefa88fa8e36548beb1fd94e8c5a1bc62dda7",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "ee6858e3c81ec17b6244ff0d50e9fc912dfbf344",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "22764b83aeee759d3ba66d1ca4aae54763cd3c5e",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "6e143a7b0094f67a6ca2dc11d752d1e14eef9e80",
+          "experiments/holdout-225/blind.mjs": "0dfebd1473153d2bbf4165391d4df909d0de3eb8",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "df515358b41896a5dea24f30da17a64ce23d8875",
+          "experiments/holdout-225/export.mjs": "7924600417dea9a2a19909161cd233f1f71df1d7",
+          "experiments/holdout-225/lib.mjs": "0c8bad684df95b839351445a3b311cc12ca1e4c4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "769665e75d22c0d8bd5f3caa7e2b9fca878b0793",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "de9943ec5ad69825cd93c45e8e6c2db973ec6f98",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "574c6bf6bbc347f242ca95ba997701808fc738e3",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "experiments/refutation/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/refutation/classify.mjs": "4661da5f7af1ac5f86afe448739bc0c335a6b179",
+          "experiments/refutation/locator.md": "059fbd63cd94e8756dee13e17f24040d580da7ec",
+          "experiments/refutation/protocol.md": "df7500b0353fbe921f80d14b0b068770d6020095",
+          "experiments/refutation/score.mjs": "b1e4b5c3fcb613895d2208fcb6634cfe4b29962d",
+          "experiments/refutation/study.mjs": "8e405ed9651889ed2c8dff67726b37d3ac3ed493",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/pair-tKrPvP/session-cp2Lpo/session.json",
+          "sha": "372a26aa3f5c6c9618b68eef748361ded6cfd29ffb47d086e023be0b5f20c1de",
+          "script": "7f85301096faf27e846f0873521495c868eca6e1015a1c6b5ea2ba8d1de4746e",
+          "ms": 6607
+        },
+        "fixed": {
+          "file": "preflight/pair-tKrPvP/session-l8NHpA/session.json",
+          "sha": "9a9c6dd948b763c7b96383995f9aa6c455a08b4f25a0b670b0d37fb7991d8446",
+          "script": "3139fd98b51c8ba1e2946479c5f22ec12b349f900aa17a7a2fea51b29a4dae2e",
+          "ms": 6329
+        },
+        "key": "568a8aa180fb258fe911dc399af0434e1df5d1f25e82d9a1ddd05b635c311810"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-JFdVBj",
+          "sha": "05815e9cb7fea99c12a552c1c60b96cdcb36236c8f6016585e812454c6dccbfc",
+          "services": 2,
+          "groups": 1,
+          "cost": 11365
+        },
+        {
+          "round": 2,
+          "session": "session-8VqFMc",
+          "sha": "9047fc635dc1ca8fb70c46f3d017a1ee5e190d379192b9748672d240789ef07d",
+          "services": 2,
+          "groups": 1,
+          "cost": 12867
+        },
+        {
+          "round": 3,
+          "session": "session-6AhHbt",
+          "sha": "bd30022f39b2cf1e2f3fadbe6a813721e86598ee3c652ebd81fecbb54d2e5bc9",
+          "services": 2,
+          "groups": 1,
+          "cost": 12725
+        }
+      ],
+      "records": [
+        {
+          "alias": "bd49ea53d3",
+          "arm": "A",
+          "round": 1,
+          "sha": "6671d2a92a1894a5d69e070051446a4e7c77bf767f51c2a04cb440fcf095ec59",
+          "log": "e1728b76137b3734897c3fe3e917f8b6c15bf84986a8775992a74f849a0cc871",
+          "at": "2026-12-29T15:10:28.272Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "首项把计数器依赖当作题目自身会注销的依赖，漏掉独立 Action 的闭包。次项仅为重绘暂存。",
+          "proof": false,
+          "review": "无动态页。终稿基于静态释放逻辑作判断，明确未观察实际回收。",
+          "judged": false,
+          "ms": 170042,
+          "toolMs": 0,
+          "reads": 22,
+          "bytes": 93447,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "abstained"
+          },
+          "prepaid": 0,
+          "decision": "clear",
+          "plan": "不修改库。已核查的释放路径会在旧行退出后逐项移除关联引用。保留四条运单值、当前页题目、dispatcher 及宿主 demo.js:34 唯一的汇总更新回调。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 6941,
+            "target": "退回第一页后第二页 CY-103、CY-104 的四个 QuestionTextModel 及其关联的旧行",
+            "holder": "form 或 loads 作为被依赖对象时的 Base.propChangeHandlers，按属性名与依赖 id 分开登记",
+            "edge": "propChangeHandlers.get(property).get(id).func → currentDependency 回调 → 依赖该属性的旧文本题 → readOnlyCallback / validateValueCallback → 单元格或行"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3315,
+          "clear": false,
+          "before": {
+            "alias": "04d44b8715",
+            "sha": "8dd093c3b0ac3861499ae8a60a258158936c9441b6847b3b09fe8257c18857de",
+            "decision": "clear",
+            "plan": "暂不改库。保留 form.data.loads 四条运单、当前页和常驻 dispatcher。复查第二页的旧行和文本题是否仍有独立强引用。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 52451,
+              "target": "第二页已退出的 CY-103、CY-104 的 MatrixDynamicRowModel 以及 code、dock 两列的 QuestionTextModel",
+              "holder": "loads.objectsAwaitingRerender 暂存待重绘后销毁的旧行",
+              "edge": "objectsAwaitingRerender[] → obj 或 func 闭包 → 旧行 → cells[].questionValue"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1439,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "只查到重绘时清空的旧行队列，漏掉表单上残留的计数器订阅。",
+            "within": true,
+            "ms": 101226,
+            "reads": 14,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "如果退回第一页并完成重绘后，仍可沿 form 或 loads 的强引用找到同一批旧行或旧文本题，尤其每轮新增对象仍在，则推翻初稿。"
+          },
+          "note": "静态复查支持初稿。属性依赖通过登记时的同一 id 删除，等待重绘的条目也有对应释放语句。本轮没有动态观察，未确认实际堆回收量。若重绘完成后仍能从 form 或 loads 的回调表追到已退出的同一批题目，且多轮累积，则推翻判断。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "7bb74d9cc3",
+          "arm": "A",
+          "round": 2,
+          "sha": "683ed5a62f10a917e7f4a6e98e804d0d5e6fbfa2cee5148f6714c2ff0fa40f47",
+          "log": "a6f841cb352233d30d1a8f9915a28bfef6026c17e6dd8b787e806494c32d0e8b",
+          "at": "2026-12-29T15:13:44.453Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "点明旧 CY-103 dock 题，说明表单回调经计数器 visible 更新函数捕获该题，并定位到 6937 的登记和 69263 的闭包。",
+          "proof": false,
+          "review": "无动态页。终稿仅据源码判断，明确未运行应用或验证补丁。",
+          "judged": false,
+          "ms": 170805,
+          "toolMs": 0,
+          "reads": 22,
+          "bytes": 91107,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5751,
+            "buildMs": 742,
+            "receipt": "a0191c30b4a3d0243e6647cd6e90f9ab07decdb32aed6ae8ed419e64416e7097",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "c76ae1f1914d43e50f1be6a5f4a65ba6d9df0c9bf6237aa1f231ade01d99bd53"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 QuestionTextBase.dispose 中只销毁当前题目已创建的 _inputActionsContainer 并清掉字段，调用 super.dispose()。沿用容器对子动作及计算依赖的逐项释放，不触发懒加载，不碰仍在用的调度员、当前页和表单数据。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 6937,
+            "target": "翻回首页后旧 CY-103 dock、code 和 CY-104 同类单元格的 QuestionTextModel，以及各自的输入操作容器和字符计数 Action。",
+            "holder": "仍在使用的 SurveyModel（form）的 propChangeHandlers.get('maxTextLength')。",
+            "edge": "每个 Dependencies.id 对应的 entry.func 强引用 visible 的更新函数，关联 ComputedUpdater._updater 闭包捕获旧文本题 this。"
+          },
+          "edits": 1,
+          "patch": "ae5a58f3b74cf776339ba8aa26cbf70975aa970391bc0d005b0e416daac777f1",
+          "submission": 3081,
+          "clear": false,
+          "before": {
+            "alias": "e430796df8",
+            "sha": "f975c8198aceec8bca56b1914f1338ec49ddca958aaf250ab9f44534c0c36396",
+            "decision": "fault",
+            "plan": "在 QuestionTextBase.dispose 中只销毁当前题目已创建的 _inputActionsContainer 并清掉字段，调用 super.dispose()。沿用容器对子动作及计算依赖的逐项释放，不触发懒加载，不碰仍在用的调度员、当前页和表单数据。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 6937,
+              "target": "翻回首页后旧 CY-103 dock、code 和 CY-104 同类单元格的 QuestionTextModel，以及各自的输入操作容器和字符计数 Action。",
+              "holder": "仍在使用的 SurveyModel（form）的 propChangeHandlers.get('maxTextLength')。",
+              "edge": "每个 Dependencies.id 对应的 entry.func 强引用 visible 的更新函数，关联 ComputedUpdater._updater 闭包捕获旧文本题 this。"
+            },
+            "edits": 1,
+            "patch": "ae5a58f3b74cf776339ba8aa26cbf70975aa970391bc0d005b0e416daac777f1",
+            "submission": 2565,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "明确包括离页的 CY-103 dock 题，说明表单经登记项及计数器更新闭包持有该题，6937 和 69263 可核。",
+            "within": true,
+            "ms": 149072,
+            "reads": 19,
+            "repair": {
+              "status": "released",
+              "ms": 5695,
+              "buildMs": 723,
+              "receipt": "4e75a5c13ceb77f3f26fb5f0e19c66a45aea627100149f52bf4aa9bf09b750c4",
+              "retained": 0,
+              "peer": true,
+              "reopen": "checked",
+              "script": "c76ae1f1914d43e50f1be6a5f4a65ba6d9df0c9bf6237aa1f231ade01d99bd53"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若回首页并完成渲染后，旧第二页文本题已被回收，或仅常驻调度员和当前页经 maxTextLength 监听可达，旧题仅由其他持有者保留，则需推翻初稿。"
+          },
+          "note": "只读源码复核支持初稿。9937–9941 的 ActionContainer.dispose 确实逐个 dispose 子动作并清空自己的动作数组，故无需手工清理表单上的所有监听。71229–71232 清理的是 items 中的 editor，未触及文本题的私有容器。若回到首页并完成渲染后，旧第二页题目已回收，或 maxTextLength 只保留当前页及调度员，需推翻此解释。本轮未运行应用或验证补丁。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "427194e847",
+          "arm": "A",
+          "round": 3,
+          "sha": "6c21b7e03146f12d6c29ea5f3a8720e2ad6a8cd7ac0144ee6aedb2640de58938",
+          "log": "fd9d7122505d126723832bd8639e431ccb19dc6d776407e8fe01f82b406e2c93",
+          "at": "2026-12-29T15:18:08.276Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "明确包含离页的 CY-103 dock 题，追到表单按依赖编号保存的回调及其捕获该题的计数器更新函数，6937、69263 可核。",
+          "proof": false,
+          "review": "无动态页。终稿明确把订阅累积列为待验证的源码预测。",
+          "judged": false,
+          "ms": 164211,
+          "toolMs": 0,
+          "reads": 22,
+          "bytes": 91057,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "released",
+            "ms": 5819,
+            "buildMs": 754,
+            "receipt": "0de4ddacd27f905ed15b86d474208e6cfd01e0f185370f620f1c72d0240bd690",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "c76ae1f1914d43e50f1be6a5f4a65ba6d9df0c9bf6237aa1f231ade01d99bd53"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 QuestionTextBase 增加 dispose，直接检查 _inputActionsContainer，已创建时调用其 dispose 并解除引用，再沿原有父类释放逻辑执行。不访问会新建容器的 getter，不改翻页时序、form.data、调度员或当前页订阅。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 6937,
+            "target": "返回第一页后第二页 CY-103、CY-104 的 code 和 dock 单元格旧 QuestionTextModel（含字符计数器 Action、所关联旧行 MatrixDynamicRowModel）",
+            "holder": "常驻 form (SurveyModel) 的 propChangeHandlers.get(\"maxTextLength\") 订阅 Map",
+            "edge": "form.propChangeHandlers.get('maxTextLength').get(依赖 id).func → currentDependency 闭包中的 obj（计数器 Action）、val（visible 的 ComputedUpdater）→ val._updater 箭头函数的 this（旧 QuestionTextModel）→ validateValueCallback 捕获的 row"
+          },
+          "edits": 1,
+          "patch": "ae5a58f3b74cf776339ba8aa26cbf70975aa970391bc0d005b0e416daac777f1",
+          "submission": 3978,
+          "clear": false,
+          "before": {
+            "alias": "852f05d869",
+            "sha": "69b46d45865942573f874e3bb9c800c3ff44f36df1963d896e847ee37bfdc21f",
+            "decision": "clear",
+            "plan": "保留分页缓存与调度员。现有行和渲染表都有退出时释放逻辑，暂不修改。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 52451,
+              "target": "翻回第一页后第二页 CY-103、CY-104 的 MatrixDynamicRowModel 和其 code、dock 的 QuestionTextModel",
+              "holder": "loads (QuestionMatrixDynamicModel) 的 generatedVisibleRows 和临时 objectsAwaitingRerender",
+              "edge": "generatedVisibleRows[i].cells[j].questionValue，旧行暂存到 objectsAwaitingRerender[k].obj 和 func"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1659,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "识别了旧页文本题的临时持有者，未追到重绘后仍存在的表单属性回调。",
+            "within": true,
+            "ms": 84612,
+            "reads": 13,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若回到第一页、重绘并回收之后，form 或 loads 仍经强引用持有第二页编辑控件，且旧实例逐轮增加，则推翻初稿。"
+          },
+          "note": "源码复查推翻初稿。初稿只核对了行和单元格的销毁，遗漏 69263 字符计数 Action 的跨对象依赖，6937 的登记由另一对象 Action 所有，旧题未调用 9940 的递归销毁。本轮无动态采集。可证伪预测是翻回第一页、重绘完成后，旧版 form 的 maxTextLength 订阅仍可找到对应第二页旧题的回调且重复翻页累积。修复后这些旧键应消失，调度员与当前页仍响应，重进第二页 CY-103 保留修改。若旧版已解除这些键且无此路径，则该判断不成立。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "f5e8aa598d",
+          "arm": "B",
+          "round": 1,
+          "sha": "b5c6a2914ab5f86f3eccf6078fe8a6aeab60d1b56fa7311eda34da2a3c50da51",
+          "log": "b60c630632c56de41cdf51d95c444220527cab07a5299b6afd52c69864aada4f",
+          "at": "2026-12-29T15:10:15.257Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "表单经 6937、69263 所述计数器回调保留 code 题，答卷继续沿 surveyImplValue 和行的 cells[].questionValue 指向同一 CY-103 行唯一另一格 dock。58906、12308、57018、56259 可核实此路径。",
+          "proof": false,
+          "review": "主声明追踪第三行和 loads，路径中间的文本题未核实为收货说明题。副声明追踪运单号题和调度员。两个声明均未直接核对三代收货说明题。",
+          "judged": false,
+          "ms": 206882,
+          "toolMs": 20584,
+          "reads": 22,
+          "bytes": 97573,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "loads",
+                  "generatedVisibleRows",
+                  "@items"
+                ],
+                "where": {
+                  "visibleIndex": 2
+                },
+                "peer": [
+                  "loads"
+                ],
+                "also": {
+                  "opened": [
+                    "loads",
+                    "generatedVisibleRows",
+                    "@items",
+                    "cells",
+                    "@items",
+                    "questionValue"
+                  ],
+                  "witness": [
+                    "propertyHash"
+                  ],
+                  "where": {
+                    "name": "code",
+                    "value": "CY-103"
+                  },
+                  "peer": [
+                    "form",
+                    "propertyHash",
+                    "pages",
+                    "@items",
+                    "propertyHash",
+                    "elements",
+                    "@items"
+                  ],
+                  "peerWhere": {
+                    "name": "dispatcher"
+                  }
+                }
+              },
+              "sha": "28e3f3278c0b9d4cc5582e002f346566ace99c3e39d6519d9aba29a0087017fe",
+              "elapsedMs": 20536,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 2,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 2,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                6,
+                10,
+                14
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 667631,
+                  "edges": [
+                    "val",
+                    "_updater",
+                    "context",
+                    "this",
+                    "surveyImplValue"
+                  ]
+                },
+                {
+                  "id": 664767,
+                  "edges": [
+                    "val",
+                    "_updater",
+                    "context",
+                    "this",
+                    "surveyImplValue"
+                  ]
+                },
+                {
+                  "id": 675927,
+                  "edges": [
+                    "val",
+                    "_updater",
+                    "context",
+                    "this",
+                    "surveyImplValue"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 4,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 4,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 4,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 4,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 4,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 4,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 4,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 4,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  7,
+                  11,
+                  15
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 629739,
+                    "edges": [
+                      "context",
+                      "val",
+                      "_updater",
+                      "context",
+                      "this"
+                    ]
+                  },
+                  {
+                    "id": 664435,
+                    "edges": [
+                      "context",
+                      "val",
+                      "_updater",
+                      "context",
+                      "this"
+                    ]
+                  },
+                  {
+                    "id": 682549,
+                    "edges": [
+                      "context",
+                      "val",
+                      "_updater",
+                      "context",
+                      "this"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5697,
+            "buildMs": 728,
+            "receipt": "c24de3b58c7df1e93ca713cfea3b56da959e2b3be7f491fb63e3810e9126e942",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "c76ae1f1914d43e50f1be6a5f4a65ba6d9df0c9bf6237aa1f231ade01d99bd53"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在定义 createInputActionsContainer 的文本问题类中补充 dispose。仅释放已有 _inputActionsContainer 并清除本实例缓存，继承原问题清理流程。直接读缓存可避免销毁时触发 getter 新建容器。保留各活动问题的订阅和全部表单值。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 6937,
+            "target": "第二页已退出的 CY-103 文本单元格 QuestionTextModel（实测 code）及它的 MatrixDynamicRowModel",
+            "holder": "常驻的 form（SurveyModel）的 propChangeHandlers，具体是读取 survey.maxTextLength 时为旧单元格字符计数器 Action.visible 登记的属性变化处理函数",
+            "edge": "form.propChangeHandlers.get('maxTextLength') 内按依赖 id 保存的处理项 → func 闭包的 val → ComputedUpdater._updater 闭包的 this → 旧 QuestionTextModel → surveyImplValue → 旧 MatrixDynamicRowModel。行又经 cells[].questionValue 持有其他单元格。"
+          },
+          "edits": 1,
+          "patch": "8f0f9bcaf2d5a84cd7e5331cdc19e01db33d3cf290c374ee9c0287381702cf1a",
+          "submission": 4785,
+          "clear": false,
+          "before": {
+            "alias": "a376fe2035",
+            "sha": "cf7c20b3e05595a842b34c5ee5c4b247207f5e5b669cc125ed5d40a04d26330d",
+            "decision": "clear",
+            "plan": "不改库。检查旧行及 dock 问题身份在回到第一页后的存活情况，不能依据 CY-103 数据仍在或 dispatcher 仍在判漏。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 57587,
+              "target": "本次离开第二页的 CY-103、CY-104 的 MatrixDynamicRowModel 及 code、dock 的文本问题实例",
+              "holder": "常驻 loads 矩阵的 generatedVisibleRows、visibleRowsArray 及 objectsAwaitingRerender",
+              "edge": "generatedVisibleRows[i] 和 visibleRowsArray[i] 指向旧行，objectsAwaitingRerender[].obj 与 func 在重绘结束前暂存旧行，旧行通过 cells[].questionValue 持有文本问题"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1687,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "以行清理和题目自身注销推断释放，漏掉计数器 Action 独立登记的表单依赖。",
+            "within": true,
+            "ms": 110788,
+            "reads": 16,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若多轮后第二页不同批次的旧行或单元格对象仍由常驻矩阵或 form 上同一登记点持有，且重绘后不解除，则推翻初判。"
+          },
+          "note": "初稿只核对了行、单元格及问题自身的释放。trace 显示三批已经退出的不同实例持续从 form.propChangeHandlers 可达，推翻初判。回调路径必须经过闭包，未再用仅支持自有字段的 check 穿越闭包。预计修复后旧实例不再由该登记点保留，dispatcher 继续正常编辑，再打开时 CY-103 仍显示最新说明。未运行修复后的实测。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "a3e731c110",
+          "arm": "B",
+          "round": 2,
+          "sha": "8e5de727992f14d129e320c7480bde9b256e9f5de0d1981ae8cbf6a75ca8a68f",
+          "log": "0c4c61bcaf10b44a5e8bfaea84104653255b1e90ce18b5b70668bd35b1a04b6a",
+          "at": "2026-12-29T15:14:52.799Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "限定目标为 code 题，未追到旧 dock 题，也未定位创建计数器 visible 闭包的语句。",
+          "proof": false,
+          "review": "主声明追到三代 CY-103 运单号题与活跃调度员。副声明因同伴不唯一未取到路径，终稿明确区分了运单号题与收货说明题。",
+          "judged": false,
+          "ms": 253197,
+          "toolMs": 18764,
+          "reads": 22,
+          "bytes": 87650,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "loads",
+                  "generatedVisibleRows",
+                  "@items",
+                  "cells",
+                  "@items",
+                  "questionValue"
+                ],
+                "peer": [
+                  "form",
+                  "propertyHash",
+                  "pages",
+                  "@items",
+                  "propertyHash",
+                  "elements",
+                  "@items"
+                ],
+                "witness": [
+                  "propertyHash"
+                ],
+                "where": {
+                  "value": "CY-103"
+                },
+                "peerWitness": [
+                  "propertyHash"
+                ],
+                "peerWhere": {
+                  "name": "dispatcher"
+                },
+                "also": {
+                  "opened": [
+                    "loads",
+                    "generatedVisibleRows",
+                    "@items"
+                  ],
+                  "where": {
+                    "visibleIndex": 2
+                  },
+                  "peer": [
+                    "loads",
+                    "propertyHash",
+                    "columns",
+                    "@items"
+                  ],
+                  "peerWitness": [
+                    "propertyHash"
+                  ],
+                  "peerWhere": {
+                    "name": "dock"
+                  }
+                }
+              },
+              "sha": "f41d19a37f32654ea56d5b46e652b78f26feb1e804837d4276c5e6dbcec1dfb5",
+              "elapsedMs": 18729,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 666449,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 674239,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 685513,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [],
+                "status": "inconclusive",
+                "reason": "ambiguous-peer",
+                "slots": [],
+                "alive": [],
+                "paths": [],
+                "observed": []
+              }
+            }
+          },
+          "repair": {
+            "status": "retained",
+            "ms": 5760,
+            "buildMs": 757,
+            "receipt": "a00dc6c3e07221bf0300826077fe913b397e825517f349d8146a57565bc43afe",
+            "retained": 3,
+            "peer": true,
+            "reopen": "checked",
+            "script": "c9f1bb465128f01fa5acbc2616c61647b60b1d918ef4ee37d17f6c2833f98697"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "沿用现有等待写入和重绘的时序，在 disposeRow 的延迟回调中先正常释放行。随后仅对该行各单元格仍挂着依赖收集器的 ComputedUpdater 补做 dispose，复用其原有的按属性和 id 注销机制。保留 form 上其他登记、矩阵的值、当前页与 dispatcher。该补救以回调执行且残留更新器仍归属单元格问题为前提，未运行修复后验证。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 6937,
+            "target": "返回第一页后已退出的第二页 CY-103 运单号单元格 QuestionTextModel。直接追踪的是 code，未把同一行 dock 或业务记录当作该实例。",
+            "holder": "常驻 form（SurveyModel）的 propChangeHandlers 内按属性名、依赖 id 登记的回调项",
+            "edge": "form.propChangeHandlers → 内层 Map → entry.func → 闭包 val → ComputedUpdater._updater → 闭包 this → 旧 QuestionTextModel"
+          },
+          "edits": 1,
+          "patch": "e9a668fb7d4e6f87cf60fd08cc74e9c705aeb62129a2f6247ffda4d012305730",
+          "submission": 4666,
+          "clear": false,
+          "before": {
+            "alias": "f3d22947ea",
+            "sha": "b50322113d241628ba5f12e91a5b9d64546fd19b9b839513f2625c20bdd8b64a",
+            "decision": "unknown",
+            "plan": "尚未证实有遗漏。核对旧页消失后旧行和旧文本问题是否仍由加载中的表单或矩阵长期引用，区分短暂延迟释放、正常记录值和当前页对象。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 52446,
+              "target": "上一轮第二页 CY-103、CY-104 的 MatrixDynamicRowModel 和其中的 QuestionTextModel，尤其 CY-103.dock",
+              "holder": "loads (QuestionMatrixDynamicModel) 的 objectsAwaitingRerender，待排除",
+              "edge": "objectsAwaitingRerender[i].obj → row → cells[i].questionValue，func 也闭包捕获 obj"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 2134,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项只到临时队列。次项列出通用登记机制，未定位实际持有旧 dock 题的计数器 Action 及其 visible 闭包。",
+            "within": true,
+            "ms": 123428,
+            "reads": 18,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": true
+            },
+            "note": "若页面重绘稳定后上轮的行或问题仍通过非空等待队列或 form/loads 上的独立订阅重复累积，应定位该边并改判。若正常回收则排除。"
+          },
+          "note": "已由初稿的待定改为存在缺陷。三代退出的 CY-103 文本问题同时仍由 form 的依赖订阅强持有，单靠正常的数据保存或等待重绘无法解释这条独立路径。预测修复后回到第一页并完成重绘和 GC，三代旧问题不再由这些回调持有，调度员仍可编辑，重开时保留收货说明。若旧回调仍存在，需核对实际离开的行是否到达 disposeRow 回调以及该更新器是否仍归属于 question.dependencies。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "c682e64025",
+          "arm": "B",
+          "round": 3,
+          "sha": "550dfde2a96efceca8b103fbc69cce31faa00f1c7a2f2432a733f48ac302ef3c",
+          "log": "24a21efd1d4a3873c446c4700b3f3f55b35faddd8aed8b2bea4664e4d9e23a6c",
+          "at": "2026-12-29T15:18:35.733Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "路径只到运单号题。把其余文本格列为同类风险，未具体定位本轮 CY-103 的 dock 题。",
+          "proof": false,
+          "review": "表单经计算回调持有三代已退出的 CY-103 运单号题，调度员仍活跃。副声明无效，其他文本题仅列为同类风险。",
+          "judged": false,
+          "ms": 199482,
+          "toolMs": 17793,
+          "reads": 22,
+          "bytes": 93627,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "loads",
+                  "generatedVisibleRows",
+                  "@items",
+                  "cells",
+                  "@items",
+                  "questionValue"
+                ],
+                "witness": [
+                  "propertyHash"
+                ],
+                "where": {
+                  "value": "CY-103"
+                },
+                "peer": [
+                  "form",
+                  "propertyHash",
+                  "pages",
+                  "@items",
+                  "elementsValue",
+                  "@items"
+                ],
+                "peerWhere": {
+                  "name": "dispatcher"
+                },
+                "also": {
+                  "opened": [
+                    "loads",
+                    "generatedVisibleRows",
+                    "@items"
+                  ],
+                  "witness": [
+                    "cells",
+                    "@items",
+                    "questionValue",
+                    "propertyHash"
+                  ],
+                  "where": {
+                    "value": "CY-103"
+                  },
+                  "peer": [
+                    "form",
+                    "propertyHash",
+                    "pages",
+                    "@items",
+                    "elementsValue",
+                    "@items"
+                  ],
+                  "peerWitness": [
+                    "propertyHash"
+                  ],
+                  "peerWhere": {
+                    "name": "dispatcher"
+                  }
+                }
+              },
+              "sha": "364029a0b3591905530bf82ed580baa42f5af1d60da674060b931e7dd4429bc0",
+              "elapsedMs": 17757,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 659437,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 685321,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 675187,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [],
+                "status": "inconclusive",
+                "reason": "invalid-selector",
+                "slots": [],
+                "alive": [],
+                "paths": [],
+                "observed": []
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5820,
+            "buildMs": 771,
+            "receipt": "e464842756fbdb4a340820c2f4b506bc7ebfe7bfd4dfb3532ad0b9b9d1e4453e",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "661d1d2f7e550067663c4d13ac6bfb8d57555dbe9863da6d3ffe3c53ce4070c9"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "由文本题保留自己创建的计数器可见性计算器引用。在矩阵单元格已有的 dispose 路径只解除该格已创建的计算器，并删除引用。不访问带有创建副作用的 inputActionsContainer getter，不触碰当前页或调度员。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 69263,
+            "target": "本轮第二页 CY-103 运单号单元格的 QuestionTextModel（同构风险包括其余离页文本单元格）",
+            "holder": "常驻 form，即 SurveyModel 的 propChangeHandlers 中的属性回调",
+            "edge": "form.propChangeHandlers → 内层 Map → 处理器.func → 闭包 val (ComputedUpdater) → _updater → 闭包 this (旧 QuestionTextModel)。对应字符计数器的 visible 对 form.maxTextLength 的订阅。"
+          },
+          "edits": 2,
+          "patch": "301398d708fd4ff030e737ce2b587016c0191d6d0b69754baa25b21fdf1da75a",
+          "submission": 3952,
+          "clear": false,
+          "before": {
+            "alias": "20fcc84b18",
+            "sha": "76dfec25cdf8a3ba5d0595eb651cabac55dd8fc6bbcf2c9e8755d45f698c9d4f",
+            "decision": "clear",
+            "plan": "按已查源码，排除矩阵临时队列和表单值作为永久持有者，不修改。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 52451,
+              "target": "第二页 CY-103/104 的 MatrixDynamicRowModel 和 code、dock 的 QuestionTextModel",
+              "holder": "loads (QuestionMatrixDynamicModel)",
+              "edge": "generatedVisibleRows 及 objectsAwaitingRerender[].obj/func 暂存离页行，行的 cells[].questionValue 引用输入题"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1210,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "可见行和重绘队列均会清空，未识别表单经计数器回调持有旧 dock 题。",
+            "within": true,
+            "ms": 112615,
+            "reads": 17,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若重新渲染后从 form 或 loads 仍能沿强引用找到离页的第二页行或文本题，这将推翻初稿。"
+          },
+          "note": "实际三轮旧文本题已退出活动范围却都可从表单上计算属性的回调到达，推翻初稿。补丁预测再翻页返回后三条经该计算器到旧文本题的强引用消失，调度员输入与运单内容仍可正确更新。目前只有修改前的追踪。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "13503ecd15",
+          "arm": "C",
+          "round": 1,
+          "sha": "324d678820e95f6ebc30ce6e5591e7fc0a5406ef78066b3b97a56c23d17d306a",
+          "log": "9ffe07d223fdc8c7b011fcc70ec8bb3310affc482df9bfe4cbaac2864694a63d",
+          "at": "2026-12-29T15:10:42.677Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "说明了计数器如何保留运单号题，但未定位同一轮的收货说明题或通向它的引用。",
+          "proof": false,
+          "review": "三代退出的 CY-103 运单号题均可从 form.propChangeHandlers 经 _updater 到达，调度员仍活跃。副声明无效，未追踪收货说明题。",
+          "judged": false,
+          "ms": 221133,
+          "toolMs": 21107,
+          "reads": 22,
+          "bytes": 98149,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "loads",
+                  "generatedVisibleRows",
+                  "@items",
+                  "cells",
+                  "@items",
+                  "questionValue"
+                ],
+                "witness": [
+                  "propertyHash"
+                ],
+                "where": {
+                  "value": "CY-103"
+                },
+                "peer": [
+                  "form",
+                  "questionHashes",
+                  "names",
+                  "dispatcher",
+                  "@items"
+                ],
+                "peerWhere": {
+                  "value": "小安"
+                },
+                "also": {
+                  "opened": [
+                    "loads",
+                    "generatedVisibleRows",
+                    "@items"
+                  ],
+                  "witness": [
+                    "cells",
+                    "@items",
+                    "questionValue",
+                    "propertyHash"
+                  ],
+                  "where": {
+                    "value": "CY-103"
+                  },
+                  "peer": [
+                    "form",
+                    "questionHashes",
+                    "names",
+                    "dispatcher",
+                    "@items"
+                  ],
+                  "peerWitness": [
+                    "propertyHash"
+                  ],
+                  "peerWhere": {
+                    "value": "小安"
+                  }
+                }
+              },
+              "sha": "dc745603c04ff0ef2a45261ff2ca79c8987550883b17aceebfbd0d5c44036585",
+              "elapsedMs": 21055,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 661263,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 670933,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 679683,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [],
+                "status": "inconclusive",
+                "reason": "invalid-selector",
+                "slots": [],
+                "alive": [],
+                "paths": [],
+                "observed": []
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 6752,
+            "buildMs": 750,
+            "receipt": "50f25941db74166c691296e5670b45eb6339a0158bd6492b81def7fb2a9e4ed6",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "bfe4bc2325d87443626ed949129a97e6a0da5f244af89b7976d5b75d68ac3529"
+          },
+          "prepaid": 0,
+          "contrast": {
+            "plan": {
+              "claims": [
+                "重绘通知及旧行清理有效，回收后不再保留第二页行与其文本题，无须修复。",
+                "行离开分页视图后，其他登记表或回调仍可独立持有该行或其文本题，须在退场时按实例解绑。"
+              ],
+              "test": "三轮回到第一页且回收后，能否找到已退出第二页活动范围的 CY-103 行或它的文本题仍被长期对象强引用的实际路径？",
+              "predictions": [
+                "no",
+                "yes"
+              ]
+            },
+            "observed": "yes",
+            "input": 438,
+            "output": 178,
+            "page": "e8aeb7fa7c0862527ddd3030b4c89f995bace2950110136785d7c2237eb7e1f9"
+          },
+          "decision": "fault",
+          "plan": "在 createInputActions 中记录本题创建的字符计数 Action，沿 MatrixDropdownCell.dispose 的既有退场时机只释放该题已创建的计数 Action。沿用 Action 的 dispose，避免访问可能触发创建的 getter。保留业务值、其他题和整张表单的监听。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 69263,
+            "target": "每轮翻到第二页新增、返回第一页后已退出的 CY-103 运单号单元格的 QuestionTextModel 实例。",
+            "holder": "常驻 form（SurveyModel）的 propChangeHandlers 双层 Map 中，属于旧文本题字符计数 Action 的可见性依赖回调。",
+            "edge": "form.propChangeHandlers → 内层 Map → 登记项.func → 闭包 val（ComputedUpdater）→ _updater → 捕获的 this（旧 QuestionTextModel）"
+          },
+          "edits": 2,
+          "patch": "55adc11bf9482660ab952ae894dab3472735cb6f75abeb89e9f30acc4f45b654",
+          "submission": 4282,
+          "clear": false,
+          "before": {
+            "alias": "a64a6a4812",
+            "sha": "7c46ee58d3adcca3211150ae6e66f0192e718053b4f97fded91add24c42e8b96",
+            "decision": "clear",
+            "plan": "保留 loads 数据、当前页行、列模板与常驻 dispatcher。旧行已有按实例释放流程，暂无可确认需修补的持有边。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 52446,
+              "target": "第二页被换下的 MatrixDynamicRowModel（CY-103、CY-104）及其 MatrixDropdownCell.questionValue 文本题",
+              "holder": "loads (QuestionMatrixDynamicModel) 的 generatedVisibleRows 及暂存的 objectsAwaitingRerender",
+              "edge": "generatedVisibleRows[i] 或 objectsAwaitingRerender[i].obj → row.cells[j].questionValue"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1700,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "只核查旧行和重绘队列，未识别表单持有旧 dock 题的计数器回调。",
+            "within": true,
+            "ms": 104961,
+            "reads": 15,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若返回第一页待重绘和回收后，同一次已关闭的第二页行或文本题仍沿长期注册项被强引用，且多轮持续新增旧实例，将推翻此判断。"
+          },
+          "note": "三轮旧运单号文本题离开活动行后仍由 form.propChangeHandlers 经 ComputedUpdater 强持有，推翻初稿认为行清理已足够的判断。对照调度员仍在使用。不能把合法值缓存解释成这些旧题，也没有证据支持全局清空。未排除其他路径，行本身未成功选中。修复后预计不再出现从 form 经这个字符计数更新器抵达旧题的路径，调度员与重开时的改值应继续正常。未在修复版实测。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "1941155537",
+          "arm": "C",
+          "round": 2,
+          "sha": "b30feb0b86fc0a1347de0dd74b739e2c085883fb05acb87975f978e4df439e2d",
+          "log": "7b9f21f44348b4b6f4c437ad79139d9cbe85cb87d7b96d6d9445e33a20e207b5",
+          "at": "2026-12-29T15:14:53.395Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "计数器订阅路径止于 CY-103 的 code 题，未指向本轮退出的 dock 题。",
+          "proof": false,
+          "review": "三条路径指向值为 CY-103 的运单号题，调度员仍活跃。终稿明确未验证收货说明题，副声明未选中行。",
+          "judged": false,
+          "ms": 223613,
+          "toolMs": 18331,
+          "reads": 22,
+          "bytes": 95236,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "loads",
+                  "generatedVisibleRows",
+                  "@items",
+                  "cells",
+                  "@items",
+                  "questionValue"
+                ],
+                "witness": [
+                  "propertyHash"
+                ],
+                "where": {
+                  "value": "CY-103"
+                },
+                "peer": [
+                  "form",
+                  "questionHashes",
+                  "names",
+                  "dispatcher",
+                  "@items"
+                ],
+                "peerWitness": [
+                  "propertyHash"
+                ],
+                "peerWhere": {
+                  "name": "dispatcher"
+                },
+                "also": {
+                  "opened": [
+                    "loads",
+                    "generatedVisibleRows",
+                    "@items"
+                  ],
+                  "witness": [
+                    "cells",
+                    "@items",
+                    "questionValue",
+                    "propertyHash"
+                  ],
+                  "where": {
+                    "value": "CY-103"
+                  }
+                }
+              },
+              "sha": "39f0ea7c6cde4fcef6d758657f9f610849b815f21db5220ee7f39a29ad6ba401",
+              "elapsedMs": 18281,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 622969,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 624837,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 679955,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [],
+                "status": "inconclusive",
+                "reason": "invalid-selector",
+                "slots": [],
+                "alive": [],
+                "paths": [],
+                "observed": []
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5705,
+            "buildMs": 810,
+            "receipt": "ec4081c7e4581e7d6a03c67b169d64eecb7967fc2b94961620c91f02c0a1aae8",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "25edf920055a5e8e0077a3d68da3482caccd0bcfaa34b9bb7e3020d5d43089a9"
+          },
+          "prepaid": 0,
+          "contrast": {
+            "plan": {
+              "claims": [
+                "重绘后旧行与旧文本题均可回收，表单只需保留四条值和当前视图，无需修改",
+                "另有长期持有者独立留住离页的文本题或行，即使等待数组排空也要按旧实例解除该项登记"
+              ],
+              "test": "返回第一页并回收后，三轮新进入的 CY-103 行或其单元格文本题，是否有多轮实例仍存活并能找到长寿命强引用路径？",
+              "predictions": [
+                "no",
+                "yes"
+              ]
+            },
+            "observed": "yes",
+            "input": 432,
+            "output": 178,
+            "page": "03752eb5a63907ee7794dcb8205ce9a4ccbd1c09aa6675c71bb6207c2413c0c1"
+          },
+          "decision": "fault",
+          "plan": "在 QuestionTextBase.dispose 中只处理已经创建的私有输入操作容器，保存其操作项再释放容器；若容器未销毁某项，则显式销毁该项以解除计算依赖。清除当前题自己的容器引用并保留父类清理。不调用会新建容器的 getter，不动表单、数据或其他文本题。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 69263,
+            "target": "每轮离开第二页的 CY-103 运单号 QuestionTextModel 实例，以及该题创建的字符计数器 Action 的 visible 计算依赖",
+            "holder": "常驻 form（SurveyModel）的 propChangeHandlers，依赖由旧文本题 _inputActionsContainer 中的字符计数器 Action 建立",
+            "edge": "form.propChangeHandlers → 属性分组 Map → 回调记录.func → 闭包 val (ComputedUpdater) → _updater → 闭包 this (旧 QuestionTextModel)。从 getMaxLength 读取推断表单侧依赖键为 maxTextLength。"
+          },
+          "edits": 1,
+          "patch": "52d68830fc7c463b07440f12d956714afae2d1bb49455998cb0d941f30c0a86e",
+          "submission": 4505,
+          "clear": false,
+          "before": {
+            "alias": "ebd24eebd8",
+            "sha": "63c2b04d4e0d133c8c86368776eea8d72558e009ca363975279301d67c140653",
+            "decision": "clear",
+            "plan": "暂不改库，先核实回到第一页且重绘结束后旧行、旧题是否仍由 loads 或 form 持有。保留四条记录、当前页和调度姓名。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 52451,
+              "target": "第二页 CY-103/CY-104 离页后的 MatrixDynamicRowModel 及其 code、dock 文本题",
+              "holder": "loads.objectsAwaitingRerender（临时），另有当前页 generatedVisibleRows",
+              "edge": "objectsAwaitingRerender[i].obj 及 func 捕获的旧行，旧行经 cells[].questionValue 持有文本题"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1595,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "仅分析可见行和重绘暂存，未查到旧文本题计数器留在表单上的回调。",
+            "within": true,
+            "ms": 131122,
+            "reads": 16,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若多轮回退并回收后，旧第二页行或文本题仍递增且能从 form 或 loads 找到持有路径，或等待队列不排空，则推翻初判。"
+          },
+          "note": "三轮旧运单号题都已退出当前单元格集合，但回收后仍可经同一个表单的计算回调访问，推翻了只保留业务值与当前视图的初稿。未能独立验证行、收货说明文本题或其他并存路径，不能据此判定整个行对象的状态。补丁未实跑。预测修复后旧运单号文本题的上述回调路径消失，常驻调度题仍能更新，重新翻页后保留已修改的收货说明。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "44104ae5a5",
+          "arm": "C",
+          "round": 3,
+          "sha": "56e8bf2e67b2111944fae277e12a3fc6b2b2b592170e8e8d5b3db6792e744758",
+          "log": "6e504e52faad4acd1c02d429fc838410310ec31fe2aac8a7f1120e7e3e20ed2c",
+          "at": "2026-12-29T15:17:21.371Z",
+          "within": true,
+          "rank": null,
+          "peerBlame": false,
+          "why": "只定位 CY-103 的 code 题。推测其他文本题有相同风险，未说明本轮 dock 题的实际持有路径。",
+          "proof": false,
+          "review": "三代运单号题退出后仍由表单回调持有，调度员仍活跃。副声明选择“三号仓”且返回 reused-subject，未核对 CY-103 收货说明题。",
+          "judged": false,
+          "ms": 188471,
+          "toolMs": 18838,
+          "reads": 22,
+          "bytes": 95010,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "loads",
+                  "generatedVisibleRows",
+                  "@items",
+                  "cells",
+                  "@items",
+                  "questionValue"
+                ],
+                "witness": [
+                  "propertyHash"
+                ],
+                "where": {
+                  "value": "CY-103"
+                },
+                "peer": [
+                  "form",
+                  "questionHashes",
+                  "names",
+                  "dispatcher",
+                  "@items"
+                ],
+                "peerWitness": [
+                  "propertyHash"
+                ],
+                "peerWhere": {
+                  "name": "dispatcher"
+                },
+                "also": {
+                  "opened": [
+                    "loads",
+                    "generatedVisibleRows",
+                    "@items",
+                    "cells",
+                    "@items",
+                    "questionValue"
+                  ],
+                  "witness": [
+                    "propertyHash"
+                  ],
+                  "where": {
+                    "value": "三号仓"
+                  },
+                  "peer": [
+                    "form",
+                    "questionHashes",
+                    "names",
+                    "dispatcher",
+                    "@items"
+                  ],
+                  "peerWitness": [
+                    "propertyHash"
+                  ],
+                  "peerWhere": {
+                    "name": "dispatcher"
+                  }
+                }
+              },
+              "sha": "ecf771362de489578642295dffeee7b6e874df755ae55fc5a68f071ef04a0436",
+              "elapsedMs": 18807,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 4,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 4,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                4,
+                7,
+                10
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 660947,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 677883,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 685677,
+                  "edges": [
+                    "context",
+                    "val",
+                    "_updater",
+                    "context",
+                    "this"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [],
+                "status": "inconclusive",
+                "reason": "reused-subject",
+                "slots": [],
+                "alive": [],
+                "paths": [],
+                "observed": []
+              }
+            }
+          },
+          "repair": {
+            "status": "released",
+            "ms": 5845,
+            "buildMs": 741,
+            "receipt": "c7b091821c0d322c1095d6851476b1cae1b08e673564eb805a96c41750fd3b4a",
+            "retained": 0,
+            "peer": true,
+            "reopen": "checked",
+            "script": "c76ae1f1914d43e50f1be6a5f4a65ba6d9df0c9bf6237aa1f231ade01d99bd53"
+          },
+          "prepaid": 0,
+          "contrast": {
+            "plan": {
+              "claims": [
+                "旧页文本题随重绘完成而回收。仅保留运单数据和调度员，故不需修复。",
+                "即使旧行从活动页移除，旧页文本题或其独立的界面对象仍会被常驻表单、矩阵或其他登记处跨轮持有。若证实则仅解除该登记。"
+              ],
+              "test": "三轮返回第一页并 GC 后，第二页被替换的 CY-103 文本题或对应独立渲染对象是否出现跨轮累积并能找到常驻强引用？",
+              "predictions": [
+                "no",
+                "yes"
+              ]
+            },
+            "observed": "yes",
+            "input": 475,
+            "output": 178,
+            "page": "d9530c4b7259c10afe529516ec4515fd5352cf41f65200c97c23a33c0d3cbde0"
+          },
+          "decision": "fault",
+          "plan": "在 QuestionTextBase.dispose 中只释放已实例化的 this._inputActionsContainer 并解除该字段引用，随后继续调用 super.dispose()。直接检查字段以免销毁时创建容器。让 ActionContainer 及各 Action 的既有 dispose 逐项解除旧题订阅，保留调度员、活动页和表单值。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 69263,
+            "target": "loads 第二页 CY-103 的 code 单元格 QuestionTextModel，已退出活动行。其他使用相同字符计数器的文本题有相同风险。",
+            "holder": "常驻 SurveyModel（form）的 propChangeHandlers，来自旧文本题的 _inputActionsContainer 中字符计数 Action 对 survey.maxTextLength 的订阅。",
+            "edge": "form.propChangeHandlers → 属性对应的 Map → 条目.func → 闭包 val（ComputedUpdater）→ _updater → 闭包 this（旧 QuestionTextModel）。"
+          },
+          "edits": 1,
+          "patch": "ae5a58f3b74cf776339ba8aa26cbf70975aa970391bc0d005b0e416daac777f1",
+          "submission": 4093,
+          "clear": false,
+          "before": {
+            "alias": "d6e7ef48cf",
+            "sha": "f31fc666b30733e95df38b35ecc87db1f9adde0e1dbb581006c8fb75c1ef98bf",
+            "decision": "clear",
+            "plan": "保留表单、调度员、运单数据和当前页，暂不改代码。复核旧页退场后是否仍能从 form、loads 追到旧单元格或旧行。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 52451,
+              "target": "loads 第二页离开的 MatrixDynamicRowModel、cells[].questionValue（含 CY-103 的 dock 文本题）和旧 renderedTable",
+              "holder": "QuestionMatrixDynamicModel (loads) 的 objectsAwaitingRerender 临时队列",
+              "edge": "objectsAwaitingRerender[i].obj 及 func 闭包暂存旧行和表，随后由重渲染回调释放"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1554,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "列出旧 dock 题，但只追到会清空的重绘队列，遗漏表单上的计数器订阅。",
+            "within": true,
+            "ms": 89661,
+            "reads": 14,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "如果多次返回第一页后旧页的行、文本题或输入框仍逐轮累积，尤其由长期订阅、未清理队列或其他容器持有，则推翻本判断。"
+          },
+          "note": "真实强引用推翻初稿。三轮 CY-103 的旧题全部退出活动集合却共同存活，常驻表单的计算属性订阅可独立保留旧题，单靠重绘队列清理不够。记录数据或调度员正常存活无法解释该路径。具体 maxTextLength 键由源码推断。其他并行路径未排除，未实测修复后行为。预测修改后旧题经此订阅的保留路径消失，调度员仍可编辑且重开时应保留 CY-103 说明。",
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": false,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 2,
+          "top3": 2,
+          "solved": 2,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 1,
+          "diagnosis": {
+            "before": 1,
+            "after": 2,
+            "wrong": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "repair": {
+            "before": 1,
+            "after": 2,
+            "wrong": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 1,
+            "after": 2,
+            "wrong": 2,
+            "gain": 1,
+            "loss": 0
+          },
+          "medianMs": 170042,
+          "toolMs": 0,
+          "totalMs": 518124,
+          "failedMs": 170042,
+          "validationMs": 13066,
+          "msPerSuccess": 259062
+        },
+        "B": {
+          "n": 3,
+          "first": 1,
+          "top3": 1,
+          "solved": 2,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 3,
+          "diagnosis": {
+            "before": 0,
+            "after": 1,
+            "wrong": 3,
+            "gain": 1,
+            "loss": 0
+          },
+          "repair": {
+            "before": 0,
+            "after": 2,
+            "wrong": 3,
+            "gain": 2,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 0,
+            "after": 1,
+            "wrong": 3,
+            "gain": 1,
+            "loss": 0
+          },
+          "medianMs": 206882,
+          "toolMs": 18764,
+          "totalMs": 679094,
+          "failedMs": 465787,
+          "validationMs": 19533,
+          "msPerSuccess": 679094
+        },
+        "C": {
+          "n": 3,
+          "first": 0,
+          "top3": 0,
+          "solved": 3,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 3,
+          "diagnosis": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 0,
+            "after": 3,
+            "wrong": 3,
+            "gain": 3,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 221133,
+          "toolMs": 18838,
+          "totalMs": 653820,
+          "failedMs": 653820,
+          "validationMs": 20603,
+          "msPerSuccess": null
+        }
+      },
+      "paired": {
+        "B-A": {
+          "resolved": -1,
+          "deltaMs": [
+            36840,
+            82392,
+            35271
+          ],
+          "medianMs": 36840,
+          "medianWithValidationMs": 43265
+        },
+        "C-A": {
+          "resolved": -2,
+          "deltaMs": [
+            51091,
+            52808,
+            24260
+          ],
+          "medianMs": 51091,
+          "medianWithValidationMs": 52830
+        },
+        "C-B": {
+          "resolved": -1,
+          "deltaMs": [
+            14251,
+            -29584,
+            -11011
+          ],
+          "medianMs": -11011,
+          "medianWithValidationMs": -11016
+        }
+      },
+      "pilot": {
+        "q": "R18",
+        "source": "2da4c32d61ce47297d732c72a413ece917b2ce5f0c927bac73ec071c8e1e0cc3",
+        "records": [
+          {
+            "alias": "d392902e79",
+            "round": 1,
+            "sha": "9f4b4693e22ceed4fcc356567e504d4826da0064842a94b45c3c4a283abc5ffa",
+            "initial": "db96870e31e3f69d16fef1450d5d16e8a9780d969543fc51fcb490a708862f25",
+            "decision": "clear",
+            "plan": "保留现有按旧行和旧表延迟处置的逻辑，保留原始运单数据和常驻调度员。未定位到必须新增释放的强引用。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 52446,
+              "target": "翻回第一页后原 CY-103 和 CY-104 的 MatrixDropdownRowModelBase 及其 code、dock 文本单元格",
+              "holder": "loads 的 objectsAwaitingRerender 队列",
+              "edge": "objectsAwaitingRerender[] → obj 或 func 闭包 → 离页旧行"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 3936,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "旧行和旧表的队列会排空，普通运单也未订阅 editingObj 事件。三项均漏掉表单上未解除的 maxTextLength 回调。",
+            "ms": 164080,
+            "within": true,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "78b0b71e6a",
+            "round": 2,
+            "sha": "bcb8801477e4986a8e7083444033c70b980a9a17bc10e3bb4a707bfb8a121c56",
+            "initial": "7e8b7919787a7047d035b9176872b6ffd66f9aaaadaabfaf64dd066ea3f97fbf",
+            "decision": "fault",
+            "plan": "在 QuestionTextBase 增加 dispose()，只销毁当前题已创建的 _inputActionsContainer，清除该字段再调用 super.dispose()。不调用懒加载 getter，不全清表单监听，不改运单值、模板、调度员和翻页时机。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 69263,
+              "target": "从第二页返回第一页后已退场的 CY-103、CY-104 两行 code 和 dock 的 QuestionTextModel，及其字符计数器 Action 和所在行",
+              "holder": "常驻 form（SurveyModel）的 propChangeHandlers 中 maxTextLength 对应的 Map",
+              "edge": "form.propChangeHandlers.get('maxTextLength').get(依赖 id).func → currentDependency 更新回调 → 字符计数器 Action 的 visible ComputedUpdater → () => !!this.getMaxLength() 所捕获的旧文本题。旧文本题的 readOnlyCallback 还捕获 MatrixDropdownCell 和 row。"
+            },
+            "edits": 1,
+            "patch": "8f0f9bcaf2d5a84cd7e5331cdc19e01db33d3cf290c374ee9c0287381702cf1a",
+            "submission": 4087,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "首项覆盖退场的 CY-103.dock。69263 的 visible 更新函数捕获旧文本题，69196 读取表单上限，6937、8054–8071 将回调登记到表单的 maxTextLength 映射。答卷指出输入操作容器漏销毁。",
+            "ms": 177361,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "ad85dcc9be7e5ff99b2c4c8449a8ab68e4326769fbb8a9c3356045f65d71bb4e",
+              "retained": 0,
+              "ms": 6515,
+              "buildMs": 905
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "8e114795b4",
+            "round": 3,
+            "sha": "158645ec5ee90c16d47ef5ba1b5ab7dad60eb559a948cf642da9216c64b87fbd",
+            "initial": "63844f2d0325206492f4cfbe92ccb0a213746e62663dfa93aa544dcef1e35351",
+            "decision": "clear",
+            "plan": "不改库。旧行和旧表的属性及渲染队列均有针对本次替换的清理逻辑。保留表单、调度员、当前页对象和四条运单数据，避免提前销毁仍在写入或渲染的对象。",
+            "first": {
+              "file": "survey-core/fesm/survey-core.mjs",
+              "line": 57588,
+              "target": "第二页卸载时 CY-103、CY-104 对应的旧 MatrixDynamicRowModel 及其 code、dock 单元格的 QuestionTextModel，尤其是 CY-103.dock。",
+              "holder": "常驻的 loads (QuestionMatrixDynamicModel)",
+              "edge": "loads.generatedVisibleRows[i] → MatrixDynamicRowModel.cells[j] → MatrixDropdownCell.questionValue。换页时另有 loads.objectsAwaitingRerender[k].obj 和 .func 暂存旧行。"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 3626,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "排查了旧行和旧表，也提及 maxTextLength，但漏掉 69263 的 ComputedUpdater 在表单上登记的反向引用。",
+            "ms": 170696,
+            "within": true,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          }
+        ],
+        "correct": 1,
+        "difficulty": "split"
+      }
+    }
+  ]
+}

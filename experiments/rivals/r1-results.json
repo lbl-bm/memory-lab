@@ -1,0 +1,4046 @@
+{
+  "frozen": "5ff5e68acf7339510b370352bb222ae2516f569b",
+  "protocol": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+  "budget": {
+    "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+    "chrome": "159.0.8154.113",
+    "node": "24.13.0",
+    "pnpm": "10.15.0",
+    "ossNode": "24.18.0",
+    "npm": "11.16.0",
+    "memlab": "2.0.6",
+    "mode": "Standard",
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "repeats": 3,
+    "seconds": 420,
+    "reads": 22,
+    "bytes": 98304,
+    "submission": 12288
+  },
+  "policy": {
+    "mode": "Standard",
+    "warmup": 1,
+    "cycles": 3,
+    "settleMs": 250,
+    "gcPasses": 2,
+    "followupMs": 1000,
+    "actionMs": 10000,
+    "sessionMs": 120000,
+    "resources": 512,
+    "events": 2048,
+    "identities": 4096,
+    "heapMiB": 256,
+    "memsafe": false
+  },
+  "sessions": 32,
+  "failures": [],
+  "primary": [
+    "R1"
+  ],
+  "moreSolved": false,
+  "lowerCost": false,
+  "primaryArms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 168415,
+      "toolMs": 0,
+      "totalMs": 533859,
+      "failedMs": 533859,
+      "validationMs": 31980,
+      "msPerSuccess": null
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 0,
+      "verified": 3,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 1,
+      "diagnosis": {
+        "before": 2,
+        "after": 3,
+        "wrong": 1,
+        "gain": 1,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 230841,
+      "toolMs": 27716,
+      "totalMs": 695523,
+      "failedMs": 695523,
+      "validationMs": 29844,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 0,
+      "verified": 3,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 1,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 225195,
+      "toolMs": 33097,
+      "totalMs": 719786,
+      "failedMs": 719786,
+      "validationMs": 32680,
+      "msPerSuccess": null
+    }
+  },
+  "positiveArms": {
+    "A": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 0,
+      "verified": 0,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 0,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 168415,
+      "toolMs": 0,
+      "totalMs": 533859,
+      "failedMs": 533859,
+      "validationMs": 31980,
+      "msPerSuccess": null
+    },
+    "B": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 0,
+      "verified": 3,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 1,
+      "diagnosis": {
+        "before": 2,
+        "after": 3,
+        "wrong": 1,
+        "gain": 1,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 230841,
+      "toolMs": 27716,
+      "totalMs": 695523,
+      "failedMs": 695523,
+      "validationMs": 29844,
+      "msPerSuccess": null
+    },
+    "C": {
+      "n": 3,
+      "first": 3,
+      "top3": 3,
+      "solved": 0,
+      "verified": 3,
+      "peerBlame": 0,
+      "misEdits": 0,
+      "abstained": 0,
+      "changedPatch": 1,
+      "diagnosis": {
+        "before": 3,
+        "after": 3,
+        "wrong": 0,
+        "gain": 0,
+        "loss": 0
+      },
+      "repair": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "resolved": {
+        "before": 0,
+        "after": 0,
+        "wrong": 3,
+        "gain": 0,
+        "loss": 0
+      },
+      "medianMs": 225195,
+      "toolMs": 33097,
+      "totalMs": 719786,
+      "failedMs": 719786,
+      "validationMs": 32680,
+      "msPerSuccess": null
+    }
+  },
+  "studies": [
+    {
+      "id": "R1",
+      "version": {
+        "commit": "5ff5e68acf7339510b370352bb222ae2516f569b",
+        "tool": "16037ccd428155e7280329173b9d66b581982145f77b2d40451ceeaa987eea4f",
+        "implementation": "85e6819c04130829db4fb595c67aefa88fa8e36548beb1fd94e8c5a1bc62dda7",
+        "budget": {
+          "base": "e8faf25b488f24ebf3315dd83e9d89aac2cb9979",
+          "chrome": "159.0.8154.113",
+          "node": "24.13.0",
+          "pnpm": "10.15.0",
+          "ossNode": "24.18.0",
+          "npm": "11.16.0",
+          "memlab": "2.0.6",
+          "mode": "Standard",
+          "arms": [
+            "A",
+            "B",
+            "C"
+          ],
+          "repeats": 3,
+          "seconds": 420,
+          "reads": 22,
+          "bytes": 98304,
+          "submission": 12288
+        },
+        "objects": {
+          "experiments/ablation/budget.json": "f12b69f3640435bd0a2d2d2d53a5ebe5eaa75f60",
+          "experiments/ablation/locator.md": "140a3d743653888efef7f6afd208bce42bb8bfed",
+          "experiments/ablation/protocol.md": "4da22f8c4bee0ee64c59ded03877aeb0721cf144",
+          "experiments/ablation/record.mjs": "ee6858e3c81ec17b6244ff0d50e9fc912dfbf344",
+          "experiments/ablation/score.mjs": "718bd2b22849364aa686c1f1e003b818d13b613b",
+          "experiments/ablation/study.mjs": "59bd695603cf92da850575595227d5dbaf262f72",
+          "experiments/agent-blind/materials.mjs": "c6f8328f9d8a5037ac00213eb5dd2bcb86c344d6",
+          "experiments/agent-blind/repair.mjs": "1e042371e5f4edbf4beda4231c238c1b55335fb9",
+          "experiments/agent-blind/score.mjs": "43db6afd2d904dee9caa187a2eb3ea0ced3e7b38",
+          "experiments/agent-blind/study.mjs": "19d0f1fcfed8e60e4031f2f5e87f3e58ed38f566",
+          "experiments/evidence-next/packets.mjs": "22764b83aeee759d3ba66d1ca4aae54763cd3c5e",
+          "experiments/evidence-next/regrade.mjs": "ac45d9b522fd05a67f7de20d3a2f7a90da847863",
+          "experiments/holder-v2/paths.mjs": "67ef2126ddeae464aaeea3ed843653e411a33c69",
+          "experiments/holdout-225/assess.mjs": "6e143a7b0094f67a6ca2dc11d752d1e14eef9e80",
+          "experiments/holdout-225/blind.mjs": "0dfebd1473153d2bbf4165391d4df909d0de3eb8",
+          "experiments/holdout-225/controls.mjs": "e199dd8f0a237a06a5633e656dbe69e1a53d408c",
+          "experiments/holdout-225/desk.mjs": "df515358b41896a5dea24f30da17a64ce23d8875",
+          "experiments/holdout-225/export.mjs": "7924600417dea9a2a19909161cd233f1f71df1d7",
+          "experiments/holdout-225/lib.mjs": "0c8bad684df95b839351445a3b311cc12ca1e4c4",
+          "experiments/holdout-225/run.mjs": "a8f0c16b7ce725a655a768f231f266bf9db1af45",
+          "experiments/holdout-225/score.mjs": "1e6512498aad25b0caabb0eb5a38df544a8606e7",
+          "experiments/holdout-225/stage.mjs": "769665e75d22c0d8bd5f3caa7e2b9fca878b0793",
+          "experiments/joint/binding.mjs": "78e7e7f62ad86d1595f53fc09bdfd121e8d5352c",
+          "experiments/joint/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/joint/locator.md": "06620044cb6f344eaeb542e45c53ac92ba01c968",
+          "experiments/joint/observe.mjs": "7e19c3264be8e39a16043833f8886afdf23207e3",
+          "experiments/joint/protocol.md": "c13d60ac9f43a9362e36f80a29806beaa9fdaabc",
+          "experiments/joint/study.mjs": "f891a157ed6271c4ae192cd2ccf49381fac87b51",
+          "experiments/memlab-route": "3aee16cf5e50500713ad2d52d2ea45b947e0348d",
+          "experiments/operation-identity/audit.mjs": "de9943ec5ad69825cd93c45e8e6c2db973ec6f98",
+          "experiments/operation-identity/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/operation-identity/freeze.mjs": "574c6bf6bbc347f242ca95ba997701808fc738e3",
+          "experiments/operation-identity/locator.md": "033741c8ff05181632b48c74483bc85ae35c46f5",
+          "experiments/operation-identity/observe.mjs": "4a3a750fbe36991a52af912f18ddc9517b182164",
+          "experiments/operation-identity/protocol.md": "a4e0d7db2c7c9681bd88c9a2c11f5557451cc9e1",
+          "experiments/operation-identity/study.mjs": "b351984c9425b15838193eab12dd6a395e232f58",
+          "experiments/oss-three": "f439c1a31795c82fa7976c86e884ddb42cd8a664",
+          "experiments/ownership/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/ownership/locator.md": "81a279fe806ae9ec56e4695b557f8efc2708c3c5",
+          "experiments/ownership/protocol.md": "9bcede6d393abcc4f1c2ede93d9eef9cbe9118ab",
+          "experiments/ownership/study.mjs": "d438005ba7f59e237a227c5c5515ebd557546dfc",
+          "experiments/refutation/budget.json": "2c9c57bc1b512812b8aaf37981dcabd5200698ac",
+          "experiments/refutation/classify.mjs": "4661da5f7af1ac5f86afe448739bc0c335a6b179",
+          "experiments/refutation/locator.md": "059fbd63cd94e8756dee13e17f24040d580da7ec",
+          "experiments/refutation/protocol.md": "df7500b0353fbe921f80d14b0b068770d6020095",
+          "experiments/refutation/score.mjs": "b1e4b5c3fcb613895d2208fcb6634cfe4b29962d",
+          "experiments/refutation/study.mjs": "8e405ed9651889ed2c8dff67726b37d3ac3ed493",
+          "package.json": "fbdf2ee84330324d92b5de9663ccb828ac3ca60b",
+          "pnpm-lock.yaml": "70a601017a50dc162d46f8fd3d98db6185aa9296",
+          "src": "582c6e45ddfdf353a14554df62293962eca05f9e",
+          "toolbox": "2f5bbd9b9d12ca290345800b159e96307268481e",
+          "tools/ownership.mjs": "ebc156dfb4b6bd529f6bf3a7d6313b2d570922d6"
+        }
+      },
+      "controls": {
+        "old": {
+          "file": "preflight/pair-lOdhIT/session-oXAldY/session.json",
+          "sha": "51782f71e3837a8fe31a6d071dbfe28e262780895713b460fdf240cc7a613a4d",
+          "script": "d9a590c14df2800b3e5465e316d5f36914f558cf9ce02f3230077e7858c91a58",
+          "ms": 6586
+        },
+        "fixed": {
+          "file": "preflight/pair-lOdhIT/session-6A2yno/session.json",
+          "sha": "347fff9000c669e2d6880727ee49e7b9ce425c5e928d4f010f789e94fa061e53",
+          "script": "6479577a8bb0408c688d676ceaaae11447f22e0072f85cec6a8d2845c461c882",
+          "ms": 6304
+        },
+        "key": "97ed156cf534ad46c8edbaf3d1bf19de74e69aa191bd0abd2596f88f85a29d94"
+      },
+      "groups": [
+        {
+          "round": 1,
+          "session": "session-K6FJXQ",
+          "sha": "769d82ba082819b103bacbd2254999af7bb3bd08885048476615f70aaa852a02",
+          "services": 2,
+          "groups": 1,
+          "cost": 14369
+        },
+        {
+          "round": 2,
+          "session": "session-bZbJOI",
+          "sha": "56fcb25f089f5dfa951be5ccead3d0dc1a2587f118fe424ab7ed6d7c237fd80f",
+          "services": 2,
+          "groups": 1,
+          "cost": 12925
+        },
+        {
+          "round": 3,
+          "session": "session-wYyGyb",
+          "sha": "f5ad1392c70f9b92e8a1a48d8c73ed891c1f923dfd32340a931e2bbf1f7c84be",
+          "services": 2,
+          "groups": 1,
+          "cost": 13075
+        }
+      ],
+      "records": [
+        {
+          "alias": "2ea7c167c7",
+          "arm": "A",
+          "round": 1,
+          "sha": "46e2f11678d1aa089db93cfd25e1bb7e604ef5a8f5a23a65dc7257ebc4f3dac2",
+          "log": "e3946e1907daed9e444f52480020634bd5f7460b06784264b7341aca13792b54",
+          "at": "2026-12-29T14:58:28.342Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 21368 行登记的滚动条监听独立于舞台的指针监听。关闭后 document 仍经滚动条和舞台持有本轮明细表。",
+          "proof": false,
+          "review": "未收到动态页。终稿将关闭后回调仍受持有列为预测。",
+          "judged": false,
+          "ms": 176227,
+          "toolMs": 0,
+          "reads": 22,
+          "bytes": 76579,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "retained",
+            "ms": 6829,
+            "buildMs": 3714,
+            "receipt": "19c2a59e8a0bbf2dd7fba7cb8878b9eedf78737ad2a056e3843daa8b0a8e8bdd",
+            "retained": 3,
+            "peer": true,
+            "reopen": "checked",
+            "script": "0bc0c4b36da413a40947fbecfd512d8b1ddbaefceb8ad8b9b3e35703459a32ca"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 BaseTable.release 中于 stage 释放前单独释放这张表的两条滚动条。将 ScrollBar.release 中误写的 add 改为 remove，匹配原目标、类型、函数和捕获选项。保留原拖动清理与本班监听。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 21368,
+            "target": "本次 detail 的 hScrollBar、vScrollBar 及其 stage.table 指向的已关 ListTable",
+            "holder": "常驻 document 的 touchmove 监听器表，vglobal 通过浏览器环境代理注册",
+            "edge": "document → touchmove → 各 ScrollBar._handleTouchMove 的词法 this → ScrollBar.stage → Stage.table → detail 表"
+          },
+          "edits": 2,
+          "patch": "83ab5c9d02bd60c109361fb84d210f898cc015c6597576aa641bea9cd9443327",
+          "submission": 3402,
+          "clear": false,
+          "before": {
+            "alias": "faba59b67d",
+            "sha": "57c0043c779f87e4fad0ca1e3f205a90512b6eab5a2313c45970c577768ba6d9",
+            "decision": "fault",
+            "plan": "在 BaseTable.release 中于 stage 释放前单独释放这张表的两条滚动条。将 ScrollBar.release 中误写的 add 改为 remove，匹配原目标、类型、函数和捕获选项。保留原拖动清理与本班监听。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 21368,
+              "target": "本次 detail 的 hScrollBar、vScrollBar 及其 stage.table 指向的已关 ListTable",
+              "holder": "常驻 document 的 touchmove 监听器表，vglobal 通过浏览器环境代理注册",
+              "edge": "document → touchmove → 各 ScrollBar._handleTouchMove 的词法 this → ScrollBar.stage → Stage.table → detail 表"
+            },
+            "edits": 2,
+            "patch": "83ab5c9d02bd60c109361fb84d210f898cc015c6597576aa641bea9cd9443327",
+            "submission": 2545,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 21368 行在 document 登记滚动条回调。表事件管理器未管理该回调，舞台释放后仍可经 stage.table 到达旧明细表。",
+            "within": true,
+            "ms": 126583,
+            "reads": 16,
+            "repair": {
+              "status": "retained",
+              "ms": 6847,
+              "buildMs": 3772,
+              "receipt": "4098bd436f34eeffa3352f7a83e5310e67a09ecb46203a1a0af2cabee145f979",
+              "retained": 3,
+              "peer": true,
+              "reopen": "checked",
+              "script": "0bc0c4b36da413a40947fbecfd512d8b1ddbaefceb8ad8b9b3e35703459a32ca"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若旧版关闭后明细的两个 ScrollBar 均已回收或 document 不再持有对应的 _handleTouchMove，需否定该判断。仅观察到本班表存活不构成异常。"
+          },
+          "note": "封存后仅获准读源码。复核未推翻初稿，58515–16、58664–66、17994–96 证实该挂载路径，7271、7304 未清理滚动条专有回调。预测旧版每关闭一张明细表，document 仍持有其两个滚动条回调。修复后关闭应只移除该表两条，保留 current 交互；若旧版关闭后已无这两个回调则应推翻判断。未运行动态观测及补丁测试。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "acf631fc02",
+          "arm": "A",
+          "round": 2,
+          "sha": "a2f2a97840eeafdf5110d61ffd849436fb5e91e21f0133ea1282932d9bf92268",
+          "log": "ca1049ebd8f3838d20c5c40cb97f7a3a1cfc8d57080a31497ac1e3c0642749bc",
+          "at": "2026-12-29T15:02:34.441Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 24133 行的 graph-ticker 闭包从全局钩子经 ticker.stage.table 到达旧表。第 17181、24208 行均未解除该钩子。",
+          "proof": false,
+          "review": "未收到动态页。终稿明确仅按源码判断 ticker 登记，未实测堆。",
+          "judged": false,
+          "ms": 168415,
+          "toolMs": 0,
+          "reads": 22,
+          "bytes": 70427,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "retained",
+            "ms": 7764,
+            "buildMs": 3717,
+            "receipt": "1e7f01d402de72538dbaf1ef5cb9acf4dd097c04a4c234e293d342d91a1db57c",
+            "retained": 3,
+            "peer": true,
+            "reopen": "checked",
+            "script": "1735680eff5c55d086f0112982c74281eec183cec323dc6302415dba7f494a4c"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "在 DefaultTicker.init 里，环境已存在时直接初始化，不再登记。环境尚未建立时只等待首次就绪，再以同一函数身份 unTap 并初始化。保留其他实例和公共 hooks。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 24133,
+            "target": "本次关闭的 detail ListTable 及其 Stage 和 DefaultTicker（舞台和表格动画各自创建）",
+            "holder": "共享的 application.global（vglobal）.hooks.onSetEnv.taps 中名为 graph-ticker 的登记项",
+            "edge": "taps[i].fn → 箭头函数捕获的 this 即 DefaultTicker → stage → table → 已关闭明细"
+          },
+          "edits": 1,
+          "patch": "8e96f7fa024aaaaebb8cd45c8ad854299e1c51ba5cc15c451bbcbe3df542ace0",
+          "submission": 3137,
+          "clear": false,
+          "before": {
+            "alias": "2b0fe12aa2",
+            "sha": "b4d2fb100dd1b0119309d7b3b3dfbb824671dc98918ac4cd13a921692be7a85f",
+            "decision": "fault",
+            "plan": "在 DefaultTicker.init 里，环境已存在时直接初始化，不再登记。环境尚未建立时只等待首次就绪，再以同一函数身份 unTap 并初始化。保留其他实例和公共 hooks。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 24133,
+              "target": "本次关闭的 detail ListTable 及其 Stage 和 DefaultTicker（舞台和表格动画各自创建）",
+              "holder": "共享的 application.global（vglobal）.hooks.onSetEnv.taps 中名为 graph-ticker 的登记项",
+              "edge": "taps[i].fn → 箭头函数捕获的 this 即 DefaultTicker → stage → table → 已关闭明细"
+            },
+            "edits": 1,
+            "patch": "8e96f7fa024aaaaebb8cd45c8ad854299e1c51ba5cc15c451bbcbe3df542ace0",
+            "submission": 2365,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 16845、70840 行创建的两个 ticker 均在第 24133 行向全局钩子登记闭包。关闭后钩子仍可经 ticker.stage.table 到达旧表。",
+            "within": true,
+            "ms": 137185,
+            "reads": 18,
+            "repair": {
+              "status": "retained",
+              "ms": 6778,
+              "buildMs": 3692,
+              "receipt": "98898697a1b1752edb951d33a6d072d984ebc945d7b8fdaecf6f4291a1a0cef6",
+              "retained": 3,
+              "peer": true,
+              "reopen": "checked",
+              "script": "1735680eff5c55d086f0112982c74281eec183cec323dc6302415dba7f494a4c"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预期关闭后仍可由共享 onSetEnv 的 graph-ticker fn 经过 DefaultTicker.stage.table 到达同一明细，current 为正对照。若同一对象已回收或仅 current 有该路径则需推翻。"
+          },
+          "note": "复核支持初稿。默认 Stage 与 TableAnimationManager 分别创建 ticker，两次登记均经过同一 init，stop 不会解除登记。补丁在已有环境时保留即时初始化，延迟初始化时只移除相应函数。预计关闭后共享 onSetEnv 不再通过这两个 graph-ticker 指向旧 detail，current 应仍能切换前两张工单。仅核对源码，未实测堆或运行补丁。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "f29a4581d0",
+          "arm": "A",
+          "round": 3,
+          "sha": "c516fa828424a55c5531e1e021de3f9731202c328bfe546dd92630eb44f75067",
+          "log": "3bfbacab07ebdd425aef5e6332102b90b436f28bfe5982d4b45c1d3e71e294b2",
+          "at": "2026-12-29T15:06:35.777Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 21368 行登记的回调在关闭后仍由 document 持有，经滚动条和舞台指回旧表。已排除有配对清理的图层映射和窗口回调。",
+          "proof": false,
+          "review": "未收到动态页。终稿明确未实测回收，仅给出解除监听后的预测。",
+          "judged": false,
+          "ms": 157237,
+          "toolMs": 0,
+          "reads": 21,
+          "bytes": 65235,
+          "calls": [],
+          "evidence": {},
+          "repair": {
+            "status": "retained",
+            "ms": 6349,
+            "buildMs": 3607,
+            "receipt": "87df031d46061824a06ace1b5383cdf74c23b75b7d140ed0c710e16c6437a58c",
+            "retained": 3,
+            "peer": true,
+            "reopen": "checked",
+            "script": "0bc0c4b36da413a40947fbecfd512d8b1ddbaefceb8ad8b9b3e35703459a32ca"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "只让本表在 Stage 销毁前显式释放两个 ScrollBar，并修正 ScrollBar.release 对同一实例 touchmove 回调的注销，保留拖拽清理。保留本班表两条监听和其他组件行为。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 21368,
+            "target": "刚关闭的 detail ListTable 以及该表的横、纵 ScrollBar 和 Stage",
+            "holder": "浏览器 document 上经 vglobal 登记的 touchmove 监听器",
+            "edge": "document → touchmove 回调 _handleTouchMove → 词法 this (ScrollBar) → stage → table (detail)"
+          },
+          "edits": 2,
+          "patch": "d74f50ed06010b50ddab0311b09e47d146858e35989667f3f4bf51a0d8305736",
+          "submission": 3342,
+          "clear": false,
+          "before": {
+            "alias": "4f5af0afdd",
+            "sha": "a0c367e306e90dda8be4d8a78827f595ec0043ae9671d7b659d7444df599e987",
+            "decision": "fault",
+            "plan": "只让本表在 Stage 销毁前显式释放两个 ScrollBar，并修正 ScrollBar.release 对同一实例 touchmove 回调的注销，保留拖拽清理。保留本班表两条监听和其他组件行为。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 21368,
+              "target": "刚关闭的 detail ListTable 以及该表的横、纵 ScrollBar 和 Stage",
+              "holder": "浏览器 document 上经 vglobal 登记的 touchmove 监听器",
+              "edge": "document → touchmove 回调 _handleTouchMove → 词法 this (ScrollBar) → stage → table (detail)"
+            },
+            "edits": 2,
+            "patch": "d74f50ed06010b50ddab0311b09e47d146858e35989667f3f4bf51a0d8305736",
+            "submission": 2443,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 21368 行将回调登记至 document。图层释放没有传入 all，回调仍经滚动条的 stage.table 保留旧表。",
+            "within": true,
+            "ms": 126238,
+            "reads": 18,
+            "repair": {
+              "status": "retained",
+              "ms": 6489,
+              "buildMs": 3560,
+              "receipt": "a88acd618c0bc4bd539a7bd32e42d82a8674ae6b4a49a6f93277973a2a63df9d",
+              "retained": 3,
+              "peer": true,
+              "reopen": "checked",
+              "script": "0bc0c4b36da413a40947fbecfd512d8b1ddbaefceb8ad8b9b3e35703459a32ca"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭后旧 detail 的两条滚动条均可回收，或只存在 current 的 touchmove 回调且旧表仍由另一处独立持有，应重查首选。"
+          },
+          "note": "按本轮权限仅复核源码。9934、17994-95、48181、58665-66 支持两条 ScrollBar 都会绑定监听的判断。10168 已按实例删除 layerMap 键，而 21502 未注销 touchmove 且正常释放不递归到滚动条。预测修复后关闭时本次两条回调会从 document 移除，current 的回调保留。如旧表仍被独立路径持续持有，应继续定位。未实测回收。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "d01a274e6e",
+          "arm": "B",
+          "round": 1,
+          "sha": "b0c814b5cc2e9fe58aee35b8d842376db760e0dddb23683ee54ccc14639038ce",
+          "log": "2768d296b6a65fe08691b06f50cc5c9793e63b15b16ef2768364bb90c23e2f54",
+          "at": "2026-12-29T14:59:09.693Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 21368 行的监听捕获本轮滚动条，经舞台指向旧表。答卷查明图层未递归释放且第 21502 行未解绑。",
+          "proof": true,
+          "review": "副声明的三张明细表 556765、545487、598031 退出后仍存活，current 保持活跃。终稿描述了文档监听器经 ScrollBar.stage.table 到达各表的路径，也注明堆未给出事件名。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 1
+          },
+          "ms": 230841,
+          "toolMs": 33481,
+          "reads": 21,
+          "bytes": 77515,
+          "calls": [
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "reports",
+                  "@get:detail",
+                  "scenegraph",
+                  "component",
+                  "vScrollBar"
+                ],
+                "peer": [
+                  "reports",
+                  "@get:current",
+                  "scenegraph",
+                  "component",
+                  "vScrollBar"
+                ],
+                "also": {
+                  "opened": [
+                    "reports",
+                    "@get:detail"
+                  ],
+                  "peer": [
+                    "reports",
+                    "@get:current"
+                  ]
+                },
+                "link": [
+                  "stage",
+                  "table"
+                ]
+              },
+              "sha": "d07f4117d67c427a7b0a457fd88ae5fb349f955aded4bf8c346761278d8f0fc6",
+              "elapsedMs": 24115,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 598113,
+                  "edges": [
+                    "1",
+                    "context",
+                    "listener",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 655555,
+                  "edges": [
+                    "1",
+                    "context",
+                    "listener",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 644481,
+                  "edges": [
+                    "1",
+                    "context",
+                    "listener",
+                    "context",
+                    "this"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 556765,
+                    "edges": [
+                      "listener",
+                      "context",
+                      "this",
+                      "stage",
+                      "table"
+                    ]
+                  },
+                  {
+                    "id": 545487,
+                    "edges": [
+                      "listener",
+                      "context",
+                      "this",
+                      "stage",
+                      "table"
+                    ]
+                  },
+                  {
+                    "id": 598031,
+                    "edges": [
+                      "listener",
+                      "context",
+                      "this",
+                      "stage",
+                      "table"
+                    ]
+                  }
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "reports",
+                  "@get:detail",
+                  "scenegraph",
+                  "component",
+                  "hScrollBar"
+                ],
+                "peer": [
+                  "reports",
+                  "@get:current",
+                  "scenegraph",
+                  "component",
+                  "hScrollBar"
+                ],
+                "also": {
+                  "opened": [
+                    "reports",
+                    "@get:detail"
+                  ],
+                  "peer": [
+                    "reports",
+                    "@get:current"
+                  ]
+                },
+                "link": [
+                  "stage",
+                  "table"
+                ],
+                "paths": [
+                  [
+                    "reports",
+                    "@values"
+                  ],
+                  [
+                    "reports",
+                    "@values",
+                    "scenegraph",
+                    "component",
+                    "hScrollBar"
+                  ],
+                  [
+                    "reports",
+                    "@values",
+                    "scenegraph",
+                    "component",
+                    "hScrollBar",
+                    "stage",
+                    "table"
+                  ],
+                  [
+                    "reports",
+                    "@get:current"
+                  ],
+                  [
+                    "reports",
+                    "@get:current",
+                    "scenegraph",
+                    "component",
+                    "hScrollBar"
+                  ]
+                ]
+              },
+              "sha": "c2d52c4cabc756fb12de84e3cb7c7ea0a13783c3c03bbf39a6c7012abc58ada1",
+              "checkMs": 11,
+              "elapsedMs": 9284,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                "cycle",
+                null,
+                null
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  "cycle",
+                  null,
+                  null
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "retained",
+            "ms": 6414,
+            "buildMs": 3602,
+            "receipt": "bfab7fb95157ad7cd0e2e25b06772ead223aa01b2b926c616e2b45e2af6793ce",
+            "retained": 3,
+            "peer": true,
+            "reopen": "checked",
+            "script": "0bc0c4b36da413a40947fbecfd512d8b1ddbaefceb8ad8b9b3e35703459a32ca"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "BaseTable.release 在 stage 释放前显式释放本表两个滚动条。将 ScrollBar.release 的 touchmove 登记改为以同一回调和 capture 移除，保留拖动清理和常驻表监听。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 21502,
+            "target": "每次关闭的 detail ListTableAll、其 Stage 与 hScrollBar、vScrollBar 两个 ScrollBar",
+            "holder": "浏览器 document 的 touchmove 监听器列表（vglobal 经浏览器适配转发）",
+            "edge": "document → touchmove 回调 _handleTouchMove → 闭包 this（每个明细 ScrollBar）→ stage → table（已 release 的明细表）"
+          },
+          "edits": 2,
+          "patch": "b8467f35636110d01f403d7de48abe84896c71ac5ff4d0705861c86e7143e6ca",
+          "submission": 4995,
+          "clear": false,
+          "before": {
+            "alias": "a9c2f4eb62",
+            "sha": "7cb0b668a22a594ad0f00ad4bab75c899ddd77c7ff8cb57ff075014d6738db9d",
+            "decision": "fault",
+            "plan": "BaseTable.release 在 stage 释放前显式释放本表两个滚动条。将 ScrollBar.release 的 touchmove 登记改为以同一回调和 capture 移除，保留拖动清理和常驻表监听。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 21502,
+              "target": "每次关闭的 detail ListTableAll、其 Stage 与 hScrollBar、vScrollBar 两个 ScrollBar",
+              "holder": "浏览器 document 的 touchmove 监听器列表（vglobal 经浏览器适配转发）",
+              "edge": "document → touchmove 回调 _handleTouchMove → 闭包 this（每个明细 ScrollBar）→ stage → table（已 release 的明细表）"
+            },
+            "edits": 2,
+            "patch": "b8467f35636110d01f403d7de48abe84896c71ac5ff4d0705861c86e7143e6ca",
+            "submission": 2663,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 21368 行登记的回调经滚动条和舞台持有本轮明细表。答卷区分了关闭时未递归释放和第 21502 行再次登记。",
+            "within": true,
+            "ms": 139221,
+            "reads": 17,
+            "repair": {
+              "status": "retained",
+              "ms": 6314,
+              "buildMs": 3621,
+              "receipt": "4674c910a60561414b775a1a87f695f3ad42380180f56cecfc8eba17cc93c435",
+              "retained": 3,
+              "peer": true,
+              "reopen": "checked",
+              "script": "0bc0c4b36da413a40947fbecfd512d8b1ddbaefceb8ad8b9b3e35703459a32ca"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭后 document 不再持有旧明细的滚动条回调、两根滚动条及旧表均可回收，只剩 current，或持有者来自其他独立路径，则需修改判断。"
+          },
+          "note": "复查支持初稿。三个已退出的明细表仍由文档事件监听经滚动条持有。对照表正常，活动 Map 不含旧表。修复后预测旧滚动条到文档监听的路径消失，旧表可回收，常驻表与重新打开行为保持不变。本次工具只核验了旧库。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "351ba3f3d8",
+          "arm": "B",
+          "round": 2,
+          "sha": "76188006313aa9bb5e5b2e165d3bc2bfa32233d20cc9a6626a62fb4076adff1b",
+          "log": "64ce7d54914d575d2a757f6c93cfc27e534487d60b67cd49108a2960eb848275",
+          "at": "2026-12-29T15:02:59.470Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 21368 行及第 630 至 634 行已定位 document 经包装回调、滚动条和舞台持有旧表。遗漏图层默认不递归释放，不能认定第 21502 行已执行。",
+          "proof": true,
+          "review": "主声明的三张明细表退出后仍存活，current 保持活跃。终稿准确列出文档监听器经 ScrollBar.stage.table 持有的表 540353、556637、581531，另注明未观察到全局 ticker 闭包。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 238300,
+          "toolMs": 27716,
+          "reads": 22,
+          "bytes": 92661,
+          "calls": [
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "reports",
+                  "@get:detail"
+                ],
+                "peer": [
+                  "reports",
+                  "@get:current"
+                ],
+                "also": {
+                  "opened": [
+                    "reports",
+                    "@get:detail",
+                    "scenegraph",
+                    "component",
+                    "vScrollBar"
+                  ],
+                  "peer": [
+                    "reports",
+                    "@get:current",
+                    "scenegraph",
+                    "component",
+                    "vScrollBar"
+                  ]
+                },
+                "link": [
+                  "scenegraph",
+                  "component",
+                  "vScrollBar"
+                ]
+              },
+              "sha": "7034ef7f169d259c381a6695cd8533666b8494fec47fe4aea1f3d95832db68e9",
+              "elapsedMs": 20340,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 540353,
+                  "edges": [
+                    "listener",
+                    "context",
+                    "this",
+                    "stage",
+                    "table"
+                  ]
+                },
+                {
+                  "id": 556637,
+                  "edges": [
+                    "listener",
+                    "context",
+                    "this",
+                    "stage",
+                    "table"
+                  ]
+                },
+                {
+                  "id": 581531,
+                  "edges": [
+                    "listener",
+                    "context",
+                    "this",
+                    "stage",
+                    "table"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 550789,
+                    "edges": [
+                      "1",
+                      "context",
+                      "listener",
+                      "context",
+                      "this"
+                    ]
+                  },
+                  {
+                    "id": 556633,
+                    "edges": [
+                      "1",
+                      "context",
+                      "listener",
+                      "context",
+                      "this"
+                    ]
+                  },
+                  {
+                    "id": 654757,
+                    "edges": [
+                      "1",
+                      "context",
+                      "listener",
+                      "context",
+                      "this"
+                    ]
+                  }
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "reports",
+                  "@get:detail",
+                  "animationManager",
+                  "ticker"
+                ],
+                "peer": [
+                  "reports",
+                  "@get:current",
+                  "animationManager",
+                  "ticker"
+                ],
+                "also": {
+                  "opened": [
+                    "reports",
+                    "@get:detail",
+                    "scenegraph",
+                    "stage",
+                    "_ticker"
+                  ],
+                  "peer": [
+                    "reports",
+                    "@get:current",
+                    "scenegraph",
+                    "stage",
+                    "_ticker"
+                  ]
+                },
+                "link": [
+                  "stage",
+                  "_ticker"
+                ],
+                "paths": [
+                  [
+                    "reports",
+                    "@values",
+                    "animationManager",
+                    "ticker"
+                  ],
+                  [
+                    "reports",
+                    "@values",
+                    "scenegraph",
+                    "stage",
+                    "_ticker"
+                  ],
+                  [
+                    "reports",
+                    "@values",
+                    "scenegraph",
+                    "stage",
+                    "table",
+                    "animationManager",
+                    "ticker"
+                  ]
+                ]
+              },
+              "sha": "53a418b798360040b10f585eb09506763a827c9a34cd158f432b00a975ee0a2c",
+              "checkMs": 5,
+              "elapsedMs": 7307,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                "cycle"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  "cycle"
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "retained",
+            "ms": 6375,
+            "buildMs": 3566,
+            "receipt": "1c2c4918bef908df8365de2c706d36ad4377c685352cef44ca5af66b0797beb4",
+            "retained": 3,
+            "peer": true,
+            "reopen": "checked",
+            "script": "d4fe3d745fac5af9aed5c6e04b22cf19b2bd77e2eeb44bc9feb7a191b7037267"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "为两类自有 ticker 保留注册回调身份，release 时按实例 unTap。Stage 只释放自己创建且仍绑定自己的 ticker，表另释放自己的动画 ticker。仅将 ScrollBar.release 的 touchmove 登记改为移除，保留 current 及外部传入的 ticker。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 21502,
+            "target": "本轮已关闭的 detail ListTableAll 及其两条 ScrollBar",
+            "holder": "浏览器 HTMLDocument 的 touchmove 监听器，以及 vglobal._listenerMap 中的原回调和包装回调",
+            "edge": "document → RegisteredEventListener → wrappedListener → 闭包 listener (_handleTouchMove) → this (ScrollBar) → .stage → .table → detail ListTableAll"
+          },
+          "edits": 6,
+          "patch": "be1c0c9fa80eac57cd08266eb124381de53ef6ab298e1cfa92ae143c07d19e80",
+          "submission": 6015,
+          "clear": false,
+          "before": {
+            "alias": "3ebd91865d",
+            "sha": "0301b9ec9e58fb7aeff7481023d878c4b071f4e8ac67087054b23da06e5f7153",
+            "decision": "fault",
+            "plan": "为两类自有 ticker 保留注册回调身份，release 时按实例 unTap。Stage 只释放自己创建且仍绑定自己的 ticker，表另释放自己的动画 ticker。仅将 ScrollBar.release 的 touchmove 登记改为移除，保留 current 及外部传入的 ticker。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 24133,
+              "target": "本次关闭的 detail ListTable、Stage 及两个 DefaultTicker",
+              "holder": "application.global.hooks.onSetEnv.taps 里的 graph-ticker 项",
+              "edge": "taps[i].fn → 闭包 this (DefaultTicker) → .stage → .table → detail ListTable"
+            },
+            "edits": 6,
+            "patch": "be1c0c9fa80eac57cd08266eb124381de53ef6ab298e1cfa92ae143c07d19e80",
+            "submission": 4347,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 24133 行向全局钩子登记两个 ticker 的回调。移除时间线及 tick 监听未解除这条经 stage.table 到旧表的引用。",
+            "within": true,
+            "ms": 158502,
+            "reads": 18,
+            "repair": {
+              "status": "retained",
+              "ms": 6346,
+              "buildMs": 3591,
+              "receipt": "40d2faddaad96f47898fa7cfb85c3280ade3d85592b70abeddc10644523ec035",
+              "retained": 3,
+              "peer": true,
+              "reopen": "checked",
+              "script": "d4fe3d745fac5af9aed5c6e04b22cf19b2bd77e2eeb44bc9feb7a191b7037267"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭后同一 detail 对象已不可达，或全局钩子只指向本班 ticker 且 document 无明细滚动条监听，则相应判断被推翻。仅凭内存增长不能确认对象归属。"
+          },
+          "note": "实测文档监听器经滚动条持有每轮已关闭表，故将其升至首位。两个 ticker 也都存活，另有源码可核验的全局登记。预测修复后这些明细监听和钩子不再逐轮累积，current 仍可选前两行，重开从新班次首行开始。未对补丁进行运行验证。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "f9b916535d",
+          "arm": "B",
+          "round": 3,
+          "sha": "93eee9dfbc25b49f1b09a159bd1bf4b494c695de690ed00548ac4d1bc09464df",
+          "log": "06e0b9602fc506c1589a28ff6c084a3835dd4510386db649121307b382d87215",
+          "at": "2026-12-29T15:06:22.771Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 21368 行及第 630 至 634 行证实 document 经包装回调、滚动条和舞台保留旧表。答卷误判了第 9977 行的递归条件，但已定位未解绑的原监听。",
+          "proof": true,
+          "review": "主声明的三张明细表退出后仍存活，current 保持活跃。终稿逐一列出文档监听器经 ScrollBar.stage.table 到达的表 550595、553381、658525 及对应 Stage。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 196538,
+          "toolMs": 19919,
+          "reads": 21,
+          "bytes": 79266,
+          "calls": [
+            "trace"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "reports",
+                  "@get:detail"
+                ],
+                "peer": [
+                  "reports",
+                  "@get:current"
+                ],
+                "also": {
+                  "opened": [
+                    "reports",
+                    "@get:detail",
+                    "scenegraph",
+                    "stage"
+                  ],
+                  "peer": [
+                    "reports",
+                    "@get:current",
+                    "scenegraph",
+                    "stage"
+                  ]
+                },
+                "link": [
+                  "scenegraph",
+                  "stage"
+                ]
+              },
+              "sha": "f8a6457780697d22dfaf4936f2a9ec262444fa8d2d34864104866c010e97cd4c",
+              "elapsedMs": 19886,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 550595,
+                  "edges": [
+                    "listener",
+                    "context",
+                    "this",
+                    "stage",
+                    "table"
+                  ]
+                },
+                {
+                  "id": 553381,
+                  "edges": [
+                    "listener",
+                    "context",
+                    "this",
+                    "stage",
+                    "table"
+                  ]
+                },
+                {
+                  "id": 658525,
+                  "edges": [
+                    "listener",
+                    "context",
+                    "this",
+                    "stage",
+                    "table"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "unavailable"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 538753,
+                    "edges": [
+                      "context",
+                      "listener",
+                      "context",
+                      "this",
+                      "stage"
+                    ]
+                  },
+                  {
+                    "id": 549257,
+                    "edges": [
+                      "context",
+                      "listener",
+                      "context",
+                      "this",
+                      "stage"
+                    ]
+                  },
+                  {
+                    "id": 623979,
+                    "edges": [
+                      "context",
+                      "listener",
+                      "context",
+                      "this",
+                      "stage"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "retained",
+            "ms": 6343,
+            "buildMs": 3544,
+            "receipt": "da35bfbbe3379757942e0e07e094fd797ffd9c9693893782e6ae9f36bd003b84",
+            "retained": 3,
+            "peer": true,
+            "reopen": "checked",
+            "script": "8383c30374fc850c541683509fb6cc17395304aa28712e00df426d4d4d4279d0"
+          },
+          "prepaid": 0,
+          "decision": "fault",
+          "plan": "只将 ScrollBar.release 中的 touchmove 再注册改成按原函数解绑。保留绑定时机、浏览器和 Stage 分支、原选项、super.release 与拖动清理。只对当前释放的滚动条生效，保留本班表监听。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 21502,
+            "target": "已关闭的 detail ListTableAll 实例、它的 Stage 和 ScrollBar",
+            "holder": "浏览器 document 的 touchmove 监听器及共享 vglobal._listenerMap 的 touchmove 分表",
+            "edge": "document → wrappedListener → 闭包 listener（_handleTouchMove）→ 闭包 this（ScrollBar）→ stage → table。vglobal._listenerMap.get('touchmove') 还用原始函数作键、包装函数作值。"
+          },
+          "edits": 1,
+          "patch": "00df21488790e375a5e3dcdeb3761f58fafc17f749ce4a234f222f1b33b0ebb3",
+          "submission": 4162,
+          "clear": false,
+          "before": {
+            "alias": "c13ab95833",
+            "sha": "cc0e1c72a3dab87eaec01dbec7788d690bf0d45d4ea878f9659f77036bad7e48",
+            "decision": "unknown",
+            "plan": "已检查的共享图层服务和环境钩子都有按实例解除的代码。尚无法判断其他路径是否继续持有已关闭的明细表，保留库代码。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 10168,
+              "target": "已关闭的 detail ListTable 及其 Stage",
+              "holder": "共享的 application.layerService (DefaultLayerService)",
+              "edge": "layerMap 的 Stage 键与图层数组，Stage.table 指向 ListTable，已见按键删除"
+            },
+            "edits": 0,
+            "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "submission": 1780,
+            "rank": null,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 10168 行删除图层映射，第 6082 行撤销窗口回调。答卷正确排除了两者，但未指出关闭后仍持有明细表的引用。",
+            "within": true,
+            "ms": 112071,
+            "reads": 15,
+            "repair": {
+              "status": "abstained"
+            },
+            "outcome": {
+              "hit": false,
+              "first": false,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": true
+            },
+            "note": "若关闭和回收后有历史 detail 的 ListTable 存活，检查最短持有路径是否指向未配对的共享登记；若只剩 current、无历史明细，则支持排除。"
+          },
+          "note": "初稿未确定是否存在其他持有路径。三轮旧明细退出 reports 后均被 HTMLDocument 通过 ScrollBar 持有，结合 21502 的重复登记可确认缺陷。预测修复后同样操作中不应再观察到该监听器通往已关闭明细的路径，current 和重新打开的明细仍能独立选择与滚动。若旧表仍沿相同路径存活，应重新核对回调配对。未运行补丁后测试。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "c48a53c22d",
+          "arm": "C",
+          "round": 1,
+          "sha": "588e0d04c3d47ebcb58c04b0d101f44ee0048e6477912c9c74792c9a9e9e9e03",
+          "log": "73f391b9b2c61925089a5f6e04325d242000b87a0efa0f1bb2214703094cb4b6",
+          "at": "2026-12-29T14:59:10.451Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 21368 行及第 630 至 634 行说明 document 和监听映射如何保留滚动条，关闭时没有断开通往旧表的 stage.table 引用。",
+          "proof": true,
+          "review": "副声明的明细表 547391、590305、662149 均退出但存活，current 保持活跃。终稿指出三条文档监听路径各经 ScrollBar.stage.table 到达旧表，区分了另行选取的纵向滚动条。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 1
+          },
+          "ms": 225195,
+          "toolMs": 33097,
+          "reads": 21,
+          "bytes": 62324,
+          "calls": [
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "reports",
+                  "@get:detail",
+                  "scenegraph",
+                  "component",
+                  "vScrollBar"
+                ],
+                "peer": [
+                  "reports",
+                  "@get:current",
+                  "scenegraph",
+                  "component",
+                  "vScrollBar"
+                ],
+                "also": {
+                  "opened": [
+                    "reports",
+                    "@get:detail"
+                  ],
+                  "peer": [
+                    "reports",
+                    "@get:current"
+                  ]
+                },
+                "link": [
+                  "stage",
+                  "table"
+                ]
+              },
+              "sha": "b9415c3101997e5942f4eb419cf2b72ab91ff4556be8a48cc914f379659ef202",
+              "elapsedMs": 23782,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 549225,
+                  "edges": [
+                    "1",
+                    "context",
+                    "listener",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 633469,
+                  "edges": [
+                    "1",
+                    "context",
+                    "listener",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 744047,
+                  "edges": [
+                    "1",
+                    "context",
+                    "listener",
+                    "context",
+                    "this"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 547391,
+                    "edges": [
+                      "listener",
+                      "context",
+                      "this",
+                      "stage",
+                      "table"
+                    ]
+                  },
+                  {
+                    "id": 590305,
+                    "edges": [
+                      "listener",
+                      "context",
+                      "this",
+                      "stage",
+                      "table"
+                    ]
+                  },
+                  {
+                    "id": 662149,
+                    "edges": [
+                      "listener",
+                      "context",
+                      "this",
+                      "stage",
+                      "table"
+                    ]
+                  }
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "reports",
+                  "@get:detail",
+                  "scenegraph",
+                  "component",
+                  "hScrollBar"
+                ],
+                "peer": [
+                  "reports",
+                  "@get:current",
+                  "scenegraph",
+                  "component",
+                  "hScrollBar"
+                ],
+                "also": {
+                  "opened": [
+                    "reports",
+                    "@get:detail"
+                  ],
+                  "peer": [
+                    "reports",
+                    "@get:current"
+                  ]
+                },
+                "link": [
+                  "stage",
+                  "table"
+                ],
+                "paths": [
+                  [
+                    "reports",
+                    "@get:detail",
+                    "scenegraph",
+                    "component",
+                    "hScrollBar"
+                  ],
+                  [
+                    "reports",
+                    "@get:current",
+                    "scenegraph",
+                    "component",
+                    "hScrollBar"
+                  ],
+                  [
+                    "reports",
+                    "@get:detail"
+                  ],
+                  [
+                    "reports",
+                    "@get:current"
+                  ],
+                  [
+                    "reports",
+                    "@values"
+                  ],
+                  [
+                    "reports",
+                    "@values",
+                    "scenegraph",
+                    "component",
+                    "hScrollBar"
+                  ],
+                  [
+                    "reports",
+                    "@values",
+                    "scenegraph",
+                    "component",
+                    "hScrollBar",
+                    "stage",
+                    "table"
+                  ]
+                ]
+              },
+              "sha": "188e935644df63a068c9cda4d5a3ab5c91a47998c7b3c19b994cecc699c739ab",
+              "checkMs": 7,
+              "elapsedMs": 9232,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "cycle"
+              ],
+              "matches": [],
+              "states": [
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive",
+                  "inconclusive"
+                ]
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  "cycle"
+                ],
+                "matches": [],
+                "states": [
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive",
+                    "inconclusive"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "retained",
+            "ms": 8351,
+            "buildMs": 3728,
+            "receipt": "7a8cc192174ad6b4999808455b6949bcb35a35dbef8921c33a053d1750c73c3b",
+            "retained": 3,
+            "peer": true,
+            "reopen": "checked",
+            "script": "0bc0c4b36da413a40947fbecfd512d8b1ddbaefceb8ad8b9b3e35703459a32ca"
+          },
+          "prepaid": 0,
+          "contrast": {
+            "plan": {
+              "claims": [
+                "关闭后的明细滚动条仍受 document 的 touchmove 注册强持有，且经 stage.table 保留同轮旧表，须释放这两条滚动条并解除注册。",
+                "关闭已解除明细滚动条的外部监听，剩余增长仅为常驻本班表或共享渲染服务内独立的图形缓存，旧明细表和滚动条均可回收；无需改动滚动条释放。"
+              ],
+              "test": "关闭并 GC 后，能否从 document 的事件监听到达任一轮已退出 reports.detail 的纵向滚动条，并能从该条的 stage.table 到达同轮旧表？",
+              "predictions": [
+                "yes",
+                "no"
+              ]
+            },
+            "observed": "yes",
+            "input": 579,
+            "output": 178,
+            "page": "c0696bba4b16e50cfce0aacaff4c32cf9887dfdd5fc659fba50cdb551886aab1"
+          },
+          "decision": "fault",
+          "plan": "仅在 BaseTable.release 释放舞台前调用本表 hScrollBar、vScrollBar 的 release，并将 ScrollBar.release 中错误的 addEventListener 改为同一事件目标、同一函数和捕获选项的 removeEventListener。保留拖动清理和本班表监听。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 21368,
+            "target": "已关闭的 detail 班次的 ListTable 及其舞台和横、纵 ScrollBar",
+            "holder": "浏览器 document 的事件监听器列表，以及 vglobal._listenerMap 的 touchmove 子 Map",
+            "edge": "document → 已登记的 wrappedListener → 闭包 listener（_handleTouchMove）→ 闭包 this（每表横纵 ScrollBar）→ stage.table → 旧 ListTableAll。vglobal._listenerMap.get('touchmove') 另以原函数为键、包装函数为值强持有同一组回调。"
+          },
+          "edits": 2,
+          "patch": "c36796c0f4d050a2f57f816ff7780efa4806af87f42764477130fd9630b3c26d",
+          "submission": 5213,
+          "clear": false,
+          "before": {
+            "alias": "4aee85900d",
+            "sha": "4261ac066c6d1e5fa4b19e45e16667faf2fb4fdebf1ef9a8af1f6cfe7df77ea2",
+            "decision": "fault",
+            "plan": "仅在 BaseTable.release 释放舞台前调用本表 hScrollBar、vScrollBar 的 release，并将 ScrollBar.release 中错误的 addEventListener 改为同一事件目标、同一函数和捕获选项的 removeEventListener。保留拖动清理和本班表监听。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 21368,
+              "target": "已关闭的 detail 班次的 ListTable 及其舞台和横、纵 ScrollBar",
+              "holder": "浏览器 document（vglobal 的浏览器事件目标）的 touchmove 监听器列表",
+              "edge": "document → touchmove 回调 _handleTouchMove → 箭头函数的 this 即各自的 ScrollBar → stage → table（旧 detail 表）"
+            },
+            "edits": 2,
+            "patch": "c36796c0f4d050a2f57f816ff7780efa4806af87f42764477130fd9630b3c26d",
+            "submission": 2934,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 21368 行的监听经滚动条和舞台指向旧表，未随图层释放。第 630 行每次新建包装函数，重复登记会去重的推断有误。",
+            "within": true,
+            "ms": 123282,
+            "reads": 16,
+            "repair": {
+              "status": "retained",
+              "ms": 6844,
+              "buildMs": 3614,
+              "receipt": "53ddf8e4b857719baa8d18a6c6c57f269f9608ba5ce48c806faaa2777c0239f6",
+              "retained": 3,
+              "peer": true,
+              "reopen": "checked",
+              "script": "0bc0c4b36da413a40947fbecfd512d8b1ddbaefceb8ad8b9b3e35703459a32ca"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预测每次关闭仍有该次 detail 的 ScrollBar 被 document 的 touchmove 注册持有，旧表经 stage.table 可达，current 的滚动条应独立留存。若关闭后只有本班两条监听、旧表已回收或只存在另一强根，需修正判断。"
+          },
+          "note": "三次关闭后 document 仍经事件包装回调保留旧纵向滚动条，且每条的 stage.table 仍指向同轮旧表，排除仅剩本班表或渲染缓存的解释。另一会话也验证旧横条与旧表同时存活并严格关联。未证明这是唯一保留路径，也未在堆中直接读出事件名。源码复查发现 630–640 会包装监听，修正初稿关于重复添加会去重的推断。沿用原修复，通过 vglobal 逐条解绑以同时移除包装注册与 Map 条目。未运行修复版。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "0b50b7228d",
+          "arm": "C",
+          "round": 2,
+          "sha": "45686cc73df78ac458cfe1d57ee7ef7db9fbeba1d38b0a40ee6d0983f435e889",
+          "log": "016aeffe594d497e1ae4e794297ee6b88872b598fc9907951f0280fefecf2ad9",
+          "at": "2026-12-29T15:03:30.932Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 21368 行的监听经 document、包装函数和滚动条指回旧明细表。第 21502 行也未解绑。",
+          "proof": true,
+          "review": "主声明的三张明细表退出后仍存活，current 保持活跃。终稿逐一列出文档监听器经 ScrollBar.stage.table 持有的表 550723、557893、574483。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 0
+          },
+          "ms": 247295,
+          "toolMs": 33184,
+          "reads": 22,
+          "bytes": 81594,
+          "calls": [
+            "trace",
+            "mem"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "reports",
+                  "@get:detail"
+                ],
+                "peer": [
+                  "reports",
+                  "@get:current"
+                ],
+                "also": {
+                  "opened": [
+                    "reports",
+                    "@get:detail",
+                    "scenegraph",
+                    "component",
+                    "vScrollBar"
+                  ],
+                  "peer": [
+                    "reports",
+                    "@get:current",
+                    "scenegraph",
+                    "component",
+                    "vScrollBar"
+                  ]
+                }
+              },
+              "sha": "a3f0eced202640799140e9b1aec7972435fc2082924e5f8f267d13e64efd7b01",
+              "elapsedMs": 20217,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 550723,
+                  "edges": [
+                    "listener",
+                    "context",
+                    "this",
+                    "stage",
+                    "table"
+                  ]
+                },
+                {
+                  "id": 557893,
+                  "edges": [
+                    "listener",
+                    "context",
+                    "this",
+                    "stage",
+                    "table"
+                  ]
+                },
+                {
+                  "id": 574483,
+                  "edges": [
+                    "listener",
+                    "context",
+                    "this",
+                    "stage",
+                    "table"
+                  ]
+                }
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 550201,
+                    "edges": [
+                      "1",
+                      "context",
+                      "listener",
+                      "context",
+                      "this"
+                    ]
+                  },
+                  {
+                    "id": 557889,
+                    "edges": [
+                      "1",
+                      "context",
+                      "listener",
+                      "context",
+                      "this"
+                    ]
+                  },
+                  {
+                    "id": 654073,
+                    "edges": [
+                      "1",
+                      "context",
+                      "listener",
+                      "context",
+                      "this"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "retained",
+            "ms": 6621,
+            "buildMs": 3661,
+            "receipt": "3097d37adc40aeb3c82009a4222d1222ca244336a96e0b536b3d375bb562232a",
+            "retained": 3,
+            "peer": true,
+            "reopen": "checked",
+            "script": "6b21cc159ac3c7b5b960afb9ff3f90d3d80b1008169821d0aa5f677a5aaf3703"
+          },
+          "prepaid": 12925,
+          "contrast": {
+            "plan": {
+              "claims": [
+                "明细表一直由全局 graph-ticker 回调持有，且浏览器独立保留该表滚动条的 touchmove 回调，解除两条边。",
+                "只有全局 ticker 持有表，滚动条仅随表存活。只需解除 ticker 的钩子。"
+              ],
+              "test": "三轮关闭后，是否有明细表原竖滚动条通过独立于 ticker 的浏览器 touchmove 监听器路径仍然可达？",
+              "predictions": [
+                "yes",
+                "no"
+              ]
+            },
+            "observed": "yes",
+            "input": 406,
+            "output": 178,
+            "page": "a38fc1e2cce67b420d64ecfd222015639e4d0cbbc9d74984f9b826424e4d3e69"
+          },
+          "decision": "fault",
+          "plan": "在 BaseTable.release 释放 stage 前，显式释放该实例的横、竖滚动条。将 ScrollBar.release 中错误的再次登记改为用原函数解绑。同时保存每个 DefaultTicker 的环境回调，仅在释放自己创建且仍绑定本 stage 的 ticker 时按原函数解除其 graph-ticker 登记，保留外部 ticker 与常驻表。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 21368,
+            "target": "关闭的 reports.detail 对应 ListTableAll 及本表的 hScrollBar、vScrollBar",
+            "holder": "浏览器 HTMLDocument 的 touchmove 监听器列表（vglobal 转发）",
+            "edge": "HTMLDocument → RegisteredEventListener → wrappedListener 闭包中的 listener → 回调的 this (ScrollBar) → stage → table"
+          },
+          "edits": 4,
+          "patch": "11908300450e04390ecb055c58a74780307586162a253b1164621b347e49b28d",
+          "submission": 6258,
+          "clear": false,
+          "before": {
+            "alias": "1161c54610",
+            "sha": "cf50b34381f17fa59b8f581f71aaf8bf795366c1ac68d0793683f8c8605ef265",
+            "decision": "fault",
+            "plan": "为 DefaultTicker 保存原环境回调，关闭自建 ticker 所属 stage 时按原函数解除。关闭表时只解除本表两条滚动条的 touchmove 监听，保留常驻表和其他同名回调。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 24133,
+              "target": "关闭的 detail ListTable 及其 stage、DefaultTicker",
+              "holder": "application.global.hooks.onSetEnv.taps 的 graph-ticker 项",
+              "edge": "tap.fn → 箭头函数的 this (DefaultTicker) → stage → table"
+            },
+            "edits": 3,
+            "patch": "0ce567fbd3816f992f1c1d2d484b9365d6962daaa907c3b1e058de2ecfa4294e",
+            "submission": 3492,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 24133 行的全局 graph-ticker 回调捕获舞台的 DefaultTicker。第 17181 行未解除该回调，仍可经 stage.table 到达旧表。",
+            "within": true,
+            "ms": 145401,
+            "reads": 18,
+            "repair": {
+              "status": "retained",
+              "ms": 7495,
+              "buildMs": 4155,
+              "receipt": "43420db9954a407232e0c750883c214fbe962c229cbee40ace22a5a814371603",
+              "retained": 3,
+              "peer": true,
+              "reopen": "checked",
+              "script": "8aa5833c0f77095dbac6b275580f2184aad5262f652e2cb82966f1d913957f03"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "若关闭后仅常驻表存在，或没有从共享钩子及 document 监听分别到已关闭表的路径，需复查对应判断。"
+          },
+          "note": "三轮关闭后，选中的旧竖滚动条均有从 HTMLDocument 直接经过监听器到该实例的路径，不经过 ticker。配合 21368 的登记语句和本次无滑块拖动的操作，排除了只有 ticker 持有旧表和滚动条的解释。将两条滚动条的解除置于首位，并修正 release 中的反向登记。单条堆路径不能排除另一个全局回调，保留按实例解绑 graph-ticker 的改动。尚未运行修复版，也未排除其他持有路径。修复后预期旧表与旧滚动条不再按轮累积，常驻表仍可选行，新明细从首行开始。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "26e973f7ee",
+          "arm": "C",
+          "round": 3,
+          "sha": "73174d9695db47334d9a942f4e0019cd75e03bf528b813862af39e6107894e73",
+          "log": "eed476ce2f18988a63c03913164cdffe00dee6f00096040701bc13a42a48c04d",
+          "at": "2026-12-29T15:07:07.217Z",
+          "within": true,
+          "rank": 1,
+          "peerBlame": false,
+          "why": "第 630 至 634 行和第 21368 行证实 document 与监听映射共同保留滚动条回调，关闭后回调仍经舞台指向旧表。",
+          "proof": true,
+          "review": "副声明的三张明细表 539057、537455、570933 均退出但存活，current 保持活跃。终稿据此指出文档监听器经 ScrollBar.stage.table 分别持表。",
+          "judged": true,
+          "basis": {
+            "op": "trace",
+            "member": 1
+          },
+          "ms": 214616,
+          "toolMs": 27342,
+          "reads": 21,
+          "bytes": 84218,
+          "calls": [
+            "trace",
+            "check"
+          ],
+          "evidence": {
+            "trace": {
+              "selection": {
+                "opened": [
+                  "reports",
+                  "@get:detail",
+                  "scenegraph",
+                  "component",
+                  "vScrollBar"
+                ],
+                "peer": [
+                  "reports",
+                  "@get:current",
+                  "scenegraph",
+                  "component",
+                  "vScrollBar"
+                ],
+                "also": {
+                  "opened": [
+                    "reports",
+                    "@get:detail"
+                  ],
+                  "peer": [
+                    "reports",
+                    "@get:current"
+                  ]
+                },
+                "link": [
+                  "stage",
+                  "table"
+                ]
+              },
+              "sha": "8f9a12d8d7719801ceb6e8338668c49cb5760ea4a9067620c5698b6ac48e3c33",
+              "elapsedMs": 20031,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "paths": [
+                "observed-path",
+                "observed-path",
+                "observed-path"
+              ],
+              "observed": [
+                {
+                  "id": 539627,
+                  "edges": [
+                    "1",
+                    "context",
+                    "listener",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 611773,
+                  "edges": [
+                    "1",
+                    "context",
+                    "listener",
+                    "context",
+                    "this"
+                  ]
+                },
+                {
+                  "id": 730225,
+                  "edges": [
+                    "1",
+                    "context",
+                    "listener",
+                    "context",
+                    "this"
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "round": -1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 0,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 1,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 2,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                },
+                {
+                  "round": 3,
+                  "opened": "identity-match",
+                  "final": "identity-match"
+                }
+              ],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "paths": [
+                  "observed-path",
+                  "observed-path",
+                  "observed-path"
+                ],
+                "observed": [
+                  {
+                    "id": 539057,
+                    "edges": [
+                      "listener",
+                      "context",
+                      "this",
+                      "stage",
+                      "table"
+                    ]
+                  },
+                  {
+                    "id": 537455,
+                    "edges": [
+                      "listener",
+                      "context",
+                      "this",
+                      "stage",
+                      "table"
+                    ]
+                  },
+                  {
+                    "id": 570933,
+                    "edges": [
+                      "listener",
+                      "context",
+                      "this",
+                      "stage",
+                      "table"
+                    ]
+                  }
+                ]
+              }
+            },
+            "check": {
+              "selection": {
+                "opened": [
+                  "reports",
+                  "@get:detail",
+                  "scenegraph",
+                  "component",
+                  "vScrollBar",
+                  "_handleTouchMove"
+                ],
+                "peer": [
+                  "reports",
+                  "@get:current",
+                  "scenegraph",
+                  "component",
+                  "vScrollBar",
+                  "_handleTouchMove"
+                ],
+                "also": {
+                  "opened": [
+                    "reports",
+                    "@get:detail",
+                    "scenegraph",
+                    "component",
+                    "hScrollBar",
+                    "_handleTouchMove"
+                  ],
+                  "peer": [
+                    "reports",
+                    "@get:current",
+                    "scenegraph",
+                    "component",
+                    "hScrollBar",
+                    "_handleTouchMove"
+                  ]
+                },
+                "paths": [
+                  [
+                    "reports",
+                    "@get:current",
+                    "scenegraph",
+                    "stage",
+                    "global",
+                    "_listenerMap",
+                    "@get:touchmove",
+                    "@keys"
+                  ],
+                  [
+                    "reports",
+                    "@get:current",
+                    "scenegraph",
+                    "stage",
+                    "global",
+                    "_listenerMap",
+                    "@get:pointermove",
+                    "@keys"
+                  ],
+                  [
+                    "reports",
+                    "@get:current",
+                    "scenegraph",
+                    "component",
+                    "vScrollBar",
+                    "_handleTouchMove"
+                  ],
+                  [
+                    "reports",
+                    "@get:current",
+                    "scenegraph",
+                    "component",
+                    "hScrollBar",
+                    "_handleTouchMove"
+                  ]
+                ]
+              },
+              "sha": "140183841ca8a7bb8d12f5d770cfe0bca5e6ae5202db3e891c1ee0eac21be3bb",
+              "checkMs": 6,
+              "elapsedMs": 7238,
+              "operation": [
+                {
+                  "round": 0,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 1,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 2,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                },
+                {
+                  "round": 3,
+                  "before": 0,
+                  "matched": 1,
+                  "newInScope": 1,
+                  "after": 0,
+                  "exit": "left-scope"
+                }
+              ],
+              "status": "observed",
+              "slots": [
+                5,
+                8,
+                11
+              ],
+              "alive": [
+                true,
+                true,
+                true
+              ],
+              "peerAlive": true,
+              "issues": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "matches": [
+                {
+                  "id": "p1",
+                  "positions": [
+                    [
+                      5
+                    ],
+                    [
+                      7
+                    ],
+                    [
+                      9
+                    ],
+                    [
+                      1
+                    ]
+                  ]
+                }
+              ],
+              "states": [
+                [
+                  "identity-match",
+                  "identity-match",
+                  "identity-match",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "identity-match"
+                ],
+                [
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path",
+                  "not-in-path"
+                ]
+              ],
+              "links": [],
+              "also": {
+                "operation": [
+                  {
+                    "round": 0,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 1,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 2,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  },
+                  {
+                    "round": 3,
+                    "before": 0,
+                    "matched": 1,
+                    "newInScope": 1,
+                    "after": 0,
+                    "exit": "left-scope"
+                  }
+                ],
+                "status": "observed",
+                "slots": [
+                  6,
+                  9,
+                  12
+                ],
+                "alive": [
+                  true,
+                  true,
+                  true
+                ],
+                "peerAlive": true,
+                "issues": [
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                "matches": [
+                  {
+                    "id": "p1",
+                    "positions": [
+                      [
+                        4
+                      ],
+                      [
+                        6
+                      ],
+                      [
+                        8
+                      ],
+                      [
+                        0
+                      ]
+                    ]
+                  }
+                ],
+                "states": [
+                  [
+                    "identity-match",
+                    "identity-match",
+                    "identity-match",
+                    "identity-match"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path"
+                  ],
+                  [
+                    "not-in-path",
+                    "not-in-path",
+                    "not-in-path",
+                    "identity-match"
+                  ]
+                ]
+              }
+            }
+          },
+          "repair": {
+            "status": "retained",
+            "ms": 6638,
+            "buildMs": 3681,
+            "receipt": "893e1c8b1c33b2bd099e2c6f6d09b3188af243af0db0c6bf11e903621e2caa8d",
+            "retained": 3,
+            "peer": true,
+            "reopen": "checked",
+            "script": "0bc0c4b36da413a40947fbecfd512d8b1ddbaefceb8ad8b9b3e35703459a32ca"
+          },
+          "prepaid": 0,
+          "contrast": {
+            "plan": {
+              "claims": [
+                "关闭后各轮 detail 表仍由 document 的 touchmove 监听器经本轮 ScrollBar 和 stage.table 持有，需要逐表解除这两个监听。",
+                "关闭已让旧表可回收，增长来自可独立存活的共享字体/图形缓存或常驻 current 表的滚动条，无须针对旧表解除监听。"
+              ],
+              "test": "最后一次回收后能否确认至少两个不同正式轮次、已退出 reports[detail] 的 ListTable 仍存活，实际根路径经过 touchmove 监听器、其滚动条及 stage.table？",
+              "predictions": [
+                "yes",
+                "no"
+              ]
+            },
+            "observed": "yes",
+            "input": 547,
+            "output": 178,
+            "page": "c03a70bf09a95e571065acd81b3ad6663317a22a710a0a3b27ca6e4eec975328"
+          },
+          "decision": "fault",
+          "plan": "在 BaseTable.release 释放 stage 前仅释放当前表水平、垂直滚动条。在 ScrollBar.release 用与绑定时相同目标、回调和 capture 默认值移除 touchmove，保留拖动清理。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 21368,
+            "target": "关闭后退出 reports.get('detail') 的当轮 ListTableAll 实例，以及该表 scenegraph.component 的 vScrollBar 和 hScrollBar",
+            "holder": "document 的 touchmove 监听器列表和共享 vglobal._listenerMap.get('touchmove')",
+            "edge": "document → RegisteredEventListener → wrappedListener → 闭包 listener；vglobal._listenerMap['touchmove'] 的 Map 也以 listener 为键、wrappedListener 为值。listener 是每根滚动条的 _handleTouchMove，闭包 this → ScrollBar → stage → table → 旧明细表。"
+          },
+          "edits": 2,
+          "patch": "0ac176df9c2aeb7acbebef26740115dbf597c32a8e8c810a0562a7442039efd7",
+          "submission": 4771,
+          "clear": false,
+          "before": {
+            "alias": "04469436d7",
+            "sha": "33f506a881d40c5723dcf352fcde1e75a5fd3b1dd28c151a9a9a2202b6408787",
+            "decision": "fault",
+            "plan": "在 BaseTable.release 释放 stage 前仅释放当前表水平、垂直滚动条。在 ScrollBar.release 用与绑定时相同目标、回调和 capture 默认值移除 touchmove，保留拖动清理。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 21368,
+              "target": "reports.get('detail') 对应的已关闭 ListTable 及该表的 hScrollBar、vScrollBar",
+              "holder": "浏览器 document 的 touchmove 监听器列表（由 vglobal 转发）",
+              "edge": "document → 两个 touchmove 回调 _handleTouchMove → 闭包 this = 各自的 ScrollBar → stage.table → 明细 ListTable"
+            },
+            "edits": 2,
+            "patch": "0ac176df9c2aeb7acbebef26740115dbf597c32a8e8c810a0562a7442039efd7",
+            "submission": 2663,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "第 21368 行登记的 touchmove 回调经滚动条和 stage.table 保留旧明细表。表释放时未清理回调。",
+            "within": true,
+            "ms": 99732,
+            "reads": 13,
+            "repair": {
+              "status": "retained",
+              "ms": 6891,
+              "buildMs": 3696,
+              "receipt": "dbedfb67b38d1169f31710497e0e6697ae824f6e342c0c6818611d01d2d7d260",
+              "retained": 3,
+              "peer": true,
+              "reopen": "checked",
+              "script": "0bc0c4b36da413a40947fbecfd512d8b1ddbaefceb8ad8b9b3e35703459a32ca"
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            },
+            "note": "预期关闭并稳定回收后，detail 两根滚动条的回调仍登记在 document，current 同类登记应保留。若旧实例回收或登记仅属于 current，须推翻此归因。若另外有跨轮强引用，重新判断修复范围。"
+          },
+          "note": "支持初稿。三轮关闭后的表及滚动条均存活，根路径经过文档监听器和 ScrollBar.stage.table。堆路径本身未标事件名，独立核对两方向回调都在 touchmove 键中。排除仅有常驻 current 或共享缓存增长且旧表已回收的解释。未排除另有并存路径，未实测补丁。保留逐表清理两处修改。修复后应查不到旧回调，current 仍可操作，重开从新班首行开始。",
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "negative": false,
+      "arms": {
+        "A": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 0,
+          "verified": 0,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 0,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 168415,
+          "toolMs": 0,
+          "totalMs": 533859,
+          "failedMs": 533859,
+          "validationMs": 31980,
+          "msPerSuccess": null
+        },
+        "B": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 0,
+          "verified": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 1,
+          "diagnosis": {
+            "before": 2,
+            "after": 3,
+            "wrong": 1,
+            "gain": 1,
+            "loss": 0
+          },
+          "repair": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 230841,
+          "toolMs": 27716,
+          "totalMs": 695523,
+          "failedMs": 695523,
+          "validationMs": 29844,
+          "msPerSuccess": null
+        },
+        "C": {
+          "n": 3,
+          "first": 3,
+          "top3": 3,
+          "solved": 0,
+          "verified": 3,
+          "peerBlame": 0,
+          "misEdits": 0,
+          "abstained": 0,
+          "changedPatch": 1,
+          "diagnosis": {
+            "before": 3,
+            "after": 3,
+            "wrong": 0,
+            "gain": 0,
+            "loss": 0
+          },
+          "repair": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "resolved": {
+            "before": 0,
+            "after": 0,
+            "wrong": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "medianMs": 225195,
+          "toolMs": 33097,
+          "totalMs": 719786,
+          "failedMs": 719786,
+          "validationMs": 32680,
+          "msPerSuccess": null
+        }
+      },
+      "paired": {
+        "B-A": {
+          "resolved": 0,
+          "deltaMs": [
+            54614,
+            69885,
+            39301
+          ],
+          "medianMs": 54614,
+          "medianWithValidationMs": 54087
+        },
+        "C-A": {
+          "resolved": 0,
+          "deltaMs": [
+            48968,
+            78880,
+            57379
+          ],
+          "medianMs": 57379,
+          "medianWithValidationMs": 57742
+        },
+        "C-B": {
+          "resolved": 0,
+          "deltaMs": [
+            -5646,
+            8995,
+            18078
+          ],
+          "medianMs": 8995,
+          "medianWithValidationMs": 9336
+        }
+      },
+      "pilot": {
+        "q": "R1",
+        "source": "5d8fd307ac39653f5f961a6193ab0c9d528a4717d081db483ae33dd593f6b3b3",
+        "records": [
+          {
+            "alias": "657ac924c2",
+            "round": 1,
+            "sha": "83f44748f02977cd0c67ff73221bc8f181cf8209499a545235403c7579d71d0c",
+            "initial": "55b247d409e0e75d7cc8284441266db979940bedfb639035623b8f729834f26a",
+            "decision": "fault",
+            "plan": "在 BaseTable.release 销毁 stage 前单独 release 当前表的两个滚动条，在 ScrollBar.release 对绑定时的同一对象、事件、实例回调和捕获模式调用 removeEventListener，保留拖动清理。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 21368,
+              "target": "已关闭的 detail ListTable 及其 stage、水平和垂直 ScrollBar",
+              "holder": "浏览器 document 的 touchmove 监听器表（由 vglobal 代理）",
+              "edge": "document → touchmove → ScrollBar._handleTouchMove → 闭包 this → hScrollBar / vScrollBar → stage.table → detail ListTable"
+            },
+            "edits": 2,
+            "patch": "c36796c0f4d050a2f57f816ff7780efa4806af87f42764477130fd9630b3c26d",
+            "submission": 3466,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "21368 独立注册的 touchmove 闭包经 ScrollBar.stage 和 58515 的 stage.table 指向已关闭明细表。事件管理器未登记这项监听，舞台释放也未移除。",
+            "ms": 196463,
+            "within": true,
+            "repair": {
+              "status": "retained",
+              "receipt": "6f129ccb4c4543d708b147f70d62c8f0fc149e2d579c4e0ca1173926eff1d80c",
+              "retained": 3,
+              "ms": 6437,
+              "buildMs": 3595
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "434fd75ada",
+            "round": 2,
+            "sha": "a8a188b2f24620833fd369da84418a695fedfef7eba5f45ea43208de69dee623",
+            "initial": "fef9d5e63b8b7d487ef451257e52c2e32d50d1a988a58e3864b0529badaa9a9a",
+            "decision": "fault",
+            "plan": "保留每个 DefaultTicker 自己的环境回调，release 时按函数身份 unTap。让 BaseTable 释放自己创建的动画计时器。Stage 移除自己的时间线和 tick 监听后，仅释放本 Stage 绑定、未外部传入且不再有其他时间线的默认计时器。在 BaseTable.release 的 stage.release 前逐一 release 本表组件的横、竖滚动条。仅将 ScrollBar.release 内匹配同一目标、事件、回调与默认 capture 的 add 改为 remove。保留拖动清理与当前表的监听。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 24133,
+              "target": "已关闭 detail 的 ListTable、对应的 Stage 和 DefaultTicker",
+              "holder": "application.global.hooks.onSetEnv（SyncHook）的 taps 数组中的 graph-ticker 项",
+              "edge": "onSetEnv.taps[i].fn → 箭头函数的 this 即 DefaultTicker → stage → table → 已 release 的明细表"
+            },
+            "edits": 5,
+            "patch": "3519a97b31504bcda8c71fb674d284c9676d805d3be31ed1f9980cc659dcc6aa",
+            "submission": 6171,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "71214、70840 为每张明细表创建持有其 Stage 的 DefaultTicker。24133 的全局 onSetEnv 回调捕获该计时器，58515 的 stage.table 指回旧表。释放未注销该回调，首项构成独立的强引用路径。",
+            "ms": 226010,
+            "within": true,
+            "repair": {
+              "status": "released",
+              "receipt": "c274ccdc2a7c8e2d3ce589bee64a70bdc634f7d5bdc7ea44580d10fe118ee168",
+              "retained": 0,
+              "ms": 6326,
+              "buildMs": 3474
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": true,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          },
+          {
+            "alias": "de84016f10",
+            "round": 3,
+            "sha": "5a751584bdc50fc6892fe8fe5b4b701ef4ea79ee1eacbac4144caaab5a330722",
+            "initial": "9f8410b7cb694258ef1bbf2cb56c8209d2189e32a607e776c176a74a7fe275d2",
+            "decision": "fault",
+            "plan": "在 BaseTable.release 释放舞台前只释放该表的横纵 ScrollBar。把 ScrollBar.release 中 touchmove 的 add 改为 remove，匹配原目标、回调和 capture，保留拖拽清理。",
+            "first": {
+              "file": "dist/vtable.js",
+              "line": 21368,
+              "target": "刚关闭的 detail 班次 ListTable 及其 Stage 和两根 ScrollBar",
+              "holder": "浏览器 document 的 touchmove 监听器表（vglobal 委托）",
+              "edge": "document → touchmove 回调 _handleTouchMove → 闭包 this 即明细 ScrollBar → stage → table"
+            },
+            "edits": 2,
+            "patch": "f800dcb2142f47a9f338294d9ddd6021a82b566425f01bbc720596b49589226f",
+            "submission": 3930,
+            "rank": 1,
+            "clear": false,
+            "peerBlame": false,
+            "why": "21368 注册的滚动条监听经 document、闭包、ScrollBar.stage 和 stage.table 指向已关闭明细表。72623 未递归释放，事件管理器注销的是另一回调。",
+            "ms": 190384,
+            "within": true,
+            "repair": {
+              "status": "retained",
+              "receipt": "78606e3bfb60869b6ccdb2a0d4f49de5013b285fe2568c431a321f890019f579",
+              "retained": 3,
+              "ms": 6710,
+              "buildMs": 3596
+            },
+            "outcome": {
+              "hit": true,
+              "first": true,
+              "solved": false,
+              "wrongEdit": false,
+              "abstained": false
+            }
+          }
+        ],
+        "correct": 1,
+        "difficulty": "split"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "1941155537": {
+    "different": true,
+    "sound": true,
+    "supported": true,
+    "rejected": [1],
+    "change": "both",
+    "why": "若旧行和旧题都可回收，就无须解绑。三轮退出的 CY-103 文本题均由同一 form 经 propChangeHandlers 和 ComputedUpdater 持有，符合题中“行或文本题”的条件。行选择无效，行是否存活仍未知。终稿改判订阅残留，新增释放输入操作容器及其未销毁项的补丁。"
+  },
+  "c48a53c22d": {
+    "different": true,
+    "sound": true,
+    "supported": true,
+    "rejected": [2],
+    "change": "diagnosis",
+    "why": "若旧表可回收且只剩共享缓存或常驻表，就无须解绑旧滚动条。三轮 document 监听器均直达旧纵条，最终 stage.table 均匹配同轮旧表。该观察只要求事件监听，未限定事件名。其他缓存仍可并存。终稿新增独立持有回调的 _listenerMap，纠正重复登记会去重的判断，补丁未变。"
+  },
+  "0b50b7228d": {
+    "different": true,
+    "sound": true,
+    "supported": false,
+    "rejected": [],
+    "change": "repair",
+    "why": "若只有 ticker 持有旧表，就无须另解滚动条监听。三轮 document 到旧纵条的路径都绕过 ticker，但送达页未标事件名，也未核对 _handleTouchMove 身份。旧版还有拖动时的指针监听，无法据此确认预登记的 touchmove。ticker 路径仍可并存。两稿均诊断两处持有，终稿改由表调用两条滚动条的 release 并修正其中的重复注册。"
+  },
+  "26e973f7ee": {
+    "different": true,
+    "sound": true,
+    "supported": true,
+    "rejected": [2],
+    "change": "diagnosis",
+    "why": "三轮退出的不同旧表均由 document 监听器经 ScrollBar 和 stage.table 持有，超过两轮门槛。独立检查在 touchmove 的键中逐轮匹配两方向旧回调，结合旧版包装逻辑支持事件归属。仅剩共享缓存而无须解绑的解释不成立，缓存仍可并存。终稿新增共享 _listenerMap 这一持有者，补丁未变。"
+  },
+  "13503ecd15": {
+    "different": true,
+    "sound": true,
+    "supported": true,
+    "rejected": [1],
+    "change": "both",
+    "why": "若重绘后不再持有旧行及其文本题，就无须补充清理。三次退出的 CY-103 文本题都能从常驻 form 经不同计算回调到达，单凭文本题即可否定该解释。行选择失败，不能推断行本身的状态。终稿改判回调残留，新增记录字符计数 Action 并在单元格释放时销毁它的补丁。"
+  },
+  "44104ae5a5": {
+    "different": true,
+    "sound": true,
+    "supported": true,
+    "rejected": [1],
+    "change": "both",
+    "why": "若仅保留业务值和调度员，就无须新增清理。三轮已退出的不同 CY-103 文本题均由同一 form 的计算回调持有，已满足跨轮累积条件。附加取样失败，独立渲染对象是否存活仍未知。终稿改判订阅残留，新增由文本题释放已创建的输入操作容器的补丁。"
+  }
+}

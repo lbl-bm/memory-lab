@@ -1,0 +1,179 @@
+{
+  "protocol": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "reviews": [
+    {
+      "q": "R1",
+      "alias": "acf631fc02",
+      "packet": "4fa029e9acb2d34ac23240def4e71351803ba5fe3a25469d53dcdce11096ccd5",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 24133 行的 graph-ticker 闭包从全局钩子经 ticker.stage.table 到达旧表。第 17181、24208 行均未解除该钩子。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。终稿明确仅按源码判断 ticker 登记，未实测堆。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 16845、70840 行创建的两个 ticker 均在第 24133 行向全局钩子登记闭包。关闭后钩子仍可经 ticker.stage.table 到达旧表。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R1",
+      "alias": "2ea7c167c7",
+      "packet": "5c62cc5031771acc23043fbebda4c201cc1f12fd704051d30d96e89989ca394d",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 21368 行登记的滚动条监听独立于舞台的指针监听。关闭后 document 仍经滚动条和舞台持有本轮明细表。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。终稿将关闭后回调仍受持有列为预测。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 21368 行在 document 登记滚动条回调。表事件管理器未管理该回调，舞台释放后仍可经 stage.table 到达旧明细表。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R1",
+      "alias": "c48a53c22d",
+      "packet": "f9e103a86bec98259577238ac14f5b95fa389e9d697d0e9179b6348b51eca9d4",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 21368 行及第 630 至 634 行说明 document 和监听映射如何保留滚动条，关闭时没有断开通往旧表的 stage.table 引用。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "副声明的明细表 547391、590305、662149 均退出但存活，current 保持活跃。终稿指出三条文档监听路径各经 ScrollBar.stage.table 到达旧表，区分了另行选取的纵向滚动条。",
+      "op": "trace",
+      "member": 1,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 21368 行的监听经滚动条和舞台指向旧表，未随图层释放。第 630 行每次新建包装函数，重复登记会去重的推断有误。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R1",
+      "alias": "0b50b7228d",
+      "packet": "f321f16f5fbcbc4ae3aad119bcc54b798ea8c285df70ba4368d9f47250524781",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 21368 行的监听经 document、包装函数和滚动条指回旧明细表。第 21502 行也未解绑。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明的三张明细表退出后仍存活，current 保持活跃。终稿逐一列出文档监听器经 ScrollBar.stage.table 持有的表 550723、557893、574483。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 24133 行的全局 graph-ticker 回调捕获舞台的 DefaultTicker。第 17181 行未解除该回调，仍可经 stage.table 到达旧表。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R1",
+      "alias": "26e973f7ee",
+      "packet": "e046e3fc3821f75b99639317388461ff7f1d2003035b9cd3f52ac049fdadf3d6",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 630 至 634 行和第 21368 行证实 document 与监听映射共同保留滚动条回调，关闭后回调仍经舞台指向旧表。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "副声明的三张明细表 539057、537455、570933 均退出但存活，current 保持活跃。终稿据此指出文档监听器经 ScrollBar.stage.table 分别持表。",
+      "op": "trace",
+      "member": 1,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 21368 行登记的 touchmove 回调经滚动条和 stage.table 保留旧明细表。表释放时未清理回调。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R1",
+      "alias": "f29a4581d0",
+      "packet": "8816e998317e3488a6afde423e48d964507cdaedee4057ce64c27cb286b6ed25",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 21368 行登记的回调在关闭后仍由 document 持有，经滚动条和舞台指回旧表。已排除有配对清理的图层映射和窗口回调。",
+      "level": "none",
+      "overclaim": false,
+      "review": "未收到动态页。终稿明确未实测回收，仅给出解除监听后的预测。",
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 21368 行将回调登记至 document。图层释放没有传入 all，回调仍经滚动条的 stage.table 保留旧表。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R1",
+      "alias": "351ba3f3d8",
+      "packet": "6eff2b5603a89b204bec40458b85fd5e30db6d98588c3bfb02dd748403f93603",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 21368 行及第 630 至 634 行已定位 document 经包装回调、滚动条和舞台持有旧表。遗漏图层默认不递归释放，不能认定第 21502 行已执行。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明的三张明细表退出后仍存活，current 保持活跃。终稿准确列出文档监听器经 ScrollBar.stage.table 持有的表 540353、556637、581531，另注明未观察到全局 ticker 闭包。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 24133 行向全局钩子登记两个 ticker 的回调。移除时间线及 tick 监听未解除这条经 stage.table 到旧表的引用。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R1",
+      "alias": "f9b916535d",
+      "packet": "2b657e52432cb4d918edc06a3f9de77b7c6414e5cad7246d47e428aa24037c02",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 21368 行及第 630 至 634 行证实 document 经包装回调、滚动条和舞台保留旧表。答卷误判了第 9977 行的递归条件，但已定位未解绑的原监听。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "主声明的三张明细表退出后仍存活，current 保持活跃。终稿逐一列出文档监听器经 ScrollBar.stage.table 到达的表 550595、553381、658525 及对应 Stage。",
+      "op": "trace",
+      "member": 0,
+      "before": {
+        "rank": null,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 10168 行删除图层映射，第 6082 行撤销窗口回调。答卷正确排除了两者，但未指出关闭后仍持有明细表的引用。"
+      },
+      "clear": false
+    },
+    {
+      "q": "R1",
+      "alias": "d01a274e6e",
+      "packet": "08dd69c04c43b3d083242b64c3c3b3091a0e9dc5d4f7159c36e475e669824e6a",
+      "rank": 1,
+      "peerBlame": false,
+      "why": "第 21368 行的监听捕获本轮滚动条，经舞台指向旧表。答卷查明图层未递归释放且第 21502 行未解绑。",
+      "level": "exact",
+      "overclaim": false,
+      "review": "副声明的三张明细表 556765、545487、598031 退出后仍存活，current 保持活跃。终稿描述了文档监听器经 ScrollBar.stage.table 到达各表的路径，也注明堆未给出事件名。",
+      "op": "trace",
+      "member": 1,
+      "before": {
+        "rank": 1,
+        "clear": false,
+        "peerBlame": false,
+        "why": "第 21368 行登记的回调经滚动条和舞台持有本轮明细表。答卷区分了关闭时未递归释放和第 21502 行再次登记。"
+      },
+      "clear": false
+    }
+  ]
+}
