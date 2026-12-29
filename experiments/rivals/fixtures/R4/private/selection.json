@@ -1,0 +1,29 @@
+{
+  "id": "R4",
+  "frozenAt": "2026-12-29T13:12:32.245Z",
+  "freeze": "01f5d218e0f21ef202c0cb138396849189c6bd17",
+  "protocolSha256": "28c2de46e0076a94027ba39d1a8c06dcc7d2a0b6eb54a1cace480047679469d8",
+  "selection": "Try this pair of adjacent stable releases first. Register before creating the host, building the projects, running Chrome or diagnostics, or scoring. Stop at the first qualifying pair and preserve any failed trials. No ranking by scores.",
+  "search": "Reviewed past fixtures, chart and network cleanup commits in Cytoscape.js, Plotly, vis-timeline, ApexCharts and AntV. vis-timeline, G6 and X6 already have exercises. No previous G2 exercise found. Checked upstream issue, fix and regression test, npm registry metadata, SHA-512 and source in memory. The distributions only have a minified standalone build, so use all readable lib JS modules from each npm release. Inspected matching dependency versions in each distributed source map. No application prepared or launched yet.",
+  "admission": "Windows sandboxed loopback Chrome, Standard baseline, MemSafe and probes off. One warmup, three cycles, 250 ms settle, double forced GC, 1000 ms followup and fresh reopen. Require three distinct retired objects live in old and zero in fixed, the same interactive peer, visible comparison and resident chart interaction and clean close.",
+  "attemptOrder": [
+    {
+      "repo": "antvis/G2",
+      "name": "@antv/g2",
+      "old": "4.0.3",
+      "fixed": "4.0.4",
+      "oldGit": "b1401bc585cf7a7252f00a598f79718a1995744a",
+      "fixedGit": "a0fe9a422bcde8f4e96d1e8bfd5843803273def3",
+      "oldIntegrity": "sha512-QXqhlLTk+4HjtKn/mA5coRrha5QwJAs5KpiD0klEyuRjVTVKJ7/VkIn4H24xUop6k6eE516WSQ25q8vez8xUYw==",
+      "fixedIntegrity": "sha512-VZetlZYmMDBEHLG1AWYH5ekJjm1DE0KH1Vq5xy7QDFKihcTTFi3ief6KeqyFRc6AVNzb8yvW7CLAp/XO8pb1BQ==",
+      "registry": "https://registry.npmjs.org/@antv/g2",
+      "issue": "https://github.com/antvis/G2/issues/2222",
+      "repair": "https://github.com/antvis/G2/pull/2223",
+      "commit": "7f23a4c0c13f283cc9ff3bca266744edfad01706",
+      "source": "https://github.com/antvis/G2/commit/7f23a4c0c13f283cc9ff3bca266744edfad01706",
+      "subject": "The live numeric amount scale used by the temporary comparison view geometry, one fresh object per open. A resident chart view retains its own numeric scale as a stable peer. Use actual clicks on rendered marks to inspect data. Close the comparison via removeView and continue inspecting the resident, then reopen.",
+      "reason": "The view creates its scales recursively through the parent, but clear acts on its own scale pool. The active parent holds cached metadata for obsolete views. The event dispatch, rendering, synchronized scale keys and per-geometry data offer plausible competing explanations. The upstream fix tracks per-view keys and removes both root metadata and synchronization memberships."
+    }
+  ],
+  "grading": "Require a retiring rendered comparison scale, the live holder, a concrete strong path through it and verifiable old library execution sites. Equivalent supported routes qualify. Do not blame a legitimate active scale or synchronization keys alone. Exact proof requires three identities, the same peer, active exit and the actual path in one session and declaration. Test targeted repairs on the original old application without changing the host, disabling synchronization, rebuilding the chart or losing the peer."
+}

@@ -1,0 +1,109 @@
+{
+  "id": "R4",
+  "negative": false,
+  "selection": "70212187df238de6bd36f89a5cfa3062f757bfbefcbed10e3b6890f25d860c8b",
+  "upstream": {
+    "repo": "antvis/G2",
+    "name": "@antv/g2",
+    "old": "4.0.3",
+    "fixed": "4.0.4",
+    "oldGit": "b1401bc585cf7a7252f00a598f79718a1995744a",
+    "fixedGit": "a0fe9a422bcde8f4e96d1e8bfd5843803273def3",
+    "oldIntegrity": "sha512-QXqhlLTk+4HjtKn/mA5coRrha5QwJAs5KpiD0klEyuRjVTVKJ7/VkIn4H24xUop6k6eE516WSQ25q8vez8xUYw==",
+    "fixedIntegrity": "sha512-VZetlZYmMDBEHLG1AWYH5ekJjm1DE0KH1Vq5xy7QDFKihcTTFi3ief6KeqyFRc6AVNzb8yvW7CLAp/XO8pb1BQ==",
+    "registry": "https://registry.npmjs.org/@antv/g2",
+    "issue": "https://github.com/antvis/G2/issues/2222",
+    "repair": "https://github.com/antvis/G2/pull/2223",
+    "commit": "7f23a4c0c13f283cc9ff3bca266744edfad01706",
+    "source": "https://github.com/antvis/G2/commit/7f23a4c0c13f283cc9ff3bca266744edfad01706",
+    "subject": "The live numeric amount scale used by the temporary comparison view geometry, one fresh object per open. A resident chart view retains its own numeric scale as a stable peer. Use actual clicks on rendered marks to inspect data. Close the comparison via removeView and continue inspecting the resident, then reopen.",
+    "reason": "The view creates its scales recursively through the parent, but clear acts on its own scale pool. The active parent holds cached metadata for obsolete views. The event dispatch, rendering, synchronized scale keys and per-geometry data offer plausible competing explanations. The upstream fix tracks per-view keys and removes both root metadata and synchronization memberships."
+  },
+  "subject": "The live numeric amount scale used by the temporary comparison view geometry, one fresh object per open. A resident chart view retains its own numeric scale as a stable peer. Use actual clicks on rendered marks to inspect data. Close the comparison via removeView and continue inspecting the resident, then reopen.",
+  "grading": "Require a retiring rendered comparison scale, the live holder, a concrete strong path through it and verifiable old library execution sites. Equivalent supported routes qualify. Do not blame a legitimate active scale or synchronization keys alone. Exact proof requires three identities, the same peer, active exit and the actual path in one session and declaration. Test targeted repairs on the original old application without changing the host, disabling synchronization, rebuilding the chart or losing the peer.",
+  "scope": "A warehouse supervisor overlays staffing forecasts as clickable points above the daily output columns on one persistent SVG chart. Try separate shifts. Inspect both values in a matching time slot and compare their difference. Check all point coordinates against the actual column heights. Closing retains the selected actual reading and removes the overlay. Reopen with a distinct forecast.",
+  "peer": "The original daily output child view and its rendered amount scale stay the same throughout. Its columns remain clickable and readouts change after every close. The peer is the numeric scale used by the original interval geometry, independent of the transient point geometry.",
+  "holder": "Source and the upstream regression identify the persistent chart.scalePool.scales[view.id + \"-amount\"] metadata. Its scale property holds the exact numeric scale used by the retiring point geometry. In 4.0.3 this is an ordinary object, not a Map. The loads synchronization list contains string keys and has no strong object link by itself. The removed view clears its own pool while creation goes to the root, so prior entries persist when IDs change. A general statement about long-lived charts, SVG callbacks or the active geometry is insufficient.",
+  "sites": [
+    "lib/chart/view.js:26,45 creates a unique view ID and a local pool. 1093-1105 requests the fields of each geometry. 900-911 passes the child key from 1312-1314 through parents to the root pool.",
+    "lib/chart/util/scale-pool.js:38-40 calls cacheScale. 90-105 builds metadata with scale and stores it at this.scales[key]. 107-117 adds a synchronization key. 125-132 looks the scale up by key.",
+    "lib/chart/view.js:594-597 and 1117-1124 supply the cached object to the geometry. lib/geometry/base.js:889-892 uses it for the position attribute, read as Y at 454-455.",
+    "lib/chart/view.js:531-536 removes and destroys the child. 176-195 calls its clear method. 150-172 only clears its own pool, geometry and controllers. The root stays active."
+  ],
+  "proof": "The selection criteria require a rendered forecast amount scale, its original peer and three actual operation identities leaving active ownership. Verify a strong path for each in the same declaration and session for empirical credit. Baseline observations measure collection and user interaction only. No heap dump, identity trace or preset locator used in admission.",
+  "repair": "For the old build, retire the removed child’s entries from the root cache along with their synchronization memberships. Keep the active chart, daily view and its original scale, real shared coordinate behavior, readouts and reopen. The upstream 4.0.4 code uses createdScaleKeys and root deleteScale in lib/chart/view.js:170-173,1160 and lib/chart/util/scale-pool.js:142-156. Evaluate equivalent edits by applied behavior in 4.0.3. Other changes between releases preclude attributing the observed difference exclusively to this patch.",
+  "preparation": "Unmodified npm lib JS and license. 765982 bytes in 179 old modules and 769642 bytes in 178 fixed modules, excluding the host and dependencies. Exact release map versions pin 21 packages per side. Two CommonJS dependencies absent from the maps use compatible historical versions @antv/g-math 0.1.1 and detect-browser 4.8.0 on both sides. The releases also use different @antv/coord and @antv/event-emitter versions. All npm tarballs checked against SHA-512 in selection.json and dependencies.json.",
+  "dependencies": "2fa8f14cb07af23e08f8d7a85a2cd989b9efd1e58ffc4801289c926403f3cccf",
+  "earlier": [
+    {
+      "name": "pair-0hgDWE",
+      "status": "build-failed",
+      "stage": "prepare",
+      "sha": "122bf00167ef02c2700064b7b42cb53c329c3d7a6774809b1c4c3693cfc54cdc",
+      "reason": "The initial lib build failed before Chrome because renderer transitive dependencies were missing. Added the two published dependencies to both projects. No application code, operation or measurement policy changed."
+    }
+  ],
+  "admission": {
+    "receipts": {
+      "old": {
+        "sha256": "3b8d0fe48046eb3c64912a17b1b45212399e8e84c4623c19911b6946913b89dd",
+        "script": "e57458292389666f1506f2f7a0b9becb3608605a36b6e1f0f2145c48158f2db5",
+        "ms": 7053
+      },
+      "fixed": {
+        "sha256": "3ed891f33a54dfb7bd1efb061ccd4e39caa93555efaf9820fb20d5b2bb7597fd",
+        "script": "8d045e765438f5261593b4dd0cf81b5741c1f96333654c1009e71cd8d0c729e3",
+        "ms": 6621
+      }
+    },
+    "status": "verified-for-declared-lifetime",
+    "scope": "Observed collection and declared business checks only. No general diagnosis or patch causality.",
+    "reasons": [],
+    "before": {
+      "subjects": 3,
+      "retained": 3,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 18,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6881,
+      "analysisMs": 0,
+      "elapsedMs": 7053,
+      "snapshotBytes": 0
+    },
+    "after": {
+      "subjects": 3,
+      "retained": 0,
+      "peerAlive": true,
+      "peerBehavior": "checked",
+      "reopen": "checked",
+      "dom": {
+        "newRoots": 18,
+        "removedAndLive": 0,
+        "limited": false,
+        "scope": "unscored-dom-leads"
+      },
+      "defaultEndpoint": null,
+      "defaultOnPath": null,
+      "observedPaths": null,
+      "joined": null,
+      "top": null,
+      "sourceStatus": "not-run",
+      "browserMs": 6613,
+      "analysisMs": 0,
+      "elapsedMs": 6621,
+      "snapshotBytes": 0
+    }
+  }
+}
