@@ -69,9 +69,14 @@ function summarizeArms(studies){
 }
 export function summarize(studies){
   assert.equal(new Set(studies.map(s=>s.id)).size,studies.length);
+  const pilots=selection().pilots;
+  const pre=pilots.flatMap(p=>p.records);
+  const screeningCost={tickets:pre.length,agentMs:pre.reduce((n,r)=>n+r.ms,0),
+    validationMs:pre.reduce((n,r)=>n+(r.repair.buildMs??0)+(r.repair.ms??0),0),
+    timeoutsOrFailed:count(pre,r=>r.repair.status==='run-failed')};
   const win=fn=>studies.length>=2&&studies.every(s=>s.arms.C.resolved.after>=2&&
     s.arms.C.peerBlame===0&&['A','B'].every(b=>fn(s,b,s.paired['C-'+b])));
-  return {screening:selection().pilots.map(classify),cases:studies.map(s=>({
+  return {screening:pilots.map(classify),screeningCost,cases:studies.map(s=>({
     id:s.id,arms:summarizeArms([s]),paired:s.paired,timing:timing([s])})),
     all:summarizeArms(studies),timing:timing(studies),
     moreSolved:win((s,b,p)=>p.resolved>0),

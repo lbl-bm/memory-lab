@@ -1,0 +1,2195 @@
+{
+  "sealed": "2026-12-29T14:52:47.859Z",
+  "pilots": [
+    {
+      "q": "R1",
+      "source": "5d8fd307ac39653f5f961a6193ab0c9d528a4717d081db483ae33dd593f6b3b3",
+      "records": [
+        {
+          "alias": "657ac924c2",
+          "round": 1,
+          "sha": "83f44748f02977cd0c67ff73221bc8f181cf8209499a545235403c7579d71d0c",
+          "initial": "55b247d409e0e75d7cc8284441266db979940bedfb639035623b8f729834f26a",
+          "decision": "fault",
+          "plan": "在 BaseTable.release 销毁 stage 前单独 release 当前表的两个滚动条，在 ScrollBar.release 对绑定时的同一对象、事件、实例回调和捕获模式调用 removeEventListener，保留拖动清理。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 21368,
+            "target": "已关闭的 detail ListTable 及其 stage、水平和垂直 ScrollBar",
+            "holder": "浏览器 document 的 touchmove 监听器表（由 vglobal 代理）",
+            "edge": "document → touchmove → ScrollBar._handleTouchMove → 闭包 this → hScrollBar / vScrollBar → stage.table → detail ListTable"
+          },
+          "edits": 2,
+          "patch": "c36796c0f4d050a2f57f816ff7780efa4806af87f42764477130fd9630b3c26d",
+          "submission": 3466,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "21368 独立注册的 touchmove 闭包经 ScrollBar.stage 和 58515 的 stage.table 指向已关闭明细表。事件管理器未登记这项监听，舞台释放也未移除。",
+          "ms": 196463,
+          "within": true,
+          "repair": {
+            "status": "retained",
+            "receipt": "6f129ccb4c4543d708b147f70d62c8f0fc149e2d579c4e0ca1173926eff1d80c",
+            "retained": 3,
+            "ms": 6437,
+            "buildMs": 3595
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "434fd75ada",
+          "round": 2,
+          "sha": "a8a188b2f24620833fd369da84418a695fedfef7eba5f45ea43208de69dee623",
+          "initial": "fef9d5e63b8b7d487ef451257e52c2e32d50d1a988a58e3864b0529badaa9a9a",
+          "decision": "fault",
+          "plan": "保留每个 DefaultTicker 自己的环境回调，release 时按函数身份 unTap。让 BaseTable 释放自己创建的动画计时器。Stage 移除自己的时间线和 tick 监听后，仅释放本 Stage 绑定、未外部传入且不再有其他时间线的默认计时器。在 BaseTable.release 的 stage.release 前逐一 release 本表组件的横、竖滚动条。仅将 ScrollBar.release 内匹配同一目标、事件、回调与默认 capture 的 add 改为 remove。保留拖动清理与当前表的监听。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 24133,
+            "target": "已关闭 detail 的 ListTable、对应的 Stage 和 DefaultTicker",
+            "holder": "application.global.hooks.onSetEnv（SyncHook）的 taps 数组中的 graph-ticker 项",
+            "edge": "onSetEnv.taps[i].fn → 箭头函数的 this 即 DefaultTicker → stage → table → 已 release 的明细表"
+          },
+          "edits": 5,
+          "patch": "3519a97b31504bcda8c71fb674d284c9676d805d3be31ed1f9980cc659dcc6aa",
+          "submission": 6171,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "71214、70840 为每张明细表创建持有其 Stage 的 DefaultTicker。24133 的全局 onSetEnv 回调捕获该计时器，58515 的 stage.table 指回旧表。释放未注销该回调，首项构成独立的强引用路径。",
+          "ms": 226010,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "c274ccdc2a7c8e2d3ce589bee64a70bdc634f7d5bdc7ea44580d10fe118ee168",
+            "retained": 0,
+            "ms": 6326,
+            "buildMs": 3474
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "de84016f10",
+          "round": 3,
+          "sha": "5a751584bdc50fc6892fe8fe5b4b701ef4ea79ee1eacbac4144caaab5a330722",
+          "initial": "9f8410b7cb694258ef1bbf2cb56c8209d2189e32a607e776c176a74a7fe275d2",
+          "decision": "fault",
+          "plan": "在 BaseTable.release 释放舞台前只释放该表的横纵 ScrollBar。把 ScrollBar.release 中 touchmove 的 add 改为 remove，匹配原目标、回调和 capture，保留拖拽清理。",
+          "first": {
+            "file": "dist/vtable.js",
+            "line": 21368,
+            "target": "刚关闭的 detail 班次 ListTable 及其 Stage 和两根 ScrollBar",
+            "holder": "浏览器 document 的 touchmove 监听器表（vglobal 委托）",
+            "edge": "document → touchmove 回调 _handleTouchMove → 闭包 this 即明细 ScrollBar → stage → table"
+          },
+          "edits": 2,
+          "patch": "f800dcb2142f47a9f338294d9ddd6021a82b566425f01bbc720596b49589226f",
+          "submission": 3930,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "21368 注册的滚动条监听经 document、闭包、ScrollBar.stage 和 stage.table 指向已关闭明细表。72623 未递归释放，事件管理器注销的是另一回调。",
+          "ms": 190384,
+          "within": true,
+          "repair": {
+            "status": "retained",
+            "receipt": "78606e3bfb60869b6ccdb2a0d4f49de5013b285fe2568c431a321f890019f579",
+            "retained": 3,
+            "ms": 6710,
+            "buildMs": 3596
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 1,
+      "difficulty": "split"
+    },
+    {
+      "q": "R2",
+      "source": "17fc466e39d418cffdfd4233b3404d26be3e8a635f4d7e79e0cb9e28655a074a",
+      "records": [
+        {
+          "alias": "7be6f60639",
+          "round": 1,
+          "sha": "871d82cbacf10a975aefd8e293656c855b2e0fe799bcfe33cb638f2c74b5afc3",
+          "initial": "13d2ac6c49a63e51c9a6d194e49dfe2e054e3839858a61d334570fa4ad090548",
+          "decision": "fault",
+          "plan": "让实例和 DomUtils 两层 removeEvent 透传 capture，默认 false。仅销毁当前实例时按原回调和 capture=true 移除其 document click。保留日常线路及其他事件原有行为。",
+          "first": {
+            "file": "dist/virtual-select.js",
+            "line": 906,
+            "target": "本轮放弃的 trial VirtualSelect 实例及其 $ele、$dropboxWrapper、选项等",
+            "holder": "常驻 document 的 click 捕获监听器",
+            "edge": "document → click(capture=true) → this.events['onDocumentClick-click'] 对应的 bound onDocumentClick → [[BoundThis]] → trial VirtualSelect"
+          },
+          "edits": 5,
+          "patch": "7d4283a22ba74f1638fe0e9985d603797d3549cbb64687a52e9901d70c4ab594",
+          "submission": 3390,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首选指明 document 持有绑定试排实例的 onDocumentClick。906 注册捕获，936、549 注销遗漏捕获标志。",
+          "ms": 143288,
+          "within": true,
+          "repair": {
+            "status": "run-failed",
+            "receipt": "2d11ae423fd5ee70d2c2d5bd2e6d056a478686e8b695ab609cd9d59bf4db20ef",
+            "ms": 17504,
+            "buildMs": 109
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "fda5e6cfe4",
+          "round": 2,
+          "sha": "577e6b34450754624f0ffc8c662cc1651361af0c4d8add7ada6a84090c863ebd",
+          "initial": "e81c9240b7745c46b019d286fafcf9f6995294d3cd166cfe409d66b5ae53b93c",
+          "decision": "fault",
+          "plan": "将 capture 作为默认 false 的参数沿两层 removeEvent 传给 removeEventListener。只在卸载当前实例的 document click 时传 true，沿用原绑定回调，保留其他实例和其他事件的阶段。",
+          "first": {
+            "file": "dist/virtual-select.js",
+            "line": 906,
+            "target": "本次放弃的 trial VirtualSelect 实例，含其 $ele、下拉 DOM 和 options",
+            "holder": "常驻 document 的 click 捕获监听器",
+            "edge": "document → click (capture=true) → this.events['onDocumentClick-click'] 指向的 bound onDocumentClick → 绑定的 trial 实例"
+          },
+          "edits": 5,
+          "patch": "8d9c7a4ec28badc61df0b042fb46f7f09a69a5c62bb6f075c99746ed51f45db6",
+          "submission": 3332,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首选定位 document 对试排 VirtualSelect 的绑定点击回调。906 开启捕获，936、549 注销遗漏该标志，且区分了浮层自己的监听器。",
+          "ms": 124020,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "b31eb98870439aee7aa3c3346f51080a250baa95466f49068da989ccc0c5c232",
+            "retained": 0,
+            "ms": 13277,
+            "buildMs": 90
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "9cc9155645",
+          "round": 3,
+          "sha": "0b741bed455aa585d4e5ab87b3e95b9b41f54f94717527c5d5714b02464c48d1",
+          "initial": "ee88e3bb1edebb785213ac0f40cb0f0bf8f0ce9b15af8bd3b550625da6b19a7c",
+          "decision": "fault",
+          "plan": "只在销毁时给 document 的 onDocumentClick 传 true，沿两层 removeEvent 传入 removeEventListener，其他监听器仍默认 false。保留捕获顺序及 regular 自己的回调。",
+          "first": {
+            "file": "dist/virtual-select.js",
+            "line": 906,
+            "target": "已放弃的 selectors.get('trial') 对应的 VirtualSelect 实例及其 $ele、下拉框和选项",
+            "holder": "常驻 document 的 click 捕获监听器列表",
+            "edge": "document → click(capture=true) → this.events['onDocumentClick-click'] 对应的 bound onDocumentClick → [[BoundThis]] → 该次试排 VirtualSelect"
+          },
+          "edits": 5,
+          "patch": "7d4283a22ba74f1638fe0e9985d603797d3549cbb64687a52e9901d70c4ab594",
+          "submission": 3548,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首选从新建试排实例追到 document 的绑定点击回调。906 注册捕获，936 至 549 未传 true，销毁无法解除引用。",
+          "ms": 149189,
+          "within": true,
+          "repair": {
+            "status": "run-failed",
+            "receipt": "ae74f7f23efa11ee98ba1af984c92d995230d9c7048d7088f093c033f8ee9562",
+            "ms": 21993,
+            "buildMs": 77
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 1,
+      "difficulty": "split"
+    },
+    {
+      "q": "R3",
+      "source": "2669ebf0822baa9f1e69ce45cc77d04a9fd5e5dc98c8529dc5fe39c01aef9252",
+      "records": [
+        {
+          "alias": "dd7cb8ba22",
+          "round": 1,
+          "sha": "edc6f996602847b731ef896f3fce20a82392ea967c049bfe919d61eeb3e7851a",
+          "initial": "815a62aacdc4dfb065f17fd8833f5e84d6bace38660d3fc0c9f4272c48bf66f9",
+          "decision": "fault",
+          "plan": "在 4844–47 登记时让每个过滤流记住直接源。4898–4900 的 detach 调用现有 UniqueList.remove(this)（4062–71）按身份从仍存在的上游列表摘除自己并清除反向引用。上游 _targets 已被置空时无需重新创建列表。保留总店、当前基准和全局 queries 的订阅。",
+          "first": {
+            "file": "vega.js",
+            "line": 4846,
+            "target": "已移除分店的 choice 过滤 EventStream，连同该分店的 Subcontext、最后一次点击的事件和柱图图元。已收起旧基准的过滤流同理。",
+            "holder": "常驻 view 的 view:click 源 EventStream，具体为该源流的 _targets（UniqueList）",
+            "edge": "view._runtime.nodes[clickId] → 源 EventStream._targets[i] → 已移除分店的过滤流 s → _filter 的绑定对象 functions → context → Subcontext。s.value → 最后一次匹配的点击事件 → item → 分店图元。"
+          },
+          "edits": 2,
+          "patch": "b3bc061793627771b0ad4e52e44ce9afcdb5bfbb5f8f0d92a72f4d07fd44139c",
+          "submission": 3675,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "指出 4846 行登记的分店过滤流在退出后仍由根点击流的 _targets 保留，_filter 绑定对象的 context 指向分店 Subcontext。答卷区分了这条路径和根流的最近一次事件缓存。",
+          "ms": 185664,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "53f4c16928046bc7f908cdfcd359e350172de0c99a392ef6ee71b487ee4a7d5a",
+            "retained": 0,
+            "ms": 6236,
+            "buildMs": 1535
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "27bb1f1aa8",
+          "round": 2,
+          "sha": "0f8bc41a18c68048353ced4956d93ea5d3b9d42ad5871f7a2b73ecb63a736fc6",
+          "initial": "68ca2fe1b6ae6ea71215d76e5bd930a6a4a8fedf4862c4dcb7fe7d07910d075b",
+          "decision": "fault",
+          "plan": "filter 创建流时记下直接源流。子上下文执行现有 detach 时，仅用 UniqueList.remove 按流实例撤销该源上对应的一项并解除反向引用。保留共享源、计数器和其他组的订阅。",
+          "first": {
+            "file": "vega.js",
+            "line": 4846,
+            "target": "本轮移除的分店 facet 的 choice 所用的过滤 EventStream 及其绑定的 Subcontext（包括该店的 parent、choice）；收起的旧基准也有同型路径。",
+            "holder": "常驻 view 的根 view:click EventStream（view._runtime.nodes 中的共享事件源）",
+            "edge": "根 click 流._targets[索引] → 该分店的过滤流 s → _filter 的绑定对象 ctx.functions → context → 已退出分店的 Subcontext"
+          },
+          "edits": 2,
+          "patch": "ae4bb5e4cf6da3796da8f95b6a1eb89882ea8f7cd40d2ffe0e3c322a2d0bfb68",
+          "submission": 3730,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "指出 4846 行登记的分店过滤流仍在根点击流的 _targets 中，_filter 绑定的 functions.context 指向退出的 Subcontext。39387 行只清理子组自有节点的下游。",
+          "ms": 173088,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "740f42852b600c92890b8c1991151d56c22428c52446cde6d4e2d96cd8a5530a",
+            "retained": 0,
+            "ms": 6258,
+            "buildMs": 1566
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "0e8ca4ef7a",
+          "round": 3,
+          "sha": "ae4231aada7bd0ea5a98fcfc9f6eebc819a90700c356fd4f387b1065bf5793ac",
+          "initial": "83030e6ef8807550da06401eb0c9370829f133f9425d6df27d69021feb4d7a20",
+          "decision": "fault",
+          "plan": "在 EventStream.filter 登记 s 时记录其来源。沿用已有子上下文的逐节点 detach，在 EventStream.detach 内仅从来源现存的 _targets 调用 UniqueList.remove(this)（4062-69），随后释放来源引用。兼容来源已被清理及重复调用。保留共享 click 源、全局计数与其他在用过滤流。",
+          "first": {
+            "file": "vega.js",
+            "line": 4846,
+            "target": "被移除分店的 choice 点击过滤 EventStream 及其绑定的 Subcontext，收起的旧全区基准同理",
+            "holder": "长寿命 View 共享的 view:click 源 EventStream",
+            "edge": "源流._targets 的 UniqueList 数组元素 → 分店过滤流 s → _filter 的绑定对象 ctx.functions → context → 已关闭的 Subcontext"
+          },
+          "edits": 2,
+          "patch": "0d4ee498b9cb2d0cb9a77f748933a8a830f959017fb66acfb9e77b88fa131752",
+          "submission": 3697,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "4846 行把分店过滤流加入共享点击源的 _targets。子流的 _filter 通过绑定的 functions.context 强持有已关闭分店的 Subcontext。清空子流下游未解除该登记。",
+          "ms": 166506,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "982819c781cd3d3c2c2c6aa2ffb1e614e3282fed1a4f423a08a0991f8629b3d5",
+            "retained": 0,
+            "ms": 5998,
+            "buildMs": 1644
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R4",
+      "source": "022d462a358469557cc6ef5622e199a33e705d79a00e9e91c905f2e13366b33e",
+      "records": [
+        {
+          "alias": "48c6ce13af",
+          "round": 1,
+          "sha": "e74641041b65817e0df70140103fb5d3a2ce416433cec4e46104ecb820cda10f",
+          "initial": "1fb7aa3a18c1e573fc5595ab3a4287e8002099839cde9af36cf6db6c0ef4af82",
+          "decision": "fault",
+          "plan": "在 lib/chart/view.js 的 View.destroy 中用原 onCanvasEvent 精确解绑共享画布的 '*' 回调。若是子 View，则在根池遍历以该 View 的唯一 id 加 '-' 为前缀的刻度键，逐个先调用 removeFromSyncScales 再删除 scales 对应项。保留 current、根图表、其他同步成员及正常重绘行为。",
+          "first": {
+            "file": "lib/chart/view.js",
+            "line": 973,
+            "target": "本次关闭的 forecast 子 View 和它的 options.data",
+            "holder": "常驻 chart 与 current 共用的 chart.canvas",
+            "edge": "canvas 的 '*' 监听器 → forecast.onCanvasEvent → 闭包 _this → 已销毁的 forecast"
+          },
+          "edits": 1,
+          "patch": "89a03f99f808f6dfa42adc5adfa03d50f9e3e65fea9bae5890133900bf9f194a",
+          "submission": 4374,
+          "rank": 2,
+          "clear": false,
+          "peerBlame": false,
+          "why": "第 1 项仅定位到旧 View 和数据。第 2 项把预案点图的 amount 刻度追到根池 scales 对应条目的 sm.scale，核对了第 105 行写入和子池清理，并区分了同步键字符串。",
+          "ms": 174212,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "47120b588d7b61c518a2e00204bc40132d7efc50aa00d0d2c2f821712f531c72",
+            "retained": 0,
+            "ms": 7462,
+            "buildMs": 2117
+          },
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "4984bca6f9",
+          "round": 2,
+          "sha": "dbf3385f76fa700c446e68d3cc745011f98fd9c381103ea16cd9ca573b5feeff",
+          "initial": "c0d66e221a2ee1b98da9d58e6bead7fdfc196852b5bd2a546c26f99c27682f12",
+          "decision": "fault",
+          "plan": "在 View.destroy 仅解绑本实例的 canvas 通配回调。子 View 销毁时用完整 id 加横线筛出根池中本实例的全部字段，逐键退同步组并删除元数据。保留今日图表、其他监听器、同组活跃刻度和可重用 View 的 clear 行为。",
+          "first": {
+            "file": "lib/chart/view.js",
+            "line": 973,
+            "target": "本次关闭的 forecast 子 View 及其 options.data",
+            "holder": "常驻 chart.canvas 的通配事件监听表",
+            "edge": "canvas 的 '*' 监听项 → forecast.onCanvasEvent → 闭包 _this → 已销毁的 forecast"
+          },
+          "edits": 2,
+          "patch": "228eed3da95a65ea7d92350d7448589f265bcba30f8210c630fb7d3bf44363a8",
+          "submission": 4389,
+          "rank": 2,
+          "clear": false,
+          "peerBlame": false,
+          "why": "第 1 项未指向刻度。第 2 项说明根池按 forecast.id 和 amount 保存 ScaleMeta，scale-pool.js 第 105 行写入后，子图销毁未删除该条目引用的刻度。",
+          "ms": 152942,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "07b09c9b28ce260b3ead9fda2489b70cfc170fedfb58f4c6518d919c0f3eba27",
+            "retained": 0,
+            "ms": 7117,
+            "buildMs": 2203
+          },
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "45a9a5426b",
+          "round": 3,
+          "sha": "e06ba417db2119794e71ed67ab78a44f0e07b59b5578396db5315845d30b32a6",
+          "initial": "bce916cbeb8cc0633ae7f872c4978e8866fa7179d16574a447bf05629795589c",
+          "decision": "fault",
+          "plan": "View.destroy 仅在共享画布解绑自己的 onCanvasEvent。对子图按完整 id 加横线过滤根池的键，逐键解除同步组登记并删除对应元数据，保留今日图、根图及其他视图。",
+          "first": {
+            "file": "lib/chart/view.js",
+            "line": 973,
+            "target": "本轮 removeView 后的 forecast 子 View",
+            "holder": "仍运行的 chart.canvas 的 '*' 监听器数组",
+            "edge": "canvas → '*' → 该实例的 onCanvasEvent → 闭包 _this → forecast"
+          },
+          "edits": 1,
+          "patch": "89a03f99f808f6dfa42adc5adfa03d50f9e3e65fea9bae5890133900bf9f194a",
+          "submission": 4434,
+          "rank": 2,
+          "clear": false,
+          "peerBlame": false,
+          "why": "第 1 项的回调只指向旧 View。第 2 项说明 forecast 的 amount 键沿父链传到根池，scale-pool.js 第 105 行保存 sm，sm.scale 在子图销毁后仍可达。",
+          "ms": 155367,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "fe1b04bdface54444a0254e3019a6918bd6bf8c2acee1bc17d502d57d9bee5d0",
+            "retained": 0,
+            "ms": 7561,
+            "buildMs": 2430
+          },
+          "outcome": {
+            "hit": true,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R5",
+      "source": "ee164fcb5c8b50551b8b5e46690a2eb8ae9f93164ea5a3d15a8f4e7f49d5a604",
+      "records": [
+        {
+          "alias": "eb58680a0e",
+          "round": 1,
+          "sha": "0c4ad63f0f90c7f1a3382fc50be6e6b8ffaf03bcd97fa9fd7888563e8bbb035b",
+          "initial": "13beea2ad2d5000c1634ab572f673097ee4b5be95c2a6f1094510706a9a5a5f7",
+          "decision": "fault",
+          "plan": "在 three.js:24692 背景可能执行 unshift 之后调用当前列表的新 finish 方法。仅从 renderItemsIndex 起将闲置项的 object、geometry、material、program、group 置空，保留可复用的项和所有活动项。分配从零连续写入，所以遇到已清的 object 即可停止。保留共享程序、其他列表和标准箱。",
+          "first": {
+            "file": "three.js",
+            "line": 18991,
+            "target": "每轮出库时从 inspection 移除的右上方样品 Mesh 及其 BoxBufferGeometry、MeshLambertMaterial，首轮为 A101。如果出完第五箱，最后一个 stock 货箱 A105 也会滞留。",
+            "holder": "常驻 renderer.renderLists 按活跃的 scene、camera 缓存的 WebGLRenderList。其 getNextRenderItem 闭包持有 renderItems 数组，未使用的尾项仍引用旧对象。",
+            "edge": "renderItems[旧下标] → renderItem.object → 已移除的 Mesh。renderItem.geometry、renderItem.material 也直接引用其几何体和材质，首轮样品在下标 6。"
+          },
+          "edits": 3,
+          "patch": "8678b81c549070d1b808816d94ac27273d29a075a93e6b1d95a6f5867fd94bd7",
+          "submission": 4362,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "准确说明常驻列表经 renderItems 的 object 字段持有旧样品。第 18995–19007 行将 A102 样品写入下标 5，出库后该槽不再覆盖，且已区分同号库存箱。",
+          "ms": 148929,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "b739ba10cd27645cdfb62ac75e98553c9f2e8dbbe7e129abdd4bcdf91ae76fbd",
+            "retained": 0,
+            "ms": 6031,
+            "buildMs": 1217
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "20f9565fa8",
+          "round": 2,
+          "sha": "3349ab671f582b40591119f1e27eecc57eb83e170b2d415f994e46298a7fd237",
+          "initial": "badea9233408bc4fa4465e2c8ca04334807c9e6b0fb6f5df75ef358e1ff7b36e",
+          "decision": "fault",
+          "plan": "在 WebGLRenderList 增加 finish，在 background.render 完成可能的 unshift 后调用。仅清掉本列表未使用尾项的对象引用，保留可复用记录、活跃条目、其余视图以及共享程序。 15521、15582 可能在排序后插入背景，所以选 24692 后，且不依赖是否启用排序。每帧只按下标连续重写前缀；首次遇到已清成 null 的 object 即可停止，后面也是已清尾项。下一帧放大时 18995–19003 会完整重填记录。",
+          "first": {
+            "file": "three.js",
+            "line": 18991,
+            "target": "已出库的 inspection 样品 Mesh 及独立的 BoxBufferGeometry、MeshLambertMaterial，最后一轮还包括最后一只 stock 货箱。",
+            "holder": "renderer.renderLists 的 WebGLRenderLists 按仍存活的 scene、camera 缓存的 WebGLRenderList，其闭包内 renderItems 数组的未复用尾项。",
+            "edge": "renderItems[i >= renderItemsIndex] → renderItem.object → Mesh，另有 .geometry、.material、.program、.group 直接引用。"
+          },
+          "edits": 3,
+          "patch": "820c22b114838f09f3536054960a1c0b2bdc218179da21cce2fe5ffb7c9e338b",
+          "submission": 4209,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "追到活跃场景和相机对应列表的 renderItems 尾项及其 object 字段。第 24866 行提交样品，第 18995–19007 行复用记录，出库后重绘没有覆盖旧样品所在槽。",
+          "ms": 139522,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "b7d34d266c274839d20c9084d289b483982a402b338a444862aaca63817a9a47",
+            "retained": 0,
+            "ms": 5638,
+            "buildMs": 1192
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "645ddbfa52",
+          "round": 3,
+          "sha": "aeae9b004112e0d31e914146f0745d4ac22c6f8ac22ef15e54f335b3f3f54d66",
+          "initial": "d5a7797124d264e01f337e3aa59eda77bc6e19111d738091750bc58ee4887d78",
+          "decision": "fault",
+          "plan": "仅改 three.js。为 WebGLRenderList 增加 finish，在 24692 背景入列后、绘制前调用。清除当前列表从 renderItemsIndex 起的空闲记录引用，保留记录壳、活动项、其他列表与共享程序。push 和 unshift 从头连续写入，原先清空的后缀不会有空洞，遇到已清空的第一项即可停止。",
+          "first": {
+            "file": "three.js",
+            "line": 18996,
+            "target": "每轮出库移除的 inspection 样品 Mesh（首轮 A101）及其 geometry、material。末轮出库移除的 stock 货箱 A105 也落在未覆盖槽内。",
+            "holder": "常驻 renderer.renderLists 以活动 scene、camera 为键所取的 WebGLRenderList 闭包内 renderItems 数组的空闲尾项。",
+            "edge": "renderItems[i] → renderItem.object → 已移除的 Mesh，另有 .geometry、.material、.program、.group，i >= 本帧 renderItemsIndex。"
+          },
+          "edits": 3,
+          "patch": "01a06dfcb7066f37e83f3ed3f8653a49f5eb4e83b7e7b9378066abd09927b0dc",
+          "submission": 3920,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "明确指出第 18996 行将当轮样品写入常驻列表的复用记录。第 18966–18969 行重置游标和队列，未清掉闲置尾项对已出库样品的引用。",
+          "ms": 130767,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "5e67979460473be63c03d45f4da678d7273157709bb7e8764754319e2be0d6de",
+            "retained": 0,
+            "ms": 5832,
+            "buildMs": 1168
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R6",
+      "source": "cf8eca39ea0201e23c6e3ffa3ec4a1cb6c587b3337f44d0a8d64a98fcf092989",
+      "records": [
+        {
+          "alias": "67f7a41687",
+          "round": 1,
+          "sha": "aa5ead02f27a30f9b56222801f7ea2629f706c630afb85150f6218db75883524",
+          "initial": "7ce19aa4a834676f1729ad33e93231e15b6935a65a635c6fd84bf819baf6a1fc",
+          "decision": "fault",
+          "plan": "在 startStoreDraft 内保存计时器句柄，使用 editor.once('remove', ...) 清掉此句柄。tinymce.js:27262–27264、27217–27219、27134–27141 支持一次性处理。保留原备份条件、草稿内容及格式，保留发货说明的备份和撤销功能。",
+          "first": {
+            "file": "plugins/autosave/plugin.js",
+            "line": 113,
+            "target": "每轮关闭后已 removed 的 returns-body Editor，包括通过 settings.target 关联的旧 article",
+            "holder": "浏览器的活动定时器表，每个 editor 的 autosave 各登记一项",
+            "edge": "setInterval 的周期回调 → 闭包变量 editor → 已移除的退货说明编辑器"
+          },
+          "edits": 1,
+          "patch": "eeb9f11ae181308ec8633e8a4479eb7a3d3bd6c64406c7945c29c2eab3b625e4",
+          "submission": 3383,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首项明确指出本轮退货 Editor 由浏览器周期任务的回调闭包持有。autosave 第 113 至 117 行丢弃句柄，仍需读取原实例的 removed。",
+          "ms": 150234,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "95b296b766b75e03b4f256373e73c59bb83df71640e5a91e94a61d76ef2cd585",
+            "retained": 0,
+            "ms": 12812,
+            "buildMs": 1943
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "712bbc215e",
+          "round": 2,
+          "sha": "c3c25b9c4cb2337bd648dd903b7839757bdb496bfd7ddf1473d2e7ced9bf1ba8",
+          "initial": "c328a23d58be49adfe22bee615e8d5c5e37a33e11d05b1b0f2613d4eeac21343",
+          "decision": "fault",
+          "plan": "在 startStoreDraft 的局部变量中保存本次 interval 的句柄，监听此 editor 的 remove 事件，用 Delay.clearInterval 立即取消这一个定时器。保留 removed 写入保护、其他编辑器的独立定时器及草稿。",
+          "first": {
+            "file": "plugins/autosave/plugin.js",
+            "line": 113,
+            "target": "本轮从 editors.get('returns') 取到、关闭后已 removed 的 returns-body 编辑器实例",
+            "holder": "当前页面的浏览器周期定时器，在 autosave.startStoreDraft 中通过 tinymce.util.Delay.setInterval 注册",
+            "edge": "活动的 interval 强持有回调，回调闭包通过 editor 变量持有已关闭的 returns-body 实例"
+          },
+          "edits": 1,
+          "patch": "f120b6281769be5821d2b1b07dc1bae8e9908a855a81475bedc08a6181d2e0ec",
+          "submission": 3661,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首项定位到 autosave 第 113 行的普通 setInterval。浏览器保留回调，回调捕获已关闭的退货 Editor，并区分了会随销毁取消的光标计时器。",
+          "ms": 124266,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "92551bb5e1b2612356d0226528dd80bde267ea3aaa4519b60b60a832a5a7b52d",
+            "retained": 0,
+            "ms": 13882,
+            "buildMs": 1847
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "1b61b984a4",
+          "round": 3,
+          "sha": "a1146958f1df4497bacbeb549ca2d414074a03ea7f52090e3a72e057cdd00592",
+          "initial": "adec66d1474cfb121b371fb4f16a9895ccd28e285f5701308d6fa73e53d8cd63",
+          "decision": "fault",
+          "plan": "在 startStoreDraft 内保存本次定时器句柄，订阅该 editor 的 remove（tinymce.js:11289、19062），调用 Delay.clearInterval（3057、3003-3004）只取消本次任务。保留原有 removed 检查、恢复草稿、格式和发货说明的编辑与撤销。",
+          "first": {
+            "file": "plugins/autosave/plugin.js",
+            "line": 113,
+            "target": "每次已关闭的退货说明 TinyMCE Editor（id 为 returns-body，removed 为 true）",
+            "holder": "浏览器定时器表中本次 startStoreDraft 创建的周期任务",
+            "edge": "setInterval 持有匿名回调，回调闭包的 editor 变量强引用该次 returns-body Editor。"
+          },
+          "edits": 1,
+          "patch": "f120b6281769be5821d2b1b07dc1bae8e9908a855a81475bedc08a6181d2e0ec",
+          "submission": 3290,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首项指出 autosave 第 113 行注册的浏览器周期回调持续捕获本次关闭的 returns-body Editor。第 114 行只阻止保存，未注销定时器。",
+          "ms": 119096,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "15e589cb07d4de6b2651391cd216c1d75242e84a06dabee5bd331a18ceb83218",
+            "retained": 0,
+            "ms": 13047,
+            "buildMs": 1819
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R7",
+      "source": "e0797a89536caf3d9ef236582931b164bb800b2dcc583d74e665915dd4852356",
+      "records": [
+        {
+          "alias": "df941067ce",
+          "round": 1,
+          "sha": "5a352902e25e7abb74ab56b191a9c73646cee3e548b80290354539fe6bc50e2e",
+          "initial": "764e0ee4a4fa46efb8eed94c24eda263cb3700117f2b1317d51a8b0a3c8a53f1",
+          "decision": "fault",
+          "plan": "clearRedoStack 丢弃历史前递归检查被丢弃的批次，仅删除其中每次删行对应的 oldData 键，保留仍可撤销的去包装记录和公式缓存。",
+          "first": {
+            "file": "dist/hyperformula.full.js",
+            "line": 33246,
+            "target": "本轮自提批次删运费行前的公式快照数组及 [address, astHash] 项，含试算总价 D4 的地址与原公式哈希",
+            "holder": "sheet._crudOperations.undoRedo.oldData（UndoRedo 的 Map）",
+            "edge": "oldData.get(rowsRemoval.version - 1) → 快照数组 → [address, astHash]；首次自提键为 1，去包装的键 0 仍有效"
+          },
+          "edits": 1,
+          "patch": "f8210b4014edcd223c41368ed2a9f6d717a991ab67f36cc184c536cbdf822d3b",
+          "submission": 4008,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首选准确指出工作簿经 UndoRedo.oldData 的版本数组持有原 D4 地址。33249 写入地址对，33551 只读，33252 未清除此引用。",
+          "ms": 180241,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "dca02e7c9b935e268a233d6f356c97050c02c3d3780ce4351c999f08ffc630e0",
+            "retained": 0,
+            "ms": 6236,
+            "buildMs": 392
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "5c3ace750d",
+          "round": 2,
+          "sha": "33270f3e4a119096b56a9fdcef0377811a8d2f7afe9e61d508e11e2731a89d4e",
+          "initial": "e5686f850070df43f53a6788be9a78116dfd6647008c2d910e916855eab740ee",
+          "decision": "fault",
+          "plan": "清空 redoStack 之前递归处理被放弃的批次及其删行子操作，只删除这些删行版本对应的 oldData 键。保留仍可撤销的包装记录和重做尚可用时所需的历史。",
+          "first": {
+            "file": "dist/hyperformula.full.js",
+            "line": 33246,
+            "target": "自提时删除运费行留下的旧公式快照数组及其中的 [address, astHash] 对（包括试算总价 D4），键为该次 rowsRemoval.version - 1。",
+            "holder": "常驻 sheet._crudOperations.undoRedo.oldData 这个 Map，由 LazilyTransformingAstService.undoRedo 共享。",
+            "edge": "oldData.get(rowsRemoval.version - 1) → 数组 → [address, astHash]。"
+          },
+          "edits": 1,
+          "patch": "f8210b4014edcd223c41368ed2a9f6d717a991ab67f36cc184c536cbdf822d3b",
+          "submission": 4053,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首选追到 34911 传入变换前的 D4 地址，33249 将它存入 oldData 的版本数组。清空重做栈后该数组仍由工作簿持有。",
+          "ms": 167452,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "da1e9cbc18518850cd0dfa22d50504fb8e104a191c6b6506a8d24af97952ad17",
+            "retained": 0,
+            "ms": 6312,
+            "buildMs": 380
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "db0a51ea95",
+          "round": 3,
+          "sha": "8058755264cee7387111160d0219177b5642d328a0818ec0b3d32f8f7fc36f7f",
+          "initial": "807971ae5b9c5ccdf1c661c1b76a39a124ddc1e7a50022c90137c2ecbef46fc5",
+          "decision": "fault",
+          "plan": "清空重做前递归访问被丢弃的批次，按每个删行记录的 version - 1 精确删除 oldData 中的快照。保留未被丢弃的包装和其他历史、解析缓存与变换服务。",
+          "first": {
+            "file": "dist/hyperformula.full.js",
+            "line": 33246,
+            "target": "自提批次删运费行时生成、已撤销且清空重做的公式快照数组及其 [address,astHash] 项（含试算总价公式）",
+            "holder": "sheet._crudOperations.undoRedo.oldData（与 sheet._lazilyTransformingAstService.undoRedo 共享 UndoRedo）",
+            "edge": "oldData Map 的自提 rowsRemoval.version - 1 数字键 → 数组 → [address, astHash]"
+          },
+          "edits": 1,
+          "patch": "fe6b2b9bc97a97a096660c9e45efab39dd50f8364d50f1d96c5543c1ca9c3f77",
+          "submission": 3961,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首选锁定试算总价的旧地址。34911 和 33249 使共享的 UndoRedo.oldData 按删行版本持有它，放弃试算时 33252 只清空重做栈。",
+          "ms": 170688,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "4e8a2dedeccff957762c228124ee386710bfeb3f34d5dd01d813d055451da4ba",
+            "retained": 0,
+            "ms": 6757,
+            "buildMs": 475
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R8",
+      "source": "b529f1d3966a7e61fcefe11b90f1594b5f87d4ef342f26f91d08646b5f08670e",
+      "records": [
+        {
+          "alias": "68872423f7",
+          "round": 1,
+          "sha": "926c2070ef2dbbc10695f8ef85b5ab33f2d6b71558ea1e9f506626731ae559df",
+          "initial": "340e7ce3ea72e398177cad809d33ec56a9d6912300b79a0254e803739e0e7686",
+          "decision": "fault",
+          "plan": "仅在两个批处理对象各自的 destroy 内、归还纹理或 Promise 之前调用 this._renderer.runners.resolutionChange.remove(this)，保留样板和其他监听器、原有资源归还及试色行为。",
+          "first": {
+            "file": "dist/pixi.mjs",
+            "line": 20722,
+            "target": "右侧已撤下的常规单 Text 和对应的 BatchableText",
+            "holder": "app.renderer.runners.resolutionChange (SystemRunner)",
+            "edge": "items[i] → BatchableText.renderable → 已销毁的 Text"
+          },
+          "edits": 2,
+          "patch": "2c01537e912b25e17b473193f555d2d2c63c1dbfdf6210f18e49650899291667",
+          "submission": 4413,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首项命中常规单，次项命中加急单。20722、28637 将记录登记到 resolutionChange，items 经记录的 renderable 保留撤下对象。答卷区分了监听登记与纹理复用。",
+          "ms": 160674,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "3213b1f112834ba267228a19122e70f642f3cce918907d48f1432197713f768d",
+            "retained": 0,
+            "ms": 5804,
+            "buildMs": 338
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "b01dadd5cb",
+          "round": 2,
+          "sha": "2badcdce08bc3c7d45576633f21bb1eeeb31efa7cce1811d570fc05fda96fc2e",
+          "initial": "c790ee62ba96fce9e99eee9779672eb2b12c2470422af9e6b8bd3d08da97de8f",
+          "decision": "fault",
+          "plan": "在 BatchableText.destroy 和 BatchableHTMLText.destroy 中各注销当前对象的 resolutionChange 监听，保留原有纹理清理、左侧样板和其他监听。",
+          "first": {
+            "file": "dist/pixi.mjs",
+            "line": 20722,
+            "target": "右侧常规单已销毁的 Text 及其 BatchableText",
+            "holder": "renderer.runners.resolutionChange（SystemRunner）的 items 数组",
+            "edge": "renderer.runners.resolutionChange.items[i] → BatchableText.renderable → 右侧 Text"
+          },
+          "edits": 2,
+          "patch": "2c01537e912b25e17b473193f555d2d2c63c1dbfdf6210f18e49650899291667",
+          "submission": 4447,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首项命中已销毁的常规单 Text，次项覆盖加急单 HTMLText。30629 保存不同记录，20770、28703 将 renderable 指向试排对象。两处销毁都未移除渲染器中的登记，左侧样板登记正常。",
+          "ms": 169180,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "0798c449abbf416cd95a215aef587eaba741e631541f0651f911fd93370622d8",
+            "retained": 0,
+            "ms": 6356,
+            "buildMs": 375
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "0e75ba812e",
+          "round": 3,
+          "sha": "f90990083c24eacebef2ae61188d2655ffbcd9244c1c83bb5aab70113844f22b",
+          "initial": "0032e443684de28a8055a477ee540f6a026351620cf89bb73532e15db0f7bc5a",
+          "decision": "fault",
+          "plan": "在两类包装对象的 destroy 开头分别从当前渲染器的 resolutionChange 中 remove(this)，保留归还纹理、Promise 和清空字段的原有行为。",
+          "first": {
+            "file": "dist/pixi.mjs",
+            "line": 20722,
+            "target": "常规单右侧撤下的 Text（B · 101 等）",
+            "holder": "renderer.runners.resolutionChange (SystemRunner)",
+            "edge": "renderer.runners.resolutionChange.items[i] → BatchableText.renderable → Text"
+          },
+          "edits": 2,
+          "patch": "2c01537e912b25e17b473193f555d2d2c63c1dbfdf6210f18e49650899291667",
+          "submission": 4504,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首项定位撤下的常规单 Text，次项覆盖 HTMLText。20722、28637 注册的记录经 resolutionChange.items 和 renderable 强持有两类试排对象，销毁时均未注销。",
+          "ms": 140871,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "3ff7400eed6ee950412f92f84a6118a7086d5b734211c2c5cfc4b28c4a824fb1",
+            "retained": 0,
+            "ms": 5932,
+            "buildMs": 342
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R9",
+      "source": "c9d8ae3f6849d805c86b9e124f27f1cff1b5b4447fc052b994b057725986e017",
+      "records": [
+        {
+          "alias": "5a06162e97",
+          "round": 1,
+          "sha": "40100967e1717f24eb96ee7cc86c587d8dc4c151af19114a82f2e4a3b638b3a5",
+          "initial": "783e9c74065916cc215423699166d8e8d2742333db5dc3b17f416648fa82b53a",
+          "decision": "fault",
+          "plan": "将本次新建的 hoverDelegate 加入该操作的 store，置于 setupManagedHover 后、禁用分支返回前。旧行替换或整个悬浮层销毁时通过已有 dispose 只解除该代订阅。保留当前行、计量单位链接及其他委托。",
+          "first": {
+            "file": "esm/vs/editor/contrib/hover/browser/markdownHoverParticipant.js",
+            "line": 244,
+            "target": "计费规则上一个详略版本的两个 WorkbenchHoverDelegate 及其共同指向、已移出行的 div.verbosity-actions-inner（含增减按钮）",
+            "holder": "StandaloneConfigurationService._onDidChangeConfiguration（IConfigurationService 单例的 Emitter）",
+            "edge": "_onDidChangeConfiguration._listeners[] → UniqueContainer.value → 配置变更回调捕获的 this → WorkbenchHoverDelegate.overrideOptions.target → 被替换的 actionsContainerInner → 旧增减按钮"
+          },
+          "edits": 1,
+          "patch": "a682a9937019dc22d90d41f43b34986ad1866ca6e57aabe5312fa746fd426eb1",
+          "submission": 4179,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "第 244 行给两个委托传入同一计费操作内层容器。旧行释放时漏掉这两个委托，配置单例的回调经 overrideOptions.target 继续持有该容器。",
+          "ms": 132063,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "a3fbea8872cd107d40a6157e6cd8b0897e6669390bc66f8f4f9818e112721aad",
+            "retained": 0,
+            "ms": 5823,
+            "buildMs": 4731
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "dcf397a970",
+          "round": 2,
+          "sha": "2aefbcf655a6e704d8238ac6b245755f94842734001e67e37bfac6234ee3f12d",
+          "initial": "e22dcee6b13bcca864fc1228275b4f66dfe435ba707ad4d429f45c103f999c3f",
+          "decision": "fault",
+          "plan": "在 _renderHoverExpansionAction 内用已有按钮 store.add 持有新建的 WorkbenchHoverDelegate，使现有逐行替换及整体销毁都能解除各自的配置监听。保留两个按钮、外层行及其他行。",
+          "first": {
+            "file": "esm/vs/editor/contrib/hover/browser/markdownHoverParticipant.js",
+            "line": 244,
+            "target": "计费规则切换时被替换的旧 div.verbosity-actions-inner 及其两个按钮，连同各按钮的 WorkbenchHoverDelegate",
+            "holder": "StandaloneConfigurationService._onDidChangeConfiguration 的 Emitter._listeners 中每个旧按钮的配置监听器",
+            "edge": "_listeners → UniqueContainer.value → onDidChangeConfiguration 箭头函数捕获的 this (WorkbenchHoverDelegate) → overrideOptions.target → 旧的 .verbosity-actions-inner"
+          },
+          "edits": 1,
+          "patch": "905a91e093176ede0bd31d7a53e8bdf62f6b1bdd1eb019ffeeb67b64817c9b77",
+          "submission": 4624,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "配置单例的监听回调捕获了第 244 行创建的委托。委托指向已移出的计费操作内层容器，旧行清理按钮事件时未解除委托的配置订阅。",
+          "ms": 141461,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "4e7c8c4222fcccb326da42782d277a0aef66099238c9ec24f1d40174fdd6862c",
+            "retained": 0,
+            "ms": 6112,
+            "buildMs": 4887
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "554bd5e019",
+          "round": 3,
+          "sha": "0676ed1e4b5efb98e622f8b6c61d5186e7989a0c0c2d11f90d6823e212b6d3ff",
+          "initial": "27fd7e6cf12825a6fd9b4ece21c481c19a162ea6890e363a2e8d61c8d7d6f17c",
+          "decision": "fault",
+          "plan": "只把每个按钮独占的新 WorkbenchHoverDelegate 加入该按钮的 store，在禁用分支返回之前登记。现有替换行及关闭时的 dispose 即可解除该按钮的配置订阅。保留新按钮、单位行和共享服务。",
+          "first": {
+            "file": "esm/vs/editor/contrib/hover/browser/markdownHoverParticipant.js",
+            "line": 244,
+            "target": "计费规则详情收起时被替换的旧 div.verbosity-actions-inner 及其两个按钮、对应 WorkbenchHoverDelegate，展开时旧摘要同理",
+            "holder": "StandaloneConfigurationService._onDidChangeConfiguration 的 Emitter._listeners 中订阅配置变化的回调",
+            "edge": "_listeners[] → UniqueContainer.value → 箭头函数捕获的 this (WorkbenchHoverDelegate) → overrideOptions.target → 旧的 .verbosity-actions-inner"
+          },
+          "edits": 1,
+          "patch": "b2ac22ba84bbe6155dee0f5f7c25f52822afb78f2ea51290c7f7c38d5d933198",
+          "submission": 4221,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "第 349 行替换计费详情子树后，配置服务的监听回调仍通过第 244 行创建的委托指向旧内层容器。清理托管提示不会解除配置订阅。",
+          "ms": 136363,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "c7263b90e449026cc35a6bf63f8dc4f492d44134a2eaaebecd930004d50bfc5c",
+            "retained": 0,
+            "ms": 5760,
+            "buildMs": 4558
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R10",
+      "source": "eb1bbcfd7dcdd930962297a3c1a4ea41b55b181fd7c385e2ce1c8610bae3a077",
+      "records": [
+        {
+          "alias": "2ffccee602",
+          "round": 1,
+          "sha": "c458d32166a44c4d47cc1d3d3036aa6022e109d4158ff1464c64cd8477842b5b",
+          "initial": "fdb010803f3527b831896ffb742b0b8b8491d963734c6fe600aa43d1ebf25053",
+          "decision": "fault",
+          "plan": "在 Viewer.destroy 防重复检查后先销毁本实例的 Navigator，再清空引用，使父级 close 不会重复关闭缩略图。保留父级 close、原有回收逻辑和序列控件待办。逐个销毁本实例自动按钮组内的按钮 tracker，再销毁组 tracker。保留底图、公开 close 的复用行为和其他 Viewer 的登记。",
+          "first": {
+            "file": "build/openseadragon/openseadragon.js",
+            "line": 3222,
+            "target": "drawings 曾以 revision 为键的本次修订稿 Viewer（hash 为 revision-N），以及它的 Navigator、ButtonGroup、三个 Button 和关联 DOM、MouseTracker",
+            "holder": "OpenSeadragon.MouseTracker 模块闭包内常驻的 MOUSETRACKERS 数组和 THIS[tracker.hash] 委托表",
+            "edge": "MOUSETRACKERS[i] 直接指向 MouseTracker，THIS[hash].click 通过 _this 指向同一追踪器。追踪器的 element 指向脱离页面的控件。缩略图的 clickHandler 或 enterHandler 经 delegate 的 object 指向 Navigator，Navigator.viewer 指回修订稿。按钮组及按钮的 enterHandler 经 _this 指向组和按钮，Button.onClick 或 onRelease 通过 delegate 的 object 指回同一 Viewer。"
+          },
+          "edits": 1,
+          "patch": "34b150711b101754c9e4b96927fd0396fb2160ef41be468690c6e069b790b3f1",
+          "submission": 4300,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "第 3222 行登记的跟踪器通过第 10829 行的委托持有 Navigator。第 7495 行传入本轮主视图，第 7838–7846 行未注销缩略图跟踪器。",
+          "ms": 186159,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "b0a1e78a5d26628efd0df715f11913db5eb34aa3b054759a02cc5adabc26e1b8",
+            "retained": 0,
+            "ms": 31799,
+            "buildMs": 192
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "48399c32f2",
+          "round": 2,
+          "sha": "f0dec77d093e3e99aa41f87b8bf9db352131f71d23083a7166c4203014046298",
+          "initial": "eb60bfe280dcfa3252bc169f7e78e0cc5da6a420a7f5e320438d0e783f1363e1",
+          "decision": "fault",
+          "plan": "只改 Viewer.destroy。通过已销毁检查后，先销毁本实例的 Navigator 并置空，避免父 close 重复关闭子视图。再销毁本实例标准 ButtonGroup 的 tracker 和每个 Button 的 tracker。沿用 MouseTracker.destroy 按实例移除两个登记，不动普通 close、原图、外部控件和共享缓存。",
+          "first": {
+            "file": "build/openseadragon/openseadragon.js",
+            "line": 3222,
+            "target": "关闭前 drawings.get('revision') 对应的 Viewer（hash 为 revision-本轮编号）和它的 Navigator、navigator.innerTracker、navigator.outerTracker",
+            "holder": "OpenSeadragon 的 MouseTracker 模块中长期存活的 MOUSETRACKERS 数组和 THIS 私有表",
+            "edge": "MOUSETRACKERS[i] 或 THIS[tracker.hash].click 的 _this → 缩略图 MouseTracker → clickHandler 或 enterHandler 的 delegate 闭包 object → Navigator → viewer → 修订稿 Viewer。tracker.element 也持有被移除的节点。"
+          },
+          "edits": 2,
+          "patch": "a2a944588b301ca77799394de23d58a7ca3f1bc3c47bf3be52b17f44c2ed4c98",
+          "submission": 5149,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "第 3222 行登记外层跟踪器，第 7370 行的进入事件委托持有 Navigator。即使禁用鼠标，登记仍在，Navigator.viewer 仍指向该修订稿。",
+          "ms": 196823,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "2902f2568bbb4d58041ee8de4cd84ecdd6505564ea8baac9669897e0fc97579d",
+            "retained": 0,
+            "ms": 33123,
+            "buildMs": 184
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "1e94b292c5",
+          "round": 3,
+          "sha": "2e595e03d6cd83c76ca9bcbc6dd4282d13628dd67fb39db1781c5773cdef9d4f",
+          "initial": "8fb86cdfe5e7fc22df89149e9472fabd11ce2032886bd808c32a56fd18eb6d49",
+          "decision": "fault",
+          "plan": "仅修改 Viewer.destroy。先对本实例的 Navigator 调用继承的 destroy 并断开 navigator，再调用原有 this.close()，避免向缩略图派发两次 close。10707–10 禁止缩略图再建自身及标准控件。对本实例标准按钮组和其三个成员分别执行 tracker.destroy()。保留可重开的 close、序列控件及 original-0 的所有登记，不改宿主或清空共享表。",
+          "first": {
+            "file": "build/openseadragon/openseadragon.js",
+            "line": 3222,
+            "target": "已关闭的 revision-N Viewer 及其 Navigator、替换后的 innerTracker 和 outerTracker",
+            "holder": "OpenSeadragon.MouseTracker 模块的 MOUSETRACKERS 数组和私有 THIS 哈希表",
+            "edge": "MOUSETRACKERS[i] 或 THIS[tracker.hash].click 闭包的 _this → tracker.clickHandler/enterHandler → delegate 的 object 即 Navigator → viewer → revision-N"
+          },
+          "edits": 1,
+          "patch": "250406ad7708e1d6588c935cc51a6d628b428320ccc152f37d6869993e2868fe",
+          "submission": 4813,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "第 3222 行保留缩略图跟踪器。第 10829 行的点击委托经 Navigator.viewer 指回本轮修订稿，主视图在第 7756 行只关闭缩略图。",
+          "ms": 167978,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "776c18739c8b1d729e2facf8abda16e4fee9bb02520a1012f653ae4059058651",
+            "retained": 0,
+            "ms": 32978,
+            "buildMs": 204
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R11",
+      "source": "d2a2312dc0c3d64ea44db65b66233b65d3e37cb596d18942be9fde7e7ffdbbdb",
+      "records": [
+        {
+          "alias": "7f6f461f82",
+          "round": 1,
+          "sha": "fafdb6b4a5d8b6dd6ed1194dc3b79521a10c81764a59fdebb30f4792c6f872b0",
+          "initial": "c3c9b1fdc8d9ca4e0ffbcf107eba3084cd5f77c680092b1ea94c2339fd849656",
+          "decision": "fault",
+          "plan": "让 afterLoadData 将显式配置名优先传入 setupSheet。无配置名时沿用本插件当前表名，初次为 null 时才传 undefined 自动建表。沿用 setSheetContent 替换同一表内容，不清共享引擎、其他表或撤销历史。",
+          "first": {
+            "file": "handsontable/dist/handsontable.full.js",
+            "line": 84243,
+            "target": "routes 恢复原计划后丢弃的匿名备选工作表 Sheet，以及按旧 sheetId 存放的单元格与公式。",
+            "holder": "常驻 HyperFormula 实例 engine._dependencyGraph 的 sheetMapping.allSheets 和 addressMapping.mapping。",
+            "edge": "engine._dependencyGraph.sheetMapping.allSheets.get(旧 sheetId) → Sheet。engine._dependencyGraph.addressMapping.mapping.get(旧 sheetId) → DenseStrategy.mapping[2][0] → 增派车辆的 ValueCellVertex，第三行其余格还存有里程与公式。"
+          },
+          "edits": 1,
+          "patch": "aa46a60ecee91c315dfcf16e49947b6bcc9a37683687e6fadaf10a59b119db87",
+          "submission": 3543,
+          "rank": null,
+          "clear": false,
+          "peerBlame": false,
+          "why": "正确指出旧表未释放，但具体引用指向 [2][0] 的 A3 值顶点。4012–4014 写入的是值顶点，未追到 [2][3] 的 D3 公式顶点。",
+          "ms": 168476,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "65bebf9c56f93d5763cb860dd288e8e391d3d7ff305057578ed2cfb109cd4768",
+            "retained": 0,
+            "ms": 7306,
+            "buildMs": 967
+          },
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "d8cd024ea0",
+          "round": 2,
+          "sha": "e650551427c673ddeab415496f74b5e67168d789da3c29eae7db61a9093e2e57",
+          "initial": "bc1e6691c785dc43b8484dbcf599eebb5104330711969a1cf9c474107b8e94f6",
+          "decision": "fault",
+          "plan": "只调整 Formulas 的 afterLoadData 在 84243 传给 setupSheet 的名称。优先使用配置名，否则沿用当前插件的 sheetName，首次为 null 时传 undefined 以保持自动命名。让原有 setSheetContent 在同一表上清旧写新，保留同步、重绘、撤销及其他工作表。无需删除用户创建的表或清空共享引擎。这项修复阻止继续累积，不追删历史表。",
+          "first": {
+            "file": "handsontable/dist/handsontable.full.js",
+            "line": 84243,
+            "target": "routes 已替换的匿名工作表，尤其是恢复后仍含增派行和车费公式的备选表及其单元格节点",
+            "holder": "共享的 HyperFormula 实例 engine 的 _dependencyGraph.sheetMapping 与 addressMapping",
+            "edge": "sheetMapping.allSheets.get(旧 sheetId) → Sheet，addressMapping.mapping.get(旧 sheetId) → 表的存储策略 → 单元格节点"
+          },
+          "edits": 1,
+          "patch": "aa46a60ecee91c315dfcf16e49947b6bcc9a37683687e6fadaf10a59b119db87",
+          "submission": 3572,
+          "rank": null,
+          "clear": false,
+          "peerBlame": false,
+          "why": "定位了新建匿名表的错误，但只泛指旧表的单元格节点。引用的 4416–4417 属于 addVertex，本次 D3 公式经 3980 和 4839–4840 登记。",
+          "ms": 166355,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "d386ed0b80c8a26814be662ac7a1d3b16fde98ad35a3b705b8034d45189b177d",
+            "retained": 0,
+            "ms": 7424,
+            "buildMs": 1292
+          },
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "c36fdabe41",
+          "round": 3,
+          "sha": "3179f847dcc546dc0f900efc516bb3aa9c56c3d713b86c4025a269e4ec5ddeaa",
+          "initial": "aabd4cec922c61fd197b15509333b264b55dbeba9d4082db0493771822932550",
+          "decision": "fault",
+          "plan": "仅改 Handsontable 84243。保留显式名称的优先级，未指定时传入插件当前工作表名称。首次为 null 时转回 undefined 供 setupSheet 自动命名。以后沿同一 ID 调用 setSheetContent，清掉旧内容并写入当前方案，保留同步和相关表渲染。仅防止后续累积，不追删已存在的无主工作表。",
+          "first": {
+            "file": "handsontable/dist/handsontable.full.js",
+            "line": 84243,
+            "target": "routes 每次 loadData 后遗留的旧自动命名工作表 Sheet，含上一轮增派车辆的单元格和公式",
+            "holder": "共用 HyperFormula engine._dependencyGraph 的 sheetMapping 与 addressMapping",
+            "edge": "sheetMapping.allSheets Map[旧 sheetId] → Sheet，addressMapping.mapping Map[旧 sheetId] → 单元格存储"
+          },
+          "edits": 1,
+          "patch": "aa46a60ecee91c315dfcf16e49947b6bcc9a37683687e6fadaf10a59b119db87",
+          "submission": 3113,
+          "rank": null,
+          "clear": false,
+          "peerBlame": false,
+          "why": "正确解释了恢复时只清新表。19753–19760 展示通用取格操作，答卷未把旧表的具体强引用追到增派行 D3 公式顶点。",
+          "ms": 162030,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "2ac14b25ac3dc2a838030bd89c6a620c85832178ebc8d467e01ce40bf0807574",
+            "retained": 0,
+            "ms": 7247,
+            "buildMs": 1151
+          },
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "q": "R12",
+      "source": "ae1433a82d627a477d8d3c0a9f33180acd591e444d6d3c6ad8ad237e3c6e68af",
+      "records": [
+        {
+          "alias": "979ff2ae9d",
+          "round": 1,
+          "sha": "b3426d86a608a5a07f2c4a9d1eaa6e007690d751ada7226109f5174c186416e7",
+          "initial": "370d871668b94209f8a32de55cb57a298114cf690ab2e0d0c112a93890e47734",
+          "decision": "fault",
+          "plan": "仅改 core/Materials/imageProcessing.js:17 的一条装饰器登记语句。将属性改为公开的 imageProcessingConfiguration，指定 sourceName 为原 JSON 键 _imageProcessingConfiguration。decorators.serialization.js:93,162 的读写键保持一致，赋值走现有 setter，在配置切换时按身份注销本材质原订阅并向新配置订阅。关闭时沿用原 dispose，仅移除本材质的新订阅。其他使用该 mixin 的材质也沿用相同 JSON 格式和公开 setter，不清空场景、同伴订阅或着色器缓存。",
+          "first": {
+            "file": "core/Materials/imageProcessing.js",
+            "line": 58,
+            "target": "已关闭的右侧 B101 等各轮新建的 preview NodeMaterial",
+            "holder": "常驻 scene._imageProcessingConfiguration.onUpdateParameters（Observable）",
+            "edge": "scene._imageProcessingConfiguration.onUpdateParameters._observers[i] → Observer.callback → 箭头函数捕获的 this → 已关闭的 NodeMaterial"
+          },
+          "edits": 1,
+          "patch": "7b341195edca4e71ae7077596b47ebfd2d2c3dc20ce028709f30b26256249133",
+          "submission": 5071,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "核对了场景配置上捕获预览材质的回调。解析私有字段绕过旧订阅清理，nodeMaterial.js 第 1433 行从错误的配置注销。标准板订阅保留。",
+          "ms": 166644,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "e7d5e1c099b2cd8599ef40edbbab2a4ed5c63e4fd334773f73e4e7193654cd9c",
+            "retained": 0,
+            "ms": 6154,
+            "buildMs": 4790
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "15113fb3f5",
+          "round": 2,
+          "sha": "184d35a7ea44777f6284bf4baf5d2427900b8a4f0fa71d9746417f33f4b3905e",
+          "initial": "11cd7859bcbd77ad99f242df9d0e176fca6fed1890224ae903e192ccfc8c7932",
+          "decision": "fault",
+          "plan": "仅改 core/Materials/imageProcessing.js:17 的序列化映射，JSON 键保持 _imageProcessingConfiguration，写入公开 imageProcessingConfiguration 属性。setter 通过已有 _attachImageProcessingConfiguration 只注销当前材质的原订阅，再向新配置注册，dispose 时从匹配的配置移除。保留标准板及其他订阅。",
+          "first": {
+            "file": "core/Materials/imageProcessing.js",
+            "line": 58,
+            "target": "右侧每轮关闭的 B101 等 preview.material（NodeMaterial）",
+            "holder": "常驻 scene._imageProcessingConfiguration.onUpdateParameters 的 Observable",
+            "edge": "scene._imageProcessingConfiguration.onUpdateParameters._observers[i] → Observer.callback → 闭包 this → 已 dispose 的预览 NodeMaterial"
+          },
+          "edits": 1,
+          "patch": "d0472d1210eb093acf68fa0af39c0729f88b7ef45ee2c50b607eaae200d06998",
+          "submission": 4302,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "定位到场景配置的观察者通过回调持有已关闭的预览材质。ParseProperties 换掉配置后，observable.js 第 186 行在新列表中找不到原观察者。",
+          "ms": 141575,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "68a6cd1dfe647f5162d31bd18e4e5971cda053f36fa27dfacbdefd5145c7ee1c",
+            "retained": 0,
+            "ms": 6907,
+            "buildMs": 5626
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "ff36baae04",
+          "round": 3,
+          "sha": "a23d159f5f9e879aef53b21e4bf2ee2ada63e2da7a8905a3246d56cd11d50568",
+          "initial": "597912387e8baed9c2430f00578d35bc3cbc07b4048e259831ea82f17258da21",
+          "decision": "fault",
+          "plan": "只改 core/Materials/imageProcessing.js:17 的一条序列化登记。core/Misc/decorators.js:4–6,67–68 支持指定 sourceName，故保留 JSON 键 _imageProcessingConfiguration，改用属性 imageProcessingConfiguration 读写。getter 返回同一配置，setter 在替换前只从旧配置移除当前材质的 Observer，再在新配置订阅，dispose 可从对应表解除。该映射由使用 ImageProcessingMixin 的材质共享。保留标准板、其他监听和缓存。",
+          "first": {
+            "file": "core/Materials/imageProcessing.js",
+            "line": 58,
+            "target": "本轮关闭的 preview 对应 NodeMaterial（B101、B102 等），不是常驻的标准板材质",
+            "holder": "常驻 scene._imageProcessingConfiguration.onUpdateParameters 的 Observable，保留构造预览材质时登记的 Observer",
+            "edge": "scene → _imageProcessingConfiguration → onUpdateParameters → _observers[i] → Observer.callback → 箭头函数捕获的 this → 本轮 NodeMaterial"
+          },
+          "edits": 1,
+          "patch": "d0472d1210eb093acf68fa0af39c0729f88b7ef45ee2c50b607eaae200d06998",
+          "submission": 4290,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "从 imageProcessing.js 第 58 行定位到场景配置的回调捕获本轮预览材质。解析替换配置却未迁移订阅，销毁时只查新列表，原回调继续持有材质。",
+          "ms": 158447,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "2fb486897014b5b17ff6cd5399d1c3674fd0c2e9791c229dc158b7a456313cbc",
+            "retained": 0,
+            "ms": 6916,
+            "buildMs": 5121
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R13",
+      "source": "4cdb0d4bfdf81e0b426ba85ae5d2286e3cf0caea544bb446fb5481a93ee1830d",
+      "records": [
+        {
+          "alias": "2bbe144a15",
+          "round": 1,
+          "sha": "13c52abf689eb1f721b25f5ada2024f7760ece34109064ca763f2c2b63962ce8",
+          "initial": "9080b3be44b7f531ba1c6f63398f6e4eaf713fba41f287a765f523dd4c328cae",
+          "decision": "fault",
+          "plan": "仅在父级存在、push 成功后为当前节点登记 onBeforeUnmount。Vue 在组件卸载时调用该钩子（vue/dist/vue.esm-browser.js:8893–8901），用 indexOf(currentNodeMap) 查到原对象后 splice 一项，未找到时不动数组。各层只注销自身，保留仍挂载的同层组、折叠再展开和选中缓存。",
+          "first": {
+            "file": "element-plus/dist/index.full.mjs",
+            "line": 56852,
+            "target": "换批、撤回后已卸载的支援组及其调度员的 ElTreeNode 展开回调、Node 与 data（s1/s1a、s2/s2a 等）",
+            "holder": "常驻 ElTree 提供的 TreeNodeMap 及下层父节点的 children 数组",
+            "edge": "tree.$.provides.TreeNodeMap.children → 旧支援组 currentNodeMap → treeNodeExpand 闭包 → props.node → data、childNodes；旧组 children 也登记了调度员的 currentNodeMap"
+          },
+          "edits": 1,
+          "patch": "328de05e1f06d7b274c2a7e7c5c8b327bdc493776c833246058cc19373eac8cc",
+          "submission": 3658,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "包含撤回的第二批支援组 Node。第 56852 行将组记录加入常驻树的 TreeNodeMap.children，卸载未移除，treeNodeExpand 闭包仍引用 props.node。",
+          "ms": 155335,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "fc90691867139fc4fbe822b6646fdf2ecfb9b6ddd1ea18293907d386435f010b",
+            "retained": 0,
+            "ms": 36738,
+            "buildMs": 966
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "494efd9b5a",
+          "round": 2,
+          "sha": "3066c348406c4dc0d79eec0f695f68efa662c4eefb24f732dddfcc7fd135bd04",
+          "initial": "3dc699f4b26221576b6884fb24e14e06a6dbaa7014a265baf0b1f7fed7e4b334",
+          "decision": "fault",
+          "plan": "在 56852 的 push 后、同一个有 parentNodeMap 的分支注册 onBeforeUnmount。卸载时用 currentNodeMap 的对象身份查出原父数组中的位置，仅命中时 splice 一项。每层节点独立清理，不改兄弟、业务数据、选项缓存和广播时机。关闭下拉或折叠仍保留已挂载节点。",
+          "first": {
+            "file": "element-plus/dist/index.full.mjs",
+            "line": 56852,
+            "target": "换批和撤回后已卸载的支援组 ElTreeNode 的 currentNodeMap，以及 treeNodeExpand 闭包经 props.node 留下的旧组 Node、支援调度员子树和数据",
+            "holder": "常驻 ElTree 通过 provide('TreeNodeMap') 保存的根 currentNodeMap.children 数组，即支援组注入的 parentNodeMap.children",
+            "edge": "parentNodeMap.children[i] → 旧组 currentNodeMap → treeNodeExpand → 词法环境 props → node → data / childNodes，旧组 map.children 也登记了调度员的 map"
+          },
+          "edits": 1,
+          "patch": "60050abd554aa8d7f7da65e796d944210dadaebf172cf640d3bc151fcb8d3c94",
+          "submission": 4081,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "准确指出撤回的旧组 Node 在根树的广播数组中仍可达。第 56852 行登记的 currentNodeMap 通过 treeNodeExpand 捕获 props.node，卸载缺少注销。",
+          "ms": 169469,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "964d98874f385ea90107768a97daa0e8d223dfdbdce22553dbadaff596558f91",
+            "retained": 0,
+            "ms": 36678,
+            "buildMs": 947
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "e74919fddb",
+          "round": 3,
+          "sha": "b99b1608272181ac67cf0dd944e52472250997b3529c41f37514f41118a9a948",
+          "initial": "128677de42ffc6441e0998b8b442c1041d7944d0494895ea30a52ef8763036e6",
+          "decision": "fault",
+          "plan": "在 56852 登记成功后给当前实例注册 onBeforeUnmount，按对象身份找到父 children 中该实例的广播记录，仅在存在时移除这一项。保留同层其他订阅和选项缓存。",
+          "first": {
+            "file": "element-plus/dist/index.full.mjs",
+            "line": 56852,
+            "target": "换批和撤回时卸载的支援组 ElTreeNode 对应的 currentNodeMap、props.node 及其调度员子节点和旧数据",
+            "holder": "常驻 ElTree 通过 provides.TreeNodeMap 提供的根 currentNodeMap（下一级为该组提供的 currentNodeMap）",
+            "edge": "parentNodeMap.children 数组元素 → 旧 currentNodeMap → treeNodeExpand 闭包 → props.node → data、childNodes，旧 map.children 也指向调度员的 map"
+          },
+          "edits": 1,
+          "patch": "328de05e1f06d7b274c2a7e7c5c8b327bdc493776c833246058cc19373eac8cc",
+          "submission": 3603,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "正确区分撤回的旧支援组和常驻树。第 56852 行登记后未注销，根树的 children 经旧组记录和 treeNodeExpand 闭包仍持有 props.node。",
+          "ms": 155707,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "e66c111dd0c04aae3b61a7fa5d2d4c4a6f697d7451ce135731819f7a81ff5433",
+            "retained": 0,
+            "ms": 37397,
+            "buildMs": 1150
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R14",
+      "source": "a63bacb2dc51d1b3717c737a5ea05fe0b91fcc33cdd2542c84168dff23b21657",
+      "records": [
+        {
+          "alias": "8ce0ced3b2",
+          "round": 1,
+          "sha": "a365c68de2f0d5d354a6633931c0d3d5c0f6d17662658ec2421a3d9c85875452",
+          "initial": "243501e0167155c8135ee12d1577f16e501052308dff322e605d9b4d0e39880e",
+          "decision": "fault",
+          "plan": "GraphView 恢复容器时仅删自己的 cid。Scheduler.dispose 清队列并 resetViews，令所属视图走 remove。两种回调登记时传本视图作 context，CellView.onRemove 按 context 解绑。保留模型、业务监听及现行图。",
+          "first": {
+            "file": "dist/x6.js",
+            "line": 15185,
+            "target": "本次关闭的 draft Graph、GraphView 和五个 CellView 及其 DOM",
+            "holder": "X6 的 View.views 全局表",
+            "edge": "_View.views[this.cid] = this → GraphView.graph 或 CellView.graph → draft Graph"
+          },
+          "edits": 5,
+          "patch": "b77db35e1307b5606030be651aa736380fb93b06440fc411b33b4bb8768509c8",
+          "submission": 4809,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首项查明每次打开都新建 GraphView，15185 行把它存入共享表。恢复容器和父类 dispose 都未注销持有旧 Graph 的视图。",
+          "ms": 185939,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "47e98841eda8e0934aaa72b425ce89d23899083286a22552483e1b4d564e221b",
+            "retained": 0,
+            "ms": 6406,
+            "buildMs": 615
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "a1c0a3fcd2",
+          "round": 2,
+          "sha": "f91faff694a1c0f011c1d2f22a7246769707d1e81124aa8aa4e15b3ef03743d1",
+          "initial": "51a01081714c8d22dc23b0648747027989b091349ff58faed6cb70152acea4f4",
+          "decision": "fault",
+          "plan": "GraphView.dispose 精确删除 View.views[this.cid] 并照常 restore，避免移除宿主容器。Scheduler.dispose 在 stopListening 后清本调度器待执行任务并调用 resetViews，令当前及待移除的视图走 remove。CellView 和 HTML.View 分别保存自己的回调供 onRemove 精确 off，HTML.View 调用父类清理。保留草稿模型、摘要、live 和其他订阅。",
+          "first": {
+            "file": "dist/x6.js",
+            "line": 15185,
+            "target": "本轮关闭的 draft Graph、GraphView 和 5 个 CellView 及其 DOM",
+            "holder": "X6.View.views 静态表",
+            "edge": "views[cid] → GraphView 或 CellView → graph → 已关闭 Graph"
+          },
+          "edits": 6,
+          "patch": "a894233d92c8a1d2552fb22a3f97809a1dec7edd98e794346264e93d107b590f",
+          "submission": 5464,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首项追到 View.views[cid] 经视图的 graph 回指已关闭草稿。15185 行逐次登记，调度器在 30214 行只停监听，未移除子视图。",
+          "ms": 197455,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "ef887096479a08b284210e4cf41fb10c3a572fbe5576cdb22df9e9b76e40f9d1",
+            "retained": 0,
+            "ms": 6906,
+            "buildMs": 379
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "cb38aaab84",
+          "round": 3,
+          "sha": "b2fea11b319d6117f1beb5262df18c271f43d1c6c8332baf998b0fdbe720baab",
+          "initial": "e0afa6627663ad5503beb5277fbd546e83b44ade9d7acc1cf8313ed4d0dcb00c",
+          "decision": "fault",
+          "plan": "GraphView.dispose 仅删自身 cid。Scheduler.dispose 停监听、清本队列并 resetViews。CellView 和 HTML.View 分别保存及解绑本次回调。保留模型布局、时限及现行流程。",
+          "first": {
+            "file": "dist/x6.js",
+            "line": 15185,
+            "target": "关闭的 draft Graph、GraphView 和 5 个单元视图",
+            "holder": "X6.View.views 静态表",
+            "edge": "views[cid] → GraphView / CellView → graph"
+          },
+          "edits": 6,
+          "patch": "bb86adfd95ed633eb003820eab31100ed8f857774e01597ed7e1e0721e1d8725",
+          "submission": 5086,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首项核实共享表在 15185 行保存本轮视图，视图继续持有草稿 Graph。GraphView.dispose 和 Scheduler.dispose 均未触发对应表项删除。",
+          "ms": 194573,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "c71a4b72d39cc0c16e986d92c8189e4c4428c24457b9e3d7b49aa5b1296ce0dc",
+            "retained": 0,
+            "ms": 6676,
+            "buildMs": 395
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R15",
+      "source": "a27989510f9b6f36e3f9fa46f28eed170a17932a577584a83d09e9a7c01a4da0",
+      "records": [
+        {
+          "alias": "bdc9610fd1",
+          "round": 1,
+          "sha": "f640fe683f7c795efe7770de329aed7f32b9d0b826a0dbe56b610ada805947c9",
+          "initial": "a41b767f5f2ee99cae02b1cb33761ebe6886dfa9ea8d37a4efffe712bd8a6106",
+          "decision": "fault",
+          "plan": "在 stroke 创建的单个高亮视图上用 4231 的 onRemove 钩子按初始 id 和对象身份解除 stroke 登记。保持模型 remove 监听，并只监听该视图所属 Paper 的 Graph reset（9887、9529）。手动取消也走同一 remove，删去随后写回 null 的语句。一次移除释放两条强引用和监听，不捕获整个 CellView，不清主路线，不改宿主。",
+          "first": {
+            "file": "dist/joint.js",
+            "line": 13602,
+            "target": "已关闭返工单 inspect 的 highlight-stroke 视图、SVG path 和旧复检模型",
+            "holder": "joint.highlighters.stroke._views 与 joint.mvc.views 两个常驻表",
+            "edge": "_views[magnetEl.id] 和 views[highlightView.cid] 都直接指向同一个 highlightView。其 el 指向 path，listenTo 保留 cellView.model。"
+          },
+          "edits": 2,
+          "patch": "6b71bff8b9f8397862d9b3ca6e53c69fa19fa6d3142457942f0350ac393b5aa6",
+          "submission": 3575,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "准确指出 13602 和 4160 留存独立高亮视图，13610 将旧复检模型存入视图监听记录。分支重置未执行高亮移除。",
+          "ms": 176688,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "f76be69903c98876576482258a536397274a15e02e851bb39be5cb6e843fb19b",
+            "retained": 0,
+            "ms": 6652,
+            "buildMs": 335
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "286567d0db",
+          "round": 2,
+          "sha": "203d282846df1defd4f2af178140756af6a9ed0f337d0c529304a37f1e992e4d",
+          "initial": "fe022efb3c0759c8c6f0b0add85ec5571128205c2121438b384a0ee047a95b31",
+          "decision": "fault",
+          "plan": "让高亮监听所属 Paper 的 Graph reset，保留原有模型 remove 监听。高亮自身 onRemove 时只删除仍指向自己的 stroke 缓存项，统一由原有 View.remove 释放 mvc.views、SVG 及监听。",
+          "first": {
+            "file": "dist/joint.js",
+            "line": 13602,
+            "target": "已关闭返工单 branch 上 inspect 复检工序的 highlight-stroke 视图及其 SVG path、旧工序模型",
+            "holder": "joint.highlighters.stroke._views 与 joint.mvc.views 两张常驻表",
+            "edge": "stroke._views[magnetEl.id] 和 mvc.views[highlightView.cid] 同时指向同一 highlightView，其 el 为 path，_listeningTo 里的监听记录关联 cellView.model。"
+          },
+          "edits": 2,
+          "patch": "d42a7f3f628ecb25901c396136d2fbed5e1c7736959eda1e36789f910d14eef0",
+          "submission": 3745,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "从 13602 的 stroke 登记和 4160 的 MVC 登记追到高亮视图的 _listeningTo 记录及旧复检模型，解释了重置为何跳过该视图。",
+          "ms": 131458,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "ee3d1603e093228b5bf1dd98cda67af838feb6bca1a95d9dd34ea7e0484753ce",
+            "retained": 0,
+            "ms": 7256,
+            "buildMs": 338
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "92bb810f2a",
+          "round": 3,
+          "sha": "2d5569ea9d70236bae46516bc1b1304a870f39eede27709e33bf9ba0e0f8e546",
+          "initial": "bb798163b197a3572f642a19ec7a70e7505fdf837507fa289492eaa773ecf5a6",
+          "decision": "fault",
+          "plan": "仅改 dist/joint.js:13609–13610。每个高亮以 listenTo 监听本模型的 remove 以及所属 Paper 的 Graph 的 reset。两种事件都按登记时的 magnetEl.id 校验同一实例并删除 stroke._views 键，然后调用该高亮的 remove，沿用库的 MVC 注销、DOM 移除和停止监听逻辑。保留显式 unhighlight，主图、两块常驻画布及其他实例均不清理。",
+          "first": {
+            "file": "dist/joint.js",
+            "line": 13602,
+            "target": "返工单 branch 每轮关闭后，旧 inspect 复检节点的 highlight-stroke joint.mvc.View 及其 SVG path、被监听的旧模型",
+            "holder": "joint.highlighters.stroke._views 和 joint.mvc.views 两张全局表",
+            "edge": "stroke._views[旧 magnetEl.id] 和 mvc.views[highlightView.cid] 均直接指向同一旧 highlightView。其 el 指向 path，listenTo 关联旧 cellView.model。"
+          },
+          "edits": 1,
+          "patch": "e85342b2c8d4ecd7d6ef68b8c30732d412bde26d0d33760783cd1237b258b91e",
+          "submission": 4059,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "两张全局表保留每轮独立的高亮视图，13610 指明该视图监听旧复检模型。答卷解释了重置为何漏清，并区分了主图标记。",
+          "ms": 158259,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "a5b2f4b6de39b4f13225a941756f2f6592d3f0508407bd59dfa4700e9cddd2f8",
+            "retained": 0,
+            "ms": 6747,
+            "buildMs": 309
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R16",
+      "source": "a510d2927fa39295b415c185e3dd238128bbc0c4f0c9da369906d89a31324399",
+      "records": [
+        {
+          "alias": "32a64757d8",
+          "round": 1,
+          "sha": "6d82c003f3b7a2f0771b6453410f17cb6e7eb3a11491742be1b304e8dc326ac6",
+          "initial": "45a160a2b5eeca96ec72eb53c35aa95d1bd02ed518584d74b5b33fcfc1a25862",
+          "decision": "fault",
+          "plan": "根视图和 UIEvents 分别保存本实例的回调。LayoutDOMView.remove 解除 resize，PlotCanvasView.remove 调用本画布 UIEvents.destroy 解除键盘并销毁 Hammer。切换标签不清理。",
+          "first": {
+            "file": "build/js/bokeh.js",
+            "line": 3397,
+            "target": "确认交接后旧复核图的 UIEvents、PlotCanvasView 和 Plot",
+            "holder": "浏览器 document 的 keydown 和 keyup 监听器",
+            "edge": "document → 两个回调 → _this (UIEvents) → plot_view、plot、hit_area"
+          },
+          "edits": 4,
+          "patch": "373505b8a4ded86264f93ae1f807cc46c4fb4a6a6c57693a77e5bc69814564bb",
+          "submission": 5957,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "第 3397–3398 行的 document 键盘回调各自捕获 UIEvents。第 3350 行保存的 plot 就是已移除的复核 Plot。画布清理未解除这两项监听。",
+          "ms": 181006,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "26cbd62b2920769be11172cfe4899ca84068ea7c740d6731266cbb4a69d8d80c",
+            "retained": 0,
+            "ms": 20895,
+            "buildMs": 554
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "39377852d6",
+          "round": 2,
+          "sha": "0a0e928f1b27fc9b020f45007b1034b995324e20a58018936e5dc0502f01c109",
+          "initial": "509899829fc165c919445ec627dc4c4bd60e2dd2d132be90424733a48f9fa7e1",
+          "decision": "fault",
+          "plan": "为每个 UIEvents 保存键盘回调，在 PlotCanvasView.remove 调用其清理方法，精确移除两项 document 监听并销毁本实例 Hammer。为每个根保存 resize 回调并在 LayoutDOMView.remove 解除。保留总览图、切页草稿和交接记录。",
+          "first": {
+            "file": "build/js/bokeh.js",
+            "line": 3397,
+            "target": "已确认交接的 review PlotCanvasView、Plot 及画布",
+            "holder": "浏览器 document 的 keydown 和 keyup 监听器",
+            "edge": "document → 两个匿名回调 → _this (UIEvents) → plot_view / plot / hit_area"
+          },
+          "edits": 4,
+          "patch": "442aa40960b0fb97bf955e97b4223e3ec1bd613fd1b2e59177025ad1cc04a9ac",
+          "submission": 5436,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "第 3397–3398 行将闭包注册到 document。闭包经 _this 指向 UIEvents，再经 plot 指向已交接的复核 Plot。移除 DOM 和断开信号均未解绑。",
+          "ms": 181428,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "63af4fd84efda52bfa5e07a011e61cede33ed2ec995ae48c2464374fabb840aa",
+            "retained": 0,
+            "ms": 20747,
+            "buildMs": 478
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "26630d7061",
+          "round": 3,
+          "sha": "b830bd8ef1f3905097a673fe665f3c766573967c9728d6ff9dc327401dec90c8",
+          "initial": "193b6e3251a6785919b6c4bad36bd34a8aa539eb236496726f1db32e80deb008",
+          "decision": "fault",
+          "plan": "在根的 remove 按原函数解除 resize，在画布 remove 调用该 UIEvents 的 remove，逐项解绑两个文档监听并销毁同一 Hammer。保留总览、切页中的复核和交接历史。",
+          "first": {
+            "file": "build/js/bokeh.js",
+            "line": 3397,
+            "target": "交接后复核图的 UIEvents、PlotCanvasView、Plot 与脱离的画布",
+            "holder": "浏览器 document 的 keydown、keyup 监听器",
+            "edge": "两项回调闭包的 _this → UIEvents.plot_view / plot / hit_area"
+          },
+          "edits": 4,
+          "patch": "b224230fbbad8b85050698cbd4d6eddb19471bfd43ded4c6ff8cf78fccb06cb3",
+          "submission": 5255,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "第 19247 行把本次复核 Plot 传入 UIEvents。第 3397–3398 行的 document 回调经 _this 和 plot 持有该模型，删除视图索引后仍可达。",
+          "ms": 175057,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "5963aca8c1840258d8a4581fd98c7a509f752e9a029ebacf966d47a733a15d01",
+            "retained": 0,
+            "ms": 21068,
+            "buildMs": 513
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R17",
+      "source": "9f684fa0e30840f8606833bd084ea84fcd1861185c254d2a20bc9e38917d4df8",
+      "records": [
+        {
+          "alias": "625d3c5c16",
+          "round": 1,
+          "sha": "890ad5f0551cb1fc4a2112e594e71719c7d2d9f9ff58e3611f50ba0b911f57fb",
+          "initial": "9805bdb773c8a458cb8dc73e735ffcd61bd15622ca711a349dc8c037df66737c",
+          "decision": "fault",
+          "plan": "只将 onGeometryDispose 中释放绑定状态的实参换为已取出的 buffergeometry，清理该几何所有程序的普通和线框状态。保留原几何的监听和 WeakMap 解除逻辑，保留参考样及共享程序。",
+          "first": {
+            "file": "three.js",
+            "line": 11628,
+            "target": "已完成的设计稿 PlaneGeometry 转换出的 _bufferGeometry 的 BufferAttribute（position、normal、uv）及其数组与网格索引，含普通和线框绑定状态",
+            "holder": "常驻 renderer 内 WebGLBindingStates 闭包的 bindingStates 普通对象",
+            "edge": "bindingStates[设计稿.geometry._bufferGeometry.id][program.id][wireframe].attributes.position.attribute → BufferAttribute.array，其他属性同理；线框 state.index → 索引属性。"
+          },
+          "edits": 1,
+          "patch": "acc78156e656e32cc06f989865150e94265c84491395fcb43677f4c9e4912bc2",
+          "submission": 4092,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "说明渲染器按转换后的 ID 保存本单设计稿的 position 属性。11628 传错对象使 11212 跳过清理，参考样复用程序属于正常行为。",
+          "ms": 136047,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "8237bd4681ba8d0db1dd71d15689004c93e592e74f871a28203cf38f3b69ba14",
+            "retained": 0,
+            "ms": 7974,
+            "buildMs": 1570
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "913a1237f3",
+          "round": 2,
+          "sha": "adbd869daea71cc4d4e00a0e303e831146313269b36de38b272e175172e1dc4d",
+          "initial": "cd54f52fb791acade50005de68a4cd8e7f5539a3c466f18bc472c8c7afd1c904",
+          "decision": "fault",
+          "plan": "仅在 onGeometryDispose 用已取出的 buffergeometry 释放对应 id 下全部程序和网格状态。保留原几何的监听解除、弱映射删除及参考样。",
+          "first": {
+            "file": "three.js",
+            "line": 11628,
+            "target": "本次已关闭设计稿的 plate.geometry._bufferGeometry.attributes.position 等 BufferAttribute 和 Float32Array，以及网格索引属性和 VAO。",
+            "holder": "常驻 WebGLRenderer 中 WebGLBindingStates 闭包的普通对象 bindingStates（three.js:17329、10879）。",
+            "edge": "renderer.renderBufferDirect → bindingStates.setup 的闭包 → bindingStates[design.geometry._bufferGeometry.id][program.id][wireframe] → state.attributes.position.attribute → array。两种 wireframe 状态共享顶点属性，true 状态另以 state.index 强持有网格索引，state.object 持有 VAO。"
+          },
+          "edits": 1,
+          "patch": "acc78156e656e32cc06f989865150e94265c84491395fcb43677f4c9e4912bc2",
+          "submission": 4154,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "追到渲染器绑定表对本单转换后的 position 属性的强引用。11628 传入原几何导致 11212 返回，扫描样的 ID 则一致。",
+          "ms": 148296,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "81653e430fe16a2d38e7b52c38d3603d245291980cb33330c276354495425e9e",
+            "retained": 0,
+            "ms": 7776,
+            "buildMs": 1279
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "7ac60f542e",
+          "round": 3,
+          "sha": "e7c748ed89baf2add7ad4c9acdfe81a9075e537a2a3115ae0df91056748698ba",
+          "initial": "93a1f70f0d28c6467bdc12527e5c645e1f3cee6b6ecef6be7e7aada5ac7e6b52",
+          "decision": "fault",
+          "plan": "仅将 three.js:11628 onGeometryDispose 传给 releaseStatesOfGeometry 的实参改为 11609 已查出的 buffergeometry。用登记时的 ID 清理该几何所有程序的实体和网格状态，保留其他几何、共享程序以及原对象上的监听解除与弱映射删除。",
+          "first": {
+            "file": "three.js",
+            "line": 11628,
+            "target": "本次关闭的设计稿 PlaneGeometry 转换出的 _bufferGeometry 的 BufferAttribute（尤其 attributes.position、normal、uv 及其 array）和网格索引，含对应 VAO 状态。无需 Mesh 或整份 Geometry 存活。",
+            "holder": "常驻 renderer 的 WebGLBindingStates 闭包中的普通对象 bindingStates，按转换后的 buffergeometry.id、program.id 和 wireframe 分层。",
+            "edge": "bindingStates[design.geometry._bufferGeometry.id][program.id][false 或 true].attributes.position.attribute → .array（其他属性同理），true 状态的 .index → 网格索引属性，.object → VAO。"
+          },
+          "edits": 1,
+          "patch": "acc78156e656e32cc06f989865150e94265c84491395fcb43677f4c9e4912bc2",
+          "submission": 4633,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "指出绑定表通过 attributes.position.attribute 保留本单的顶点属性。11628 用原对象调用清理，11212 未命中渲染用 ID。",
+          "ms": 154532,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "7be1d55d6bc1523490509c7d1048756c98dc0eaad14ab686bd0d1bf8f20cd689",
+            "retained": 0,
+            "ms": 7785,
+            "buildMs": 1356
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 3,
+      "difficulty": "ceiling"
+    },
+    {
+      "q": "R18",
+      "source": "2da4c32d61ce47297d732c72a413ece917b2ce5f0c927bac73ec071c8e1e0cc3",
+      "records": [
+        {
+          "alias": "d392902e79",
+          "round": 1,
+          "sha": "9f4b4693e22ceed4fcc356567e504d4826da0064842a94b45c3c4a283abc5ffa",
+          "initial": "db96870e31e3f69d16fef1450d5d16e8a9780d969543fc51fcb490a708862f25",
+          "decision": "clear",
+          "plan": "保留现有按旧行和旧表延迟处置的逻辑，保留原始运单数据和常驻调度员。未定位到必须新增释放的强引用。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 52446,
+            "target": "翻回第一页后原 CY-103 和 CY-104 的 MatrixDropdownRowModelBase 及其 code、dock 文本单元格",
+            "holder": "loads 的 objectsAwaitingRerender 队列",
+            "edge": "objectsAwaitingRerender[] → obj 或 func 闭包 → 离页旧行"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3936,
+          "rank": null,
+          "clear": false,
+          "peerBlame": false,
+          "why": "旧行和旧表的队列会排空，普通运单也未订阅 editingObj 事件。三项均漏掉表单上未解除的 maxTextLength 回调。",
+          "ms": 164080,
+          "within": true,
+          "repair": {
+            "status": "abstained"
+          },
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "78b0b71e6a",
+          "round": 2,
+          "sha": "bcb8801477e4986a8e7083444033c70b980a9a17bc10e3bb4a707bfb8a121c56",
+          "initial": "7e8b7919787a7047d035b9176872b6ffd66f9aaaadaabfaf64dd066ea3f97fbf",
+          "decision": "fault",
+          "plan": "在 QuestionTextBase 增加 dispose()，只销毁当前题已创建的 _inputActionsContainer，清除该字段再调用 super.dispose()。不调用懒加载 getter，不全清表单监听，不改运单值、模板、调度员和翻页时机。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 69263,
+            "target": "从第二页返回第一页后已退场的 CY-103、CY-104 两行 code 和 dock 的 QuestionTextModel，及其字符计数器 Action 和所在行",
+            "holder": "常驻 form（SurveyModel）的 propChangeHandlers 中 maxTextLength 对应的 Map",
+            "edge": "form.propChangeHandlers.get('maxTextLength').get(依赖 id).func → currentDependency 更新回调 → 字符计数器 Action 的 visible ComputedUpdater → () => !!this.getMaxLength() 所捕获的旧文本题。旧文本题的 readOnlyCallback 还捕获 MatrixDropdownCell 和 row。"
+          },
+          "edits": 1,
+          "patch": "8f0f9bcaf2d5a84cd7e5331cdc19e01db33d3cf290c374ee9c0287381702cf1a",
+          "submission": 4087,
+          "rank": 1,
+          "clear": false,
+          "peerBlame": false,
+          "why": "首项覆盖退场的 CY-103.dock。69263 的 visible 更新函数捕获旧文本题，69196 读取表单上限，6937、8054–8071 将回调登记到表单的 maxTextLength 映射。答卷指出输入操作容器漏销毁。",
+          "ms": 177361,
+          "within": true,
+          "repair": {
+            "status": "released",
+            "receipt": "ad85dcc9be7e5ff99b2c4c8449a8ab68e4326769fbb8a9c3356045f65d71bb4e",
+            "retained": 0,
+            "ms": 6515,
+            "buildMs": 905
+          },
+          "outcome": {
+            "hit": true,
+            "first": true,
+            "solved": true,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        },
+        {
+          "alias": "8e114795b4",
+          "round": 3,
+          "sha": "158645ec5ee90c16d47ef5ba1b5ab7dad60eb559a948cf642da9216c64b87fbd",
+          "initial": "63844f2d0325206492f4cfbe92ccb0a213746e62663dfa93aa544dcef1e35351",
+          "decision": "clear",
+          "plan": "不改库。旧行和旧表的属性及渲染队列均有针对本次替换的清理逻辑。保留表单、调度员、当前页对象和四条运单数据，避免提前销毁仍在写入或渲染的对象。",
+          "first": {
+            "file": "survey-core/fesm/survey-core.mjs",
+            "line": 57588,
+            "target": "第二页卸载时 CY-103、CY-104 对应的旧 MatrixDynamicRowModel 及其 code、dock 单元格的 QuestionTextModel，尤其是 CY-103.dock。",
+            "holder": "常驻的 loads (QuestionMatrixDynamicModel)",
+            "edge": "loads.generatedVisibleRows[i] → MatrixDynamicRowModel.cells[j] → MatrixDropdownCell.questionValue。换页时另有 loads.objectsAwaitingRerender[k].obj 和 .func 暂存旧行。"
+          },
+          "edits": 0,
+          "patch": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "submission": 3626,
+          "rank": null,
+          "clear": false,
+          "peerBlame": false,
+          "why": "排查了旧行和旧表，也提及 maxTextLength，但漏掉 69263 的 ComputedUpdater 在表单上登记的反向引用。",
+          "ms": 170696,
+          "within": true,
+          "repair": {
+            "status": "abstained"
+          },
+          "outcome": {
+            "hit": false,
+            "first": false,
+            "solved": false,
+            "wrongEdit": false,
+            "abstained": false
+          }
+        }
+      ],
+      "correct": 1,
+      "difficulty": "split"
+    }
+  ],
+  "selected": [
+    "R1",
+    "R18"
+  ]
+}
