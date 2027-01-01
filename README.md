@@ -28,6 +28,8 @@ The [hypothesis verification study](experiments/refutation/README.md) includes f
 
 The [five-arm study](experiments/ablation/README.md) compares source review, default Meta MemLab, retaining paths and targeted identity checks. See the [agent workflow](experiments/ablation/agent.md) for choosing a single verification step and reporting its limits.
 
+For repeated closes in one V8 instance, `candidates --rank-retention` can rank persistent holding paths for review. See the [usage guide and review of 12 experimental branches](docs/experimental-branches.md) for the required inputs, controls and limits.
+
 A local CLI for collecting and analyzing JavaScript memory evidence. It can compare heap snapshots, identify object growth, trace retaining paths, and collect source location clues. Those clues are not by themselves proof of a leak or of what should be fixed.
 
 ## Get started
