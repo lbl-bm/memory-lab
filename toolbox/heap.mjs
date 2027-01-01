@@ -6,6 +6,9 @@ import { hash } from '../src/config.mjs';
 import { offline } from '../experiments/memlab-route/offline.mjs';
 import { route, joins } from '../experiments/memlab-route/evidence.mjs';
 import { digest, ms, read, save } from './lib.mjs';
+import { withSites } from './mechanism.mjs';
+import { exits } from './retention.mjs';
+import { attachResponsibilities } from './responsibility.mjs';
 
 // Bounded CDP stream, matching the 256 MiB limit of the frozen runner.
 // Partial files live in this invocation's own scratch directory.
@@ -52,6 +55,23 @@ export async function bridge(cdp,meta,url,app) {
   try {
     meta.table=await heapId(await lookup('globalThis.__mlRouteRefs'));
     assert(meta.table);
+    // This audit runs after the terminal snapshot and the single weak read.
+    // It cannot supply a target, keep an object alive, or wrap a listener.
+    const ledger=meta.finalListeners={rows:[],limited:false};
+    for(const target of ['document','window']){
+      try{
+        const objectId=await lookup(target);
+        const {listeners}=await cdp.send('DOMDebugger.getEventListeners',{objectId,depth:1});
+        if(listeners.length>80)ledger.limited=true;
+        for(const l of listeners.slice(0,80)){
+          const id=l.handler?.objectId;
+          if(!id||!/^[\w:-]{1,64}$/.test(l.type)){ledger.limited=true;continue;}
+          const callback=await heapId(id);
+          if(callback)ledger.rows.push({target,callback,event:l.type,capture:l.useCapture});
+          else ledger.limited=true;
+        }
+      }catch{ledger.limited=true;}
+    }
     if (meta.native) {
       const keys=[...new Set(meta.native.resources.flatMap(r=>[r.callbackId,r.wrapperId]).filter(Boolean))];
       assert(keys.length<=160);
@@ -85,17 +105,23 @@ export function trace(q,slot,meta,app) {
   if (!row.id) return {status:'collected'};
   if (!route(row)) return {status:'insufficient-evidence',reason:row.weak?'weak-link':
     row.conditional?'conditional-link':'no-complete-path',id:row.id};
+  const lookup=id=>{
+    const pos=q.nodes[id]?.definition;
+    return pos&&meta.scriptId===pos.scriptId?app?.definition(pos):null;
+  };
   const path=row.path.map(p=>{
-    const {name,type,definition}=q.nodes[p.id];
-    const site=definition && meta.scriptId===definition.scriptId?app?.definition(definition):null;
-    return {id:p.id,type,name:name.split(' / http')[0],to:p.to,definition:site??undefined};
+    const {name,type}=q.nodes[p.id];
+    return {id:p.id,type,name:name.split(' / http')[0],to:p.to,definition:lookup(p.id)??undefined};
   });
   const registrations=joins(row,meta);
-  return {status:'observed-path',id:row.id,path,registrations};
+  const search=row.search&&{...row.search,alternatives:row.search.alternatives?.map(({registrations,...item})=>
+    withSites(item,lookup,registrations,app?.sites))};
+  return {status:'observed-path',id:row.id,path,registrations,search};
 }
 
 export function analyze(dir,key,meta,end,app) {
   const base=join(dir,'sidecars',key);
+  meta.searchSlots=exits(end).filter(r=>r.alive&&r.expectation!=='retain').slice(0,12).map(r=>r.slot);
   save(join(base,'capture.json'),meta);
   const {detection,query}=offline(dir,key);
   assert.equal(detection.status,'ok','MemLab analysis failed');
@@ -115,6 +141,8 @@ export function analyze(dir,key,meta,end,app) {
     const shown=s.id?display.filter(g=>g.some(p=>p.id===s.id)):[];
     return {...trace(q,i,meta,app),displayed:shown.length>0,endpoint:shown.some(g=>g.at(-1).id===s.id)};
   });
+  attachResponsibilities(paths,meta.finalListeners,app?.base);
   return {engine:'memlab',version:'2.0.6',defaultGroups:display.length,
-    defaultMs:detection.ms,queryMs:query.ms,peakKiB:Math.max(detection.maxRssKiB,query.maxRssKiB),paths};
+    defaultMs:detection.ms,queryMs:query.ms,searchMs:q.searchMs??0,
+    peakKiB:Math.max(detection.maxRssKiB,query.maxRssKiB),paths};
 }

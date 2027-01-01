@@ -2,6 +2,7 @@
 import { spawnSync } from 'node:child_process';
 import { resolve,join } from 'node:path';
 import { buildInfo,parse,read,root,modes,version } from './lib.mjs';
+import { recordInspection } from './natural/client.mjs';
 
 const output=resolve(root,'runs/toolbox');
 const dataset=join(root,'benchmarks/frontend-v1/manifest.json');
@@ -9,7 +10,7 @@ export function capabilities() {
   return {format:'memory-lab-tools/1', tool:buildInfo(),mode:'Standard',modes,
     commands:[
       'list','inspect --config <project.json> [--mode baseline|heap|probe|combined] [--output <dir>]',
-      'review --session <dir>','compare --before <dir> --after <dir>',
+      'review --session <dir> [--draft <json>] [--config <project.json>]','compare --before <dir> --after <dir>',
       'memsafe --input <virtual-files.json>','prepare [--cases <id,id>]',
       'build [--suite smoke|standard|full] [--output <dir>]',
       'batch --cases <id,id> [--output <dir>]','verify --batch <dir>','core --help'],
@@ -29,7 +30,7 @@ function scan(input) {
   return {status:'completed',scope:'static-hints-only',result:JSON.parse(child.stdout)};
 }
 
-export async function execute(args,log=console.error) {
+export async function execute(args,log=console.error,binding={}) {
   const [cmd='help',...rest]=args;
   if (['--help','help'].includes(cmd)) return capabilities();
   if (cmd==='--version') return {version,...buildInfo()};
@@ -39,14 +40,24 @@ export async function execute(args,log=console.error) {
     const o=parse(rest,['config','mode','output']),mode=o.mode??'heap';
     if (!modes.includes(mode)) throw Error('Unknown capture mode');
     const {project,prepare,runSession}=await import('./run.mjs');
-    const app=await prepare(project(required(o.config,'config')),['probe','combined'].includes(mode));
+    const p=project(required(o.config,'config'));
+    const app=await prepare(p,['probe','combined'].includes(mode));
     const {dir,report}=await runSession(app,mode,o.output??output);
-    if (report.status!=='completed') return {status:'failed',directory:dir,error:report.error,stage:report.stage};
-    return (await import('./review.mjs')).inspectReceipt(dir);
+    const after=(binding.role??p.role)==='after';
+    if (report.status!=='completed'){
+      if(after)recordInspection({directory:dir,project:app.details,status:'failed'},null,binding.journal);
+      return {status:'failed',directory:dir,error:report.error,stage:report.stage};
+    }
+    const start=performance.now();
+    const receipt=(await import('./review.mjs')).inspectReceipt(dir,{sourceRoot:app.app?.base,after});
+    if(after)recordInspection(receipt,Math.round(performance.now()-start),binding.journal);
+    return receipt;
   }
   if (cmd==='review') {
-    const o=parse(rest,['session']);
-    return (await import('./review.mjs')).inspectReceipt(required(o.session,'session'));
+    const o=parse(rest,['session','draft','config']);
+    const sourceRoot=o.config?(await import('./run.mjs')).project(o.config).app?.root:undefined;
+    return (await import('./review.mjs')).inspectReceipt(required(o.session,'session'),
+      {sourceRoot,draft:o.draft&&read(o.draft)});
   }
   if (cmd==='compare') {
     const o=parse(rest,['before','after']);

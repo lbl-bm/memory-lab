@@ -1,8 +1,8 @@
-# Memory Lab 工具箱 1.0.0
+# Memory Lab 工具箱 1.1.0
 
 用一个本地命令检查关闭后的对象，再用同一场景验证修复。开发者、能执行命令的 coding agent 和本地 MCP 客户端都可以使用。无需模型密钥或付费 API。
 
-查看 [1.0.0 实测结果和证据边界](../benchmarks/frontend-v1/reports/README.md)。工具箱版本单独管理，原 CLI 保留自己的协议版本。
+查看 [1.1 修复覆盖检查与验收](../docs/v1.1.md)和 [1.0.0 实测结果和证据边界](../benchmarks/frontend-v1/reports/README.md)。工具箱版本单独管理，原 CLI 保留自己的协议版本。
 
 ## Windows 快速复跑
 
@@ -42,7 +42,7 @@ node.exe toolbox/cli.mjs compare --before $before.directory --after $after.direc
 | `--mode` | 取证内容 | 合适的用途 |
 | --- | --- | --- |
 | `baseline` | 业务断言、弱引用终检和 DOM 线索 | 先确认操作、同伴和回收结果 |
-| `heap` | 加三次堆采集、MemLab 默认报告和指定对象的引用路径 | 查关闭后实际持有者 |
+| `heap` | 加三次堆采集、MemLab 默认报告和对象路径，未指定目标时采集服务身份变化 | 查关闭后实际持有者 |
 | `probe` | 加资源和写入探针，跳过堆 | 已知回归或需要追查登记位置 |
 | `combined` | 同时采集堆与探针 | 核对同一会话的回调、持有者与源码 |
 
@@ -66,9 +66,14 @@ node.exe toolbox/cli.mjs compare --before $before.directory --after $after.direc
 - 已有本地服务可以改用 `"url": "http://127.0.0.1:3000/"`，移除 `entry`。此模式支持行为和堆检查。工具箱无法核验外部构建内容，比较会保留 `unverified-application`。手写 `revision` 不能代替运行代码核验。跨源请求、服务工作线程和 WebSocket 不适用于这条单页流程。
 - 场景是可信 Node 模块，拥有当前用户权限。避免在项目来源不明时直接执行。`setup(page)` 打开基线。`assertBaseline(page)` 断言页面状态并返回可比较的对象。`action(page, n)` 打开和操作。`back(page, n)` 关闭并回到基线。失败时抛出异常或返回 `false`。第 0 轮暖机，第 1 至 3 轮计分，第 4 轮仅核对重开。
 - 需要证明回收时，实现页面内的 `subject(role)`。`opened` 返回刚打开的实例。`peer` 返回同伴实例。该函数不能捕获 Node 变量。用 `peer(page)` 操作仍在使用的同伴并断言结果。不要为检查保留已关闭对象的强引用。`followup(page)` 可选。
-- 未声明 `subject` 时，工具箱仍记录默认堆分组和新增 DOM 根节点线索。每个阶段最多遍历 20,000 个元素，最多抽取 8 个新增根节点，超限见 `dom.limited`。它不会自动识别任意业务对象，也不会在缺失身份时宣布修复有效。
+- 未声明 `subject` 时，`heap` 和 `combined` 会在可信页面中尝试调用 `lab.services()`。这个只读函数应返回一个 Map，键是稳定的服务名。工具用 13 帧比较服务位置与对象身份。没有可用目录或观察不全时保留未知。新增 DOM 根节点仍单独记录。每阶段最多遍历 20,000 个元素、抽取 8 个新增根节点，超限见 `dom.limited`。
+- 对于已明确绑定到补丁后版本的 CLI 配置，可在项目 JSON 中声明 `"role": "after"`。MCP 按操作员指定的 `--after` 绑定。两种检查都会将回执异步记为本机观察。带改动的 `verify-repair` 另记试跑。它们不计入正式修复数。详见[本地记录与关闭方法](../experiments/natural-repairs/implementation.md)。
 
 ### 读取证据
+
+先读 `repairCoverage.message` 中的已解释引用、尚未解释引用与建议核验。`trigger` 表示工具找到了需要关注的证据。未声明释放契约时，即使观察到强路径，`status` 仍可以是 `unknown`。登记与清理位置来自匹配源码的调用，不能单独证明执行经过。
+
+无目标时查看 `exitDiscovery.candidates`。每一项的 `slots` 可索引 `session.json` 的 `heap.paths`。身份帧在 `sidecars/capture/capture.json` 的 `exitFrames` 中。MCP 的 `memory_lab_evidence` 会返回前四个候选位置的逐代 `candidatePaths`。详见[无预设目标识别与证据限制](../experiments/exit-regression/discovery.md)。
 
 1. 查看 `session.json` 的 `facts`。`role=retired` 是正式关闭代。`warmup` 和 `companion` 分开保存。`alive` 只代表等待和强制 GC 后的这次观察。
 2. 本会话内用 `slot` 索引 `heap.paths`。`endpoint` 是默认报告的代表终点，`displayed` 包含中间节点。`observed-path` 是给定对象身份后的查询结果。弱边、条件边和截断路径不能作为完整的持有证据。

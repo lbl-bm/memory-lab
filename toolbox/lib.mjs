@@ -8,7 +8,7 @@ export const read=file=>JSON.parse(readFileSync(file));
 export const save=(file,data)=>writeFileSync(file,JSON.stringify(data,null,2)+'\n',{flag:'wx'});
 export const ms=start=>Math.round(performance.now()-start);
 export const root = resolve(import.meta.dirname, '..');
-export const version = '1.0.0';
+export const version = '1.1.0';
 export const modes = ['baseline', 'heap', 'probe', 'combined'];
 export const digest = file => hash(readFileSync(file));
 export const portable = name => name.replaceAll('\\','/');
@@ -42,7 +42,8 @@ export function artifactHashes(dir) {
 let stamp;
 export function buildInfo(refresh=false) {
   if (stamp && !refresh) return stamp;
-  const paths=['package.json','pnpm-lock.yaml'];
+  const paths=['package.json','pnpm-lock.yaml','experiments/exit-discovery/graph.mjs',
+    'experiments/exit-discovery/review.mjs','tools/verify-repair.mjs','experiments/natural-repairs/records.d.ts'];
   for (const dir of ['src','toolbox','experiments/memlab-route']) {
     for (const name of files(join(root,dir))) if (name.endsWith('.mjs') || dir==='toolbox' && /\.(?:ts|js|json)$/.test(name)) paths.push(dir+'/'+name);
   }

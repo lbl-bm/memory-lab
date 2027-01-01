@@ -3,6 +3,10 @@ import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { readFileSync,writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { searchBranches } from '../../toolbox/edge-search.mjs';
+import { mechanism } from '../../toolbox/mechanism.mjs';
+import { nativePrefix } from '../../toolbox/native-prefix.mjs';
+import { route,joins } from './route.mjs';
 const req = createRequire(createRequire(import.meta.url).resolve('memlab/package.json'));
 const read = path=>JSON.parse(readFileSync(path));
 export function displayed(groups) {
@@ -55,7 +59,7 @@ export function locations(raw,selected) {
   return found;
 }
 
-export function query(heap, finder, tableId, nativeIds={}) {
+export function query(heap, finder, tableId, nativeIds={}, meta={}) {
   const slots=identify(heap.getNodeById(tableId));
   const nodes=new Map();
   const note=node=>{
@@ -69,6 +73,7 @@ export function query(heap, finder, tableId, nativeIds={}) {
     assert.ok(n?.id===id,'unmatched resource '+key);
     note(n);
   }
+  let nativeRoots;
   for (const row of slots) {
     if (!row.id) continue;
     const target=heap.getNodeById(row.id);
@@ -84,6 +89,7 @@ export function query(heap, finder, tableId, nativeIds={}) {
         assert.equal(e.fromNode.id,node.id);
         assert.equal(e.toNode.id,next.node.id);
         item.to=edge(e,next.node);
+        if(meta.searchSlots)item.to.index=e.edgeIndex;
       }
       if (node.type==='closure') {
         const refs=node.references.filter(x=>x.toNode.type==='closure');
@@ -97,9 +103,36 @@ export function query(heap, finder, tableId, nativeIds={}) {
     row.complete=!cur && path.length>1 && path.at(-1).id===row.id;
     row.weak=path.some(p=>p.to?.type==='weak');
     row.conditional=path.some(p=>/part of key|weakmap|ephemeron/i.test(p.to?.name??''));
+    const listeners=meta.finalListeners?.rows;
+    if(row.complete&&(row.weak||row.conditional)&&listeners?.length){
+      nativeRoots??=new Set(finder.getRootNodeList(heap)[0].map(n=>n.id));
+      const replacement=nativePrefix(row,heap,nativeRoots,listeners,(e,to)=>{note(e.fromNode);return edge(e,to);});
+      if(replacement)Object.assign(row,replacement);
+    }
+  }
+  let searchMs;
+  const candidates=meta.searchSlots?.map(i=>slots[i]).filter(route)??[];
+  if(candidates.length){
+    const start=performance.now();
+    const [boundaries]=finder.getRootNodeList(heap);
+    const roots=new Set(boundaries.map(n=>n.id));
+    // Treat the page's global object as a boundary. Never walk shortcuts.
+    for(const n of boundaries)if(n.type==='native'&&n.name.startsWith('Window')){
+      for(const e of n.references)if(e.type==='shortcut'&&e.name_or_index==='global_object')roots.add(e.toNode.id);
+    }
+    for(const row of candidates){
+      const path=row.path.map(p=>({...nodes.get(p.id),to:p.to}));
+      row.search=searchBranches(heap,roots,path,(branch,at)=>{
+        const item=mechanism(branch,at);
+        for(const id of [item.callback,...item.history?.callbacks??[]])if(id)note(heap.getNodeById(id));
+        const registrations=joins({path:branch,id:row.id,complete:true},meta);
+        return {...item,registrations};
+      });
+    }
+    searchMs=performance.now()-start;
   }
   for (const [id,where] of locations(heap.snapshot,nodes)) nodes.get(id).definition=where;
-  return {slots,nodes:Object.fromEntries(nodes)};
+  return {slots,nodes:Object.fromEntries(nodes),searchMs};
 }
 
 if (process.argv[1]===import.meta.filename) {
@@ -113,6 +146,6 @@ if (process.argv[1]===import.meta.filename) {
   const heap=await getFullHeapFromFile(final);
   const finder=new TraceFinder();
   finder.annotateShortestPaths(heap);
-  const result=query(heap,finder,meta.table,meta.nativeIds);
+  const result=query(heap,finder,meta.table,meta.nativeIds,meta);
   writeFileSync(join(dir,'query.json'),JSON.stringify(result,null,2)+'\n',{flag:'wx'});
 }

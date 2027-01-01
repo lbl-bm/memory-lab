@@ -1,5 +1,25 @@
 # Memory Lab
 
+## 修复覆盖检查
+
+Memory Lab 1.1 帮助开发者验证修复是否真正生效。用[工具箱](toolbox/README.md)对补丁后的版本运行同一组打开、操作和关闭动作。检查结果列出已解释的引用、尚未解释的引用和建议核验的清理动作。已有匹配的堆会话时，可以直接运行 `node toolbox/cli.mjs review --session <session-directory>` 复查。
+
+**VChart 的三份补丁都清理了图表的 `rendered` 回调，但滑块仍通过另一条路径持有已退出的 `Player`。** 冻结版在提交时主动提示 0/3，补采无目标堆后仍为 0/3。1.1 在每份补丁都有对应堆采集、没有预设目标或退出 DOM 线索的条件下，自动识别目标 3/3，主动提示 3/3。
+
+```text
+HTMLDocument → touchmove 监听器 → _Slider → DiscretePlayer → end 回调 → Player
+```
+
+检查建议核对滑块是否用原回调和相同的 `capture` 移除了监听器，再检查下层组件是否退订回调并释放子组件。上游修复版未触发。PrimeReact 原版的目标识别为 1/1，修复版未触发。对照工作台的合法缓存误报 0/3，对象池误报 0/2。样本不足以估计总体误报率。
+
+- **候选只作线索。** 工具能观察到持有路径。业务方仍需确认对象是否应当释放，并独立验证回收、其他活跃实例和重新打开的行为。没有补丁后证据时，静默不能证明通过。
+- **普通数组有识别条件。** 新采集需要逐轮身份记录，且同一个公开数组直接追加并持续持有三代不同的退出对象，索引递增且后续未被替换。私有数组可能漏报，合法缓存也可能符合这一结构。
+- **自然样本仍待积累。** [本机记录](experiments/natural-repairs/implementation.md)已接入绑定的补丁后检查和试跑。外部 Agent 的正式交付需要宿主发送提交事件。验收时自然提交为 0，尚未验证提示能否提高一次修复成功率或降低含误报的总成本。
+
+查阅 [v1.1 版本说明与实验归档](docs/v1.1.md)、[回归验收](experiments/exit-regression/README.md)和[实际提示](experiments/exit-regression/responsibility.md)。
+
+## Earlier studies
+
 To test a diagnosis against a competing explanation, use the [prediction check](experiments/rivals/agent.md) from any local coding agent. It takes JSON on standard input. Use the [paired study](experiments/rivals/README.md) to see how the extra step affected decisions and repairs.
 
 The [large frontend study](experiments/large-ui/README.md) tests independent diagnosis and repair on upstream Monaco, Ace and ECharts releases. See the [Windows guide](experiments/large-ui/replay.md) to check the results or rebuild the browser controls.

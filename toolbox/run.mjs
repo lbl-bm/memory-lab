@@ -12,6 +12,8 @@ import { verifyWrites } from '../src/write-sites.mjs';
 import { dispose } from '../experiments/memlab-route/offline.mjs';
 import { analyze, bridge, take } from './heap.mjs';
 import { bootstrap, compileApp, serve } from './app.mjs';
+import { installExitObserver } from './exit-observer.mjs';
+import { discoverExits } from './discovery.mjs';
 import { buildInfo, directory, modes, read, save, digest, inside, ms, artifactHashes } from './lib.mjs';
 
 export const policy={mode:'Standard',warmup:1,cycles:3,settleMs:250,gcPasses:2,followupMs:1000,
@@ -26,6 +28,7 @@ export function project(file) {
   assert.match(cfg.id,/^[a-zA-Z0-9_-]{1,64}$/);
   assert.ok(!!cfg.url!==!!cfg.entry,'Set either a loopback URL or a local entry');
   const p={id:cfg.id,scenario:resolve(dir,cfg.scenario),revision:cfg.revision??null};
+  if(cfg.role==='after')p.role='after';
   if (cfg.url) {
     const u=new URL(cfg.url);
     assert(['http:','https:'].includes(u.protocol) && ['localhost','127.0.0.1','[::1]'].includes(u.hostname)
@@ -120,6 +123,11 @@ async function exercise(browser,url,prepared,report,meta,heapDir) {
       assert.equal(actual,app.hash,'Application digest mismatch');
     }
     await hooks('setup');
+    if(heap&&!scenario.subject&&!scenario.joint&&await page.evaluate(installExitObserver))meta.exitFrames=[];
+    const checkpoint=async(stage,cycle)=>{
+      if(meta.exitFrames)meta.exitFrames.push(await page.evaluate(
+        ([s,n])=>globalThis.__mlExitSample(s,n),[stage,cycle]));
+    };
     const baseline=await hooks('assertBaseline');
     assert.ok(baseline && typeof baseline==='object','assertBaseline must return a comparable state');
     report.baselineHash=hash(JSON.stringify(baseline));
@@ -136,11 +144,14 @@ async function exercise(browser,url,prepared,report,meta,heapDir) {
       const current=n?'return-'+n:'warmup';
       await phase(page,current);
       await page.evaluate(()=>globalThis.__mlSession.before());
+      await checkpoint('before',n);
       await hooks('action',n);
+      await checkpoint('open',n);
       await observe(page,scenario,n?'retired':'warmup');
       await page.evaluate(()=>globalThis.__mlSession.mounted());
       if (n===policy.cycles) await shot('B');
       await hooks('back',n);
+      await checkpoint('returned',n);
       await page.evaluate(()=>globalThis.__mlSession.closed());
       await check();
       await sample(current,n);
@@ -150,6 +161,7 @@ async function exercise(browser,url,prepared,report,meta,heapDir) {
     if (scenario.followup) await hooks('followup');
     await delay(policy.followupMs);
     await check();
+    await checkpoint('followup',policy.cycles);
     await sample('followup',policy.cycles);
     await shot('F');
     assert.equal(meta.isolate,await isolate());
@@ -260,10 +272,20 @@ export async function runSession(prepared,mode,parent,expectedChrome) {
     report.stage='audit';
     report.facts=end.facts;
     if (prepared.scenario.joint) report.related=end.related;
+    // Only the scenario declares intentional retention. Draft confidence
+    // cannot change what the application promises to release.
+    if(prepared.scenario.lifetime){
+      const lifetime=prepared.scenario.lifetime;
+      for(const [role,expectation] of Object.entries(lifetime)){
+        assert(['target','related','dom'].includes(role)&&['release','retain','candidate'].includes(expectation));
+      }
+      end.lifetime=report.lifetime=lifetime;
+    }
     report.dom=end.dom;
     report.shots=meta.shots;
     report.probe=review(end,prepared.app);
     report.heap=heap?analyze(dir,key,meta,end,prepared.app):null;
+    if(meta.exitFrames)report.discovery=discoverExits(meta.exitFrames,report.heap.paths);
     report.evidenceMs=report.browserMs+(report.heap?.defaultMs??0)+(report.heap?.queryMs??0);
     report.stage='complete';report.status='completed';
   } catch(err) {

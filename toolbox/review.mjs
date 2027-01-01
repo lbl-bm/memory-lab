@@ -5,6 +5,10 @@ import { assessOwnership } from '../src/ownership-report.mjs';
 import { route, joins } from '../experiments/memlab-route/evidence.mjs';
 import { modes, digest, read, files, artifactHashes } from './lib.mjs';
 import { budgetFor,policy,siteList } from './run.mjs';
+import { coverage } from './coverage.mjs';
+import { discoverExits } from './discovery.mjs';
+import { renderCoverage } from './repair-hints.mjs';
+import { responsibility } from './responsibility.mjs';
 
 const json=value=>JSON.parse(JSON.stringify(value));
 export function fileDigests(dir) {
@@ -66,7 +70,40 @@ export function verifySession(dir) {
     assert.equal(digest(join(base,'query.json')),off.query.digest);
     const q=read(join(base,'query.json')),display=read(join(base,'display.json'));
     assert.equal(r.heap.defaultGroups,display.length);
+    assert.equal(r.heap.searchMs??0,q.searchMs??0);
     assert.equal(r.heap.paths.length,q.slots.length);
+    if(meta.finalListeners){
+      for(const p of r.heap.paths){
+        if(!p.responsibility)continue;
+        const {actors,...recorded}=p.responsibility;
+        const projected=responsibility(p.path,meta.finalListeners,()=>undefined);
+        const structure=actors.map(({registration,cleanup,ambiguous,...actor})=>actor);
+        assert.deepEqual({...recorded,actors:structure},json(projected));
+      }
+    }
+    if(meta.exitFrames||r.discovery){
+      assert(!r.facts.length&&!r.related?.length);
+      const seen=new Map(),reserved=new Set(all.map(x=>x.slot));
+      for(const f of meta.exitFrames)for(const item of f.entries){
+        if(item.slot===undefined)continue;
+        assert(Number.isSafeInteger(item.slot)&&item.slot>0&&!reserved.has(item.slot));
+        if(seen.has(item.id))assert.equal(seen.get(item.id),item.slot);
+        seen.set(item.id,item.slot);
+      }
+      assert.equal(new Set(seen.values()).size,seen.size);
+      assert(seen.size<=24);
+      for(const slot of seen.values()){
+        const s=q.slots[slot],p=r.heap.paths[slot];
+        assert.equal(s.slot,slot);
+        assert.equal(p.status,!s.id?'collected':route(s)?'observed-path':'insufficient-evidence');
+        assert.equal(p.id??null,s.id);
+        if(route(s))assert.deepEqual(p.path.map(n=>[n.id,n.type,n.name,n.to]),s.path.map(n=>{
+          const {type,name}=q.nodes[n.id];
+          return [n.id,type,name.split(' / http')[0],n.to];
+        }));
+      }
+      assert.deepEqual(r.discovery,json(discoverExits(meta.exitFrames,r.heap.paths)));
+    }
     for (const fact of all) {
       const s=q.slots[fact.slot],path=r.heap.paths[fact.slot];
       assert.equal(s.slot,fact.slot);
@@ -76,6 +113,9 @@ export function verifySession(dir) {
       assert.equal(path.status,!s.id?'collected':route(s)?'observed-path':'insufficient-evidence');
       if (path.status!=='observed-path') continue;
       assert.equal(path.id,s.id);
+      assert.equal(path.search?.status,s.search?.status);
+      assert.deepEqual(path.search?.cut,s.search?.cut);
+      assert.deepEqual(path.search?.alternatives?.map(a=>a.edge),s.search?.alternatives?.map(a=>a.edge));
       assert.deepEqual(path.path.map(p=>[p.id,p.to]),s.path.map(p=>[p.id,p.to]));
       assert.deepEqual(path.registrations,json(joins(s,meta)));
     }
@@ -113,10 +153,12 @@ export function compare(before,after) {
   assert.equal(before.project.id,after.project.id,'Project mismatch');
   assert.equal(before.project.scenarioHash,after.project.scenarioHash,'Workflow mismatch');
   assert.deepEqual(before.policy,after.policy);
+  assert.deepEqual(before.lifetime,after.lifetime,'Lifetime contracts differ');
   assert.deepEqual(before.behavior,after.behavior);
   assert.equal(before.baselineHash,after.baselineHash,'Business states differ');
   const a=summary(before),b=summary(after);
   const reasons=[];
+  if(before.lifetime?.target&&before.lifetime.target!=='release')reasons.push('no-release-contract');
   if (!before.project.revision || !after.project.revision) reasons.push('missing-revision');
   if (before.project.revision===after.project.revision) reasons.push('same-revision');
   if (!before.project.scriptHash || !after.project.scriptHash) reasons.push('unverified-application');
@@ -132,10 +174,29 @@ export function compare(before,after) {
     reasons,before:a,after:b};
 }
 
-export function inspectReceipt(directory) {
+// Entry point for both automatic intake (including MCP) and draft review.
+// A declaration can add a reason to look, never suppress observed evidence.
+export function repairReview(report,{draft,identity,sourceRoot,after=false}={}){
+  const check=coverage(report,{identity,sourceRoot,after});
+  const extra=['identity','paths'].filter(k=>typeof draft?.risk?.[k]==='string'&&draft.risk[k].trim());
+  if(draft?.decision==='unknown')extra.push('uncertain');
+  const trigger=check.signals.length>0;
+  const trial=trigger||extra.length>0;
+  const level=!trial||after&&report.heap?null:after?3:2;
+  const action=!trial?'暂无试跑触发证据。缺少目标或图数据时保留未知。':
+    check.generations.candidate?'先确认候选确应释放，再逐项核对清理责任。复测三代回收、活跃同伴与重开。':
+    !check.generations.target||check.gaps.includes('identity-unconfirmed')?
+      '先绑定实际操作对象和活跃同伴，再试跑弱引用释放检查。':
+    !after?'试跑原版和补丁版的弱引用释放检查，核对同伴与重开。':
+    report.heap?'核对未解释的回调与登记点，调整后重新试跑。':'仍有存活对象，按需采集完整堆核对残留路径。';
+  return {...check,trigger,extra,level,action,...renderCoverage(check,action)};
+}
+
+export function inspectReceipt(directory,options) {
   const dir=resolve(directory);
   const report=verifySession(dir);
   return {directory:dir,tool:report.tool,project:report.project,mode:report.mode,status:'completed',
-    summary:summary(report),sessionSha256:digest(join(dir,'session.json')),
+    summary:summary(report),exitDiscovery:report.discovery&&(({tracks,...result})=>result)(report.discovery),
+    repairCoverage:repairReview(report,options),sessionSha256:digest(join(dir,'session.json')),
     evidence:join(dir,'session.json'),conclusion:'requires-review'};
 }

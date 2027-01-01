@@ -34,7 +34,7 @@ export function provider(config) {
     if (name==='memory_lab_inspect') {
       sessions.delete(args.project);
       const result=await execute(['inspect','--config',config[args.project],'--mode',args.mode,
-        ...(config.output?['--output',config.output]:[])]);
+        ...(config.output?['--output',config.output]:[])],undefined,{role:args.project,journal:config.journal});
       if (result.status!=='completed') throw Error(result.stage+': '+result.error);
       sessions.set(args.project,result);
       return result;
@@ -49,8 +49,12 @@ export function provider(config) {
     if (name==='memory_lab_evidence') {
       const path=await dir(args.project);
       const {facts,dom,probe,heap}=read(join(path,'session.json'));
+      const {exitDiscovery,repairCoverage}=sessions.get(args.project);
+      const leads=exitDiscovery?.candidates.slice(0,4).flatMap(c=>c.slots.map((slot,i)=>({
+        slot,cycle:c.cycles[i],grade:'candidate',...heap.paths[slot]})));
       return {facts,dom,top:probe?.top??null,reasons:probe?.rank.outcomes??null,coverage:probe?.coverage??null,
-        paths:heap?facts.map(f=>({label:f.label,...heap.paths[f.slot]})):null};
+        paths:heap?facts.map(f=>({label:f.label,...heap.paths[f.slot]})):null,
+        exitDiscovery,repairCoverage,candidatePaths:leads};
     }
     return execute(['compare','--before',await dir('before'),'--after',await dir('after')]);
   }
